@@ -1,0 +1,450 @@
+NU
+~e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP B
+FINAL JEE-MAIN EXAMINATION — JUNE, 2022
+Held On Tuesday 28th June, 2022
+TIME: 9:00 AM to 12:00 PM
+SECTION-A 2
+. . Sol a=k*rt” = ¥
+1. Given below are two statements : One is labelled r
+as Assertion A and the other is labelled as Reason
+V =krt
+R.
+Assertion A : Product of Pressure (P) and time (t) dv ‘
+has the same dimension as that of coefficient of a dt "
+viscosity.
+Reason R: F, =ma, =amkr
+Coefficient of viscosity = ce __ P=FEV
+Velocity gradient
+Question: Choose the correct answer from the =Fcos0V =F V = mkr(krt)
+options given below :
+(A) Both A and R true, and R is correct P=mk’r'’t
+explanation of A. a ;
+(B) Both A and R are true but R is NOT the correct 3. Motion of a particle in x-y plane is described by a
+explanation of A. o
+(C) A is true but R is false. set of following equations x = asin © = ot] m and
+(D) A is false but R is true.
+Official Ans. by NTA (C) y =4sin(@t)m. The path of particle will be —
+: Ans. (C)
+Sol. Pressure and time (A) circular
+P: N time : Sec (B) helical
+mae
+N sec (C) parabolic
+Pt=———
+™m . .
+E N Sess (D) elliptical
+1" Gee een tea”
+ee Official Ans. by NTA (A)
+2 A particle of mass m is moving in a circular path
+of constant radius r such that its centripetal Ans. (A)
+acceleration (a) is varying with time t as a = k*rt’. “
+where k is a constant. The power delivered to the | Sol. x = 4sin{ 5 or] y =4cos(at)
+particle by the force acting on it is given as
+(A) zero x=4cos(@t) —y =4sin(at)
+(B) mk’r’t?
+(C) mk’r’t Eliminate ‘t’? to find relation between x and y
+(D) mk’rt 2 2 2 2 A tine 2
+Official Ans. by NTA (C) ar GP Ea eae” a He
+Ans. (C) se +y = 42
+JEE Exam Solution www.esaral.com 1
+NU
+~e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP B
+4. Match List-I with List-II Ta
+Moment of inertia of
+A solid sphere of radius R | I >MR’
+about any tangent
+Moment of inertia of R
+. 7
+hollow sphere of radius | Il | —MR?
+7 Ty = Team + MR?
+(R) about any tangent 0 = com +
+Moment of inertia of
+. . . 1
+C circular ring of radius i MR? = 2 MR? + MR? = 5 MR2
+3 3
+(R) about its diameter.
+Moment of inertia of I,
+1
+circular disc of radius | IV 5 MR’ WA
+I
+(R) about any diameter.
+|
+Question: Choose the correct answer from the a -----B--- cy
+options given below I I,
+|
+(A) A-II, B-I, C-IV, D-III
+(B) A-I, B-II, C-IV, D-III
+(C) All, Bay I, +1, +1, (Perpendicular axis theorem)
+(D) A-I, B-II, C-II, D-IV
+Official Ans. by NTA (A) By symmetry MOI
+Ans. (A)
+Sol. Solid sphere About 1” and 2” Axis are same i.e.
+DL La.
+I, 2 2
+*. 21, =I; =MR? (I,y, =MR’)
+2
+ie
+R
+Ty Lge, IR (Parallel Axis theorem) Similarly in disc
+ae ‘ MR? MR?
+1, ==MR*+MR 21, =— loom =
+5 2 2
+= 7M’
+7 MR?
+—
+Hollow sphere 4
+JEE Exam Solution www.esaral.com 2
+NU =
+~e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP B
+5. Two planets A and B of equal mass are having | Sol. d=2cm; r=lcm; T =0.075
+their period of revolutions T, and Tx, such that ASE=TAA
+T, = 2Ts. These planets are revolving in the = 0.075(A, -A,)
+circular orbits of radii ry, and rg respectively.
+. . A. =4nr’
+Which out of the following would be the correct ie
+relationship of their orbits? A, =4mn x64
+a 8 By volume conservation
+(A) 21 =t,
+ne = 64-5
+(B) ri = 25
+r
+ih =—
+(C) m =3%5 ‘
+ry
+gi Ay = aa( =) -64=16nr?
+2 72_ © (3 _ 43
+() Tal = GM (x; ry )
+ASE =0.075(16nr” — 4nr”)
+Official Ans. by NTA (C)
+2
+aon 08 = 0.075(12n(0.01) ]
+2 _ 4
+Sol. 7-2 =2.8x10~J
+/Gm, :
+. Ts Given below are two statement :
+Por Statement — I : What u amount of an ideal
+gas undergoes adiabatic change from state
+Fs } [i ) (P,,V,.T,) to state (P,,V,,T,), the work done
+TJ (Up eT, —T
+is eet) where gat. and
+l-y Cy
+2 3 ‘
+=(3) (| - r = 413 R = universal gas constant,
+1 Ip
+Statement — II: In the above case. when work is
+6. A water drop of diameter cm is broken into done on the gas. the temperature of the gas would
+rise.
+64 equal droplets. The surface tension of water is . .
+Choose the correct answer from the options given
+0.075 N/m. In this process the gain in surface talaney
+energy will be : (A) Both statement—I and statement-II are true.
+(A) 2.81 oy (B) 1.5x1 033 (B) Both statement—I and statement-II are false.
+(C) Statement-I is true but statement-II is false.
+4 5
+(C) 1.9x10°S (D) 9.4x10° 5 (D) Statement-I is false but statement-II is true.
+Official Ans. by NTA (A) Official Ans. by NTA (A)
+Ans. (A) Ans. (A)
+JEE Exam Solution www.esaral.com 3
+NW
+~e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP B
+NR(T;, -T,) 9. The three charges q/2, q and q/2 are placed at the
+Sol. Wygiabatic = > Statment 1
+l-y corners A, B and C of a square of side 'a' as shown
+in figure. The magnitude of electric field (E) at the
+Q=W+AU .
+comer D of the square, is :
+we . .
+AU =-—W (2
+B a 7 D
+If work is done on the gas, i.e. work is negative i 1
+q
+. : oo Ay ——_| —=4-—
+. AU is positive. (A) Ane, a (=. |
+.. Temperature will increase.
+q 1
+(B) —+| 1+
+8. — Given below are two statements : 4ne,a af
+Statement-I : A point charge is brought in an
+electric field. The value of electric field at a point (C) wel -=
+4m ea f2
+near to the charge may increase if the charge is
+positive. 1 1
+et WL o —(+-5|
+Statement-II_ : An electric dipole is placed in a Ane, a V2 2
+non-uniform electric field. The net electric force on
+Official Ans. by NTA (A)
+the dipole will not be zero.
+Ans. (A)
+Choose the correct answer from the options given Sal
+ol.
+below :
+(A) Both statement-I and statement-II are true. Kq?2/a’ Kqi2ay
+(B) Both statement-I and statement-I are false. q/2 AMS K(q/2)/a’
+Ci & D
+(C) Statement-I is true but statement-II is false.
+(D) Statement-I is false but statement-II is true. 4 a qi?
+Official Ans. by NTA (A)
+Ans. (C) Kqi2e ay
+Sol. If the electric field is in the positive direction and le Kq/2a°
+the positive charge is to the left of that point then
+the electric field will increase. But to the left of (E ) _ kq z V2kq
+net JD ~ 2" 52
+the positive charge the electric field would 2a" 2a
+decrease. kq(1 1
+(Eno late
+If the dipole is kept at the point where the electric
+field is maximum then the force on it will be
+(= | 1a
+zero. nevD Ame, a” \2 af:
+JEE Exam Solution www.esaral.com 4
+NW =
+~e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP B
+10. An infinitely long hollow conducting cylinder with | 11. A radar sends an electromagnetic signal of electric
+radius R carries a uniform current along its surface. field (Eo) = 2.25 V/m and magnetic field
+_ -8 . . .
+Choose the correct representation of magnetic field (Bo) = 1.5 x 10" T which strikes a target on line of
+. oo . sight at a distance of 3 km in a medium. After that,
+(B) as a function of radial distance (r) from the axis
+a pail of signal (echo) reflects back towards the
+of cylinder. . .
+radar vitli same velocity and by same path. If the
+B 5 : ;
+signal was transmitted at time to from radar. then
+(A) after how much time echo will reach to the radar?
+O 1 r
+R
+B (A) 2.0x10°s
+(B) fs (B) 4.0x10°s
+O ! r
+R
+B (C) 1.0x10%s
+; (D) 8.0x10~°s
+(C) | ! 5
+Official Ans. by NTA (B)
+B Ans. (B)
+E 2.25
+Sok  C=—2=———— =1.5x10*ms"
+D) NN B, 1.5x10°
+R
+Official Ans. by NTA (D ;
+m r (D) pa Oe 4x10
+Ans. (D) 1.5x10
+Sol. 12. The refracting angle of a prism is A and refractive
+IR index of the material of the prism is cot (A/2).
+>
+—S Then the angle of minimum deviation will be -
+rms 2 o (A) 180-2A (B) 90-A
+loop . (C) 180+ 2A (D) 180—-3A
+| Official Ans. by NTA (A)
+!
+Ans. (A)
+1)r<R,B,=0
+. (A+6,,
+Lol sin a
+2)r>R,B, = — =
+)r> P nr Sol. H= —A
+sin 7
+1
+B. ao
+-_. = cnt
+B ee?
+_({ At+6,, A
+NN => sin} ——" |=cos—
+O ‘ g 2 2
+ies 8,, =180-2A
+JEE Exam Solution www.esaral.com 5
+NW =
+~e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP B
+13. The aperture of the objective is 24.4 cm. The | 16. In the following circuit, the correct relation
+resolving power of this telescope. If a light of between output (Y) and inputs A and B will be :
+wavelength 2440 A is used to see the object will be
+Y
+(A) 8.1x10° (B) 10.0x10’
+Ae Re
+(C) 8.2x10° (D) 1.0x10°
+X
+Official Ans. by NTA (C) B Dy " npn 5V
+Ans. (C
+me HE T Vv =
+-2 — V=0
+So. Rp=—o-=-— 44x10 gy 105 ot
+1.22% 1.22x2440x107!
+14. The de Brogue wavelengths for an electron and a (A) Y=AB (B) Y=A+B
+photon are A, and ,, respectively. For the same (C) Y=AB (D) Y=A+B
+kinetic energy of electron and photon. which of the Official Ans. by NTA (C)
+following presents the correct relation between the Ans. (C)
+de Brogue wavelengths of two ? Sol. This is NAND gate
+(A) A, «Az (B) A, «A,
+A|BIY
+1 OO} 1
+C) A, ofA, D) A, « J—
+(C) A, ede (D) 4, | 7 lola
+: Oy 1) 1
+Official Ans. by NTA (A) 11/110
+Ans. (A)
+_ 4h 17. For using a multimeter to identify diode from
+Sol. re = Jamk
+m electrical components. choose the correct statement
+he . .
+Also for photon k = 7 out of the following about the diode :
+P
+(A) It is two terminal device which conducts
+hr,
+| a current in both directions.
+2mhe
+(B) It is two terminal device which conducts
+Ap Ae?
+current in one direction only
+. . (C) It does not conduct current gives an initial
+15. The Q-value of a nuclear reaction and kinetic
+energy of the projectile particle, K, are related as : py ™h decays to zero.
+(A) Q=K, (B) (K, + Q)<O (D) It is three terminal device which conducts
+(C)Q<K, (D) (K, + Q) > 0 current in ne direction only between central
+Aliickall donss,by BELA: GA) terminal and either of the remaining two terminals
+Ans. (D)
+Official Ans. by NTA (B)
+Sok x+p—7y+b
+Q=k,+k—k, Ans. (B)
+os ol. In forward bias diode conducts
+Q+k, =k, +k, Sol. In fe d bias diod di
+Q+k,>0 In revers bias it does not conducts.
+JEE Exam Solution www.esaral.com 6
+wS alfa | JEE | NEET | Class 8 - 10 Download eSaral APP [B
+18. Given below are two statements : One is labelled as SECTION -B
+Assertion A and the other is labelled as Reason R. 1. A pendulum is suspended by a string of length
+Assertion A : n-p-n transistor permits more 250 cm. The mass of the bob of the pendulum is
+current than a p-n-p transistor. 200 g. The bob is pulled aside until the string is at
+Reason R : Electrons have greater mobility as a 60° with vertical as shown in the figure. After
+charge carrier. releasing the bob. the maximum velocity attained
+Choose the correct answer from the options given by the bob willbe__— sms".
+below : (if g = 10 m/s’)
+(A) Both A and R true. and R is correct \
+explanation of A. \
+(B) Both A and R are true but R is NOT the correct 60°*%
+explanation of A. is aoom ’
+(C) A is true but R is false.
+(D) A is false but R is true. Official Ans. by NTA (5)
+Official Ans. by NTA (A) Ans. (5)
+: Ans. (A)
+Sol. Theory Sol Vie = Veh
+19. Match List-I with List-II
+[tet Toa]
+teweo||®
+[Radio sit [1 [20K
+Music
+-D | Han spesch[ 17 [ 06
+Choose the correct answer from the options given The speed will be highest at the lowest position.
+below ; h=(¢—€cos60°) =~
+(A) A-I, B-II, C-II, D-IV 2
+(B) A-IV, B-II, C-I, D-II c
+(C) A-IV, Belll, C-Il, D-l Vinx =aJ2%2X ; = VJ10x2.5=5m/s
+(D) A-I, B-II, C-IV, D-II 2. A meter bridge setup is shown in the figure. It is
+Official Ans. by NTA (C) used to determine an unknown resistance R using a
+' Ans. (C) given resistor of 1 5 ©. The galvanometer (G)
+Sol. Theory shows null deflection when tapping key is at 43 cm
+20. The velocity of sound in a gas. in which two mark from end A. If the end correction for end A is
+wavelengths 4.08m and 4.16m produce 40 beats in 2 cm. then the determined value of R will be
+12s, will be : QQ,
+(A)2.82.8 ms! (B) 175.5 ms™ a
+(C) 353.6 ms | (D) 707.2 ms‘ K
+Official Ans. by NTA (D) A 7
+Ans. (D)
+Sol. f,=f,-f2
+2. oe 40 159 R
+4.08 4.16 12 Official Ans. by NTA (19)
+=> v=707.2 Ans. (19)
+JEE Exam Solution www.esaral.com 7
+NW =
+~e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP B
+Sol. Using the conditions of a balanced wheat stone | go, (X, -X, ) _ lLo- 10° -90Q
+bridge and adding the end correction.
+Z = Impendance
+15 R 57 _
+—~ = — — >R=—xI5 7 ; ;
+(43+2) (102-45) 45 =,|(X, —X.) +R? =,(90)° +(20)° =1500
+R=19Q
+lms = Vins = { 7 A
+3. Current measured by the ammeter A) in the rms ” 15
+reported circuit when no current flows through ;
+. Now i;,,R At =ms(AT)
+10 Q resistance. will be A. mms
+=> At=15sec
+R 40
+5. The position vector of 1 kg object is r = (3i-j)m
+30 n
+oe and its velocity v= (33 + k)ms"". The magnitude
+(A)
+36V of its angular momentum is x Nm where x is
+Official Ans. by NTA (10) ———#
+Ans. (10
+Hg. (AM) Official Ans. by NTA (91)
+Sol. Using the condition of a balanced wheat stone
+; Ans. (91)
+bridge,
+R 4 Sol. Using L=fxp=rfxmv,m =Ikg
+> —=->R=20
+3 6 os ae Pa a uk &
+a , L =(3i-])x(3}+k)=(9k-3j-i)N-s
+So the effective resistance of the circuit is
+u _ 6x9 _ 18, =>|L|=J91N-s
+7 64+9 5
+6. A man of 60 kg is running on the road and
+i= eS, =10A
+Rs suddenly jumps into a stationary trolly car of mass
+4, An AC source is connected to an inductance of 100 120 kg. Then. the trolly car starts moving with
+mH, a capacitance of 100 p F and a resistance of velocity 2 ms '. The velocity of the running man
+120 Q as shown in figure. The time in which the was ms '. when he jumps into
+resistance having a thermal capacity 2 J°/C will get Hee see
+heated by 16°C is S.
+Official Ans. by NTA (6)
+100mH = 1QQup 1200 Ans. (6)
+Sol. Taking the system as man and trolley and using
+conservation of linear momentum.
+. 60 x v = (60 + 120) x 2
+Official Ans. by NTA (15)
+Ans. (15) >v=6m/s
+JEE Exam Solution www.esaral.com 8
+NW =
+~e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP B
+7. A hanging mass M is connected to a four times | 9. A singly ionized magnesium atom (A24) ion is
+bigger mass by using a string-pulley arrangement. accelerated to kinetic energy 5 keV and is
+as shown in the figure. The bigger mass is placed projected perpendicularly into a magnetic field B
+on a horizontal ice-slab and being pulled by 2 Mg of the magnitude 0.5 T. The radius of path formed
+x will be cm.
+force. In this situation. tension in the string is 5
+Official Ans. by NTA (10)
+Mg for x = . Neglect mass of the string
+ws ; oa. J Ans. (10)
+and friction of the block (bigger mass) with ice
+slab. (Given g = acceleration due to gravity) Sol. R= ny --s
+qB qB
+4M
+2Mg HLH Ake) 10. A telegraph line of length loo km has a capacity of
+ice slab
+Mi 0.01 wF/km and it carries an alternating current at
+0.5 kilo cycle per second. If minimum impedance
+Official Ans. by NTA (6)
+is required, then the value of the inductance that
+Ans. (6)
+needs to be introduced in series is mH.
+2Mg-T =4Ma
+= < T-Mg=M if t=10
+Sol. Using F.,, =a, aa (i . vio)
+=a-8
+iS) Official Ans. by NTA (100)
+Mg 6 Ans. (100
+T =Mg+Ma =Mg+—5 = Mg (109)
+Sol. For minimum impedance
+8. The total internal energy of two mole monoatomic
+X, =Xe
+ideal gas at temperature T = 300 K will be J.
+1 1 1
+(Given R = 8.31 J/mol.K) > Oa oa 0) B= 100me
+Official Ans. by NTA (7479)
+Ans. (7479)
+Sol, U=nC,T
+3
+=2x—Rx300
+2
+=900R =900x8-31 = 7479 J
+JEE Exam Solution www.esaral.com 9
+

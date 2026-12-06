@@ -1,0 +1,442 @@
+wSaral
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP > gs
+FINAL JEE-MAIN EXAMINATION - JULY, 2022
+Held On Thursday 28 July,2022
+TIME :3:00 PM to 06:00 PM
+SECTION-A 3. A pressure-pump has a_ horizontal tube of
+. 2
+1. Consider the efficiency of Carnot’s engine is given cross-sectional area 10 cm” for the outflow of
+8 " water at a speed of 20 m/s. The force exerted on
+a x
+by n == 9 ee ET’ where o and B are constants. the vertical wall just in front of the tube which
+stops water horizontally flowing out of the tube, is:
+If T is temperature, k is Boltzman constant, 0 is [given : density of water = 1000 kg/m]
+angular displacement and x has the dimensions of (A) 300 N (B) 500 N
+length. Then, choose the incorrect option. (C) 250 N (D) 400 N
+(A) Dimensions of B is same as that of force. Official Ans. by NTA (D)
+Ans. (D)
+B) Dimensions of a ' x is same as that of energy.
+(8) ey | Sol. F=pav’ =10° x10x107 x 20x20
+: : -l: :
+(C) Dimensions of n~ sin is same as that of af F=400
+(D) Dimensions of o is same as that of B 4. A uniform metal chain of mass m and length ‘L’
+Official Ans. by NTA (D) passes over a massless and frictionless pulley. It is
+released from rest with a part of its length ‘J’ is
+Ans. (D) hanging on one side and rest of its length “L —/’ is
+Sol. [a@B]=[n] =[sin 0] = Dimensionless hanging on the other side of the pulley. At a certain
+[ay sin 0 | =[aP]=D.L. point of time, when / = = , the acceleration of the
+2. At time t = 0 a particle starts travelling from a chain is t “The value of xis .........
+height 7zom in a plane keeping z coordinate
+constant. At any instant of time it’s position along
+the x and y directions are defined as 3t and 5t° i L-l
+respectively. At t = 1s acceleration of the particle
+will be (A) 6 (B) 2 (C) 1.5 (D) 4
+(A) -30y (B) 30y Official Ans. by NTA (D)
+Ans. (D)
+(C) 3x+15y (D) 3x +15y +7z
+Official Ans. by NTA (B)
+m
+Ans. (B '
+( ) Sol. m,
+> > 37
+Sol. r=3tit+5t'j+7k a= m=)
+dr n (m, + m,)
+— =30tj _p\_
+dt? g_Q@-)-A)g_.) EL _L
+2 AL 4 x
+ar 7 =4
+At t=1 3|“2=30} *
+dt
+JEE Exam Solution www.esaral.com 1
+wSaral
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP > gs
+5. A bullet of mass 200 g having initial kinetic energy | 7. Consider a cylindrical tank of radius 1m is filled
+90 J is shot inside a long swimming pool as shown with water. The top surface of water is at 15 m
+in the figure. If it’s kinetic energy reduces to 40 J from the bottom of the cylinder. There is a hole on
+ithin 1s, the mini length of th 1, th
+wii 1S) ie Tina «ne on mae pool, me the wall of cylinder at a height of 5m from the
+bullet has a to travel so that it completely comes to
+rest is bottom. A force of 5 x 10° N is applied an the top
+| surface of water using a piston. The speed of efflux
+Sennen is from the hole will be :
+ee il 5
+—ToOrT____..._ (given atmospheric pressure P, = 1.01 x 10° Pa,
+(A) 45 m (B) 90 m ; —
+(C) 125m (D) 25m density of water p,, = 1000 kg/m’ and gravitational
+Official Ans. by NTA (A) acceleration g = 10 m/s’)
+Ans. (A) 5x10°N
+Sol. Using mv =/2mk ! '
+Reece
+us 3 J2x0.2x90 =30 m/s 3
+' eS
+v=—-V2x0.2x40 =20 m/s SSS See
+0.2 SSS Sea ee:
+a= 20-30 ~30 = —10 m/s2 —<—<$<——=
+I (A) 11.6 m/s (B) 10.8 m/s
+2
+s=>—=45 m (C) 17.8 m/s (D) 14.4 m/s
+a
+6. Assume there are two identical simple pendulum Official Ans. by NTA (C)
+Clocks-1 is placed on the earth and Clock-2 is Ans. (C)
+placed on a space station located at a height h . .
+Sol. Apply Bernoulli’s theorem between Piston and
+above the earth surface. Clock-1 and Clock-2
+operate at time periods 4s and 6s respectively. hole P, + pgh =P, yl pv.
+; 2
+Then the value of h is —
+(consider radius of earth Rg = 6400 km and g on Assuming there is no atmospheric pressure on
+earth 10 m/s’) piston
+(A) 1200 km 5
+5x10 3 5 1 3 2
+(B) 1600 km —— +10° x10x10 =1.01x10 + 5x10 xVe
+(C) 3200 km "
+(D) 4800 km Ve = 17.8 m/s
+Official Ans. by NTA (C) 8. A vessel contains 14 g of nitrogen gas at a
+Ans. (C) temperature of 27°C. The amount of heat to be
+1 1
+Sol. tx ie and go Rah? transferred to the gap to double the r.m.s. speed of
++
+. its molecules will be : (Take R = 8.32 J mol 'k")
+' 2
+fojg_ f RO (A) 2229 J (B) 5616 J
+t. Ve VR+hy
+4 R (C) 9360 J (D) 13,104 J
+4 _
+6 (+h eoKm Official Ans. by NTA (C)
+Ans. (C)
+JEE Exam Solution www.esaral.com 2
+wSaral
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP B
+Sol. Vin. ©VT. ay= 2/30 | Qd sak
+E 4k Ae, | 4k
+Vis © V300K, Vins, =2Vimns, ° °
+Q Ae,| 4k 4kC,
+_—_—_— = C =| YC
+Vimns, © y1200K AV d |3+k| k+3
+T; =1200K, T, =300K, n= 14 _ 1 10. A uniform electric field E = (8m/e) V/m is created
+28 2 between two parallel plates of length 1m as shown
+=nC,AT = i x oR x 900 in figure, (where m = mass of electron and
+Q . 2 2
+e = charge of electron). An electron enters the field
+R= 95003 ically b he pl ith d of
+9. A slab of dielectric constant K has the same cross- symmetrically between t ~ piares with a speed 0
+sectional area as the plates of a parallel plate 2nvs. The angle of the deviation (8) of the path of
+3 the electron as it comes out of the field will be
+capacitor and thickness 44 , where d is the
+separation of the plates. The capacitance of the +——— |m——>
+. , +++++4++++++4++44+4+ ;
+capacitor when the slab is inserted between the 0
+plates will be : Uo
+. . ; _. 2 n> — - — eae —~"
+(Given C, = capacitance of capacitor with air as — WE
+dium bet lates.
+medium between plates.) (A) tan! (4) (B) tan” (2)
+AKC, 3KCy
+(A) (B) 2 va
+34+K 3+K (C) tan™ 5 (D) tan (3)
+3+K K
+C) —— D) —— :
+() ARG, O) TK Official Ans. by NTA (B)
+Official Ans. by NTA (A) Ans. (B)
+Ans. (A) vy
+—__ |m ——
++Q —E -Q SEREEEEEEEEE PEEP
+E = E
+— k | — Sol. a 0_4v.
+k 2 in/s Sate a"
+Sol. es
+x 3d/4 y (|
+F e(E
+ay _F _e(E) ) =\~* 4 gm/s?
+3d mm m
+x+y+—=d
+A S, = uxt
+xt _d 1=2xt
+y 4 '
+Ac, t= 3 sec
+——=¢,
+d
+Vy = uy + ayt
+E 3d
+AV =Ex+7 x7 + By vy =0+ 8x5
+3Ed
+= —+Fi(x+ vy =4 m/s
+ae EY) ,
+3d_d tan@=~* == =2 5 0=tan (2)
+AV =E| —+- v. 2
+4k 4 x
+JEE Exam Solution www.esaral.com 3
+wSaral
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP B acd
+11. Given below are two statements : 12. A triangular shaped wire carrying 10A current is
+Statement I : A uniform wire of resistance 80Q is placed in a uniform magnetic field of 0.5T, as
+cut into four equal parts. These parts are now shown in figure. The magnetic force on segment
+connected in parallel. The equivalent resistance of CD is (Given BC = CD = BD =5 cm).
+the combination will be 5 Q. C
+—_
+Statement II : Two resistance 2R and 3R are Magnetic _ 5cm 5cm
+connected in parallel in a electric circuit. The value field —>.
+_,A B oOcm E
+of thermal energy developed in 3R and 2R will be
+In the light of the above statements, choose the (C) 0.216 N (D) 0.245 N
+most appropriate answer from the options given Official Ans. by NTA (C)
+below
+Ans. (C)
+(A) Both statement I and statement II are correct
+Sol. K,(CD)=BI¢,,;
+(B) Both statement I and statement I are incorrect
+= -2
+(C) Statement I is correct but statement II is = 0.5x(10) x (5 sin60 x10")
+incorrect =0.216N
+(D) Statement I is incorrect but statement II is | 13. The magnetic field at the center of current carrying
+correct. circular loop is B,. The magnetic field at a distance
+Official Ans. by NTA (C) of V3 times radius of the given circular loop from
+Ans. (C) the center on its axis is By. The value of B,/B, will
+Sol. Statement 1 - R=80Q be
+R,; = Ro= R3 = Ry = 200
+(A)9 :4 (B) 12:45
+20
+In parallel R,, =“ 5 (C)8:1 (D) 5:3
+Statement 2 — Official Ans. by NTA (C)
+R, = 3R Ans. (C)
+R,=2R wong ecceee
+B,
+Sol.
+V
+2 p, = bol
+P,=— ' 2R
+R
+IR? 1(u,l) B
+F/R |_2 (where P is power) Poe aR) “8 OR “3
+P, (R, 3
+B _8
+B, 1
+JEE Exam Solution www.esaral.com 4
+wSaral
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP B acd
+14. A transformer operating at primary voltage 8 kV I 7.2x10° x3x10°
+~ 36x10° x10
+and secondary voltage 160 V serves a load of
+; ; ; 6x10"
+80 kW. Assuming the transformer to be ideal with = 0
+purely resistive load and working on unity power
+; } 1=6x10°—~
+factor, the loads in the primary and secondary m
+circuit would be w
+cm
+(A) 800 Q and 1.06Q (B)10Q and 500 Q
+16. The power of a lens (biconvex) is 1.25 m’™ in
+(C) 800 Q and0.32Q  (D) 1.06 Q and 500 QO
+particular medium. Refractive index of the lens is
+Official Ans. by NTA (C)
+1.5 and radii of curvature are 20 cm and 40 cm
+Ans. (C)
+respectively. The refractive index of surrounding
+2
+8x10? .
+Sol. (8x10) =80x10° medium :
+Rp
+(A) 1.0 (B) >
+Rp= 800Q 7
+° 3 4
+(160) g0c10° (C= (D) =
+R, 2 3
+fficial Ans. TA (B
+Re= 0.320 Official Ans. by NTA (B)
+. 5 Ans. (D)
+15. Sun light falls normally on a surface of area 36 cm
+and exerts an average force of 7.2x10° N withina | Sol. P= by (u, _ wi -1| (For this formula
+f R, R,
+time period of 20 minutes. Considering a case of
+refer to NCERT Part-2, Chapter-9, Page no. 328,
+complete absorption, the energy flux of incident
+solved example 8)
+light is
+(uw; is refractive index of lens and wp, is of
+(A) 25.92x10? W/em* ~~ (B) 8.6410 W/em”
+surrounding medium)
+(C) 6.0 Wien” (D) 0.06 W/em?
+1 1
+i 1.25=(1.5- — +—
+Official Ans. by NTA (D) ( was 0 i]
+Ans. (D)
+1.25x0.08 =(1.5—p,)
+I 0.6 ewe
+Sol. —xarea = force
+C
+4
+I >) = 3
+—x36x107=7.2x10°
+C
+JEE Exam Solution www.esaral.com 5
+wSaral "
+JEE | NEET | Clas 8 - 10 Download eSaral APP > acd
+17. Two streams of photons, possessing energies to | 19. An n.p.n transistor with current gain B = 100 in
+itt fi tion is sh in fi .
+five and ten times the work function of metal are co MNT CONMEUTATON 1S Snow a gare
+The output voltage of the amplifier will be
+incident on the metal surface successively. The }—
+ratio of the maximum velocities of the . 10 kQ |
+photoelectron emitted, in the two _ cases Vout
+1kQ =
+1 mV
+respectively, will be
+(A)1:2 (B) 1:3 (A)0.1 V (B) 1.0 V
+(C)10V (D) 100 V
+(C) 2:3 (D)3:2
+Official Ans. by NTA (B)
+Official Ans. by NTA (C) Ans. (B)
+Ans. (C) Sol, Yr ap Row
+Vin Ri,
+1, 3
+Sol. 3 = 40 Vout — x10°
+10
+1 =1V
+—mv; = 9b
+2°? 20. A FM Broad cast transmitter, using modulating
+5 signal of frequency 20 kHz has a deviation ratio of
+v, 2
+Vy 3 10. The Bandwidth required for transmission is :
+(A) 220 kHz
+18. A radioactive sample decays = times its original (B) 180 kHz
+(C) 360 kHz
+quantity in 15 minutes. The half-life of the sample
+(D) 440 kHz
+is Official Ans. by NTA (D)
+(A) 5 min (B) 7.5 min Ans. (D)
+Sol. Given
+(C) 15 min (D) 30 min FM broadcast
+Official Ans. by NTA (A) Modulating frequency =20kHz=f
+. . frequencydeviation Af
+Deviat tio = —— =
+Ans. (A) nnnin modulating frequency f
+1 => frequency deviation — Af = f x 10
+Sol. Remaining 3 — 20 kHz x 10 = 200 kHz
+=> Bandwidth = 2(f + Af)
+3t,,. =15min
+= 2 (20 + 200) kHz
+. = 440 kHz
+ty. =Smin
+JEE Exam Solution www.esaral.com 6
+wSaral
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP > gs
+SECTION-B 3. A string of area of cross-section 4 mm” and length
+1. A ball is thrown vertically upwards with a velocity 0.5 is connected with a rigid body of mass 2 kg.
+of 19.6 ms’ from the top of a tower. The ball
+The body is rotated in a vertical circular path of
+strikes the ground after 6 s. The height from the
+ground up to which the ball can rise will be radius 0.5 m. The body acquires a speed of 5 m/s at
+k . . .
+[) m. The value of kis ..... (use g = 9.8 m/s”) the bottom of the circular path. Strain produced in
+the string when the body is at the bottom of the
+Official Ans. by NTA (392)
+circle is ...... x 10°. (Use Young’s modulus
+Ans. (392)
+11 2 _ 2
+u 196 10° N/m‘ and g = 10 m/s’)
+Sol. t, =—=—— =2s
+g 98 :
+Official Ans. by NTA (30)
+[2h
+ty =6-2s=,|—" Ans. (30)
+g
+16x9.8 392 y i,
+=> Dinax = : 4
+2 5 | j
+2. The distance of centre of mass fromend A ofaone | Sol. +> 5 m/s
+dimensional rod (AB) having mass _ density
+Strain = F/AY
+2
+P=Po [| kg/m and length L (in meter) is
+L mv.
+mg + ——
+3L ; ; =
+—m. The value of o is .......... (where x is the AY
+a
+distance form end A) 2
+20+ 26)"
+Official Ans. by NTA (8) - 05 39.495
+3x10~° x10"!
+Ans. (8)
+4. At a certain temperature, the degrees of freedom
+ee
+Sol. x dx of work when it expands under constant pressure.
+x2 The amount of heat absorbed by the gas will be
+l eseeeee Sd
+fx dm Official Ans. by NTA (750)
+Xi. ==—
+cm J dm, Ans, (750)
+t 3 5 4 Sol W=nRAT=150J
+— oS 4 2 4? _ 3 f 8
+oe x2 ~ eB 8 g=(£+1)nnar={5+1)150=7509
+jal 1-35 Jax (-—~ 2 2
+) 0 30
+JEE Exam Solution www.esaral.com 7
+wSaral
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP > gs
+5. The potential energy of a particle of mass 4 kg in |} 7. For the given circuit the current through battery of
+motion along the x-axis is given by 6 V just after closing the switch ‘S’ will be
+U =4(1 — cos 4x) J. The time period of the particle
+for small oscillation (sinO=@) is (=) s. The
+K S 2H
+VOOQ
+value of K is ........
+2Q 20
+Official Ans. by NTA (2)
+Ans. (2) 6V 22
+Sol. U=4(1 —cos 4x) Official Ans. by NTA (1)
+dU . .
+F= hk =—4(+sin 4x)4 = —16sin (4x) Ans. (1)
+For small 0 Sol. Just after closing the switch S, inductor behaves
+sin6 +0 like an open circuit.
+F =-64x 6
+I= —=lA
+a = —64x/m = —-16x 2+4
+2
+w =16 8. An object ‘o’ is placed at a distance of 100 cm in
+T= 2n "= front of a concave mirror of radius of curvature
+o 2
+6. An electrical bulb rated 220 V, 100 W, is 200 cm as shown in the figure. The object starts
+connected in series with another bulb rated 220 V, moving towards the mirror at a speed 2 cm/s. The
+60 W. If the voltage across combinatiqgaiig0 V, position of the image from the mirror after 10s will
+the power consumed by the 100 W bulb will be
+about .......... W. De ata
+Official Ans. by NTA (14)
+Ans. (14) 0
+2 2
+Sol. R, =< === 484
+P 100 Official Ans. by NTA (400)
+2 2
+R,= VO 220" | ssa( 2) Ans. (400)
+P 60 6
+Sol. After 10 sec.
+l= —_ u=-—80 cm
+484+ 484 x—— f=_100cm
+P, =PR, =14.06W till
+vou f
+v= 400 cm
+JEE Exam Solution www.esaral.com 8
+wSaral
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP B
+9. In an experiment with a convex lens. The plot of | 10. In an experiment to find acceleration due to gravity
+the image distance (v’) against the object distance (g) using simple pendulum, time period of 0.5 s is
+(w’) measured from the focus gives a curve measured from time of 100 oscillation with a
+v’ wp’ = 225. If all the distances are measured in watch of 1s resolution. If measured value of length
+cm. The magnitude of the focal length of the lens is 10 cm known to 1mm accuracy. The accuracy in
+IS 2.0.2.5... CM. the determination of g is found to be x %. The
+Official Ans. by NTA (15) value of x is
+Ans. (15) Official Ans. by NTA (5)
+Sol. vu=f (by Newton’s formula) Ans. (5)
+2 =
+f= 225 Sol. T=2n fF
+f=15cm &
+17
+° An? £
+Ag _ 2AT ‘ AC
+g T £
+Ag —?2. tf + imm
+g 100x0.5 10cm
+Ag_ 5
+g 100
+JEE Exam Solution www.esaral.com 9
+

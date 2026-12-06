@@ -1,0 +1,362 @@
+’Saral
+~ ==,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP_ B
+FINAL JEE-MAIN EXAMINATION - SEPTEMBER, 2020
+Held On Saturday, 5 September 2020
+TIME : 9: 00 AM to 12 : 00 PM
+1. If 32 sin 20-1, 14 and 34-2 sin 2 are the first three | Sol. f(x) is continuous and differentiable
+terms of an A.P. for some a, then the sixth term f(x-) = f(m) = f(x*)
+of this A.P. is : -1=—-k,
+(1) 66 (2) 65
+@) 81 (4) 78 2k (X-N);XS7
+‘ f(x) = '
+Official Ans. by NTA (1) esi zen
+Sol. Given that
+34-sin2a 4 32sin2a-1 = 28 fC) = fia)
+Let 32 sin 20 = ¢ 0=0
+so, differentiable at x = 0
+81 t
+7137 28 2k, 3x<0
+f(x) = ;
+t= 81,3 —k, cosx ;x>m
+= 20 — 31, 34 f"(r-) = f"(n*)
+2sin 2a = 1, 4 2k, =k,
+. 1 ;
+sin 2a = —, 2 (rejected) a!
+2 k, “92
+First term a= 3? sin 20-1
+a= 1 1
+Second term = 14 (Kk, k,) = 2’ 1
+“. common difference d = 13
+Ty, =a+5d 3. If the common tangent to the parabolas,
+Te=14+5x 13 y2 = 4x and x? = 4y also touches the circle,
+T, = 66 x? + y? = c?, then c is equal to:
+2, If the function f(x) k, fxn) “Eee a 2 —
+‘ e function f(x)= = a
+k, cosx, X>0 2 2V2
+is twice differentiable, then the ordered pair A 1
+; (3) 2 Gp >
+(k,, ky) is equal to : 2 4
+i Official Ans. by NTA (3)
+(1) (<1) (2) d, 1) 1
+Sol. y=mx+ = (tangent at y2 = 4x)
+1 y = mx — m? (tangent at x? = 4y)
+(3) (5-1) (4) CL, 0)
+1 2
+—=-m’' (for common tangent)
+Official Ans. by NTA (1) m
+m3 = —]
+. 1
+JEE Exam Solution www.esaral.com
+’Saral
+~,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP_ B
+y=-x-l a-¢ =1l+n+3n=1+4 4n = 33
+xty+l=0 .
+This line touches circle b-¢ =2+4 4n-3n=2+n=10
+“. apply p=r 6. If y = y(X) is the solution of the differential
+_ 0+0+1 os 5+e* dy ,
+f=! fo | Yo equation D4y , a =0 — satisfying
+4. The negation of the Boolean expression y(0) = 1, then a value of y(log, 13) is :
+xX & ~y is equivalent to :
+(1) 1 (2) -1
+1) (~ ~ KA~
+(1) @xAy)V@xa~y) en a0
+(2) (KA~y)V(~XAy) Official Ans. by NTA (2)
+me A (S+e") d
+(3) (KAy)v(~xa~y) Go
+2+y dx
+(4) (KAy)A(~xv ~y)
+Official Ans. by NTA (3) pm _ (= dx
+2+y ~ Jex45
+Sol. pqs (p>q)a(qp)
+=( Yat ) In (y + 2) = -/n(ex + 5) +k
+XOry = (x>~-y)aAryox +2 e+5)=C
+(p> q=~pvq)  y(0) = 1
+XK ~y = (~xv~y)A(yvx) els
+2 ~y)= Bi a 18
+(XO~ WEA) V(~xXA~y) y+2=—5
+5. If the volume of a parallelopiped, whose mw
+coterminus edges are given by the vectors at x = Inl3
+— 2 4 8 = wh gt ie 18
+a=i+jt+nk, b=214+4j-nk and = — =
+J J y+2 1345 1
+G=itnj+3k (n = 0), is 158 cu. units, then : ;
+(1) 4-¢=17 (2) b-@=10 de A survey shows that 73% of the persons
+working in an office like coffee, whereas 65%
+G)a=7 ia like tea. If x denotes the percentage of them,
+Official Ans. by NTA (2) who like both coffee and tea, then x cannot be:
+Sol. v=[abé| (1) 63 (2) 38
+L.on (3) 54 (4) 36
+5 4A aq Official Ans. by NTA (4)
+158 = ,n20 '
+in # Sol. C > person like coffee
+T — person like Tea
+158 = 1 (12 +n?) - (6 +n) + n@n — 4)
+158 =n? +12-6-—n+ 2n?-4n n(C) = 73
+3n2 — Sn —- 152 = 0 n(T) = 65 ()
+oS
+n=8, _38 (rejected) n(C U T) < 100 Cc oT
+6 n(C) + n(T) -n (C OT) ¥ 100
+. 2
+JEE Exam Solution www.esaral.com
+wSaral
+&,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss
+73 +65 -—x < 100 Pye X igo wg
+x = (e*+lje°* - eves “dx + Je eo ** dx
+x > 38
+73-x>0>x< 73 = (e+e +C
+65-x>0>x< 65 “ g(x) =e + 1 > g(0) =2
+38 <x<65 10. If the minimum and the maximum values of the
+8. The product of the roots of the equation . Tt 1 .
+: function f : |—.> | — R, defined by :
+Ox? — 18|x| + 5 =O, is 42
+25 25
+(1) O. (2) 81 —sin’@ -I-sin?@ 1
+f(0) = —cos*8 -l-cos*68 1
+gy oS 12 10 2
+27 9
+Official Ans. by NTA (2) are m and M respectively, then the ordered pair
+Sol. 9x? — 18|x}+5=0 (m, M) is equal to :
+OIxl2 — 15Ixl -— 3lxl + 5 = 0 (+ x2 = Ixl2) (1) (0, 4) (2) (-4, 4)
+3Ixl (3Ixl — 5) — (lxl - 5) = 0 (3) (0, 2/2) (4) (-4, 0)
+1 5 Official Ans. by NTA (4)
+Kl= 353 Sal, ©, > C, A(C, — GC.)
+1 5 -sin?@ -l-sin’?@ 0
+{=4 5,45
+3 3 {(8) = —cos’@ -I-cos’@ 0
+12 10 —4
+25
+Product of roots = —
+81 = —-4[(1 + cos20) sin? 0 — cos? 0 (1 + sin? 0)]
+5 - acl =4[sin? 6 + sin? 6 cos? 6—-cos? 6—cos? Osin? 8]
+9, If [(e* +2e* -e* — Ne dx
+f(0) = 4 cos 20
+= g(xye® +c, Where c is a constant of gt
+; . . Qe El
+integration, then g(0) is equal to : 42
+(1) 2 (2) e?
+T
+Gye (4) 1 a [En]
+Official Ans. by NTA (1)
+Sol. ec +2ex-e*—1 F(8) € [-4, 0]
+=e (e+ 1l)-e* (eX + 1) + (m, M) = (-4, 0)
+= [(e* + 1) (& -—e*) + &]
+so I= le +1)(e* —o* je" 4 feve° dx
+. 3
+JEE Exam Solution www.esaral.com
+’Saral
+~,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP_ B
+11. Let A € R. The system of linear equations 1 1 1
+-1 -1 -1
+2x, _ 4x, aE AX, =1 Sol. S = tan [+}+tan (£) +tan (4)
+X, — 6X, + X3 = 2
+Ax, — 10x, + 4x, =3 5 ( —_ ; ( 3-2 ;
+= tan— + tan- + tan-
+is inconsistent for : 1.2 en 1 +2%3 “
+(1) exactly one negative value of i. 4-3 1 11-10
+(2) exactly one positive value of 2. 1434 + et fan 1+10x11
+ii) Gey aM a We S = (tan12 — tant 1) + (tant 3 — tant 2) +
+(4) exactly two values of A. (tan-! 4 —tan-! 3) +..... + (tan-! (11) — tan-! (10))
+Official Ans. by NTA (1)
+11-1
+S = tan“! 11 - tan! 1 =tan | ——
+2 4 4h Ga
+so. D=|! © !
+A -10 4 ‘ont Se! 10 5
+an(S) = Tix ~ 12 * 6
+= 2(3A + 2) (A - 3)
+D, = -2(A — 3) 13. Ifthe four complex numbers z, 7, Z—2Re(Z)
+D, = -2(4 + 1)(A - 3) and z — 2Re(z) represent the vertices of a square
+D; = -20, = 3) of side 4 units in the Argand plane, then |z| is
+equal to :
+When , then
+(1) 4 (2) 2
+- . (3) 4/2 (4) 2/2
+=> Infinite many solution
+Official Ans. by NTA (4)
+when then D,, Dj, D; none of them ay (z —2Re(z)) At2)
+A Length of side = 4 a
+is zero so equations are inconsistant AB =4 |
+2 -7iE
+3 C B@)
+2yl=4;lyl=2 (Z-2Re(zZ))
+12. IfS is the sum of the first 10 terms of the series BC =4
+tan! (5) +tan'! Gr tan! (2 tan (+) ; \z—(Z-2Re(z)| =4
+3 7 13 21
+then tan(S) is equal to : axl = 4; Ixl = 2
+a 6 I= yx’ +y? = J44+4 = 2V2
+qd) (2) -%
+11 5
+» 2 af
+in (4) <
+Official Ans. by NTA (4)
+. 4
+JEE Exam Solution www.esaral.com
+’Saral
+&,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss
+14. If the point P on the curve, 4x2 + Sy? = 20 is | 16. If (a, b, c) is the image of the point (1, 2, -3)
+i = 25 +1 —3
+farthest from the point Q(O, —4), then PQ? is in the ne, x _ y - 2 | then
+equal to : . 2 -2 -l
+a+b+c is equal to
+(1) 21 (2) 36
+(1) -1 (2) 2
+(3) 48 (4) 29
+Official Ans. by NTA (2) (3) 3 (4) 1
+> 3 Official Ans. by NTA (2)
+7 2
+Sol. Given ellipse is a + = =1 | PI, 2,-3)
+Let point P is (J5cos@, 2sin®) —|—
+(PQ)? = 5 cos? 6 + 4 (sin 6 + 2) Q (a, b, ¢) (image point)
+(PQ)? = cos? 6 + 16 sin 6 + 20
+Oj ae itt ‘ +1 -3
+(PQ) sin? B+ 116 sit Gag, Line is ——=2— =~ =A : Let point R is
+= 85 — (sin 8 — 8)? Z —2 -l
+will be maximum when sin 0 = 1 eh 1, 2h * 3, -A)
+> (PQY?,,,. = 85 — 49 = 36 Direction ratio of PQ=(2A -2, -22 + 1,3 - A)
+; ; PQ is 1 to line
+15. The mean and variance of 7 observations are 322. -2)-2(22 +1)-18-A=0
+8 and 16, respectively. If five obseumaetis are 4 444.-2-342=0
+2, 4, 10, 12, 14, then the absolute difference %=9>1=1
+of the remaining two observations is : - Point R is (1, 1, -1)
+(1) 2 Z)4 atl _, b+2 c-3 1
+(3) 3 (4) 1 2 2 2
+Official Ans. by NTA (1) a= 1 b=0 c=1
+_ 2444104+12+144+x4y ae = 2
+Sol. So =8
+A 1
+x+ty= 14 ++i) 17. The value of } +e" dx is
+7 0:
+x.)° Ke,
+op Ler _ (Zs)
+n n 37
+(1) 2 as
+44+164+100+144+196+x7? +y"
+16 = At16+100+144+196 +x" ty"
+: a2 4 =
+4 (4) >
+460+x°+y°
+16 + 64 = 7 Official Ans. by NTA (4)
+560 = 460 + x? + y? ve I
+y - Sol T= i) ar dx (1)
+x2 + y2 = 100 (ii) _anite
+Clearly by (i) and (ii), Ix — yl = 2 Apply King property
+Ans. 1 n/2 1 n/2 evinx
+= ———dx = }| ——~dx
+I _ Ine Ine w(2)
+; 5
+JEE Exam Solution www.esaral.com
+’Saral
+&,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss
+Add (1) & (2) 20. If a is the positive root of the equation,
+m/2
+= dx=1 {1 —cos( p(x
+a J p(x) = x2-x-2=0, then lim ail -eoslpi}
+xva' x +-4
+I= = is equal to
+= q
+18. If 219+ 29.31 4+ 28-324...4 2-394 310 = S—2!), 1) BL 2) 3
+then S is equal to : ( V2 ( 2
+(1) 3 yo @) 31-22 (3) = (4) +
+2 V2 2
+(3) 31! (4) 2-311 Official Ans. by NTA (1)
+. Sok x2-x-2=0
+Official Ans. by NTA (3) roots dee & —i
+3 Ji—cos(x? —x—2)
+Sok az=2!0, r= 53 n= 11 (GP) _; i 1—cos(x* —x-2)
+x>2* (x —2)
+3 11 5 _-
+(2) -1| (2 7 sin? SE?)
+S' = (210 = al = im A—A—J—§—
+e”) 3, 2 a (x —2)
+2
+S' = 31! — 211 = § — 21! (Given) v2sin( S=28*)
+“ § = 3u =f os 2 4
+x>27 (x _ 2)
+19. If the co-ordinates of two points A and B are
+3
+(V7 , 0) and (-V7, 0) respectively and P is any = Wi
+point on the conic, 9x2 + l6y? = 144, then
+PA + PB is equal to : 21. Four fair dice are thrown independently
+(1) 8 (2) 6 27 times. Then the expected number of times,
+at least two dice show up a three or a five,
+(3) 16 (4) 9 :
+is_
+Official Ans. by NTA (1) Official Ans. by NTA (11)
+2 4 Sol. 4 dice are independently thrown. Each die
+Sol. tom has probability to show 3 or 5 is
+Soe
+16-9 V7 P*6 3
+a= 4; b=3;e = ,J—~—— =—
+16 4 12
+A and. B ae feed oi q=l1- 373 (not showing 3 or 5)
+=> PA+PB=2a=2x4=8 Experiment is performed with 4 dices
+independently.
+.. Their binomial distribution is
+(q + p)* = (q)* + 4C, q’p + 4C, q°p? + 4C; gp?
++ 4Cyp4
+; 6
+JEE Exam Solution www.esaral.com
+’Saral
+&,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP_ B
+“. In one throw of each dice probability of C3 = Cig = 1540
+showing 3 or 5 at least twice is “r=3 or 19
+= p* + 4C; qp? + 4C,q2p2 22m — mr — 2r = 1
+33 _ arti
+~ 81 m~ 92-5
+.. Such experiment performed 27 times 7
+“. SO expected out comes = np r=3, m= 19 ¢N
+33
+= a = 19 _ 38 +1 _ 39 | 13
+pee m= 22-19 3
+=11
+m= 13
+. . . 1 24. The number of words, with or without meaning,
+22. If the line, 2x — y + 3 = 0 is at a distance “= . .
+V5 that can be formed by taking 4 letters at a time
+from the letters of the word 'SYLLABUS' such
+2 Sai
+eu 7 from the lines 4x — 2y + a = 0 and that two letters are distinct and two letters are
+alike, is_
+6x — 3y + B = 0, respectively, then the sum of Official Ans. by NTA (240)
+all possible values of a and B is Sol. S,YL,ABU
+Official Ans. by NTA (30) ABCC type words
+Sol. Apply distance between parallel line formula
+4x -2y+a=0 PG, kee, & 3
+4x — 2y +6=0 selecton of selectionot 2
+two alike of two arrangement o
+: _ ‘| _ 1 letters distinct letters ssloted neni
+255 | 55 = 240
+la-6dl=2>5>0=8,4
+X
+sum = 12 25. Let f(x) =x- [>], for -10 < x < 10, where [t]
+again
+6x — 3y + B = 0 denotes the greatest integer function. Then the
+6x - 3y +9 = 0 number of points of discontinuity of f is equal
+Ee a to.
+3v5| v5 Official Ans. by NTA (8)
+IB- 91 =6=> B= 15,3 Sol. x € (-10, 10)
+sum = 18
+sum of all values of a and B is = 30 x (5, 5) a4
+= e(—5,
+23. The natural number m, for which the coefficient 2 > 7 Integers
+= check continuity at x = 0
+. . . mt f (0) =0
+of x in the binomial expansion of |X +— > .
+x f (0+) = 0 continuous at x = 0
+; , f(0-) =0
+BF GAO) I5 function will be distcontinuous when
+Official Ans. by NTA (13) 7
+—=44, +3, +2, +1
+T., = Cy" Ly 220 x 22m-mr-2r e
+Sol. n= C.") xe} =e 8 points of discontinuity
+= 2C, x
+. 7
+JEE Exam Solution www.esaral.com
+

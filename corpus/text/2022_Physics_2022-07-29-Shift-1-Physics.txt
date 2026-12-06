@@ -1,0 +1,405 @@
+WS a r a | JEE | NEET | Clas 8 - 10 Download eSaral APP_ [B kay
+FINAL JEE-MAIN EXAMINATION - JULY, 2022
+Held On Friday 29 July,2022
+TIME :9:00 AM to 12:00 NOON
+SECTION-A 2. A ball is thrown up vertically with a certain
+1. Given below are two statements : One is labelled velocity so that, it reaches a maximum height h.
+as Assertion (A) and other is labelled as Find the ratio of the times in which it is at height
+Reason (R). : while going up and coming down respectively.
+Assertion (A) : Time period of oscillation of a a) 2-1 @) 3-2
+liquid drop depends on surface tension (S), if V2 +1 V3 +/2
+density of the liquid is p and radius of the drop is r, (©) V3 -1 (D) 1
+5 V3 +1 3
+then T = PL. is dimensionally correct, Official Ans. by NTA (B)
+where K is dimensionless. Ans. (B)
+Reason (R) : Using dimensional analysis we get i \
+R.H.S. having different dimension than that of time
+period.
+In the light of above statements, choose the correct tet, i ear
+answer from the options given below. a
+(A) Both (A) and (R) are true and (R) is the correct
+explanation of (A) " /
+(B) Both (A) and (R) are true but (R) is not the Sol.
+correct explanation of (A) Max. Height = h= -
+(C) (A) is true but (R) is false
+(D) (A) is false but (R) is true = u=y2gh
+Official Ans. by NTA (D) S=utt+ doe
+Ans. (D) °
+. += V2ght + 5(-9)t
+Sol. T=k [
+3 2
+St peht+2=0 (Roots are t; & t)
+“oP 3 2 3
+Dimensions of RHS = [ML |] —- Msp 7%
+[mr?]4 1, Pah pen 4x82 ee Bp
+Dimensions of L.H.S # Dimensions of R.H.S " [Pah ~ eh 4x8 x2 an - [** 3-2
+.. option (D)
+JEE Exam Solution www.esaral.com 1
+wSaral
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP_ B
+5. A ball is projected with kinetic energy E, at an
+3. If t= + 4.then{ &) is: pro ey
+dt), angle of 60° to the horizontal. The kinetic energy
+(A) 4 (B) Zero
+(C) 8 (D) 16 of this ball at the highest point of its flight will
+Official Ans. by NTA (B)
+Ans. (B) become :
+Sol. t= vx +4 E
+> x=(t-4)P =?— 8 +16 (A) Zero (B) >
+= & =2t-8
+dt or D)E
+dx (C) 4 (D)
+> “ =2x4-8=0
+Thea . Official Ans. by NTA (C)
+4. A smooth circular groove has a smooth vertical
+wall as shown in figure. A block of mass m moves Ans. (C)
+against the wall with a speed v. Which of the 7 soos60"
+following curve represents the correct relation Be at
+between the normal reaction on the block by the [ ae
+wall (N) and speed of the block (v) ? Sol. 60° ‘
+E= dw?
+2
+At Highest point, Velocity V = u cos60° = 5
+_ 1 (uy E
+.. K.E at topmost point = —m| — | =—
+N 2 \2 4
+(A) ws
+6. Two bodies of mass | kg and 3 kg have position
+Y vectors i+ 2) +k and —3i —2) +k respectively.
+N The magnitude of position vector of centre of mass
+B
+(8) of this system will be similar to the magnitude of
+Vv vector :
+N (A) i-2} +k (B) -31-2} +k
+(©) > At 24 hs
+(C) -21+2k (D) —2i-j+2k
+V Official Ans. by NTA (A)
+N Ans. (A)
+©) r+m,r 1(i+2j+k)+3(-31-2j+k
+Sol. emi +my lt jt+k)+3(-31-2j+k)
+V om om, +m, 1+3
+Official Ans. by NTA (A) nk
+Ans. (A) =—2i-j+k
+2
+mv
+Sol. N=—_ |2i-j+k|= (2)? +(1)? + (1)? =V6
+Curve is parabola
+Y = kx’
+JEE Exam Solution www.esaral.com 2
+wSaral
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP |B acd
+7. Given below are two statements : One is labelled | Sol.  g.4= gcosa
+as Assertion (A) and the other is labelled as 5
+6
+Reason (R). vo Q ’
+Assertion (A) : Clothes containing oil or grease LON se
+9 9
+stains cannot be cleaned by water wash.
+Reason (R) : Because the angle of contact between a
+the oil/ grease and water is obtuse. In the light of T=2n —
+the above statements, choose the correct answer SCOSO-
+from the option given below. 10. A spherically symmetric charge distribution is
+(A) Both (A) and (R) are true and (R) is the correct considered with charge density varying as
+explanation of (A) (r) Po (3 -t| forr<R
+T)=
+(B) Both (A) and (R) are true but (R) is not the P y forr>R
+ero
+correct explanation of (A) ; ;
+(C) (A) is true but (R) is fal Where, r(r < R) is the distance from the centre O
+is true is false
+; " ; (as shown in figure). The electric field at point P
+(D) (A) is true but (R) is true will be:
+Official Ans. by NTA (A) a(n)
+Ans. (A) RB
+Water A \
+Pp
+a0 3 3
+, r r
+Sol. Oil (A) pat _ ) (B) pat _ x)
+Gc > 90° 46,\4 R 36&,\4 R
+c
+For water oil interface (C) a i = 7 (D) s 1 - 7
+€ &
+8. If the length of a wire is made double and radius is ° °
+halved of it ti i Then Wee ; Official Ans. by NTA (C)
+alved of its respec ive values. | en, e Young’s Ans. (©)
+modules of the material of the wire will : Sol. By Gauss law
+(A) Remains same _
+(B) Become 8 times its initial value co ptr) oN
+1" : Ov '
+(C) Become — of its initial value ‘ IPNXr !
+4 4 Ss
+(D) Become 4 times its initial value [a
+Official Ans. by NTA (A =
+yNTACA) Eas -22
+Ans. (A) E,
+Sol. Y depends on material of wire 304 ;
+9. The time period of oscillation of a simple ; J Po G- x)= dr
+E.4nr° = -—H_1—_
+pendulum of length L suspended from the roof of a m Ey
+vehicle, which moves without friction down an pane? Po 4n(3r 414
+inclined plane of inclination a, is given by : us gE, 43 4R
+(A) 2n/L/(gcosa) (B) 2n,/L/(gsin a) cP _ pat {i-+|
+(C) 2n,J/L/g (D) 27,/L/(g tana) 4é, R
+Official Ans. by NTA (A) Eafe \ _ =
+Ans. (A) 4, R
+JEE Exam Solution www.esaral.com 3
+wSaral
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP |B acd
+11. Given below are two statements. Thermal resistance
+Statement I : Electric potential is constant within Reg = Rit Ro
+and at the surface of each conductor. 26 + L
+Statement IT : Electric field just outside a charged 0,4 oA oA
+conductor is perpendicular to the surface of the 20 6¢lCOo 20,0,
+—=—+— >o,=—
+conductor at every point. G,, OG, OG, 0, +0,
+In the light of the above statements, choose the | 43, An alternating emf E = 440 sin 100nxt is applited to
+most appropriate answer from the options give V2
+a circuit containing an inductance of —— H. If an
+below. T
+(A) Both statement I and statement II are correct a.c. ammeter is connected in the circuit, its reading
+(B) Both statement I and statement IJ are incorrect will be :
+(C) Statement I is correct but statement II is (A)44A (B) 1.55
+incorrect
+(D) Statement I is incorrect but and statement IT is (C)22A (D) 3.11 A
+correct Official Ans. by NTA (C)
+Official Ans. by NTA (A) Ans. (C)
+Ans. (A)
+Sol. E=440 Sinl00zt , L 24
+Sol. (Properties of conductor) T
+Statement — I, true as body of conductor acts as X= oL = 1002 v2 = 100/2 Q
+equipotential surface. m
+Statement — 2 True, as conductor is equipotential. _E _ 40 _
+: quip Peak current I, = xX 100J2 =2.2/2 A
+Tangential component of electric field should be t
+zero. Therefore electric field should be AC ammeter reads RMS value therefore reading
+; will be Inns
+perpendicular to surface.
+12. Two metallic wires of identical dimensions are Tims = + =2.2A
+ted i ies. If d th
+concen SEIES Sane 92 7 14. A coil of inductance | H and resistance 100 © is
+conductivities of the these wires respectively, the connected to a battery of 6 V. Determine
+effective conductivity of the combination is : approximately :
+(A) 0, 0, (B) 20, 05 (a) The time elapsed before the current acquires
+0, +O, 0, +O, half of its steady — state value
+o,+60 oto (b) The energy stored in the magnetic field
+(C) ——> (D) ——> ; , . ;
+20, 9, 0,9, associated with the coil at an instant 15 ms after
+Official Ans. by NTA (B) the circuit is switched on. (Given In2 = 0.693,
+e°*? = 0.25)
+Ans. (B)
+(A)t = 10 ms; U=2 mJ
+AL a Qe) = Qo _)A (B) t= 10 ms; U=1 mJ
+Sol. L L 22
+(C)t=7ms; V=1 mJ
+Let length of wire be ‘ ¢ (D) t=7 ms; U=2 mJ
+Area of wire as *A’ Official Ans. by NTA (C)
+For equivalent wire length = 2 2 & area will be A Ans. (C)
+JEE Exam Solution www.esaral.com 4
+wSaral
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP |B acd
+Sol. Given circuit is R — L growth circuit 16. The kinetic energy of emitted electron is E when
+R =100Q L=1H the light incident on the metal has wavelength
+i. To double the kinetic energy, the incident light
+must have wavelength :
+he hea
+[———_“ A) ——— B) ———
+( ) The (8) EA + he
+F = ov ha hea
+c
+ae) tit Cc) ——— D) ———
+i= pd-e") (O) Eh he ”) he
+EOE Official Ans. by NTA (B)
+i=—=—(l-e"” Ans. (B
+ORR: ) ms )
+c .
+Solving t = tln2 Sol. E= x od — (i)
+1 1
+t=—In2= — 0.693 = 0.00693 he .
+R 100 2E=—7-o — GY)
+= 7 ms . .
+(ai) — @)
+Ee 11
+i(1Sms)=—(-e ") B=be{ 2-5]
+. 6 3. 6
+i=—(1 - VY) ==x— , hea
+4 => i1'=——_
+100 4 100 Fi. +he
+U= i LY, 17. Find the ratio of energies of photons produced due
+2 to transition of an election of hydrogen atom from
+by solving we get U= 1 mJ. its(i) second permitted energy level to the first
+15. Match List — I with List — II level, and (ii) the highest permitted energy level to
+(a) UV rays (i) Diagnostic tool in (A)3 :4 (B) 4:3
+medicine (C)1:4 (D)4:1
+(b) X-rays (ii) Water purification Official Ans. by NTA (A)
+(iii) Communication, Radar Ans. (A)
+(d) Infrared wave (iv) Improving visibility in | go). E, = oB 6 oy
+foggy days n
+Choose the correct answer from the options given 13.6(1— 1)
+E,—-E, , 43
+below : => EOE. = 36 = a
+(A) (a)}-(iii), (6)-Gai), (€)-G), (d)-(iv) 7 —_
+(B) (a)-(ii), (b)-(i), (c)-Ciii), (d)-(iv) 18. Find the modulation index of an AM wave having
+(C) (a)-(ii), (b)-Civ), (c)-(iii), (d)-(i) ~ ee var maximum amplitude of the
+(D) (a)-iii), ()-(), (©)-Cii), (@-Gv) AOS mos
+Official Ans. by NTA (B) ‘
+Ans. (B) (C) 0.2 (D) 0.1
+" oo Official Ans. by NTA (A)
+Sol. (a) uv rays — used for water purification Ans. (A)
+(b) x-rays used for diagnosing fracture , A
+(c) Microwaves are used for mobile and radar | Sol. Modulation index: m= A
+communication Gi DA =8 °
+(d) Infrared waves show less scattering therefore nen finn =
+. Ant+tA,=9 > A,=5
+used in foggy days 4
+(a — ii), (b — 1), (c — ili), (d — iv) m =5 708
+JEE Exam Solution www.esaral.com 5
+~Saral
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP [> acd
+19. A travelling microscope has 20 divisions per cm on SECTION-B
+the main scale while its Vernier scale has total 1. An object is projected in the air with initial
+50 divisions and 25 Vernier scale divisions are
+equal to 24 main scale divisions, what is the least velocity u at an angle 0. The projectile motion is
+count of the travelling microscope ? such that the horizontal range R, is maximum.
+(A) 0.001 cm (B) 0.002 mm Another object is projected in the air with a
+(C) 0.002 cm (D) 0.005 cm
+Official Ans. by NTA (C) horizontal range half of the range of first object.
+Ans. (C) The initial velocity remains same in both the case.
+Sol. 1 MSD = i cm The value of the angle of projection, at which the
+20
+54 4 4 second object is projected, will be degree.
+1 VSD = — MSD=—x—cm .
+25 25 20 Official Ans. by NTA (15)
+Least count=—L (1 — 24) cm Ans. (15 or 75)
+20 25
+a oO 2
+1 o.od Sol. Rese = USin2(4)
+~ A Fe aaa ot g g
+20 25 500
+= 0.002 cm R wu’ u’sin20
+20. In an experiment to find out the diameter of wire 2 2¢ —  g
+using screw gauge, the following observation were
+noted : sin 20= ua
+PQ y 2
+Li ou
+ZI
+0 = 15°, 75°
+Ans. 15, 75
+(a) Screw moves 0.5 mm on main scale in one 2. If the acceleration due to gravity experienced by a
+complete rotation point mass at a height h above the surface of earth
+(b) Total divisions on circular scale = 50 is same as that of the acceleration due to gravity at
+(c) Main scale reading is 2.5 mm
+th qe: . a . . a depth oh (h << R,) from the earth surface. The
+(d) 45° division of circular scale is in the pitch line
+(e) Instrument has 0.03 mm negative error valueofawillbe
+Then the diameter of wire is : (use R,= 6400 km)
+(A) 2.92 mm (B) 2.54 mm
+(C) 2.98 mm (D) 3.45 mm Official Ans. by NTA (2)
+Official Ans. by NTA (C) Ans. (2)
+Ans. (C)
+Sol. MSR=2.5mm Sol. e(! 3) -e( _ q
+0.5 R R
+CSR =45x —mm
+50 2h_d
+= 0.45 mm R R
+Diameter reading = MSR + CSR ~ zero error ohed
+= 2.5 + 0.45 — (-0.03)
+= 2.98 mm a=2
+JEE Exam Solution www.esaral.com 6
+wSaral
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss acd
+3. The pressure P, and density d, of diatomic gas | 5. The current I flowing through the given circuit will
+7 be A.
+G = 4 changes suddenly to P,(>P;) and d,
+respectively during an adiabatic process. The nae
+|
+temperature of the gas increases and becomes
+times of its initial temperature. 6V
+Official Ans. by NTA (2)
+. d, _
+(given a 32) Ans. (2)
+Sol. Equivalent circuit
+Official Ans. by NTA (4) 9
+ye x0
+Ans @ | yo
+Sol. PV" =const d=— =
+Vv
+6
+( my - 6v Vv
+p 7 cons I= of 2A
+P _ const d, 32 6. A closely wounded circular coil of radius 5 cm
+d’ d, 7 produces a magnetic field of 37.68 x 10% T at its
+center. The current through the coil is A.
+(a) (1)\%_ 1
+Proj Gy _ (+) —- [Given, number of turns in the coil is 100 and
+P> la) 32 128 n= 3.14]
+T PV, 1 30- 1 Official Ans. by NTA (3)
+T, PV, 128 4 Ans. (3)
+4. One mole of a monoatomic gas is mixed with three | Sol. Boor = “te
+moles of a diatomic gas. The molecular specific heat 4
+4 100x42x10™ xI
+o 37.68 x 107 = ——_—_.—_
+of mixture at constant volume is aR J/mol K; then 2x5x10
+I=3A
+the value of @ will be ___. (Assume that the | 7 Two light beams of intensities 4I and 9I interfere
+given diatomic gas has no vibrational mode.) on a screen. The phase difference between these
+Official Ans. by NTA (3) beams on the screen at point A is zero and at point
+Bis x. The difference of resultant intensities, at the
+Ans. (3) point A and B, will be I.
+Sol. C, / mix = n,Cv, + n,Cv, Official Ans. by NTA (24)
+nny Ans. (24)
+1 3R 3 OR Sol. Tne =I, +1+2 JI, J, cos
+-~ 2 2 Imax for 0=0 & Imin for b=
+1+3 5 5
+oR a’ tan (Vi +e) = voi a) = 251
+~ 2 2
+4 4 nin = (Ji - Vi) =(V91 - 41) =I
+=3
+° Tnnax —Imin = 251—-1= 241
+JEE Exam Solution www.esaral.com 7
+wSaral
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP > gs
+8. A wire of length 314 cm carrying current of 14 A As incident vector A makes i angle with normal
+is bent to form a circle. The magnetic moment of z-axis & refracted vector R makes r angle with
+the coil is A-m’. [Given m = 3.14] normal z — axis with help of direction cosine
+Official Ans. by NTA (11) . (A 1 5
+i=cos | —* |=cos) | ———$—$—_——_—____—
+Ans. (11) A \(4V3)? + BVB) +5”
+Ak =cos | (=) =>i=60°
+———( ——- = R
+(=2nR V2 sin60=¥3 xsinr
+Sol. r=45°
+314 ; .
+100 =27R R=0.5m Difference between i&r = 60-45 = 15
+Magnetic Moment = IA 10. If the potential barrier across a p-n junction is
+=14x xR? 0.6 V. Then the electric field intensity, in the
+1 depletion region having the width of 6x10~m, will
+=14 14) x —
+*CID* F be x 10° NIC.
+= 10.99 = 11.00 Official Ans. by NTA (1)
+9. The X-Y plane be taken as the boundary between Ans. (1)
+two transparent media M, and M>. M, in Z>0 has P —n Juction
+a refractive index of /2 and M with Z <0 has a ere | ne ype
+OOo <}-+
+_— e
+refractive index of 3 . A ray of light travelling in oO fm : °
+— +
+M, along the direction given by the vector Sol =
+A=43i — 33) — Sic, is incident on tHRggiaBS of Ee V __ Potential barrier Across Junction
+separation. The value of difference between the dd width of Depletion layer
+angle of incident in M, and the angle of refraction 0.6V
+= : _ 5
+in M) will be degree. ~ 6x10*m /*!° Vim
+Official Ans. by NTA (15) =1x10°N/C
+Ans. (15)
+Sol A=4/3i-3V3j—5k
+~ 1 Medium 4M,
+ff u, =V2
+1!
+Q Q’
+Medium 2 M,
+r H, = V3
+R
+LW Sin i = p> sinr
+JEE Exam Solution www.esaral.com 8
+

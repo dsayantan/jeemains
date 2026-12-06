@@ -1,0 +1,427 @@
+NU,
+~e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP B
+FINAL JEE-MAIN EXAMINATION — JUNE, 2022
+Held On Sunday 26th June, 2022
+TIME: 3:00 PM to 06:00 PM
+SECTION-A Sol. FJ
+1. The dimension of mutual inductance is : AT w
+| Fal 5 4T
+(A) [ML* T* Av] (B) [ML*T°A-] vEq
+(C) [ML?T?A 7] (D) [ML’T*A7] . (
+Official Ans. by NTA (C) oT
+Ans. (C) | rH] } a
+Sol. e : induced emf in secondary coil : 4
+i, : Current in primary coil (
+M: Mutual inductance T
+d T
+.. ag Gh a,
+e, = corn /
+M=—2. Using costraint
+at, SY Ta=0
+= 4Ta, = 2Tar = Ta3 = Tag =0
+=| [MLT* | 4a, F 2a, + a3 Fag=— 0
+[M]= [e.] _Ld TAT] 3. Arrange the four graphs in descending order of total
+a Fe 4 work done; where W,;, W2, W3 and W, are the work
+dt dt [AT ] done corresponding to figure a, b, c and d respectively.
+=[MUT7A?] ef
+2. In the arrangement shown in figure a),a2, a3 and a4
+Fi af
+are the accelerations of masses m;,m,m3 and my -_ Ky X,
+respectively. Which of the following relation is —F >
+true for this arrangement? Fh
+|_| F , '
+“) if | | .
+Figure-b } i
+XX, X,
+m,[ ]
+al F =x"
+‘iad Ft
+F . .
+mC) Figure-c
+XX X)
+é fox
+Xx
+Ft
+mm] F
+[ Jm, Figure-d x
+(A) 4a, + 2a, +a;+a,=0 _F —_s
+(B) a, + 4a, + 3a; + ay=0 AS Wee Tees 2 7
+>W>>W,>
++ da, + 3a.+2a,= 3 2 1 4
+(C) a; + 4a. + 3a3 + 2a,= 0 (B) W;>W>>W.>W,
+(D) 2a; + 2a) + 3a3 + ay=0 (C) W2. > W3 > W.> W,
+Official Ans. by NTA (A) (D) W2>W3>W,> W,
+Ans. (A) Official Ans. by NTA (A)
+Ans. (A)
+JEE Exam Solution www.esaral.com 1
+NW
+~e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP B
+Sol. Work done = area under F — x curve. Area below x | Sol. we $
+—axis is negative & area above x-axis is positive.
+so bees Saceees jg-—b TW"
+W3>W2>W\> W, i RA
+4. Solid spherical ball is rolling on a frictionless wasn
+horizontal plane surface about its axis of
+symmetry. The ratio of rotational kinetic energy of
+the ball to its total kinetic energy is :-
+2 9 1 7 Effective acceleration due to gravity is the
+(A) = (B) 5 Os ©)
+resultant of g & rw’ whose direction & magnitude
+Official Ans. by NTA (B)
+> Ans. (B) depends upon 9. Hence assertion is false.
+Sol. Keotat = Krotationat + Ketranstational When 0 = 0° (at equator), effective acceleration is
+1 1 :
+Koat = 7 demi” + men radially inward.
+Vem = Rq@ for pure rolling 6. If p is the density and n is coefficient of viscosity
+I =” ie? of fluid which flows with a speed v in the pipe of
+cm 5
+-. ../ lL @ 1 2 mR? v. ‘ae diameter d, the correct formula for Reynolds
+on em® = TXT xy = ee
+: 2 4 Rr 5 number R, is :
+Krowt = mv, +>mvi, =—omv’, n.-md p, =2Y
+: (A) PY (B) om
+= 2
+Rat sm _2 — pvd = n
+KK... 7 > F R, =— R,= =
+Total rane (C) y (D) pv
+5. Given below are two statements : One is labelled Official Ans. by NTA (C)
+as Assertion A and the other is labelled as Reason Ans. (C)
+R. 7
+. Se oak pv
+Assertion A : If we move from poles to equator, | Sl Reynold’s number is given by a
+the direction of acceleration due to gravity of earth 7. A finde contains argon. andl oxygen in the aufio af
+always points towards the center of earth without
+. 7 ’ + fo}
+any variation in its magnitude. 3:2 in mass and the mixture is kept at 27°C. The
+Reason R : At equator, the direction of acceleration ratio of their average kinetic energy per molecule
+due to the gravity is towards the center of earth. respectively will be :
+In the light of above statements, choose the correct
+answer from the options given below : aes (By aia
+(A) Both A and R are true and R is the correct (C) 2:3 (D) 1:1
+SS PETENOHOE A Official Ans. by NTA (D)
+(B) Both A and R are true but R is NOT the correct
+: Ans. (Bonus)
+explanation of A.
+(C) A is true but R is false Sol. Average K.E./molecule = fer
+(D) A is false but R is true ;
+Official Ans. by NTA (D) a
+°Ko, 2kT 5
+Ans. (D) 2
+JEE Exam Solution www.esaral.com 2
+NW
+“eC Sa fra | JEE | NEET | Class 8 - 10 Download eSaral APP B
+8. The charge on capacitor of capacitance 15uF in the ea _ Ag,
+ol. original —
+; ‘ d
+figure given below is : C, C
+10uF 15uF 20uF \\
+N A A
+KK = 38 = K
+I3V RnR <M’ d/2 d/2
+(A) 60nc = (B) 130p1c)=—(C) 260 uc (D) 585 pc c = Ae _ 24% _¢
+' d/2) od
+Official Ans. by NTA (A) KAs, 2KAc,  6Ae,
+C= o_o 36
+Ans. (A) > d/2 d d
+10uF 15uF 20uF C, & C; are in series
+rt— c= Oia _ Cx3C _3C
+mC, Ha E43C 4
+dee _3,,2A8) 3 Ate
+Sol. 13V 4 d 2 d
+3
+1 1.1. 1 12+8+6 26 Crow = 5 Corina
+C,, 10 15 20 120 120 3
+=—x4=6uF
+C= a IF °
+a “73? 10. Sixty four conducting drops each of radius 0.02 m
+13x60 and each carrying a charge of 5 uC are combined
+Q= BO! eee to form a bigger drop. The ratio of surface density
+. of bigger drop to the smaller drop will be :
+Charge on each capacitor is same
+(A)1:4 (B)4:1 (C)1:8 (D)8:1
+*: they are in series. Official Ans. by NTA (B)
+Ans. (B)
+9. A parallel plate capacitor with plate area A and | go), Let R =radius of combined drop
+plate separation d=2 m has a capacitance of 4 uF. r= radius of smaller drop
+Vol ill i
+The new capacitance of the system if half of the . sme a same
+3 Sas
+space between them is filled with a dielectric ie as a
+material of dielectric constant K=3 (as shown in R=4r
+= 64q;
+fieun-wil'be: Beg
+q : charge of smaller drop
+NN Q: Charge of combined drop
+N Q
+KK = —> 2
+WS vies _ 4nR? _ QT
+NN O smaller 49 q R?
+XO haa?
+d 2
+r
+— 64—~ = 4
+(A) 2uF (B) 32uF (C) 6uF (D) 8uF l6r°
+Official Ans. by NTA (C) Griewer _ .
+O snatter
+Ans. (C)
+JEE Exam Solution www.esaral.com 3
+NW
+~e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP B
+11. The equivalent resistance between points A and B | 13. Two coils of self inductance L; and L» are
+in the given network is : connected in series combination having mutual
+5Q inductance of the coils as M. The equivalent self
+50 5 inductance of the combination will be :
+5Q
+A 102 B 11.1
+L, L, M
+(A) 65Q (B) 20Q (A) ™ (B)Li+L,+M
+(C) 5Q (D) 2Q (C) L; +L; +2M (D) L; + L;-2M
+. Official Ans. by NTA (D)
+Official Ans. by NTA (C)
+Ans. (D)
+Ans. (C)
+Sol. Current on both the inductor is in opposite
+Sol.
+direction.
+SQ
+10Q
+5a 50 ; Hence :
+~ 10Q Be
+etc ¥° 4 Leq =L, + Ly -2M
+A109 5 ue 7 ° 14. A metallic conductor of length 1m rotates in a
+=" i vertical plane parallel to east-west direction about
+52 A
+‘ s 102 ‘ = Ni | one of its end with angular velocity 5 rad/s. If the
+zs a horizontal component of earth's magnetic field is
+B
+A ca 0.2 x 10° T, then emf induced between the two
+A A
+ee) = TA Pa ends of the conductor is :
+. : (A) 5uV -(B) S50nV (C)5mV_—s (D) 50mV
+Rap =5Q Official Ans. by NTA (B)
+12. A bar magnet having a magnetic moment of 2.0 x Ans. (B)
+
+5 aged = ._ We : ;
+10° JT’, is placed along the direction of uniform Sat, emi induced Tetum thc too ends. = Suet
+magnetic field of magnitude B= 14 x 10° T. The 7
+
+02x10 *35%T _ 95104 =50x10*V = 50pV
+work done in rotating the magnet slowly through 2 A 7 —
+60° from the direction of field is : 15. Which is the correct ascending order of
+(A143 (B)84J (C43 (14) wavelengths?
+Official Ans. by NTA (A) (A) )wisibie s Ax —ray < Asammacray s Asmicrowave
+Ans. (A) (B) gamma-ray ‘s hx —ray < visible < microwave
+Sol. Work done = MB (cos 0 1 — COS 0 2) (C) x-ray < Meamma-ray < visible < microwave
+0 1 = 0°, 0 = 60° (D) )naierowave S Awvisitle < spanimacay § x-ray
+=2x 10° x 14x 10° (1-1/2) Official Ans. by NTA (B)
+=14)J Ans. (B)
+JEE Exam Solution www.esaral.com 4
+NW
+~e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP B
+Sol. From electromagnetic wave spectrum. (1 6x10" «2x10 x2x102 y -
+X increases ————_> 2x9.1x10™ 7
+tga*
+violet wave 2x91 107! =
+A gaitna-cay < Ax —ray = Avisible < Asicrowave K =2.25 x 10°? J
+16. For a specific wavelength 670 nm of light coming ig
+_ 2.25810" gy any
+from a galaxy moving with velocity v, the “Texlo™
+observed wavelength is 670.7 nm.
+€ E= 12400 =2.76eV
+The value of v is : 4500
+(A) 3 x 10° ms! (B)3 x 10° ms! od =E-K = (2.76 — 1.40) eV = 1.36 eV
+(C) 3.13 x 10° ms” (D) 4.48 x 10° ms” 18. A radioactive nucleus can decay by two different
+Official Ans. by NTA (C) processes. Half-life for the first process is 3.0
+Ans. (C) hours while it is 4.5 hours for the second process.
+Sol. Acmittead = 670 nm The effective half- life of the nucleus will be :
+obs = 670.7 nm (A) 3.75 hours (B) 0.56 hours
+v=? (C) 0.26 hours (D) 1.80 hours
+c=3x 10° m/s Official Ans. by NTA (D)
+Ifv<<c ~~ 1 Ans. (D)
+obs — emitted — MA Sol. eq ~ A + ho
+Remited In2___In2_ | In2
+670.7-670 v (tis)q (tia), (te),
+670 ~¢
+5 (t,.). = (tuo), *(tvo),
+= 1/2
+V =3.13 x 10° m/s = (ty), +(tie),
+17. A metal surface is illuminated by a radiation of 3x45 3x45 3x3 “tem
+wavelength 4500 A. The ejected photo-electron esh4sueN5) 5s
+enters a constant magnetic field of 2 mT making an | 19, The positive feedback is required by an amplifier
+angle of 90° with the magnetic field. If it starts to act an oscillator. The feedback here means :
+revolving in a circular path of radius 2 mm, the (A) External input is necessary to sustain ac signal
+work function of the metal is approximately : in output.
+(A) 1.36 eV (B) 1.69 eV (C) 2.78 eV (D) 2.23 eV (B) A portion of the output power is returned back
+Official Ans. by NTA (A) to the input.
+Ans. (A) (C) Feedback can be achieved by LR network.
+Sol. 1=4500A (D) The base-collector junction must be forward
+B=2mT, R=2mm biased.
+R= V2Km Official Ans. by NTA (B)
+qB Ans. (B)
+2
+(BR) =K Sol. When the amplifier connects with positive
+2m feedback, it acts as the oscillator the feedback here
+is positive feedback which means some amount of
+voltage is given to the input.
+JEE Exam Solution www.esaral.com 5
+NW
+~e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP B
+20. A sinusoidal wave y(t) = 40sin(10 x 10° rt) is | Sol. Let they meet at t=t
+amplitude modulated by another sinusoidal wave So first ball gets t sec.
+& 2™ gets (t — 2) sec. & they will meet at same
+x(t) = 20sin (1000zt). The amplitude of minimum .
+height
+frequency component of modulated signal is : 1
+h, =50t——gt?
+(A) 0.5 (B) 0.25 (C) 20 (D) 10 2
+1 2
+Official Ans. by NTA (D) h, =50(t-2)->8(t-2)
+Ans. (D) h, =h
+= ‘ 6
+Sol. y(t) =40 sin (10 x 10° xt) 50t Sat! =50(t=2)-s8(t-2)
+x(t) = 20sin (1000zt)
+1 2 2
+100 =—g[ t -(t-2)° |
+>@,.=10'x 2
+Om = 10° x 100 = [4t—4]
+Ac=40 5=t-1
+Am = 20 t= 6 sec.
+Equation of modulated wave = (Ac + Am Sin @pt) 2. A batsman hits back a ball of mass 0.4 kg straight
+—e in the direction of the bowler without changing its
+SiN @.
+initial speed of 15 ms''. The impulse imparted to
+=A, i +Sesin o,t in @,t the ballis___ NS.
+; A Official Ans. by NTA (12)
+=A, (1 +p sin Mt) sin @ct, ay Ans. (12)
+Sol. Impulse = change in momentum
+= m[v — (-v)] = 2 mv
+=A, sino,t + A= [cos(o, —©,, )t—cos(@, +,, )t } vO)
+2 =2x 0.4 15=12Ns
+Amplitude of minimum frequency =| 3. A system to 10 balls each of mass 2 kg are
+wA A A A ” connected via massless and unstretchable string.
+Ee a Sn a
+2 A, 2 2 The system is allowed to slip over the edge of a
+SECTION-B smooth table as shown in figure. Tension on the
+string between the 7” and 8" _ ball
+1. A ball is projected vertically upward with an initial is N when 6” ball just leaves the
+velocity of 50 ms" at t = 0s. At t = 2s. another ball table.
+is projected vertically upward with same velocity. 10"ball
+Att = s, second ball will meet the first Lo
+ball (g=10 ms”).
+1* ball
+Official Ans. by NTA (6) .
+Official Ans. by NTA (36)
+Ans. (6) Ans. (36)
+JEE Exam Solution www.esaral.com 6
+NW
+~e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP B
+Sol. . Qi = 180)
+Source
+Ty
+Qu
+,—Smg _ 68 _ 32 —>w
+10m 10° 5
+taking 8,9,10 together O-O—0-9T
+T=3 ma a
+T,
+3 EL.
+=3mx = Sink
+=36N j;-S <1 _
+Qu qh
+4. A geyser heats water flowing at a rate of 2.0 kg per
+. Q. i T,
+minute from 30°C to 70°C. If geyser operates on a Q, ~
+H H
+gas burner, the rate of combustion of fuel will be Q 0
+g min? To i an
+Heat of combustion = 8 x 10° Jg!
+[ " : 6. A set of 20 tuning forks is arranged in a series of
+a - -l op!
+Specific heal ofwatsr = t2g" GN increasing frequencies. If each fork gives 4 beats
+Official Ans. by NTA (42) with respect to the preceding fork and the
+1 Ans. (42) frequency of the last fork is twice the frequency of
+Sol. m= 2000 gm/min the first, then the frequency of last fork is Hz.
+Heat required by water/min = mSAT Official Ans. by NTA (152)
+icial Ans. by
+= (2000) x 4.2 x 40 J/min
+= 336000 J/min mms, 152)
+din Sol. f,=f
+The rate of combustion = | ——L |= i
+U: ( r L) 336000J / min f=f"4
+dm 336000 : f;=f+2x4
+— =—— g/min
+dt 8x10 f=f+3x4
+= eniimin fy =f+19* 4
+5. A heat engine operates with the cold reservoir at f+(19x4)=2xf
+temperature 324 K. f= 76 Hz.
+The minimum temperature of the hot reservoir, if Frequency of last tuning forks = 2f
+the heat engine takes 300 J heat from the hot = 152 He
+reservoir and delivers 180 J heat to the cold . . .
+. feed e Ts Two 10 cm long, straight wires, each carrying a
+reservoir per cycle, is .
+current of 5A are kept parallel to each other. If
+Official Ans. by NTA (540
+' 7 CH each wire experienced a force of 10° N, then
+in eal separation between the wires is cm.
+Sol. T,=324k
+Official Ans. by NTA (5)
+Tu= ?
+Qu = 300 J Ans. (5)
+JEE Exam Solution www.esaral.com 7
+NW
+~e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP B
+Sol. It should be mentioned, 10 cm wire is part of long | 9. A travelling microscope is used to determine the
+wire. refractive index of a glass slab. If 40 divisions are
+Force experienced by unit length of wire there in 1 cm on main scale and 50 Vernier scale
+LI divisions are equal to 49 main scale divisions, then
+= Hor}, =1,=5A
+= sL=L= . . ‘
+2nd least count of the travelling microscope is
+x10° m.
+5A 5A Official Ans. by NTA (5)
+Ans. (5)
+<_{> Sol. 50 VSD =49 MSD
+Force experienced by wires of length 10 cm 1VSD= = MSD
+II
+=F x 10x10 Least count = | MSD— 1 VSD
+49 1
+7 =| 1-— |MSD=—-MSD
+1-8 = 2A AS 51010" ( 2) 50
+1
+d=50x10°m IMSD “=
+d=50x 10' cm=5 cm. 1
+Least count = ———— cm
+50x 40
+8. A small bulb is placed at the bottom of a tank _ 1 i Ln 10m
+= V7 2000 2
+containing water to a depth of m. The as x 10° m
+2 =5x10°m
+refractive index of water is 3. The area of the . . .
+oo 10. The stopping potential for photoelectrons emitted
+surface of water through whieh light from the bulb from Dee eememminated by light of wavelength
+can emerge out is xm m’. The value of x 6630 A is 0.42 V. If the threshold frequency is x x
+is. 10'%/s, where x is (nearest integer).
+Official Ans. by NTA (9) (Given, speed light = 3 = 10° m/s, Planck’s
+Ans. (9) constant = 6.63 x 10 Js)
+Sol. C: Criticle angle Official Ans. by NTA (35)
+e | Ans. (35)
+Sol. Stopping potential Vo = 0.42 V
+he V7m u=4/3 i x = 6630 A
+: E=o+eVo
+E: energy of incident photon
+fanc = Vo : Stopping potential
+o =E- eVo
+r=htanC
+pale og aay eV
+. 1 3 6630
+sinC =— =—
+uw 4 o = (1.87 — 0.42) = 1.45 eV
+ag 3 = hvo ; Vo : threshold frequency
+anC=—=
+V7 1.45 x 1.6 x 10° = 6.63 x 10 vo
+_ 15
+reV7x 2233 Vo = 0.35 x 10
+V7 =35 x 10" sec!
+Area of surface = mr’ = 9nm° =35
+JEE Exam Solution www.esaral.com 8
+

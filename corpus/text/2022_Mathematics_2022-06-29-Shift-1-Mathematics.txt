@@ -1,0 +1,510 @@
+\
+wS alfa | JEE | NEET | Class 8 - 10 Download eSaral APP B
+FINAL JEE-MAIN EXAMINATION — JUNE, 2022
+Held On Wednesday 29th June, 2022
+TIME: 9:00 AM to 12:00 PM
+SECTION-A 3. Question ID: 101763
+1. Question ID: 101761 . . . .
+The probability that a randomly chosen 2 x 2 If the mirror image of the point (2, 4, 7) in the
+matrix with all the entries from the set of first 10 plane 3x — y + 4z = 2 is (a, b, c), the 2a + b + 2c is
+primes, is singular, is equal to :
+(A) = (B) equal to :
+(A) 54 (B) 50
+oO (p) 22
+10° 10° (C) -6 (D) —42
+Official Ans. by NTA (C) Official Ans. by NTA (C
+Ans. (C) icial Ans. by (C)
+Sol. Let matrix A is singular then IAI = 0 Ans 4)
+Number of singular matrix = All entries are same + Sol, 22 2 _ b-4 _c- 7 _ -2(6 —4 + 28 — 2)
+only two prime number are used in matrix 3 —l 4 3°4+17+4?
+=10+10x9x2 _ -
+54+ obec 7
+= 190 13 13 13
+190 19 7
+Required probability = To" = 10° => @a+b+2c=—6
+4. Question ID: 101764
+2s Question ID: 101762 . .
+Let f: R >R be a function defined by :
+Let the solution curve of the differential equation
+d max {t® —3t}:x <2
+xg y= Vy? +16x”, vil) =3 bey =y (). mex
+Then y(2) is equal to : f(x) = x’ +2x-6;2<x<3
+(A) 15 (B) 11 [x-3]+9 ;3<x<5
+(C) 13 (D) 17 2x+1 > x>5
+Official Ans. by NTA (A) Where [t] is the greatest integer less than or equal
+Ans. (A) to t. Let m be the number of points where f is not
+So, yore age i
+a dx dx differentiable and I= J f(x)dx. Then the ordered
+4
+dv
+> ca +16 pair (m, I) is equal to:
+_, [fj _ ee (A) (327) (B) (333)
+Vv’ +16 x
+> (n|v+vv? +16 |-Inx+InC (C) (4.27 (D) (4.2
+[2 2_ cP Y2
+=>ytyy +16x" =Cx Official Ans. by NTA (C)
+Asy 1)=3>C=8 Ans. (C)
+> y (2)=15
+JEE Exam Solution www.esaral.com 1
+N a
+wS alfa | JEE | NEET | Class 8 - 10 Download eSaral APP B
+f(x) = x° —3x,x <-1l Sol.
+2,-1<x<2 xX =1 y =V2x
+x? +2x-6,2<x<3 “DF y’ =8x
+Sol. {9,3<x<4 et alo y=
+y :Co |
+10,4<x<5 of. |
+11jx=5 \ 72 3 4
+2x+1x>5
+Clearly f (x) is not differentiable at 1 Ja
+x=2,3,4,5>5m=4 Area of AABC = 5 (V2)-1=">-
+A 2
+27
+I= |(x? —3x)dx+ |2-dx =— 4
+J J 4 So required Area = [lv 8x — V2x)dx - =
+5. Question ID: 101765 °
+Let deal +3j-kb=ai—pjs4k ana] = SN? gj V2 _ 12
+c=it+ 2}- 2k where a, B € R, be three vectors. If | 7. Question ID: 101767
+ites projedtion af — ~. 10 att If the system of linear equations
+3 2x+y-z=7
+bx¢e =—6i+10j+7k, then the value of a + B x—3y a
+! x + 4y + 6z=k, where 6, kER
+ewes has infinitely many solutions, then 6 + k is equal
+(A) 3 (B) 4 to:
+. oe A)-3 B83 ©6 (D9
+Official Anny et) Official Ans. by NTA (B)
+Ans. (A) Ans. (B)
+sot, SAR oe 21 -l
+Ic] 3 Sol. |1 -3 2|=0
+a+6+2 10 1 4 6
+> —————— = — > 0=2
+V1+4+4 3 + 5-9
+iG oR 71 -1
+and (3 -B 4/=-6i+j+k And [1 -3 2|/=05K=6
+1 2-2 K 4 -3
+= 28-8=-6=> =1 ors
+Alternate
+>atp=3 Wx+y-z=7 vecsssee(1)
+6. Question ID : 101766 x-3y+2z=1 wasueea(2)
+The area enclosed by y’ = 8x and y = V2 x that x+4y+6z=k vessel)
+lies outside the triangle formed by y = V2x,x = Equation (2) + (3)
+Ly= 22, is equal to : We get 2x +y+(2+6)z=1+K ......(4)
+1s tial For infinitely solution
+(A) —a (B) a Form equation (1) and (4)
+om wo 2+8=-1> [5=-3]
+. l+k=7>
+Official Ans. by NTA (C)
+6+k=3
+Ans. (C)
+JEE Exam Solution www.esaral.com 2
+Wy ;
+~e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP [B
+8. Question ID: 101768 1 2 92
+Let a and f be the roots of the equation x° + (2i— | gg, A=/1/2 1 9
+1) = 0. Then, the value of la’ + B'l is equal to : 1/221/2 1
+(A) 50 (B) 250
+(C) 1250 (D) 1500 A’=3A
+Official Ans. by NTA (A) A’=3'A
+Ans. (A) A’+ A’ +... A”
+Sok. X’=1-2i => a =1-2i, B’=1-2i oo.
+=3A4+3A+...43°A _ 38-1),
+Hence a’ = B* 3-1
+la’ + Bl = [2a°| = 2la’l 30 _3 A
+=2 5° =50 2
+9, Question ID: 101769 11. Question ID: 101771
+Let Ae {a,v,=>,<>} be such that Let a set A=A,UA2U..UA,, — where
+(pA q)A((pv q) => q)is a tautology. Then A is AjNA;= > fori#j1<ij<k. Define the
+equal to : relation R from A to A by R= {(%, y):y € A; if
+(A) A (B) v and only ifx € A;,1 <i<k}. Then, Ris:
+(Cc) > (D) = 5 : bof
+(A) reflexive, symmetric but not transitive
+Official Ans. by NTA (C)
+(B) reflexive, transitive but not symmetric
+Ans. (C)
+(C) reflexive but not symmetric and transitive
+So. pvq>q
+>~(pvqgvq (D) an equivalence relation
+>(~pra~qvq Official Ans. by NTA (D)
+=> (~pvqg)aAqvq) Ans. (D)
+>(~pvqAt=~pvq Sol. A= {1, 2,3}
+Row by taking uption C R= {(1, 1), CL, 2), CL, 3) 2, D, 2, 2), 2 3) BD,
+(pPAg=>~Ppvq (3, 2) (3, 3)}
+=~ p wing wp vq
+>t 12. Question ID: 101772
+Hence C ft . -_ a
+et {An }n=o be a sequence such that a, = a, = 0 an
+10. Question ID: 101770 {andn=0 " :
+Let A= [a,] be a square matrix of order 3 such that a,,, = 2a,,,—a, + 1 for all n > 0. Then, De is
+a, = 2'~', for all i, j = 1, 2, 3. Then, the matrix ore
+A’+A’+... +A" is equal to: equal to
+310 = 3 310 =1 6 7
+oC) ea wes mz,
+31944 3194+3 8 49
+©(4)a (Dp) (—*)a os (D)
+Official Ans. by NTA (A) Official Ans. by NTA (B)
+Ans. (A)
+Ans. (B)
+JEE Exam Solution www.esaral.com 3
+NU
+~e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP B
+Sol. a,=1,a,=3a,=6 13. Question ID: 101773 :
+—_ n(n—-1) The distance between the two points A and A'
+- which lie on y = 2 such that both the line segments
+gy n(n ~1) AB and A' B (where B is the point (2, 3)) subtend
+ne 2(7")
+; angle + at the origin, is equal to :
+gay, te 48
+= ap tas tae tas tas te (A) 10 (B)
+1 1 ah
+S_1, 3,610, o8 wD)
+7 TPT TT PP 7
+Official Ans. by NTA (C)
+6 S 1 2 3 4
+7 ae tas tae tat Ans. (C)
+Sol.
+6 = i dhs 2 fs 3
+PP Pp pe B(2,3)
+S6 1 1 1/7?
+6 Sete te 9
+77 7T 7 1-1/7 Ate r\
+S 1 A(x, 2)
+On OTE 756
+x (y M,
+;-/.a
+6° «(216 M, = 3/2 M, = 2/x
+2-2
+Alternate tann/4 =[2 - ae
+a. = 2a,,,- a, +1 1+6/2x
+> Anse 2411 ay, l - oe 10, ia
+Te 7T 497" 7 => AA’ = 52/5
+Sai 2a, Loa << 1 14. Question ID: 101774
+=> Dict 7 Duet ~ qo 21 ee
+nee n=e n=2 m=2 A wire of length 22 m is to be cut into two pieces.
+= One of the pieces is to be made into a square and
+Let ye =p , "
+na 7 the other into an equilateral triangle. Then, the
+a, fy 2 a, 1 1/7? length of the side of the equilateral triangle, so that
+> | Poaaas JR a| Poa [gg Pt
+T 7 7 7 49 |-— the combined area of the square and the equilateral
+7
+triangle is minimum, is :
+“ a=l,a=3 22 66
+i 9443 8) 9+4V3
+1 3 2 2 p 1 22 66
+pec a la O-- (D)
+Pva9 343, 7° PF 49 OF sana See
+7 Official Ans. by NTA (B)
+— Pe 6 Ans. (B)
+JEE Exam Solution www.esaral.com 4
+N a
+wS alfa | JEE | NEET | Class 8 - 10 Download eSaral APP B
+Sol. 16. Question ID: 101776
+If the constant term in the expansion of
+5 \10
+(3x3 — 2x? + =) is 2". 1, where / is an odd
+integer, then the value of k is equal to :
+3a=x 4b = 22 —x (A) 6 (B) 7
+a= 2/13 (C) 8 (D) 9
+Official Ans. by NTA (D)
+A,= N38 22 +b?
+4 Ans. (D)
+3 (22. x)? Sol. General term
+=~ x? /Q 45 [10 r r I 34, +21, -Sr,
+4 16 Thay = GB)" (2) (58 (x
+[ilo[s
+dA _y _, {8 ,1)_22_
+ds 2x9 8 8 3r, + 2r, — 5r, =0 v(1)
+r,+1,+1,=10 ewl(2)
+4/3 49 11 from equation (1) and (2)
+>xX 36. ay r, + 2(10—r,) —5r, =0
+1, +20 =7r,
+a= x/3 (r,t, r,) = (1, 6, 3)
+constant term = 0 3) (-2)°(5)°
+11/2 (3 66 [1|6|3
+a=| —=—_ || =| =-—
+4V3+9 |\3) 4V3+9 ao 757
+36 1=9
+15. Question ID: 101775 17. Question ID: 101777
+The domain of the function cos~? (2% Gaz=a) 5 x
+e domain of the function cos - fe cos (n&- [EI)) dis,
+8 Where [t] denotes greatest integer less than or
+(A) R-{-3,3}
+2°92 equal to t, is equal to :
+B) (— «,-1] U[1, 0) U {0
+8) e,-1] UL.) U (0) a3 8) -2
+© (0) v G~) vo}
+- 1 (C) 2 (D) 0
+(D) (-», Fue.) vO} Official Ans. by NTA (D)
+Official Ans. by NTA (D)
+Ans. (D)
+Ans. (D)
++ ..e'f 1 " X
+2sin ae] Sol. I= [cos TX — Tt 3 dx
+Sol. -l< —__ ne <1 0
++ 2 4 5
+-n/2< sin? 1 <n/2 > I= [restates Jeos(ax—m)dx+ {cestrx.~ Sno
+4x? -1 .
+Berane il 1 <1 => I= [= =] [em] +| Se —2n) ]
+4x” -1 nN do me 2 a 4
+1 1
+x €| 00, = |U] =, =>I1=0
+ee)
+JEE Exam Solution www.esaral.com 5
+Wy ;
+~e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP [B
+18. Question ID: 101778 19. Question ID: 101779
+Let PQ be a focal chord of the parabola y’ = 4x Let the tangent to the circle Cy : x* +y? = 2 at
+th int M(—1,1) int t the circle C,:
+such that it subtends an angle of = at the point (3, ° a ( ) NTS we cre © 2
+2 (x — 3)* + (vy —2)* =5, at two distinct points A
+(0). Let the line segment PQ be also a focal chord of and B. If the tangents to C, at the points A and B
+he ellipss EE z 1 ve = 4, ais BA. IF @ ie he intersect at N, then the area of the triangle ANB is
+a? b equal to :
+eccentricity of the ellipse E, then the value of 5 is (A)> (B) =
+1 5
+equal to : ()< (D)3
+(A) 1+ V2 (B) 3+ 2v2 Official Ans. by NTA (C)
+Ans. (C
+(C) 1+ 2Vv3 (D) 4+ 5v3 mt
+Sol. OP= Pa
+Official Ans. by NTA (B) . V2
+Ans. (B)
+Sol. PQ is focal chord x-yt2=0
+ye \ -— ]B
+y pit NK) og)
+0-6
+‘4 90-0
+Nn
+90°\, .
+R(3,0) op =—-
+V2
+Q AP = VOA’ — OP?
+1 2 _1
+vt v2
+tan@ = 3
+Moa = Meo = I ao AS
+“. sin@ = —= =—
+3 OM Vio AN
+t"-3
+—-3
+i => AN= ‘S =BN
+(v-1) =0 1 1
+tai Area of AANB = 5:(AN’)sin20 a"
+=> P & Q must be end point of latus rectum: 20. Question ID: 101780
+PCL, 2) QC, 2) Let the mean and the variance of 5 observations
+2b?
+“ a =4 & ae=l X4,X2,X3,X4,Xs5 be 7 and a respectively.
++ We know that b’ =a’ (1 -e’) If the mean and variance of the first 4 observation are
+an to/d and a respectively, then (4a + xs) is equal to:
+apo (A) 13 (B) 15
+= (C) 17 (D) 18
+-. e =3-22 Official Ans. by NTA (B)
+4 34292 Ans. (B)
+é
+JEE Exam Solution www.esaral.com 6
+NU
+~e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP B
+X. Let D (2 +cos0, 0 + sin0d
+Sol. ga _ 24 = Y x, =24 )
+5 5 “. m,, = tan = —2
+2 2 1, 2
+eal _ 24 _ 194 cos0 = — —, sin0d = —=
+oS ( 5 25 v5 v5
+2 -D (2-5 +)
+= » x, =154 ae Vs V5
+X, +X, +X, +x, =14 (2 1 2i
+=> z, =| 2-— |+=
+=>x, =10 Vs) 5
+25-45
+o2 a Xt Xo +X3 +X 49 [2] =$——— & z= 1
+4 4 .
+ae \z,| =1
+xp +x5 +x5 +x; =4a+49
+2 2
+, % 5((z,| +|z,| )=30-4V5
+x, =154-4a-49
+“. a= 30
+= 100 =105-4a=>4a=5 *
+p=-4
+eae *. + B= 26
+Be LION-E 2. Question ID: 101782
+fs ces Ey Ale Let y = y(x) be the solution of the differential
+Let S= {zeC: |z—2| < L2teeet 20 — equation
+i) <2}. Let |z—4i| attains minimum and ay (Be = et WI) Q ey e
+maximum values, respectively, at z, € S and z, € S. dx — 2cos*x—cos2x ,
+2:
+If 5(|z,|? + |z2|2) = a + BV5, where o and B are ™/> with y () = a
+integers, then the value of a + B is equal to ; 2 a
+ae ° vaaue ae If y () = rl e@ (then the value of 3a° is
+Official Ans. by NTA (26)
+equal to ;
+Ans. (26) .
+Official Ans. by NTA (2)
+Sol. |z-2|<1
+Ans. (2)
+Im? P(O, 4)
+Sol. dy 4 af y = xe ar (V2 cot2x)
+dx 2cos* x —cos 2x
+BQ, 1) dx
+Ws 9
+WS ip cos’ x — cos 2x
+Ss
+> _ dx cosec* x dx
+is = SeoPxeantx 7! 11 cot"
+(1,0)
+1 1
+5 1+ Pie
+(x-2) +y <1.....() __ Pad sy  . ( *) dpe r t
+& laa (eye 2°" 2
+z1+i)+ zZ1-i)<2 t
+Put z=x+l1y Cotx =t
+wx-ysl..... (2) 1
+_ =
+PA = 17, PB= V13 gm (V2 cot 2x)
+Maximum is PA & Minimum is PD
+JEE Exam Solution www.esaral.com 7
+NU
+eC Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP B
+2 [F = ecan W2cot2x) Alternate
+ye tan (V2 cot2s) _ |xax —-x+y+z-1=0
+P(1, 2, -1) Q(2, -1, 3)
+-tan™ (V2 cot2x) x? .
+ye =—+c
+2
+nm) 1
+y}J—|=<5 +e >c=0
+Ga 32
+x? \(/2 cot2x)
+— ** ptan™ cot2x
+y=5e M(x,,¥;,2,)
+=) 1 tan-*( Boot x -loy-2 4t¢1_ 1
+— |=—e a
+y 3) 18 1 1 1 3
+2 7 -2
+ets] My “3741 3741 ~3
+18
+27 -2
+2 MGs]
+a= {2 => 3a? =2
+N (Xo; Youen)
+3. Question ID: 101783 x, -2 _ Yet 1 2 3 _ 1
+Let d be the distance between the foot of -1 1 1 3
+perpendiculars of the points P(1, 2 — 1) and Q(2, — 5 -2 10
+. Xo =e: Yo=—5 142-5.
+1, 3) on the plane -—x + y + z= 1. Then d’ is equal 72 )3'e" 3
+i ___} N= (3 -2 4
+Official Ans. by NTA (26) 33 3
+Ans. (26) d=1°+3 +4 =26
+Sol. Points P(1, 2, —1) and Q (2, -1, 3) lie on same side | 4+ — Question ID: 101784
+of the plane. The number of elements in the set S=
+Perpendicular distance of point P from plane is {Oe [—47, 47] : 3 cos” 26 + 6 cos26 —
+pee 10cos?0+5=O}is
+VP+P+P] v3 Official Ans. by NTA (32)
+Perpendicular distance of point Q from plane is Ans. (32)
+_ E =1+3- _t Sol. 3cos’20 + 6 cos20 — 10 cos’@ + 5 =0
+/ 2 2 2
+++i v3 3cos’20 + 6 cos20 — 5 (1 + cos20) + 5 =0
+=> PQ is parallel to given plane. So, distance 3cos’20 + cos20 = 0
+between P and Q = distance between their foot of Cos20 = 0 OR cos20 = —1/3
+perpendiculars. 0¢[-4n,4n]
+=|PQ|=,/(1-2) +(2+1) +(-1-3)
+PO|= (1-2) +(241)' +(-1-3) 26 = n+ 1).5
+= 9/26
+ O=470/4.+3n/4........£157/4
+Pq ee Similarly cos20 = — 1/3 gives 16 solution
+JEE Exam Solution www.esaral.com 8
+NU =
+~e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP B
+5. Question ID: 101785 Let c, k ER. If f(x) =(c +1) x°+(1-c’) x + 2k
+The number of solutions of the equation and f(x + y) = f(x) + f(y) — xy, for all x, y € R, then
+20 — cos26 + V2 = 0 is Ris equal to ; the value of I2(f(1) + f(2) + £(3) + ......+£(20))I is
+Official Ans. by NTA (1) equal to __.
+fficial i TA
+Ans. (1) Official Ans. by NTA (3395)
+Ans. (3395
+Sol. 20-cos’@ + V2 =0 ns. (3395)
+Sol. f(x)=(c+1)x°+(l-c) x+2k wl)
+=> cos? @= 20+ V2 ;
+& f(x+y)=f(x)+fly)-xy VxyeER
+y =20+V/2
+y= 20+ V2 — -
+_ fim 18+) 8) _ fp WY ¥9 , f(4) = £0) —x
+(0, 1) y = cos?0 y>0 y y>0 y
+—n/2 nl2 1
+f(x) = ~5* +f'(0).x+A but f(0)=0>A=0
+. ; fe): =e +(1-c?).x acl (3)
+Both graphs intersect at one point. 2
+6. Question ID: 101786 a as f?(0) = 1—c’
+-1(1 -1(1. Comparing equation (1) and (2)
+50 tan (stan 6) + 2cos ()) + J
+We obtain, c = ——
+4/2 tan (: tan-1(2V2)) is equal to : 2
+Official Ans. by NTA (29) » fee -5 —e ox
+Ans. (29) S $ , 5 $
+Now |2) {(x)| = ) x° +=.) x
+Sol. 50tan (3 tan 5 +2cos" +] xl Rel 2 ical
+= 2870 + 525
+= 3395
++4,/2 tan 5 tan? 2/2
+1 1 8. Question ID: 101788
+= 50tan| tan! — + 2(tan? — + tan™ 2)
+2 2 xy?
+Let a2 a >0, b > 0, be a hyperbola
+a
+1
++4,/2 tan (5 tan’ 22 | such that the sum of lengths of the transverse and
+the conjugate axes is 4(2v2 + v14) . If the
+= 50tan{ tan 5 +20) +4/2 Ji
+é eccentricity H is ——, then value of a* +b’ is
+2
+- 50( tan tan” 5] +4 equalto.
+Official Ans. by NTA (88)
+=254+4=29 Ans. (88)
+Ts Question ID: 101787
+JEE Exam Solution www.esaral.com 9
+Nw -
+~e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP B
+2 yy? 10. uestion ID: 101790
+so. %>-%51 °
+a’ b Let b,b,b,b, be a 4-element permutation with b, €
+2 iF 1, 2, 3, ........., 100} for 1 <i <4 and bj #5;
+Given ? =14+2 542142 => b? =A? } for mee
+a * a & for i # j, such that either b,, b,, b, are consecutive
+x? y" ; integers or b,, b,, b, are consecutive integers.
+oy az = 1 Now given “Oo
+(a) (y 3 Then the number of such permutations b,b,b,b, is
+2 equal to .
+Va Official Ans. by NTA (18915)
+2a+2.~= = 4(2V2 +14) ee
+Sol. b, €41,2,3.........100
+a(2+V7)=4V/2(2+7) ° 1e{h2, }
+Let A = set when b, b, b, are consecutive
+=4V2 ? =32 —
+a=4/2 >a? =3 a(Ay—— eee +97 _ 97,98
+3 98times
+b = 4" 16x 2=56 Similarly when b,b, b, are consecutive
+N(A) = 97 x 98
+9, Question ID: 101789
+n(ANB) = 6 eee =97x98
+* & oh imes
+Let P, :r.(2i+ j-3k)=4be a plane. Let P, be
+2 Similarly when b, b, b, are consecutive
+another plane which passes through the points (2, - n(B) = 97 x 98
+3, 2) (2, — 2, — 3) and (1, —4, 2). If the direction n(ANB) = 97
+ratios of the line of intersection of P, and P, be 16, n(AUB) = n(A)+n(B) - n(ANB)
+. Number of permutation = 18915
+a, B, then the value of a + B is equal to ;
+Official Ans. by NTA (28)
+Ans. (28)
+Sol. P,:¥.(2i+j-3k)=4
+P: 2xt+y—3z=4
+P,|x-2 y+3 2-2
+0 1 -5 |=0
+-1 -1 0
+=>-5x+5y+z+23=0
+Let a, b, c be the d’rs of line of intersection
+Then ars — ier
+15 15 15
+. a@=13: B=15
+JEE Exam Solution www.esaral.com 10
+

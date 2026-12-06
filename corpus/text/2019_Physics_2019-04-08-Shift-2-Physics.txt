@@ -1,0 +1,534 @@
+N —_
+wSa fa | JEE | NEET | Class 8 - 10 Download eSaral APP B acd
+FINAL JEE-MAIN EXAMINATION — APRIL, 2019
+Held On Monday 08th APRIL, 2019
+TIME: 02:30 PM To 5 : 30 PM
+1. A circuit connected to an ac source of emf
+e = e,sin(100t) with t in seconds, gives a phase
+1
+difference of 4 between the emf e and i y
+It dp L.
+current i. Which of the following circuits will x
+exhibit this ? _ qd
+I
+(1) RC circuit with R = 1 kQ and C = 1yF
+(2) RL circuit with R = 1kQ and L = 1mH
+(3) RL circuit with R = 1 kQ and L = 10 mH
+(4) RC circuit with R = 1kQ and C = 10 uF
+Official Ans. by NTA (4)
++l -.
+fs (1) Zero (2) — (2)
+Sol. Given phase difference = 4 nm
+and w = 100 rad/s I I
+Hol ps a i
+- Res} (3) = (&+9) (4) 3 (&+9)
+= Reactance (X) = Resistance (R) 2nd 2nd
+now by checking options eens. by NTA (1
+Option (1) iclal Ans. by (1)
+R = 1000 Q and X, —! __19'9
+~ ane *C = 106x100
+Option (2)
+R = 103 Q and X, = 10-3 x 100 = 10°7!Q d,.p
+Option (3) d
+R = 103 Q and X, = 10 x 103 x 100=1Q | Sole “4 a
+Option (4)
+R = 10° Q and Xo = ——-—= 10°92
+~ ane *C = 19x10 x 100
+Clear option (4) matches the given condition
+2. Two very long, straight, and insulated wires are
+kept at 90° angle from each other in xy-plane Magnetic field at point P
+as shown in the figure. These wires carry
+currents of equal magnitude I, whose directions Boa =" (-4) +e (k) =0
+are shown in the figure. The net magnetic field " "
+at point P will be :
+JEE Exam Solution www.esaral.com 1
+\ a
+wSa fa | JEE | NEET | Class 8 - 10 Download eSaral APP [B acd
+3. A common emitter amplifier circuit, built using
+an npn transistor, is shown in the figure. Its dc
+current gain is 250, Rc = 1kO and Vcc = 10 V. ¢ ¢
+What is the minimum base current for Veg to 4 Vv
+reach saturation ? (A) (B)
+O t O t
+R, R.
+V V x x
+O t O t
+1) 100 pA (2) 7pA (3) 40 pA (4) 10
+(1) 200 HA 2) TBA) SRI) TO WA (1) (A), B).©) (A)
+Official Ans. by NTA (3) (3) (A), (B), (D) (4) (B), (C)
+Official Ans. by NTA (3)
+Sol. Given initial velocity u = 0 and acceleration is
+constant
+ic
+a
+ig C 1000Q
+BI'NE
+Sol.
+V; 10V
+I I O t
+At time t
+v=0O+at>ve=at
+At saturation state, V~g, becomes zero also x = O(t) + I at? sx= I at?
+2 2
+10V
+=> ic = —— =10mA
+‘c= 190002 y
+ic
+now current gain factor B = i
+B
+10mA
+=> i, = —— =40pA O t
+= 950
+4. A particle starts from origin O from rest and
+moves with a uniform acceleration along the x
+positive x-axis. Identify all figures that
+correctly represent the motion qualitatively.
+(a = acceleration, v = _ velocity,
+x = displacement, t = time) O t
+Graph (A) ; (B) and (D) are correct.
+JEE Exam Solution www.esaral.com 2
+\ a
+wSa fa | JEE | NEET | Class 8 - 10 Download eSaral APP-_ BP EG
+5. In the circuit shown, a four-wire potentiometer E
+is made of a 400 cm long wire, which extends Current i = TaR
+between A and B. The resistance per unit length Power generated in R
+of the potentiometer wire is r = 0.01 Q/cm. If P=2?R
+an ideal voltmeter is connected as shown with ;
+jockey J at 50 cm from end A, the expected p E'R
+= 2
+reading of the voltmeter will be :- (r + R)
+dP
+1L.5V, 1.5V, for maximum power aR =0
+0.5Q, 0.50 a
+}}- "#4 :
+50cm »| (r+R) x1-Rx2(r+R)
+(r + R)
+1Q >r=R
+B 7. An electric dipole is formed by two equal and
+100cm opposite charges q with separation d. The
+charges have same mass m. It is kept in a
+(1) 0.20 V (2) 0.25 V (3) 0.75 V (4) 0.50V uniform electric field E. If it is slightly rotated
+Official Ans. by NTA (2) from its equilibrium orientation, then its angular
+frequency @ is :-
+:
+qE qE 2qE qE
+1) J—>— (2) 24{-—— (3) ,J—— (4) 4/-——
+og Ne e () Vama © Vina © Vina © Vina
+Sol. Official Ans. by NTA (3)
+—# ot +P =k
+Resistance of wire AB = 400 x 0.01 = 4Q d/2 m “4
+i= 3 =0.5A 0
+6 Sol. d/2
+Now voltmeter reading = i (Resistance of 50 cm
+length) F=qE —g,m
+= (0.5A) (0.01 x 50) = 0.25 volt
+6. A cell of internal resistance r drives current dy md?
+through an external resistance R. The power moment of inertia (I) = m{ 5] x2 >
+delivered by the cell to the external resistance
+. . . Now by t = Ia
+will be maximum when :-
+(1) R = 1000 r (2) R = 0.001 r . md?
+E) (d 0) = —.a
+(3) R = 2r (4)R=r (gE) (d sin 0) = ~>
+Official Ans. by NTA (4)
+(2 ,
+a = | —— |sin®
+R md
+for small 0
+Sol. |’ a (22°
+md
+E,r
+Angular f [2a
+=> Angular frequency @ = md
+JEE Exam Solution www.esaral.com 3
+\ om
+wSa fa | JEE | NEET | Class 8 - 10 Download eSaral APP-_ BP EG
+8. In a line of sight radio communication, a | 11. The magnetic field of an electromagnetic wave
+distance of about 50 km is kept between the is given by :-
+transmitting and receiving antennas. If the
+= > 2\Wb
+height of the receiving antenna is 70m, then the B=1.6x10° cos (2 x10’z+6x 10" t) (2 + i}
+m
+minimum height of the transmitting antenna
+should be : The associated electric field will be :-
+(Radius of the Earth = 6.4 x 106 m).
+= s a, V
+(1) 40m (2)51m (3)32m_ (4) 20m | (1) E =4.8x10" cos(2x10"z+6x10"t)(i-2]}—
+m
+Official Ans. by NTA (3)
+Sol. Range = ,/2Rh, +./2Rh - nA
+. " * (2) E=4.8x 10" cos(2x107z-6x10"t)(2i +j)-
+m
+50 x 103= 2x 6400x 10° xh, +V2x6400x 10° x 70
+by solving hy = 32 m (3) E=4.8x10 cos(210"z—6x10t)(~2)+i) >
+9. The ratio of mass densities of nuclei of 4°Ca m
+and !6O is close to :-
+= rs aay V
+(1) 1 (2) 2 (4) E=4.8x 10" cos(2x107z +6x10"t)(-1+2j)—
+m
+(3) 0.1 (4) 5
+Official Ans. by NTA (1)
+Official Ans. by NTA (1)
+Allen answer is (4)
+Sol. mass densities of all nuclei are same so their
+. Sol. If we use that direction of light propagation
+ratio is 1.
+10. Calculate the limit of resolution of a telescope will be along & x B - Then (4) option is correct.
+objective having a diameter of 200 cm, if it has Detailed solution is as following.
+to detect light of wavelength 500 nm coming magnitude of E = CB
+from a star :- E=3x 108x 16x 106x 5
+(1) 305 x 10-9 radian
+E= 4.8 x 102,/5
+(2) 152.5 x 10-9 radian
+(3) 610 x 10-9 radian E and B are perpendicular to each other
+(4) 457.5 x 10-9 radian > EB =0
+Official Ans. by NTA (1) = either direction of is 1-2j or -i+2}
+1.22% from given option
+Sol. Limit of resolution of telescope = ——_— . oo,
+D Also wave propagation direction is parallel to
+ExB which is —k
+1.22 x500x 10°
+8 = ———.—_ =305 x 10-9 radian . AA
+200 x10 = E is along (-i+23)
+JEE Exam Solution www.esaral.com 4
+\ a
+wSa fa | JEE | NEET | Class 8 - 10 Download eSaral APP-_ BP EG
+12. Young's moduli of two wires A and B are in the minimum energy required (E) = — (Potential
+
+ratio 7 : 4. Wire A is 2 m long and has radius R. energy of object at surface of earth)
+Wire B is 1.5 m long and has radius 2 mm. If
+the two wires stretch by the same length for a _ -[- oe _GMm
+given load, then the value of R is close to :- ~ R R
+(1) 1.9 mm (2) 1.7 mm Now Moanin = 64 Minoon
+(3) 1.5 mm (4) 1.3 mm
+Official Ans. by NTA (2) pe mR? = 642 aR? =>R,=4R
+. 3 3 € m
+Sol. Given
+Yx _7 La = 2m Aa = TR? N Evoon — Maroon Ress _1i 4
+Yp 4 ow Benth Meath Raroon 64 1
+Lg, = 1.5m Ag = (2mm)?
+E i
+F -Y £ => moon — 16
+A L
+14. A solid sphere and solid cylinder of identical
+. AY . radii approach an incline with the same linear
+given F and ¢ are same > —— is same ; j .
+L velocity (see figure). Both roll without slipping
+A.Y, A,Y, all throughout. The two climb maximum
+Ly = L, heights h,, and h,,, on the incline. The ratio
+hyn b
+2\(7 h is given by :-
+~ (xR \(Fx.) _ (2mm) -Y,
+2 1.5
+R = 1.74 mm
+13. A rocket has to be launched from earth in such
+a way that it never returns. If E is the minimum
+energy delivered by the rocket launcher, what
+should be the minimum energy that the 14 4 3
+launcher should have if the same rocket is to (1) 15 (2) 5 (3) 1 (4) V5
+be launched from the surface of the moon ?
+Assume that the density of the earth and the Official Ans. by NTA (1)
+moon are equal and that the earth's volume is | Sol. for solid sphere
+64 times the volume of the moon :- ;
+1 12
+E E E E —mv’ +—.<mR?.~, = mgh,,
+OF Oy BB @| 25 R
+4 16 32 64
+Official Ans. by NTA (2) for solid cylinder
+2
+dn? +— mR? =mgh,,,
+im 2" 22" R m
+hyn, 7/5 _14
+Sol. > hy 3/2 15
+JEE Exam Solution www.esaral.com 5
+\ a
+wSa fa | JEE | NEET | Class 8 - 10 Download eSaral APP-_ BP EG
+15. The given diagram shows four processes i.e., 1 ;
+isochoric, isobaric, isothermal and adiabatic. | Sol. mv =-q(V, -V,)
+The correct assignment of the processes, in the
+same order is given by :- E= a
+~ 2nE or
+i a AV = om [=]
+2TEy r
+g Ly? =O pn ‘)
+d € 2 2TE, r
+vo [én =
+Ty
+1 2)adcb
+i d i . ( 2 i . 17. A damped harmonic oscillator has a frequency
+(G)a c (4) dabe of 5 oscillations per second. The amplitude
+Official Ans. by NTA (4) drops to half its value for every 10 oscillations.
+Sol. isochoric > Process d 1
+isobaric > Process a The time it will take to drop to 7000 of the
+Adiabatic slope will be more than isothermal original amplitude is close to :-
+so (14) 100s (2)20s (3)10s (4) 50s
+Isothermal — Process b Official Ans. by NTA (2)
+Adiabatic — Process c Sol. A = Aye
+order > dabc A
+16. A positive point charge is released from rest at A= 3 after 10 oscillations
+a distance ry from a positive line charge with
+uniform density. The speed (v) of the point After 2 seconds
+charge, as a function of instantaneous distance Ay Ae)
+—_ = -Y
+r from line charge, is proportional to :- 2 of
+2 = e*7
+én2 = 2y
+m2
+T, in)
+. A = Age
+A
+én— =yt
+r A
+(1) voce?!" (2) vero] no
+én1000 =—t
+2
+r r
+(3) ¥*| (4) v«,}én 7 4{ 3ént0
+0 0 —— |=t
+én2
+Official Ans. by NTA (4) 6en10
+——=t
+én2
+t = 19.931 sec
+t = 20 sec
+JEE Exam Solution www.esaral.com 6
+\ a
+wSa fa | JEE | NEET | Class 8 - 10 Download eSaral APP-_ BP EG
+18. The electric field in a region is given by Charges at inner plates are 1uC and —1uC
+Ee ( Ax +B)i _ where E is in NC-! and x is in .. Potential difference across capacitor
+metres. The values of constants are q Ipc 1x10°C
+= tm = lV
+A= 20 SI unit and B = 10 SI unit. If the potential c¢ lpF 1x10" Farad
+at x = 1 is V, and that at x = —5 is V, then
+. 20. In a simple pendulum experiment for
+V,— V2 IS :-
+(1) -48 V (2) -520 V determination of acceleration due to gravity (g),
+(3) 180 V (4) 320 V time taken for 20 oscillations is measured by
+Official Ans. by NTA (3) using a watch of 1 second least count. The
+. " mean value of time taken comes out to be
+Sol. E=(20x+10)i
+30 s. The length of pendulum is measured by
+1 using a meter scale of least count 1 mm and the
+Vi - Vo ~ |(20x +10)dx value obtained is 55.0 cm. The percentage
+5
+error in the determination of g is close to :-
+V, — V> = -(10x? +10x) (1) 0.7%
+(2) 0.2%
+Vi _ V> = 10(25 _ 5 -l- 1) (3) 3.5%
+V, — V2 = 180 V (4) 6.8%
+19. A parallel plate capacitor has 1uF capacitance. Official Ans. by NTA (4)
+One of its two plates is given +2uC charge and
+i 30sec 1
+the other plate, +4uC charge. The potential Sol T= ; AT = 50 sec.
+difference developed across the capacitor is:- 0
+(1) 5V (2) 2V L=55 cm AL = Imm = 0.1 cm
+(3) 3V (4) 1V
+Official Ans. by NTA (4) _ 4n°L
+g= T?
+percentage error in g is
+2uC 4uC
+AS 100% = AL |, 24T 100%
+g L T
+Sol.
+3uC—1pC LC! 3uC { 1 )
+= | Ot, A207 19% = 6.8%
+55 30
+20
+JEE Exam Solution www.esaral.com 7
+\ a
+wSa fa | JEE | NEET | Class 8 - 10 Download eSaral APP-_ BP EG
+/
+
+21. A uniform rectangular thin sheet ABCD of | 22. The temperature, at which the root mean square
+mass M has length a and breadth b, as shown velocity of hydrogen molecules equals their
+in the figure. If the shaded portion HBGO is escape velocity from the earth, is closest to :
+cut-off, the coordinates of the centre of mass
+
+. . . [Boltzmann Constant kp = 1.38 x 10-23 J/K
+of the remaining portion will be :-
+Avogadro Number Ny, = 6.02 x 1026 /kg
+(0, b) H (a, b) Radius of Earth : 6.4 x 10° m
+A NA WY Gravitational acceleration on Earth = 10ms~2]
+5 (1) 650 K (2) 3 x 105K
+eo ee be Se
+E 'O G (3) 104 K (4) 800 K
+Official Ans. by NTA (3)
+D C
+(0, 0) F (a, 0)
+3RT
+Sol. Vims = m Vescape = VV 2gR,
+2a 2b 5a 5b
+(1) 3°37 (2) 3° 3 Vims= Vescape
+3RT
+3a 3b Sa Sb ~~ =26R,
+Olar4 4 \42"12 m
+Official Ans. by NTA (4) 3x 1.3810 x 6.02 x 10” xT
+2
+- 6
+(0, b) (a, b) _. 2 x10 x 6.4 x 10
+a
+We 2) bx10x6ax10"
+\ T= 7 =10x10° = 104k
+sesesfensnecennenen Gb ae 3x1.38x 6.02 x 10
+Sol. Note : Question gives avogadro Number
+(0, 0) (a, 0) N, = 6.02 x 1076 /kg but we take
+N, = 6.02 x 1026 /kmol.
+23. A convex lens (of focal length 20 cm) and a
+a M 3a concave mirror, having their principal axes
+x= My 4 * 4 along the same lines, are kept 80 cm apart from
+m_™ each other. The concave mirror is to the right
+4 of the convex lens. When an object is kept at
+a distance of 30 cm to the left of the convex
+a 3a Sa os . ws
+aac ie 5a lens, its image remains at the same position
+~ 2 16_16 _=* ; ; ;
+~ 300 3 419 even if the concave mirror is removed. The
+4 4 maximum distance of the object for which this
+concave mirror, by itself would produce a
+b M 3b virtual image would be :-
+Moa a 5b
+y=—4_4_4_~ (1) 20 cm (2) 10 cm
+M- M 12
+4 (3) 25 cm (4) 30 cm
+Official Ans. by NTA (2)
+JEE Exam Solution www.esaral.com 8
+\ a
+wSa fa | JEE | NEET | Class 8 - 10 Download eSaral APP-_ BP EG
+(1) 0.02 (2) 0.28
+(3) 0.5 (4) 0.3
+f= 20cm Official Ans. by NTA (3)
+20cm Sol. Angular impulse = change in angular
+ke
+0 momentum
+Sol. 30cm 60cm T At = AL
+EEE
+80cm L mf”
+—x.01 = —o
+ms 5 3
+3¢x0.01
+Image formed by lens o= VW
+1 131
+vou if 3x10x.01
+~ 2x03
+1 1 1
+v 30 20 1
+. = —=0.5S rad/s
+v = +60 cm 2
+If image position does not change even when time taken by rod to hit the ground
+mirror is removed it means image formed by
+lens is formed at centre of curvature of 2h x5
+spherical mirror. f= g “Vig ~ I'sec.
+Radius of curvature of mirror = 80 — 60 = 20
+cm in this time angle rotate by rod
+=> focal length of mirror f = 10 cm 0 = wt = 0.5 x 1 = 0.5 radian
+for virtual image, object is to be kept between | 25. If surface tension (S), Moment of inertia (I) and
+focus and pole. Planck's constant (h), were to be taken as the
+=> maximum distance of object from spherical fundamental units, the dimensional formula for
+mirror for which virtual image is formed, is : .
+10 linear momentum would be :-
+cm.
+24. A rectangular solid box of length 0.3 m is held (1) S°PT?ho (2) SIPT?h®
+horizontally, with one of its sides on the edge (3) S12]12h-1 (4) S1232h-1
+of a platform of height 5m. When released, it Official Ans. by NTA (2)
+slips off the table in a very short time t = 0.01s,
+. . Sol. p =k salbhe
+remaining essentially horizontal. The angle by
+which it would rotate when it hits the ground where k is dimensionless constant
+will be (in radians) close to :- MLT-! = (MT-2)@(ML2)>(ML2T-1)<
+at+bt+c=1
+L 2b+2c=1
+—2a—c=-l
+h 1 b + 0
+"9 “2 ©
+g 1/2] 1/20
+JEE Exam Solution www.esaral.com 9
+\ pom
+wSa fa | JEE | NEET | Class 8 - 10 Download eSaral APP-_ BP EY
+26. In the figure shown, what is the current | 27. A nucleus A, with a finite de-broglie
+(in Ampere) drawn from the battery ? You are wavelength 4,, undergoes spontaneous fission
+R150. R, = 10 2, Ry = 20 0, R, = 50, into two nuclei B and C of equal mass. B flies
+Rc= 25Q, Re = 309, E=15V in the same direction as that of A, while C flies
+in the opposite direction with a velocity equal
+R, to half of that of B. The de-Broglie wavelengths
+R, Ap and Ac of B and C are respectively :-
++
+E- R, R, (1) 2A4, Aa (2) Aa, 2A
+da da
+R, R, (3) das (4) o> ha
+(1) 7/18 = (2) 13/24 (3) 9/32 ~— (4) 20/3 Official Ans. by NTA (4)
+Official Ans. by NTA (3) CRB
+Sol. 2MO—" <0 Ov
+A v/2 mm
+15Q 20Q let mass of B and C is m each.
+By momentum conservation
+Sol. 15V 10 5Q mv
+2MvVy = mv — ——
+2
+30Q 250 Vv = 4vo
+Pa = 2MVy Pg = 4MVy P, = 2MVo
+h
+150 De-Broglie wavelength 1 = p
+1 100 50Q h h h
+2mv, 4mv, 2Mv,
+302 28. A body of mass m, moving with an unknown
+velocity of vii , undergoes a collinear collision
+15Q
+with a body of mass m, moving with a velocity
+15V 25/3Q voi: After collision, m, and m, move with
+velocities of vi and vy ae respectively.
+30Q
+If m, = 0.5 m, and v3 = 0.5 vy, then v, is :-
+R 7 25 30 45+25+90 160 Vv Vv
+eq +3 ~«F 3 3 (1) vy — > (2) v4 — =
+4 2
+po HH x3 _ amp. (3) V4 — Vp (4) v4 + Vo
+R,, 160 32 Official Ans. by NTA (3)
+JEE Exam Solution www.esaral.com 10
+\ nn
+wSa fa JEE | NEET | Class 8 - 10 Download eSaral APP. BP EG
+Sol. Applying linear momentum conservation
+A A A A uu M
+MV, j + MgV2j = M,V3q + MgV4 j (1) s(t) (4/2) * qv
+m,V, + 0.5 m,V> = m,(0.5 Vv) + 0.5 m,V4
+0.5 m,Vv, = 0.5 m,(v,4 _ V>)
+Vv, =V4-V
+1 = V4— V2 ( Ho ) 2M qv
+29. Let |A,|=3, |A,|=5 and |A,+A,|=5. The 2) (4m }(a/2)
+value of (2A, +3A,).(3A,-2A,) is :-
+(1) -112.5 (2) -106.5 (3) -118.5 (4) -99.5 3) [ie | Mav
+4 3
+Official Ans. by NTA (3) m/(d/2)
+Sol. |A\]=3 |A,|=5 JA, +A,|=5 (4) 0
+5 5 Official Ans. by NTA (4)
+JA, +A,|=,/|A,[ +|A,] +2]A,||A,|cose
+5 = J9+25+2x3x5cos0
+B, Bae
+5-2-3
+es 8 2x3x5 10 0, ,
+= :
+(2A, +3A,).(3A, —2A, ) Sol M 2M
+° d/2 d/2
+= 6|A,| +9A,.A, -4A,A, -6|A,]
+4 2 -6x25
+54+5x3x5 10
+54-150 - = = -118.5 a(t | Je}
+= _ — 2 = . B,= Ar (a/2) ° B,= An (4/2)
+30. Two magnetic dipoles X and Y are placed at
+a separation d, with their axes perpendicular to B, =B,
+each other. The dipole moment of Y is twice = Bye is at 45° (0 = 45°)
+that of X. A particle of charge q is passing,
+through their midpoint P, at angle 0 = 45° with V
+the horizontal line, as shown in figure. What Bue
+would be the magnitude of force on the particle
+at that instant ? (d is much larger than the q
+dimensions of the dipole)
+velocity of charge and B,,, are parallel so by
+d
+a = . 5
+F = q(¥xB) force on charge particle is zero.
+a S
+x P N
+(M) Y
+(2M)
+JEE Exam Solution www.esaral.com 11
+

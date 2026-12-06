@@ -1,0 +1,592 @@
+\
+wS alfa | JEE | NEET | Class 8 - 10 Download eSaral APP B
+FINAL JEE-MAIN EXAMINATION — JUNE, 2022
+Held On Sunday 26th June, 2022
+TIME: 9:00 AM to 12:00 PM
+SECTION-A 1
+1 (B) a portion of a circle centred at 7 that
+1. Let £(x)=~—,x ER-{0,-L)). If") = f€"@) 3
+x+1 lies in the second quadrant only
+for alln € N, then f°(6) + f'(7) is equal to: (C) an empty set
+7 3 7 11
+(A) 6 (B) 2 (C) 12 (D) “12 (D) a portion of a circle of radius 5 that lies in
+Official Ans. by NTA (B) the third quadrant only
+Ans. (B) Official Ans. by NTA (B)
+Sol. f(x)= a1 Ans. (B)
+x+1 Sol. SetA
+x1 1 =<
+=> f? (x) =f(f(x))=4+l_ =-- z-1
+x-l 1 x
+et => |z+1\<\z-1
+=> (x+1) +y’ “ixet) +y°
+f° (x) =f(f?(x)) = i(-+) wel
+x 1-x => x<0
+=f(x=1(4)--1
+1-x x
+=> #(e) =—4 £8 (6) =~ uhD)
+x 8
+1 1
+PG)=(-4)-! Set B
+x 1-x
+Z
+=
+>f(7o58 ASS.
+-§{ 3 (-1,0); 1(1,0)
+1, 4.3 \ al
+oT Se ape centre 0-7
+6 3 2. B
+2. Let ax{rec|4 «Hl (2) 2n
+z-l => ag) —— |=
+z+1 3
+and B= eC :arg( 2-1) =28}, > tan (2) tan (+ )=74
+z+l1 3 x-l x+1 3
+2y
+Then AX Bis: =>x’>+y?+—=-1=0
+| V3
+(A) a portion of a circle centred at [o,-. that ANB
+1
+lies in the second and third quadrants only = Centre (o. -4z|
+JEE Exam Solution www.esaral.com 1
+\
+wS alfa JEE | NEET | Class 8 - 10 Download eSaral APP B
+3. Let A be a3 x 3 invertible matrix. If ladj (24A)l= | 5. | The remainder when (2021) is divided by 7 is :
+adj(3adj(2A))I, then IAP is equal to: (A) 1 (B) 2 (C) 5 (D) 6
+A) 6° B) 2” 2° D) 1
+(A)6 (8) ©) (D) Official Ans. by NTA (C)
+Official Ans. by NTA (C)
+Ans. (C) Ans (C)
+Sol. ladj (24A)| = ladj 3(adj 2A)| Sol. (2021)"" = (7A — 2)”
+=> \24al _ 3 adj(2A))" = ™C (TAY oo. ™Cm2
+=> (24° IAI)’ = (3'ladj (2A)l)’ = 7-223
+= 3°(I2ArY
+woe 2023 _ ~2 x iyone
+=> 24°|AP =(2471 Al) =3°x2” Al"
+3 \674
+» 24° =-2x(2")
+=|Al =——, =64 os
+axe =-2(1+ 7)
+4, The ordered pair (a, b), for which the system of
+linear equations =—(7a+2)
+3x-2y+z=b => remainder = —2 or +5
+5x -— 8y +9z=3 : 1
+. sin(cos. x)—x ,
+2x+yt+az=-l 6. lim ——————— is equal to :
+x»-L 1-tan(cos~ x)
+has no solution, is : V2
+(A) (35) (B) (35) (A) V2 (B) V2
+3 3
+| © (D) -——
+(©) (-3-5 (D) [3-5] v2 v2
+Official Ans. by NTA (C) ee 8)
+Ans. (C) Ans. (D)
+3 —2 1 i Tyye
+Sol. lim sin(cos i X
+Sol. |5 -8 9=0 x» 1-tan(cos™ x)
+V2
+2 1 =a
+3(-8a — 9) + 2(5a— 18) + 1(21) =0 sin(sin V1—x? }~x
+lim J —_—M.
+>a=-3 a i 7
+1 2 1—tan| tan” ik
+3 —2 bi X
+Also A,=|5 8 3
+2 1 -l lim V1-x? -—x
+1 2
+1 Saad 1-x
+tba! eft
+3 Xx
+A, =0 )
+So b must be equal to lim (—x) = -—=
+ik 2
+1 v2
+3
+JEE Exam Solution www.esaral.com 2
+\
+wSa ral JEE | NEET | Class 8 - 10 Download eSaral APP B
+7. Let f, g : R > R be two real valued functions (x+3)° +2(x+3) ; ee 3)
+= 2
+defined as fa | x +3] » x<0 and gof (x)= (x +3) —2(x+3) ; —3<x<0
+e* , x20 x
+4e* -1 ; x20
+x+kx , x<0
+g(x) = Ax+k, , , where k, and k, are gof(-4) + gof(4) = det —2
+4
+real constants. If (gof) is differentiable at x = 0, => 2(2e -1)
+then sae Ai) + feo: (ds equal tor: 8. The sum of the absolute minimum and the absolute
+(A) Ke +1) (B) oC + I) maximum values of the function f(x) = 13x — x’ + 2|—x
+AG) 48 (2) 2Re' = 1) in the interval [ -1, 2]is:
+Official Ans. by NTA (D)
+17+3 17+5
+Ans. (D) (ay VIT+3 py VI7+5
+2 Z
+x+3 5; x<-3
+9-V17
+Sol. toe g ss (C) 5 (D) —
+B ; x20 Official Ans. by NTA (A)
+e(s)=fn : | Ans. (A)
+4x+k ; x20 _
+x? —d4x 20) vse |
+2
+eos) fi) +k,f(x) ; ae Sol. f (x)= 1G
+4f(x)+k,  —;_ f(x)20 x? 42x42, vx)
+2
+x+3) +k,(x+3) ; x<-3
+( y : ) f'( ) h xe] -1 3-vIT
+g(f(x))= (x+3) —k,(x+3) ; —-3<x<0 a wine z=
+ali a f(x) =2x-4=05x=2
+check continuity at x = 0 Pa) = 25-2) = f'(x) is always 4
+f(2) =2
+gof(0)=2(F(0"))=2(t(0")] f(-l) =3
+3-V17)_ V17-3
+4+k, =9-3k, =4+k, f 5 (a
+3k, +k, =5 (a) : 4/17 5
+differentiate _ ees 2°
+2(x+3)+k, 3; x<-3 f(x) =-2x +2
+(g(f(x)))'= 2(x+3)-k, ; -3<x<0 F(x) =-2(K - 1)
+de® . >0 f'(x) = 0 when x = 1
+° a fl) =3
+6-k, =4 _ v17-3
+absolute minimum value = a
+kre lb absolute maximum value = 3
+“ok, =2,k, =-1 Ji7-3. ,_ V17+3
+Sum = ——— +3 = ———
+2, 2
+JEE Exam Solution www.esaral.com 3
+N a
+wS alfa | JEE | NEET | Class 8 - 10 Download eSaral APP B
+9. Let S be the set of all the natural numbers, for | 11. Let R be the point (3, 7) and let P and Q be two
+; _ x y ; points on the line x + y = 5 such that PQR is an
+which the line a un = 2 is a tangent to the curve equilateral triangle. Then the area of APQR is :
+i é 25 253 25 25
+Xx y) _ ; ; (A)—= B® — OF OTE
+—| +|/=—] =2 at the point (a, b), ab #0. Then: 4/3 9 V3 2/3
+a b Official Ans. by NTA (D)
+(A)S=9o (B) n(S) = 1 Ans. (D)
+(C)S={2k:keEN}  (D)S=N
+Official Ans. by NTA (D) R
+Ans. (D) Sol.
+Xx n n
+Sol. (~) +2) =2 5
+a 4 —
+Slope of tangent at (a, b) V2
+n-l n-l
+1 1
+n{*| A+a(*] Amt ag 60°
+a a b b dx P fo Q
+x =
+ay __b ,
+dx (a,b) a
+“ es of tangent 5 i V2
+ae sin 60° = ———
+y-b= (x —a) a
+a
+a 42 =2 VneN A x sv2
+a b 3
+10. The area bounded by the curve y = Ix’ — 9] and the
+line y = 3 is: & f APOR v3 2 25
+rea 0. =——a- =
+(A) 4(2V3+V6-4) (By 4(4V3 + Vo -4) 4 23
+(C) 8(4V3 +36 -9) (D) 8(4V3 + V6 -9) 12. Let C be a circle passing through the points
+Official Ans. by NTA (D) A(2, -1) and B(3, 4). The line segment AB is not a
+Ans. (Bonus) diameter of C. If r is the radius of C and its centre
+y=x°-9
+lies on the circle (x — 5) +(y-1)'= = , then r’ is
+(0,9)|y=9-x" 2
+Sol. =3 equal to :
+(-3,0) (3,0)
+(A) 32 (B) ° (C) . (D) 30
+Area of shaded region Official Ans. by NTA (B)
+3 9 Ans. (B)
+=2{(/9+y -J9-y Jay +2 f( Y9-y Jay
+0 3
+3 3 9
+= [(o+ y)” dy - f(o-yy” dy+ {(o- y)”
+0 0 3 Sol.
+2 327 2 327 2 327°
+Azo] [o-oo T]
+4
+=5 | 120/12 -27+ 66 -27-(0-6V6} | ay
+: La YN
+= 5 [24v3 +12V6 - 54] |
+AG-INE BBG
+=8(4V3 +2V6 -9) we
+JEE Exam Solution www.esaral.com 4
+NW =
+~e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP B
+AB = 26 -x-2_y+l_z-2
+2 2 2 Sol. iF i FS OE
+r =CM +AM 3 —2 0
+2 2
+-[2f2 | (E| / X-1l_ yt3/2 2+5
+I a/2 2
+ia
+2 / -l y-l/2 2-0
+13. Let the normal at the point P on the parabola y’ = 37 3g
+6x pass through the point (5, —-8). If the tangent at
+P to the parabola intersects its directrix at the point [3 -~o+ 0
+Q, then the ordinate of the point Q is : Lil=> =F 0>a=3
+9 5
+A3 @-— ©-> O- V13,/1+" +4
+4 2 4
+Gee NEA) angle between /, & /,
+1x(—3)+(-2)(a/2)+2x4
+<P cos 8 = [glee -2)(mer2) +24 ; ( } |
+yi+4+ V9+16+4
+Sol. |-3-a+8|
+NY
+aan NEY cos= eee
+) P(at’,2at) 5+ 7 ¥29
+(5,-8) put 0 =3
+2 4
+3 cos 9 = ho = 39
+Equation of normal : y = -tx + 2at + at” [: = >| 429
+since passing through (5, -8), we get t =—2 ee 4 — 29
+Co-ordinate of Q : (6, -6) ~ oO 29 pee
+Equation of tangent atQ:x+2y+6=0
+15. Let the plane 2x + 3y + z + 20 = O be rotated
+3 3 -9
+Put X = 2 to get RF) through a right angle about its line of intersection
+c~2 +1 with the plane x — 3y + 5z = 8. If the mirror image
+14. If the two lines /, ss = , Z = 2 and
+= 1
+x-1 2y+3 245 of the point (2.7.2 in the rotated plane is
+l,:— =—— = —— perpendicular, then an 2
+1 a 2
+angle between the lines L and B(a, b, c), then :
+yp Ack _2y-1_z i. ‘
+3 44 (A) S=2 = ge 4o224
+29 29 8 5 —-4 4 5 -2
+(A) cos! (> (B) sec | (>
+: : (© 2-b Sf () 2-b_¢
+© cos'{ 2.) ay cos [ Fe) 8 -5 4 4 5 2
+29 v29 Official Ans. by NTA (A)
+Official Ans. by NTA (B)
+Ans. (B) Ans. (A)
+JEE Exam Solution www.esaral.com 5
+N a
+wSa fa | JEE | NEET | Class 8 - 10 Download eSaral APP B
+Sol. Let equation of rotated plane be : 17. Let a biased coin be tossed 5 times. If the
+2 2 Mx —3 —8)=0
+ba GPO aD ae probability of getting 4 heads is equal to the
+(2+A)x + (3 -3A)y + (1 + 5A)z + 20-82 =0
+Above plane is perpendicular to 2x + 3y + z+ 20=0 probability of getting 5 heads, then the probability
+Bo, (heh)2 + (3 —30)S el + Le Oe? of getting atmost two heads is:
+=> Equation of rotated plane : x —- 2y + 4z-4=0
+= 275 36 181 46
+Mirror image of A 2 9 in rotated plane is A= B= = Oy >
+2 6 5 5 6
+B(a, by ¢) Official Ans. by NTA (D)
+Fauation of AB x-2 ytl/2 z-2 k
+uation 0 ; oS a2
+4 1 2 4 Ans. (D)
+-|
+Let coordinate of B be (2+k, = , 2 + 4k) | Sol. P(H) =x, P(T)=1-x
+a. kt P(4H, 1T) = P(SH)
+midpoint of AB is | 2 +e a. +2k | which
+C(x)’ (Lexy ="C, x
+will lie on the plane x — 2y + 4z-4=0 :
+a 5(1—x)=
+Hence k —— (L-xJ=x
+. 5
+, (F235) (324 6x=5=0 x=—
+Therefore B is | —,—,— |=| —,—,— 6
+36 3 66 6
+a boc P(atmost 2H)
+So, = =—=—
+8 5 -4
+. . = P(OH, S5T) + P(1H, 4T) + P(2H, 3T)
+16. If a-b=1, b-¢=2 and ¢-a=3, then the value
+5 4 3 3
+on [oe Eee eh ox fee MN 1 5 (1 5 1
+of | ax(bx¢}, bx(éxa),éx(bxa] | is: =5c,|—| +5¢ 2(2) 45¢ (2 (2
+x52). ba(ena (5a (Jerod (+05) (
+(A) 0 (B) -64-(bx¢)
+1 276
+. ear =—, (1+ 25+250)=——
+(C) 126-(axb) (D) -12b-(éxa) o 6
+Official Ans. by NTA (A) _ 46
+Ans. (A) 64
+Sol. ax(bxé)=(4¢)b-(4.b)¢ = 3b-¢ 18. The mean of the numbers a, b, 8, 5, 10 is 6 and
+bx(xa)=(ba)é—(bé)a =¢—28 their variance is 6.8. If M is the mean deviation of
+éx(b xi) =(€.a)b—(6.b)a = 3b - 28 the numbers about the mean, then 25 M is equal to:
+[3b—¢,6—2a, 36—24 | (A460 = (B55. (50D) 45
+(36-2) | (€-2a)x (36 —2a) | Official Ans. by NTA (A)
+(36-<) [3(éxb)-2(¢xa)-6(axb) | hye 185
+-6[b¢a]+6[cab]
+JEE Exam Solution www.esaral.com 6
+NW
+~e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP B
+5 9 20. Let A, Ve {a,v} be such _ that
+Dx -x)
+Sol, o? =41—____
+n p V q => (@ A q) Vr) is a tautology.
+Mean = 6
+at+b+8+5+10 _ 6 Then (p V q) Aris logically equivalent to :
+5
+a+b=7 (A) (pAr)vq (B) (pA r)Aq
+b=7-a
+6.9 (879) #(b=6)° +(8-6)' +(5-6)' +(10-6)° (C) (pa r) Aq (D) (pV r) Aq
+.
+34 = (a—6)' +(7-a-6) +441418 Official Ans. by NTA (A)
+a —7a+12=0>a=4ora=3
+a=4 a=3 Ans. (A)
+b=3 b=4
+2 Sol. Case-lIf A=V=A
+Liki x
+— il
+Me (pAq) > ((PAgar)
+M= |a—6|+|b—-6] +8 -6] +|5—6| +|10 ~6| it can be false if r is false,
+5
+when a= 3, b=4 when a = 4, b =3 so not a tautology
+Mant 2t2tlt+4 M= 2hae et 7
+7 - Case-II If A=V =v
+3 5
+12 12
+Mae M=— (pvq)>((pvq)vr) = tautology
+12
+aM = 25) then (pvq)vr =(pAr)vq
+19. Let f(x) = 2cos''x + 4cot x — 3x” - 2x + 10, x € [- ;
+Case-III if A=v, V=A
+1, 1]. If [a, b] is the range of the function then 4a —
+b is equal to: then (pAq)> {(pvq) ar}
+(A) 11 (B)ll-xz (C)ll+a (D) 15-2
+N 1
+Official Ans. by NTA (B) of a tautology
+Ans. (B) (Check p > T, q > T, r> F)
+Sol. f' (x)= 7 -—*, -6x-2 Case-IV if A=a, V =v
+VlJ—x2 1+x
+i 4 (pAq)> {(Pagvr}
+=-—2 str t3xtl
+VI-x? 1+x Not a tautology
+f'(x) <0 => f(x) is a dec. function SECTION-B
+fy =n+5
+f(-1) = 5045 1. The sum of the cubes of all the roots of the
+Range : [a, b] = [7 +5, 52 +5] equation x* — 3x’ — 2x’ + 3x + 1 = 10 is .
+a=n+5,b=5n+5>4a-b=l11-7.
+Official Ans. by NTA (36)
+Ans. (36)
+JEE Exam Solution www.esaral.com 7
+NW
+~e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP B
+Sol. x'-3x’-2x°+3x+1=10 3. Let the common tangents to the curves 4(x* + y’) =
+x = 0 is not the root of this equation so divide it by x” 9 and y’ = 4x intersect at the point Q. Let an
+5 3 1 ellipse, centered at the origin O, has lengths of
+x —3x-2+— +7 =0 Lo. ‘econ
+x xX semi-minor and semi-major axes equal to OQ and
+1 1 6, respectively. If e and / respectively denote the
+x +—> -2+2-3]x-—]|-2=0 a
+xX x eccentricity and the length of the latus rectum of
+(. 1 ~s +) 6 this ellipse, then 4 is equal to ,
+x x
+Official Ans. by NTA (4)
+1 1
+x-—=0, x-—=3 Ans. (4)
+X x
+2 2 2 2 9
+x -1=0 x -3x-1=0 Sok x °+y° =— y=4x
+4
+lel ? Equation tangent in slope form
+a=1,p=-1 yo=-l 2 5
+3 3 3 8 y =mx+—y(1+m°) (1)
+a+pt+y +d 2
+= we 1
+1-1+(y+56)((y + 6) — 378) y=mx+— (2)
+0 + 3(9 -3(-1)) m
++ 3(12) = 36 compare (1) & (2)
+3 1
+2. There are ten boys B,, B., ...., B,, and five girls G,, +5 v(+m"’) =>
+m
+G,, —t G, in a class. a the number of ways of on’ fant a4
+forming a group consisting of three boys and three Om one ed
+girls, if both B, and B, together should not be the Om‘ + 12m’—3m’?— 4 =0
+members of a group, is : 3m'(3m’ + 4) — (3m’ + 4) =0
+i 4
+Official Ans. by NTA (1120) wee (Rejected)
+Ans. (1120) 3
+Sol. n(B) = 10 ee a
+n(a) =5 3 v3
+The number of ways of forming a group of 3 girls Equation of Commgigpngent
+of 3 boys. y =x
+= WC x 5c ma
+10. 9 r 5x4 on X axis y= 0
+x9x «
+= ——— x — =1200 OQ =-3
+3x2 2 b=l0QI=3
+The number of ways when two particular boys B, a=6
+of B, be the member of group together 5 5 5 9 3
+8 5 b =a(l-e)>e =1-— =—
+='C, x°C,=8 x 10=80 360 4
+Number of ways when boys B, of B, hot in the b> 2x9 4
+ee —- =
+same group together a 6
+= 1200 x 80 = 1120 e 3 -4
+e 3/4
+JEE Exam Solution www.esaral.com 8
+\
+wSa fa | JEE | NEET | Class 8 - 10 Download eSaral APP Ss
+4, Let f(x) = max{Ix + Il, Ix + 2I, ..., Ix + 5I}. Then _ —6x 2x3 +8x
+9 Pe +4 b= x° +4
+[fo dx is equal to ‘ 6
+a LF.= ota = eBlog. (x? +4)
+4. Official Ans. by NTA (21) i
+Ans. (21) se aay
+Sol. f(x) = max {Ix+l, Ix+2I, Ix + 3], Ix + 41, Ix + 51} Sol
+ol.
+I 2x? +8x
+= I SE
+? (x? +4) Ie +4)?(x? +4)
+y _ ¢__ 2x(x? +4) d
+++ tia IGF +b *
+5 3 2 -
+x +4=t
+0 -3 0
+[f@dx = [|x +l]dx + [|x +5]ax 2xdx = dt
+-6 -6 -3 y _ fe
+3 0 (x? +4 t?
+=— [(x+Idx+ [(x+5)dx
+6 “8 y th
+= a ee
+(x? +4) 2(x? +4)?
+2 -3 2 0
+x x
+= |= + ; + LS + 5 passes through origin (0, 0)
+6 3
+=-|| =-3 |-(18-6) |+| 0-| =-15 2x16
+2. 2
+_y Ves tl
+--[3-12 2-2 aa (x° +4)? 2(x° +4)’ 32
+2 2 2 2 _ {x* +4) 7 (x? +4)
+5. Let the solution curve y = y(x) of the differential y= o 32
+equation (4 + x’)dy — 2x(x’ + 3y + 4)dx = 0 pass (2) = 8, 8x8x8_ ‘8
+through the origin. Then y(2) is equal to ‘ We) = 2 39 ~
+Official Ans. by NTA (12) 6. _ If sin’(10°)sin(20°)sin(40°)sin(50°)sin(70°) = a —
+Ans. (12) \
+Soh (4+ x2)dy —2x(x? + 3y + 4)dx ie sin(10°), then 16 + a" is equal to .
+(x24+.4) OY 225° + xy + 8x Official Ans. by NTA (80)
+dx Ans. (80)
+(x’ + 4) = — 6xy = 2x’ + 8x Sol. sin wo 52 sin20°sina0®) sin 10° sin60°—10"sn(60"+ 10°
+x
+1 1.
+dy 6x Ix? +8x sin 10° (cos20°—cos60°).- sin 30°
+dx 44 x’ +y
+111 1
+dy Spey sin 0°{ 60520")
+LI. —+py=6 242 2
+dx
+=55(2sin 10°cos20°—sin 10°)
+JEE Exam Solution www.esaral.com 9
+\
+wSa fa | JEE | NEET | Class 8 - 10 Download eSaral APP B
+l,. ‘ ; (3) + (4)
+= 3p (sin30°—sin 10° sin 10°)
+6 "> sinx
+1(1 ; I= [——_[2n + (n—2)(m—2x) dx ...(5)
+=—| —-2sin10° m 4 1+cos' x
+32\2
+1 Apply king
+= 7, (1-4sin10°)
+6 "7 Si
+‘_ [= [4 [20+ -2)(2x-m)] dx...)
+=—-—— sin10° m 9 1+cos’ x
+64 16
+1 (5) + (6)
+Hence a “64 10? ;
+sin x
+- I=— |—————dx
+16+a'=80 7 Sisco?
+Ts Let A= {n € N: H.CLF. (n, 45) = 1} and
+Let B = (2k: k € {1, 2,..., 100}}. Then the sum of Letcosx = t fasminxdx = -tit
+all the elements of A B is . I -2F —dt _
+2
+Official Ans. by NTA (5264) nm ;i+t
+Ans. (5264 10, Jo
+meat ) 9. Let A=>)) min{i,j} and
+Sol. Sum of elements in AWB i=l j=l
+=(2+4+6+...4+200)-(64+12+...4+198 10 ee
+(2+4-46-+...+200) (6-+1 ae?) B= > > max {i, jt. Then A + B is equal to
+Multiple of 2 Multiple of 2 & 3 i.e. 6 i=l jel
+—(10+ 20+...+200)+(30+60+...+180) ;
+$e eye
+Multiple of 5& 2ie.10 Multiple of 2,5 & 3 i.e. 30 Official Ans. by NTA (1100)
+= 5264 Ans. (1100)
+8. The value of the integral lo, 10
+Sol. A=)°)'min{i,j}
+48% 3nx* ,) sinx ; ial jal
+= | ——-x" |———,—-dx_ is equal to
+Teh 2 1+cos* x 10 10
+B=) > max {i,j}
+—— i=l j=l
+Official Ans. by NTA (6) 10
+Ans. (6) A= 2 min(i,1) + min(j,2)+...min(i,10)
+4 © i =
+Sol. 1-33 fx 3m, sin X dx ...(1) Ott get 2. $2) Grae 53)
+mt j 2 1+cos? X 19 times 17 times 15 times
+Apply king property +...(1) | times
+10
+48 " si B=) max(i,l)+max(j,2)+...max(i,10
+1= 93 foxy (Fox | ax 2 manGiele-mant2)-+...manfi10)
+TN 6 2 1+cos* x
+=(10+10+...+10)+(9+9+4...+9)+...+1 1 times
+(1) r (2) 19 times 17 times
+I ies [SBS [nt +(e —2).x (2x) ]dx --B) A+B=20(11+2+3+... +10)
+mw = 1+cos’ x
+10x11
+‘ ; = 20x——— _ = 10x 110=1100
+Apply king again 2
+12 sinx 2 4
+LaF leo” +(m-2)(m—x)(2x —m) |dx (4)
+JEE Exam Solution www.esaral.com 10
+\
+wSa fa | JEE | NEET | Class 8 - 10 Download eSaral APP B
+mn 3x 3n 70 T T ™
+10. Let S=(0,22)-,—,—,—,— >. Let = X+—=7-—, 2n+—
+ean} 4 4° 2° 4 _- 4 6 6
+y(x), x € S, be the solution curve of the differential 2 on ee 130 _
+equation a (4)-3 if the sum a 4
+ax Lesin2x’ *(4)> 2” ca l® yA 23m
+12° 12
+of abscissas of all the points of intersection of the
+k sum of sol.
+curve y = y(x) with the curve y = V2 sinx is oe In 230
+= 1+— +—_—
+then k is equal to : 12, 12
+Official Ans. by NTA (42) _12n+7n+23 _ 42m _ kn
+Ans. (42) 12 12 12
+a 1 >k=42
+Sol, 2 =———_
+dx 1+sin2x
+dx
+joy = —
+(sin x + cos x)
+sec” x
+dy = |}
+J a aceon
+1
+y(x)=-———+C
+1+tanx
+T 1 1
+— | == =
+(4) 2 2
+C=1
+-1
+y(x) =——— +1
+1+tanx
+—1+1+tanx
+y(x) = ———_——
+1+tan x
+tan x
+y(x) =——
+1+tanx
+Solving with y = V2 sinx
+a V2 sinx
+1+tanx
+sinx = 0 —) siete
+"V2
+1, 1
+X= —=sin| x+—
+2 4
+um, 4
+sin— = sin] x +—
+6 i]
+JEE Exam Solution www.esaral.com 11
+

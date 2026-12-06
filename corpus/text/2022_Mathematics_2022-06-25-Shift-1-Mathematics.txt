@@ -1,0 +1,556 @@
+NW
+~e Sa fra | JEE | NEET | Class 8 - 10 Download eSaral APP B
+FINAL JEE—MAIN EXAMINATION — JUNE, 2022
+Held On Saturday 25th June, 2022
+TIME: 9:00 AM to 12:00 PM
+SECTION-A . cosn
+‘ ‘ e°* sin x
+1. —_ Let acircle C touch the lines L; : 4x -3y + K, | 2. — The value of (——— is
+5 (1+cos’ x)(e* +e")
+= 0 and L, : 4x - 3y + K, = 0, K,, K, € R. If
+equal to
+a line passing through the centre of the circle ; ;
+C intersects L, at (-1, 2) and L, at (3, — 6), then (A) iT (B) =
+the equation of the circle C is
+™ T
+(A) (x- 1? + (y- 2) =4 OZ (D) 5
+(B) xt 1Pt+(y-2P=4 Official Ans. by NTA (C)
+(C) K-1P + (y + 2% = 16 Ans. (C)
+(D) (x - 1)? + (y - 2)? = 16 ™ e* gin x Z
+Official Ans. by NTA (C) Sol. larce x)(e™* +e) m ..-(1)
+Ans. (C) .
+Use King's property
+Al —1,2 Tv —COSX 4s.
+Nm 4 t= (eee ..(2)
+5 (1+cos" x)(e +e")
+On adding equation (1) and (2), we get
+T ‘ n/2 s
+sin x sin x
+= |——dx = 2 |———-dx
+Sol. at = Vreos®x 7 I rreos?x
+és On putting cos x = t, we get
+BG-6) itt ot
+l= 4140 = (tan t), = q
+L, : 4x -3y + K, =0
+L,: 4x -3y + K, = 0 5 :
+HOt 3. Leta, b and c be the length of sides of a triangle
+-4- = = +b b+ +
+A-6¢K=0 > R= 10 ABC such that ~——=-—-=—".. If r and R
+12+18+K,=0 => K,=-30 7 8 9
+=> Tangent to the circle are are the radius of incircle and radius of
+4x ~3y +10 =0 circumcircle of the triangle ABC, respectively,
+—~3y —30= R
+4x — Sy — 30'= 0 then the value of a is equal to
+|10+30|
+Length of diameter 2r = " = 8 5
+(A) FZ (B) 2
+> r=4 2
+Now centre is mid point of A & B 3
+x=ly=-2 Os (D) 1
+Equation of circle .
+Official Ans. by NTA (A)
+(x — 1)? + (y + 2)? = 16 Ans. Ans. (A)
+JEE Exam Solution www.esaral.com 1
+NU =
+~e Sa ral JEE | NEET | Class 8 - 10 Download eSaral APP B
+ant LHe oeKe 5. Let A be a 3 x 3 real matrix such that
+Sl eC 1) (1) (1) (-1 0) (1
+atb=T7A,b+c=8r,a+c=9 ALTO LT TF LG | and ALO TRE F-
+=e PEO eden If X = (x), Xp, X3)" and I is an identity matrix
+Now a=4,, b = 3A, c = 5A .
+“C2 = b? + a2 4
+ZC = 90° of order 3, then the system (A — 2I)X =
+1. 1 has
+A= uae = he (A) no solution
+(B) infinitely many solutions
+R c S c 6A Cc 5 (C) unique solution
+a >* 1 = —-x6h=— (D) exactly two solutions
+r 2sinC A Zab ab 2 Priel
+2 cial Ans. by NTA (B)
+Ans. (B)
+4. Let f : N > R be a function such that
+f(x+y)=2f(x)f(y) for natural numbers x and y. a, b, ¢
+If f(1) = 2, then the value of a for which Sok A= | bs ©
+a; b, C;
+io 512
+Df(a+k)=S=(2" Si 0] fe, 1
+- A|0}=|c¢, |=] 1
+holds, is 1 Cc; 2
+(A) 2 (B) 3 SWep= 1, ¢ = Dey = 2
+(4 (D)'6 1 Ga, -l
+Official Ans. by NTA (C) A/0/=/c, +a, |=| 0
+Ans. (C) 1 Ca, 1
+So. f:NOR f(x t+y)=2f(x) f(y) ...() => a, =-2,a,=-l,a =-l
+f (1) =2, 1] [a,+b,] [1
+Aj 1|=/a,+b, |=| 1
+. it 0| |a,+b,} [0
+Df(a+k) = 2F(a)> f(k) 3703
+k=l k=l = by = 3, b) = 2, b; = |
+= 2f(a)(f()+f(2)+.....+£(10)) —....(2) 23 1
+-|-l 2 1
+From (1) => A=)", 7 9
+f (2) = 2 (1) = 23
+f (3) = 2 £(2) f(1) = 25 y ; |
+: : => A-2I= “11-0
+= 29 fl0(]) = 219
+f (10) = 29 f19(1) = 2 oe or) 0
+f (a) = 222-l;aeN
+-4 3 1||x 4
+from (2) Kime (I x, _|]
+10 * 1-1 1 O}} x, 1
+. k _ 2a-1 3 5 19
+by (a+k) = 2(27*1)(2+2° +2° +....+2”) Ax, + 3%, +%,=4  ....{1)
+— XxX + X3 = 1 weee(2)
+512 520 ra( 4 (2" =) — y+ ky = | -.(3)
+2°) = 2 (2 3 (1) ~ [(2) + 3)]
+0=0 = infinite solutions
+Hence a = 4
+JEE Exam Solution www.esaral.com 2
+NW =
+~e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP B
+6.  Letf:R—R be defined as f (x)= x3+x-5S. 1 1 1 K
+If g (x) is a function such that f (g(x)) =x, | g. If Oe Oe then the
+Vx €R, then g' (63) is equalto___—_t.
+I 3 remainder when K is divided by 6 is
+(A) 7 (B) 6 (A) 1 (B) 2
+(C) 3 (D) 5
+43 91 Official Ans. by NTA (D)
+(C) 49 (D) 49 Ans. (D)
+Official Ans. by NTA (A) 1 1 1 1 K
+Ans. (A) Sol. 7.310 + 92.39 + 23.38 Peveet 210.3 = 710, 310
+Sol. f(x)=x34+x-5 _ ay 5 —" ¥
+=> f'(x) =3x?+1 > increasing function Ba betes tae erate
+=> invertible 3)"
+=>  g (x) is inverse of f (x) 2? (3 “1
+=> g(f(x))=x = a =”
+—-]
+=> g'(f(x))f'(x)=1 2
+f (x) = 63 Now, 310 — 210 = (35 — 25)(35 + 25)
+=> 8+x-5=63 = (211)(275)
+> x=4 = (35 x 6 + 1)(45 x 6 + 5)
+putx =4 =6A +5
+g'(£(4))£ (4) =] Remainder is 5.
+g'(63)x49=1 {f(4) = 49}
+1 9. Let f (x) be a polynomial function such that
+g' (63) = 49 f (x) + f' (x) +f "(x) = x° + 64. Then, the value
+of lim 9
+7. Consider the following two propositions: =
+Pl : ~(p> ~q) (A) - 15 (B) - 60
+P2: (pA~ q)a ((~P)Y q) (C) 60 (D) 15
+If the proposition p — ((~p) VY q) is evaluated
+as FALSE, then: Official Ans. by NTA (A)
+(A) P1 is TRUE and P2 is FALSE Ans. (A)
+(B) Pl is FALSE and P2 is TRUE
+f
+(C) Both Pl and P2 are FALSE dai, it (x) ="(1)(and f (1) =0)
+(D) Both Pl and P2 are TRUE x1X—]
+Official Ans. by NTA (C) f(x) + f(x) + t"(x) = x5 + 64
+Ans. (C)
+Sol. f(x) + f'"(x)+f'""(x) = 5x4
+[pla [=p [=a] =pva [p> py @) [pa =@ = @) [pA~ a] pe] P(x) + P(x) + F(X) = 20x?
+TIT, FTF] tT TT UT UF UT hm UF UT
+a ° si ° ves 7 ail
+. ; ; “. £%(x) — f(x) = 60x? — 20x3
+Pp — (~pvq) is F when p is true q is false
+From table => 120 - fC) = 40 => f''(1) = 80
+Pl & P2 both are false Also f(1) +f’) + f"(1) = 65 => f'(1) =-15. Ans.
+JEE Exam Solution www.esaral.com 3
+NW =
+~e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP B
+10. Let E, and E, be two events such that the 0 2
+\ Sol. A= 3 7
+conditional probabilities P(E,|E,) =5°
+0 -2][0 -2 4 0
+at Mrs e-(8 ae a-f ahs
+P(Es|E,)=3 and P(E\AE,)=—. Then: 2 0}(2 of "Lo 4
+A} =-4A
+(A) P(E,OE,) = P(E,) P(E,) A4 = (414) = (- 4921
+(B) P(E',OE',) = P(E’) P(E,) AS = (-4)2A, A® = (-4)31
+(C) P(E,OE',) =P(E,) P(E,) 10
+ro? ° M= DA“ =A24+ At 4... + A2
+(D) P(E', ME,) = P(E,) P(E,) kl
+Official Ans. by NTA (C) = [4+ 4? + 43 +... + 4
+Ans. (C) =-A,I
+Sol. => M is symmetric matrix
+iid P(E. AE 4 2ked
+(A) PE) PE) = 77-5) N= pe =A+A3+..... + Al9
+(B) P(E OE',)=1-P(E, VE,) =A[l+(-4)+ 424... +6 4]
+= 1—(P(E,)+ P(E,)— P(E, AE,)) =AA => skew symmetric
+=> N? is symmetric matrix
+is 1-(3+4-2) es 7 = MN? is non identity symmetric matrix
+6 4 8 24
+1 : : i i 1
+P(E',)P(E,) ag 12. Letg: (0, ©) >R be a differentiable function
+ee "G4 04 such that
+1 1 1 x(cosx—sinx) g(x)(e* +1—xe") xg(x)
+P(E, NE',)=PE,) -P(, nE,) =+--=— 7} dx = ot
+(C) PU OBI) = POE) PUE OF) 834 { e* +1 (e* +1) +1
+‘ _ _ mei 1 for all x > 0, where c is an arbitrary constant.
+(D) P(BNE,)=P(E,)-PE, NE,)=7 35 es
+™
+0 2 (A) g is decreasing in (o. *)
+11. LetA= E 0 |. If M and N are two matrices
+1 A 2k LO (B) g' is increasing in (o *)
+given by M = >A” and N=)°A*** then 4
+k=1 kel
+MN? is nt
+(A) a non-identity symmetric matrix (C) g + g is increasing in (0, 4
+(B) a skew-symmetric matrix
+(C) neither symmetric nor skew-symmetric tele sere te | Doe
+mathe (D) g — g' is increasing in | > 2
+(D) an identify matrix Official Ans. by NTA (D)
+fficial Ans. TA (A
+Offici ns. by N (A) Ans. (D)
+Ans. (A)
+JEE Exam Solution www.esaral.com 4
+NW
+eC Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP B
+Sol. Sol. f (x) = log.(x? + 1) -e* + 1
+x x 2x x
+x(cosx —sinx) | g(x)(e ri=is ) dx = xB(X) =>f'(x)= at >0 VxeR
+e* +1 (e* +1) e* +1 ; . j ;
+=> fis strictly increasing
+On differentiating both sides w.r.t. x, we get 1—2e2*
+g(x) = —— _ = e* - 28
+. e
+x(cos x —sin x) + g(x)(e* +1—-xe*
+eX +1 (e* +1)" > g' (x)= -(2e°+e")<0 VxeER
+=> g is decreasing
+- (e + D(a) +x8'0))-e" x 869) : (a-1) os 5
+= (c* +1) Now !|8 3. g Ons
+(eX + 1)x(cos x — sin x) + g (x) (eX + 1 — xe*) (a—-1) 5
+= [SS }>e{e-3]
+= (e° +1)(g(x)+xg'(x))-e* x g(x)
+' — : _ 1/2
+=> g' (x) = cos x - sin x a», I) a
+=> g(x) = sinx + cos x +C = x
+>o?-5a+6<0
+g (x) is increasing in (0, 1/4) => (a - 2)(a - 3) <0
+g" (x) =— sin x — cos x <0 >a « (2, 3)
+= g' (x) is decreasing function . . .
+let h ; 5 C 14. Let d=ajit+a,jtak a, >0,i=1, 2,3 bea
+at Tt (5) el) + EO) 2 coe vector which makes equal angles with the
+=> h'(*)=g' (x) +g" (x) =- 2 sinx <0 coordinates axes OX, OY and OZ. Also, let the
+=> his decreasing projection of a on the vector 31+ 4] be 7. Let
+let (x) = g (X)—g' (KX) =2 sinx +C b be a vector obtained by rotating a with 90°.
+> 1 = 1 = " = 2 ‘ > 0 “i
+OO = E'@)—E"@) > If a, b and x-axis are coplanar, then projection
+=> 6 is increasing oo
+f tor 5 i+ 4] i It
+Hence option D is correct. ee 4) 1 equal fe
+(A) V7 (B) 2
+13. Letf:R—>Randg:RORD fi i pa eye
+. eth: R- i : : e we unctions Official Ans. by NTA (B)
+defined by f (x) = log.(x? + 1) — e* + 1 and Ans. (B)
+1—2e"* repo
+g(x)= ——, Then, for which of the Sol. a=ajit+a,j+a,k
+e
+following range of a, the inequality a=i{ isin ri) ALAR
+BiB Bey = Bliss
+(a=1)° 5 os 4 #
+f| g es >flg a-> |} holds? Now projection of @ on b=7
+a-b
+(A) 2, 3) (B) (-2, - 1) = ce = 7
+(C) (1, 2) (D) (-1, 1) ee
+Official Ans. by NTA (A) ali +j+k)-(3i +43) =%
+Ans. (A) V3 5
+JEE Exam Solution www.esaral.com 5
+NW =
+~e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP B
+n=5N3 16. Ify=m,x+c, and y = mx +c), m, # m, are
+Ce two common tangents of circle x? + y? = 2 and
+a=5S(i+jt+k) parabola y? = x, then the value of 8lm,myl is
+now 6 =Sa(itj+k) +P) equal te
+a-b=0 (A) 34+4J/2 (B) 5 46/2
+=> 25a(3) + 5B = 0
+@): = D
+> 15a+B=0 => B=- 15a (C) 4432 (D) 7+6V2
+b =Sa(-2i +j48) Official Ans. by NTA (C)
+5 Ans. (C
+|b |=sv3 a
+Sol. C,: x2 + y?=2
+1
+ma == -y2—
+> a= 2 C,:y2=x
+Bat (214+ ]+h) Let tangent to parabola be y = mx + Zs
+V2 4m
+Projection of 6 on 3144] i It is also a tangent of circle so distance from
+a ee centre of circle (0, 0) will be /2 .
+b-(3i1+4j) 5 [=4) a, v2
+bGi+4i)_, 5 (-6+4) ie
+5 V2\ 5
+15. Let y = y(x) be the solution of the differential Jt
+equation (x + ly' — y = e3(x + 1)2, with _4m_|_/7 => 1 = 32m? + 32m
+1 4 Vvl+m?
+y(0) = 3° Then, the point x = — 3 for the curve
+y = y(x) is: — . by solving
+(A) not a critical point
+(B) a point of local minima
+(C) a point of local maxima nils= 32-4 m2 = =3V2-4 (rejected)
+(D) a point of inflection 8 8
+Official Ans. by NTA (B)
+Ans. (B)
+Sol. (x + Ddy — y dx = ex + 1)? Pes aes
+(x + Ddy — ydx —e*
+=
+(x +1) so, 8 Imyml = 3/2 —4
+{2} =e" = y &* 6 17. Let Q be the mirror image of the point
+x+1 x+1 3 P(1, 0, 1) with respect to the plane
+1 3x S:x+y+z=5. Ifa line L passing through
+By _ _ (x+De :
+3 = C0 > ye — 3 (1, -1, -1), parallel to the line PQ meets the
+, plane S at R, then QR? is equal to:
+dy 1 by a"
+—=-—((x+)3e* +e" )=—(Gx+4 A) 2 B
+a GMD )== Gx+4) (A) (B) 5
+pt (C) 7 (D) 11
+ag Official Ans. by NTA (B)
+4 Ans. (B)
+Clearly, x = z is point of local minima
+JEE Exam Solution www.esaral.com 6
+NW
+~e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP B
+Sol. y2dx — xy dy = — (x? + y?)dy
+P(1,0,1) y(y dx — x dy) = — (x? + y?) dy
+— y(x dx — y dx) = — (x? + y2)dy
+ste | / ca. (8)8
+= lee aS
+Sol. * aye
+(1,-1,-1, Q(a, b, c)
+9 Us d y/x d
+: _, A x) _dy
+Lett, y
+es X
+Let parallel vector of L = b
+-1/ ¥
+mirror image of Q on given plane x+y+z=5 = tan (2) =Iny+C
+a-l b-0O c-l_ -2(2-5)
+Torr a (a, V3a) = 5 =In(V30)+7
+a=3, b=2,¢=3
+A ol n(V3 at) -+
+Q=(3, 2, 3) 12
+oo t°
+“ bl] PQ 19. Letx =2t, y= be a conic. Let S be the focus
+so, b = (1,11) and B be the point on the axis of the conic such
+that SA 1 BA, where A is any point on the
+Equation of line conic. If k is the ordinate of the centroid of
+7 x-1_y+l_z+l ASAB, then him k is equal to
+oe 17 19
+(A) 18 (B) 18
+Let point R, (4 +1,4-1,4-1)
+; 11 13
+lying on plane x +y +z=5, (C) 18 (D) 18
+so, 34-1 =5 Official Ans. by NTA (D)
+= f= Ans. (D)
+Point R is (3, 1, 1)
+QR2 = 5 Ans.
+18. If the solution curve y = y(x) of the differential B(O, a)
+equation y2dx + (x? — xy + y?)dy = 0, which
+passes through the point (1, 1) and intersects the
+line y = Jf x at the point (a, al a), then value
+L. t?
+of log.(./3 a) is equal to ao G ‘) A
+(A) = (B) > =
+3 a (0,3
+as (D) =
+12 6
+Official Ans. by NTA (C) parabola x? = 12y
+SA 1 SB
+Ans. (C)
+JEE Exam Solution www.esaral.com 7
+NW
+~e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP B
+SO, Mas * Map = — | SECTION-B
+5 t t 1. Let C, denote the binomial coefficient of x* in
+~ 3) (% 73 the expansion of (1 + x)!°. If a, B € R.
+0-2) O-2) C, + 3-2C, + 5-3C; + .... upto 10 terms
+« 11
+by solving = Le [<, oi, opt 10 terms
+27? +t! 2° 1 2 3
+30 = _—9 then the value of a + B is equal to
+t Official Ans. by NTA (286)
+a+—+3
+ordinate of centriod of ASAB = K = a Ans. (BONUS)
+Sok (1 + x) =C,+C,x + Cx’ + 0... + C,)x!”
+94+30+t
+k= ar Differentiating
+244 10(1 + x)? =C, + 2C.x + 3C,x? + .... + 10C,,x°
+fe b — Ten 0+ i? eet tt} _ 2B 7 : i:
+es tal 9 (t* —9) 18 replace x > x?
+20. Leta circle C in complex plane pass tltrough 10(14x2)? = Cx 4 1 18
+the points z, = 3 + 4i, z= 4 + 3i and z, = Si. OG ay AC + eget LOC x
+If z(# z,) is a point on C such that the line 10-x(1+x?)=C ,x+2C,x3+ 3C,x°+....+ 10C,,x'
+through z and z, is perpendicular to the line ; . :
+through z, and z3, then arg(z) is equal to : Differentiating
+ail 2 24 2,9 2,8
+ear?) ae le tans |e 10((1+.x?)-1+x9(1+x?)'2x
+wares oo (Z) | |
+3 = C,x+2 C,-3x3+ 3-5 + C,x*+....4 10+ 19C,,x!8
+1(3)_ tan'| — |-12
+(C) tan (3) . fp) (3) putting x = 1
+Official Ans. by NTA (B) +. ae
+Ans. (B) 10(2°+18-2%)
+C(0,5) = c 7 32:C) + 3:3-C, Prect 19-10-C,,
+A(3,4) Crs 2 Cre + 19:10C,,
+B(4,3) = 10-2°- 10 = 100 - 2°
+Sol. a
+C, Ht, So, ges, Sin 2% ol
+P(z) 2 38 11 11 11
+Tt
+10" term 11" term
+Sl f BC = pot a
+eee =a | 8 i
+G.& C, #42
+Slope of AP = 2 Cyt ot
+equation of AP : y — 4 = 2(x — 3) a 4 :
++ FSee= 1) Wl fil
+P lies on circle x? + y2 = 25 Now, 100-2° gaa |e
+=> x? + (2(x - 1))? = 25 2e_-q\ 11
+7 24
+= x= —y andy =—— Eqn. of form y = k (2* — 1).
+= ate G@) = tan ( Ahn It has infinite solutions even if we take x, y € N.
+7
+JEE Exam Solution www.esaral.com 8
+NW =
+“eC Sa fra | JEE | NEET | Class 8 - 10 Download eSaral APP B
+2. The number of 3-digit odd numbers, whose sum
+A : : 7 nm 7
+of digits is a multiple of 7, is ____. Sol. [al =4, lo]=3 oe( +, =)
+Official Ans. by NTA (63) 43
+- we2 ee
+Ans. (63) |(@—b)x(a+0} +4(a-b)
+Sol. x y z<-odd number
+z= 1,3,5):1,9 lixb-b xa] +4a°b? cos’
+x+y+ z= 7, 14, 21 [sum of digit multiple of 7]
+12
+x+y =6,4, 2, 13, 11, 9, 7, 5, 20, 18, 16, 14, 12 2|axb] +4a°b’ cos’ 6
+109 Ot09
+x+y =6 = (1,5), (2, 4), 3, 3), @, 2), 6, D, 4a’b’ sin’ 0+ 4a°b’ cos’ 0
+(6, 0) 4a°b? =4x16x9 =576
+> TN. = 6 4. Let the abscissae of the two points P and Q be
+x+y=4> (1,3), (2, 2), (3, 1), (4,0) the roots of 2x2 — rx + p = 0 and the ordinates
++ TN=4 of P and Q be the roots of x°— sx — q = 0. If
+x+y=2> (1,1), (2,0) the equation of the circle described on PQ as
+TN. =2 diameter is 2(x? + y2) — 11x - 14y - 22 =0,
+aoe. = then 2r + s — 2q + p is equal to
+x +y=13= (4,9), (5,8), (6,7), (7,6), (8,5),(9.4) | Official Ans. by NTA (7)
+—> T.N. =6 Ans. (7)
+x+y=11> (2,9), (3,8), (4,7), (5,6), (6,5), Sol ; Xx,
+(6,5), (7,4), (8,3), (9,2) oh 2x? rx ep 0 x,
+> T.N. =8 y
+1
+x+y =9=>(1,8),(2,7),(3,8),(4,5),(5,4),----(8.1) (9,0) y?- sy -q= 0< ;
+2
++ TRF Equation of the circle with PQ as diameter is
+x +y =7=>(1,8),(2,5),(3,4),.... (8, 1), (7,0) 2(x2 + y2) — rx — 2sy + p— 2q =0
+> T.N.=7 on comparing with the given equation
+r= 11, s=4
+X+ y =5 > (1,4),(2,3) > (3, 2)s (4,1),(5,0) p _ 2q a 22
+> = 2r+s—2q4+p=22+7-22=7
+x+y=20> Not possible
+x +y=18= (9,9) +» TN.=1 5. |The number of values of x in the interval
+nm 71
+x +y=16=>(7,9),(8,8),(9.7) (4.74) for which 14cosec?x — 2 sin?x = 21
+> TN. =3
+— 4 cos?x holds, is__
+x +y=14= (5,9),(6,8),(7.7) (8,6),(9,5) Official Ans. by NTA (4)
+> T.N.=5 Ans. (4)
+x+y =12= (3,9),(4,8),(5,7),(6,6) ....(9,3) nm 70
++> TN. =7 i ars
+3. Let 0 be the angle between the vectors @ and b. \Acosec’x —2sin? x= 21—4cos?x
+r > ™ 7 =21-4(1-sin’ x)
+where lal = 4, b|-3 Be 473} Then
+=17+4sin’ x
+2 (2 a2 :
+a-b)x(a+b) +4(a-b) is equal to____ 14cosec*x —6sin’ x =17
+a
+Official Ans. by NTA (576) lag Sy
+Ans. (576)
+JEE Exam Solution www.esaral.com 9
+NW
+‘eC Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP 5
+14 7. Let f:R—-R be a function defined by
+—-6p=17=>14-6p’ =17p ;
+p x35 50
+f(x) = 21-2 ](a+x) . If the function
+6p +17p—14=0 2
+2 2D =>
+p=-3.5,2 => sinxe g(x) =f(f (f(x)))+f(f(x)), the the greatest
+3 3 integer less than or equal to g (1) is _
+> Official Ans. by NTA (2)
+> sinx= 2 Ans, (2)
+1
+= 25 FS
+f(x)=| 2} 1-—— |(2+x°
+sol f(x) : I )
+if?
+Poy 1
+3 25 25 \ |50
+f(x)=|(2-x )(2+x
+\, i | i I 1/50 !
+‘. / 2 = (4 = xX )
+1/80 50 1/50
+£(100) =[ 4-((4-»") ) =x
+g (x) = f(f(f(x)))+£(£@)
+; . 1 =f(x)+x
+f Oe g(I)=f(I)+1=3'%41
+p [g ()] = (3 + 1] =2
+3 8. Let the lines
+L, : £=A(G+2j+3k), AER
+“. Total 4 solutions = Voom a 4 Ue
+: F=(+3j+k)+uli+j+5k); peR
+6. For a natural number n, let a, = 19" — 12". Then, Ty: * Gest) H(i J HE
+intersect at the point S. If a plane ax + by — z
+— 31019 = G0 tie + d= 0 passes through S and is parallel to both
+570s the lines L, and L,, then the value of a + b +
+Official Ans. by NTA (4) dis equal to ____
+Ans. (4) Official Ans. by NTA (5)
+Ans. (5)
+Sol. a, =19" 12 Sol. Both the lines lie in the same plane
+3la,—a,, _31(19° -12°)-(19"° -12'°)
+570, 570, <1,2,3>
+, S
+_ 19°(31-19)-12" (31-12) XY,z)
+- 570
+8 (0,0,0) <1,1.3>
+_ 19°-12-12'°-19
+570, “. equation of the plane
+x Zz
+12-19(19* -12°) | 1 3 ‘Lo
+~——s7a,.— 4 115
+=> 7x -2y-z=0
+. atb+d=5
+JEE Exam Solution www.esaral.com 10
+NW =
+~e Sa fa JEE | NEET | Class 8 - 10 Download eSaral APP B
+9. Let A be a3 x 3 matrix having entries from. | 10. The greatest integer less than or equal to the
+the set {-1, 0, 1}. The number of all such sum of first 100 terms of the sequence
+a A having sum of all the entries equal 1 5 19 65 7
+0 5, is yy eas
+—_ 3°9° 27°81 is equal to
+Official Ans. by NTA (414) Official Ans. by NTA (98)
+Ans. (414) Ans. (98)
+Sol. Case-I: 1 > 7 times ge, tt
+. 3 9 27 81
+and — | > 2 times
+9! [1-F}+(1-3}+(1- 3 }+(1-8}..100 terms
+number of possible matrix = 791 = 36 3 9 27 81
+. 2 (2)
+Case-Il: 1 > 6 times, 100- 3 3 Bas
+— 1-1 times
+and 0 > 2 times 2 py
+0
+ber of possibl ix = Z5) = 252 A
+number of possible matrix = ¢)5) = 12
+3
+Case-III: 1 > 5 times,
+100
+and 0 > 4 times 10-a(1-(2)
+3
+9!
+number of possible matrix = 5141 = 126 9100
+S=98+2 q
+Hence total number of all such matrix A
+= 414 = [S]=98
+JEE Exam Solution www.esaral.com 11
+

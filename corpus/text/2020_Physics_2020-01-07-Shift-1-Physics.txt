@@ -1,0 +1,529 @@
+7 orm
+~e S a i a | JEE | NEET | Clas 8 - 10 Download eSaral APP_ B E
+FINAL JEE-MAIN EXAMINATION - JANUARY, 2020
+Held On Tuesday, 7 January 2020
+TIME : 9: 30 AM to 12: 30 PM
+1. A block of mass m is suspended from a pulley in form of a circular disc of mass m & radius R. The system
+is released from rest, find the angular velocity of disc when block has dropped by height h. (there is no
+slipping between string & pulley)
+We mse o sin fret a wet S arr get gen 31 fet apd @ wa 4 8) fae TAA m TM
+Be Rs) ae Fore ow fara S Big vie 8) wd Sie eR hoag aa aM w aed aw aie a7
+erm (frat cen aad 4 ers fas Fel 8)
+4% m
+=)
+1 /4gh 1 /2gh 2gh 4gh
+1) —,J— 2) =,;/— 3) R,|—— 4) R,J——
+(1) ays 2) a3 (3) R= (4) RS
+Ans. (1)
+Sol. mgh= Jin? +0?
+2 2
+v= oR (no slipping #Ig fre Fel)
+2
+mgh = smo? +o?
+mgh = 3 in@?R?
+4
+o= 49h 1 /4gh
+3R* RV 3
+2. Three point masses ikg, 1.5 kg, 2.5 kg are placed at the vertices of a triangle with sides 3cm, 4cm and
+5cm as shown in the figure. The location of centre of mass with respect to 1kg mass is :
+2.5 kg
+5cm
+4cm
+1kg 3cm 15 kg
+(1) 0.6 cm to the right of 1 kg and 2 cm above 1 kg mass
+(2) 0.9 cm to the right of 1kg and 2 cm above 1 kg mass
+(3) 0.9 cm to the left of 1kg and 2 cm above 1kg mass
+(4) 0.9 cm to the right of 1 kg and 1.5 cm above ikg mass
+JEE Exam Solution www.esaral.com 1
+\ ans
+wy S ara | JEE | NEET | Clas 8 - 10 Download eSaral APP_ B be
+faa 4 fear sper dm fog saris fod se Ha: 1kg, 1.5kg TM 2.5kg & wH yo S Hi aw
+we 8) SYST St Zoe HAM: 3cm, 4om wa Som Fl TI SAA Gx HT Refs kg kaa S Adar eri:
+2.5 kg
+5cm
+4cm
+1kg 3cm 1Skg
+(1) 1kg & atl sie 0.6 cm FX Ta 1kg KAA GS 2cm SW
+(2) 1kg & aial sie 0.9 cm ge TAT 1kg AAA GS 2cm SW
+(3) 1kg & art ate 0.9 cm BX TM 1kg SAA H 2cm HAR
+(4) 1 kg & arf ate 0.9 cm a cen 1kg SAPNA H 1.50m HAR
+Ans. (2)
+Sol. Take 1kg mass at origin
+1kg SQM of Fel fers oR
+2.5kg Y
+4cm scm
+| Ne | x
+1kg 3cm 15 kg
+Xom = pete ~0.9em
+Yom = na = def
+3. In a single slit diffraction set up, second minima is observed at an angle of 60°. The expected position of
+first minima is
+vod fea faada uffer 4, 2nd fafass (minima) 60° & alo w fee ear 8, al 18 fafa (minima) a
+afd Rerfa eri —
+(1) 25° (2) 20° (3) 30° (4) 45°
+Ans. (1)
+Sol. For 2 minima fedta Afar & fey
+d sin® = 20
+sin® = 8 (given)
+5 kB (i)
+d 4
+So for 18 minima is
+sufey vera Pfs & fey
+d sind =
+sind = == “a (from equation (i) (eet (i) F
+9 = 25.65° (from sin table) (sin arfera1 4)
+0 = 25°
+JEE Exam Solution www.esaral.com 2
+\ 4 —
+eC S fal ir =| | JEE | NEET | Clas 8 - 10 Download eSaral APP_ B k
+4. There are two infinite plane sheets each having uniform surface charge density +c C/m?. They are
+inclined to each other at an angle 30° as shown in the figure. Electric field at any arbitrary point P is:
+faa 4 @ oro crag @ aac afar 8 foraar ered USse sree Tas +o C/m28| aal visa vH GRR
+B 30° arr we gat 81 aa feorgqee fart ft aghem fag Po faga aa et:
+Y
++o
+e
+Pp
+30°
++o x
+o |{, v3). 1, o|(, V3\. 1.
+1) —-})1-~“|y-= 2) —|) 141 y-=
+0 2]/ 2}% 33 @ 28s 2*
+o |f V3). Ie o If V3). 1.
+3) —] | 1-—— = 4) —}|1+4— =
+© 2{( P)i=48] (4) |e )s-38
+Ans. (1)
+Sol.
++o
+-yn-
+sah
+! 30°
+to
+a! S. n oO So _i an
+E =—cos60°(— —-.=—sin60°
+26 cos 60°( i) De sin |o
+= (
+E=—= 1.3) gals
+2€, ( 2 } 2
+5. A parallel plate capacitor with plate area A & plate separation d is filled with a dielectric material of
+dielectric constant given by k = ko(1 + ax). Calculate capacitance of system: (given ad << 1)
+we War vee unka formal ude or saw AS cer wecHsl & wa a Gi dsl sam Ae WH
+Reagan varef war S| vat a wrdgaa Pad k = ko(1 + ox) 81 ca Pros aw enka ef:
+(feat & ad << 1)
+x
+KE 9A kp&gA ad Kp&oA kp A ad
+1 0°0 242 2 o%0 4 fe 0°0 4 0°0 14—
+(1) “08 (1+02a2) (2) <2" (1+) (3) “2° (1+-ad) (4) “oar (1+)
+Ans. (2)
+JEE Exam Solution www.esaral.com 3
+\ 4 —
+eC fal ir =| JEE | NEET | Clas 8 - 10 Download eSaral APP_ B k
+: _ kes A
+Sol. Capacitance of element dew at afta = x
+x
+\
+N
+_ +S
+x dx
+Capacitance of element dea #1 afta, C= <i o
+Xx
+yo. - —
+Cc 0 kg &gA(1+ ax)
+11 tse
+C  kgepAa
+Given fear @- ad << 1
+1 1 a*d?
+— = ——_| ad - ——
+C kgepAa 2
+A__d {4 ad
+C kgéoA 2
+c= Ko®A/,, od
+d 2
+6. A long solenoid of radius R carries a time dependent current I = I, t(1 - t). A ring of radius 2R is placed
+coaxially near its centre. During the time interval 0 <t <1, the induced current Ir and the induced emf Vr
+in the ring vary as:
+(1) current will change its direction and its emf will be zero at t = 0.25sec.
+(2) current will not change its direction & emf will be maximum at t = 0.5sec
+(3) current will not change direction and emf will be zero at 0.25sec.
+(4) current will change its direction and its emf will be zero at t = 0.5sec.
+we RSH GH Whrrefter fer ve wr PR ART T= 1, t(1 —t) warfea et ket Sl UH 2R oa BH saey
+uaciter & waelta wr G sad da GH ore fea &] wa sae O<t<1,h ahem sora 4 Ola ae Ip
+ax aRa flea dee so Ve & Ta wel fawos eT
+(1) arr sft fen seeri six fla aden so waa t= 0.25sec We Ba eT |
+(2) ERI ao fee vel sechh aie faa asm go WHI t=0.5sec we afBecd4s er |
+(3) ERT ah feet ve aaerh aie faga men Ja WAT t= 0.25sec W FRI BT |
+(4) ar ach feet scent sie flea aden aa t=0.5sec We YT ST |
+Ans. (4)
+Sol. I= Jot — Iot?
+o=BA
+o = ponlA
+VeR= _ a0 . —poNAlp (1 — 2t)
+dt
+Ve=0 at t= a
+8 2
+JEE Exam Solution www.esaral.com 4
+\ 4 =
+eC fal ir =| JEE | NEET | Clas 8 - 10 Download eSaral APP_ B k
+V V,
+and de Iz = ————_R______ ___-R___
+*” Resistance of loop qt ar yfater
+e
+1/2 t
+7. If 10% of intensity is passed from analyser, then, the angle by which analyser should be rotated such
+that transmitted intensity becomes zero. (Assume no absorption by analyser and polarizer).
+afe va gan SG 10% tam gored et ad gan ar fers arr @ gad oa fe feta dam yr a aT
+(aM fete ot gam @ sage yer 8)
+(1) 60° (2) 18.4° (3) 45° (4) 71.6°
+Ans. (B)
+Sol. I=) cos*0
+to _ Ip cos? 0
+10
+cos0 = = 0.31 e which is 0.707
+Ji0 J2 ,
+So 0 > 45° and dail 90 — 6 < 45° so only one option is correct sufery Baa va fewer Wel BT |
+i.e. Herta 18.4°
+angle rotated should be JARI gail HUI = 90° — 71.6° = 18.4°
+. 4 Cp 4... : . u Cp 5
+8. Three moles of ideal gas A with —— = — is mixed with two moles of another ideal gas B with —— =—.
+The ae of mixture is (Assuming temperature is constant)
+Vv
+ane te Ach 3 Ate Reh fey fir CP = 4 8 at que oneal ta Bd 2 ate Poa fey SP -F 8
+Vv Vv
+wae fara wren & at fase Ft & wl AM TAS (AIA Gl VHGA AM Arya |)
+v
+(1) 1.5 (2) 1.42 (3) 1.7 (4) 1.3
+Ans. (2)
+wR y2R
+n, —— +n, —4$—
+Sol _ Cp, +M2Cp, _ re * 2-1
+. Ymixture = nCy, +n Cy, ~ nR noaR
+Yi-10 -¥27-1
+on rearranging we get 4 @aRerd HM wR,
+NytMy My Me _. 5 3 2
+Ymix~1 1-1 Y2-1 Ymix—1 1/3 2/3
+5 17 5
+wat > Yminre = 5 = 1445 ; Ymix = 1.42
+JEE Exam Solution www.esaral.com 5
+NL, -_
+eC S fal ir =| | JEE | NEET | Clas 8 - 10 Download eSaral APP_ B k
+
+9. Given magnetic field equation is B = 3 x 10-° sin(wt + kx + 6) j , then appropriate equation for electric field
+(E) will be :
+fea 7a qaaiy aa a WHE B=3 x 10% sin(ot + kx + 4) | & aa fag Aa (E) H Vita wHeT aT
+(1) 20 x 10-8 sin (wt + kx + $) k (2) 9 sin (wt + kx + 6) k
+(3) 16 x 10-8 sin (wt + kx + $) k (4) 3 x 10-8 sin (at + kx + 4) k
+
+Ans. (2)
+
+Sol. = = C (speed of light in vacuum fAata 4% wepret aT are)
+
+0
+
+Eo = BoC = 3 x 10-8 x 3 x 108
+=9N/C
+
+So gufery E = 9 sin (wt + kx + 4)
+
+10. There is a LCR circuit, If it is compared with a damped oscillation of mass m oscillating with force constant
+k and damping coefficient 'b'. Compare the terms of damped oscillation with the devices in LCR circuit.
+we LOR uRoy fea ora 8) gaat va aaafad sort G Gat Fort Gl oe 8 foraar Saar m, sort
+ga Frade 'k' 8 ai aaafad Pade b &, da sanfad aio a Sasa GT LCR uv S gaan wy |
+()L>om,C+2,Rb (2)L>m,C>+k,R>b
+
+1 1 1
+(3)L>k,C+b,R>m (4)Lo>—,C>o-,R>-
+m k b
+
+Ans. (1)
+
+Sol. In damped oscillation saad ater 4
+ma + bv + kx=0
+
+|
+Cc
+2
+moX bX 5 kx =O ...(i)
+dt dt
+In the circuit uRuer 4
+-in-Lo 9 <0
+dt c
+d’q _dq 1 .
+L—+R—+-.q =0 ...(ii
+de dtc ”
+Comparing equation (i) and (ii) Jas PA wR
+m=L,b=R,k= 7
+c
+
+11. A lift can hold 2000kg, friction is 4000N and power provided is 6OHP. (1 HP = 746W) Find the maximum
+speed with which lift can move up.
+um frye 2000kg SAAM Vor Wad & afe ait 4000N & cen a ay wfaa GOHP 8! (1 HP = 746W) aa
+force at affteca are aan eri, rae ge Go TT Te |
+
+JEE Exam Solution www.esaral.com 6
+\ 4 =
+eC fal ir =| JEE | NEET | Clas 8 - 10 Download eSaral APP_ B k
+(1) 1.9 m/s (2) 1.7 m/s (3) 2 m/s (4) 1.5 m/s
+Ans. (1)
+Sol. 4000xV+mgxV=P
+60 x 746 = hy
+4000 + 20000
+V = 1.86 m/s. ~1.9 m/s.
+12. A H-atom in ground state has time period T = 1.6 x 10-'° sec. find the frequency of electron in first excited
+state
+ye Houeary & gelagia or feraa cae 4 araderet T= 1.6 x 10- sec. 81 aa Screg Bt vara Safer
+aren A aradt ert —
+(1) 7.8 x 10"4 (2) 7.8 x 1016 (3) 3.7 * 104 (4) 3.7 « 1018
+Ans. (1)
+2 3
+Sol. Ta Lei, a
+vozaz 2
+Tom 4
+T> n3 8
+T2 =8T1
+=8 x 1.6 x 10-7 = 12.8 x 10-'6
+fg = —_*__ ~7.8 x 10%
+12.8x107
+13. Magnification of compound microscope is 375. Length of tube is 150mm. Given that focal length of
+objective lens is 5mm, then value of focal length of eyepiece is:
+we Uyad Beta Hl sats arte 375 81 Ae HT aeaE 150mmesl fea Ta s aftezrH cy aT BIHa
+Ql fo=5mm ca afta ae Gt wre Eel fe or AA eT ?
+(1) 2mm (2) 22mm (3) 12mm (4) 33mm
+Ans. (2)
+Sol. Case-l
+If final image is at least distance of clear vision
+afe aca ufefara Preeca es oft oe at at
+wp. = £( 442). 575 Sues 25
+fo ts 5 fs
+375 25
+SS. = fe
+30 fe
+345 _ 25
+30 f,
+fe = Fan 2.17 cm; fe 22 mm
+345
+Case-ll
+If final image is at infinity afe affaa ufafes saat ue et
+M.P. = +(2} = 375
+fo fe
+fe = 22 mm
+JEE Exam Solution www.esaral.com 7
+\ 4 =
+~e e] i =| JEE | NEET | Clas 8 - 10 Download eSaral APP_ B gE
+14. 1 litre of a gas at STP is expanded adiabatically to 3 litre. Find work done by the gas. Given y = 1.40 and
+314= 4.65
+ve Ta G 1 cher GI STP W 3 chex aw Daa foo we 8) Me ae fea aM of aml fa 8 y=
+1.40 Tam 314= 4.65
+(1) 100.8J (2) 90.5J (3) 45J (4) 18J
+Ans. (2)
+Sol.  P; = 1tatm, T; = 273K
+PMY" = P,V,"
+Y
+Po= Py Fa
+Vo
+1.4
+= 1atm (2)
+3
+PV, —P.V.
+now work done 314 fear tat are = —— = 88.7 J
+y-
+Closest ans is 90.5 J
+15. A string of length 60 cm, mass 6gm and area of cross section 1mm? and velocity of wave 90m/s. Given
+young's modulus is Y = 1.6 x 1011 N/m?2. Find extension in string
+ve 60 cm aed veh, firqer SAA 6gm sik sg He HI IaH 1mm2sie aT wT a7 VOm/s FI
+(fea & a wearer porta Y = 1.6 x 101 N/m?) veh F were acy
+(1) 0.3 mm (2) 0.2 mm (3) 0.1 mm (4) 0.4 mm
+Ans. (1)
+Sol. V= -
+LL
+T= pv?
+2
+ww" _yAé
+A e
+2
+Af= pv'e
+AY
+after substituting value of u,v,/,A and Y we get
+uv,2,A Ta Y Ol AT Way Ww
+Aé= 0.3 mm
+16. Which of the following gate is reversible
+si OS Ga gk sapatia 8]
+(1) c> (2) —D:
+(3) L (4) —D
+Ans. (1)
+Sol. A logic gate is reversible if we can recover input data from the output
+eg. NOT gate
+We Th ar sara ern ule Fria daa H arene we Praeh toa wed far wT as |
+eg. NOT a
+JEE Exam Solution www.esaral.com 8
+\ 4 =
+eC fal ir =| JEE | NEET | Clas 8 - 10 Download eSaral APP_ B k
+17. A thin uniform rod is of mass M and length L. Find the radius of gyration for rotation about an axis passing
+through a point at a distance of z from centre and perpendicular to rod.
+Uh Udell Veda ws fun saa Mahe as LE dW ws GS GES = Wak og b waa aes
+ana gol Brow sa we |
+7 | 5 [7 [19
+1) .J—L 2) J——L 3) J—L 4) JJ—L
+(") 48 2) 45 3) 54 ) 54
+Ans. (1)
+Sol. |
+Ws
+5 : 5 '
+we +m(‘) = MK
+12 4
+2 12
+L + ce = K2
+12 16
+K= jo L
+48
+18. A satellite of mass 'M' is projected radially from surface of earth with speed 'u'. When it reaches a height
+equal to radius of earth, it ejects a rocket of mass ts and it itself starts orbiting the earth in circular path
+of radius 2R, find the kinetic energy of rocket.
+Wh TAM 'M'S SUS Hl yd Gl uae Gu’ wa & wet yoy fen 4 vafta fea ar s| wa ae yed
+a fisn G Ka Gag aH ved oie 8, aa the * saa ol fata ee ea & silk we Way 2R
+Ben & ge ua 4 uma oe yw ox ear 8, at tide ai afte Gol eri
+119GM 113GM 119GM 113GM
+(1) 5M y2_119GM, (2) 5M y2_118GM, (3) M y2 196M, (4) M y2 2 13GM,
+200R 200R 20 100R 20 200R
+Ans. (1)
+Sol. =GMM | tay _ GMM . tyay2
+R 2 2R 2
+Me Me
+4 R
+> Vv
+M M
+v= {uz SMe
+R
+JEE Exam Solution www.esaral.com 9
+7 orm
+2 a i &] JEE | NEET | Clas 8 - 10 Download eSaral APP_ B E
+Vr
+Me wo i
+ ccsemues seen V, Vr > Transverse velocity of rocket
+2R | 9M/10 Vr — Radial velocity of rocket
+May, - MEM
+10 ' 10V 2R
+My =M.!u2 _ GM,
+10 \ R
+Kinetic energy afast Gol = iM iva + VP) = Mf g4SMe | s00u2 -100 SMe
+210 20\ 2R R
+= M(soy2 _ 119SMe
+20 2R
+= BM u2—119SMe
+200R
+19. The current ‘i' in the given circuit is
+fea 7a oRue A are i's —
+, 10
++ 20
+10
+20
+1V
+(1) 0.24 (2) 0.3A (3) 0.5A (4) 0.25A
+Ans. (1)
+JEE Exam Solution www.esaral.com 10
+7 a
+~e S =| fs | JEE | NEET | Clas 8 - 10 Download eSaral APP a
+ba
+Sol.
+10
+i : 20
+10.
+20
+1V
+-Je.
+I= — =0.4A
+2.5
+i= Le 0.2A
+2
+20. A current carrying circular loop is placed in an infinite plane if 4 is the magnetic flux through the inner
+region and ¢ is magnitude of magnetic flux through the outer region, then
+Wh ITT FAS GO sed ca 4 fra 8, ule amaRea aa S walla grasa verra 6 de aes Aa a
+SARI BISA GAT bo BI TT
+(1) & > $0 (2) & < do
+(3) b =- 0 (4) 1 = do
+Ans. 3
+Sol. As magnetic field lines always form a closed loop, hence every magnetic field line creating magnetic flux
+in the inner region must be passing through the outer region. Since flux in two regions are in opposite
+direction,
+“ oi = — d0
+Hindi. die guar aa tant ee au of frat ost 8] aa: wee gear aa tel ext amiRe aa 4 wot
+fear war gala voraa aga Aa O yora 81 aca: gt Vai Aol 4 sutra sores fale fee 4 eer 3
+a 7 == bo
+Numerical Value Type (Seca War)
+This section contains 5 Numerical value type questions.
+ST GUS A 5 USING WHR S We S|
+21. Consider a loop ABCDEFA with coordinates A (0, 0, 0), B(5, 0, 0), C(5, 5, 0), D(O, 5, 0) E(0, 5, 5) and
+F(0, 0, 5). Find magnetic flux through loop due to magnetic field B = 3i + 4k
+ay ABCDEFA a wer aif firaa fadeia mast: A (0, 0, 0), B(5, 0, 0), C(5, 5, 0), D(O, 5, 0)
+E(0, 5, 5) sa F(0, 0, 5) 81 Gaara aa B=31+4k & ora aS waa Gaaty vaca sa S|
+Ans. 175
+JEE Exam Solution www.esaral.com 11
+NL, -_
+eC fal ir =| JEE | NEET | Clas 8 - 10 Download eSaral APP_ B k
+Sol. =B.A = (31+ 4k).(25i +25k)
+y
+D|(0,5,0)
+5 (0,5, €(5,5,0)
+| 5m
+A
+(0,0,5) (5,0,05 x
+z F
+6 = (3 x 25) + (4 x 25) = 175 weber
+22. A Carnot's engine operates between two reservoirs of temperature 900K and 300K. The engine performs
+1200 J of work per cycle. The heat energy delivered by the engine to the low temperature reservoir in a
+cycle is:
+we ore som a atta fam & sea ore wea @ foe TAM was QOOK TEN 300K 8| Sod We
+am 4 1200) ard axa 8| ve am 4 som fe a ae fora of fea GH WING Gea &
+Ans. 600
+Sol. nev = 4-34 -&
+Q, 900 «3
+3
+Qh = a = 1800 J
+Q. = Qn —W = 600 J
+23. A non-isotropic solid metal cube has coefficients of linear expansion as 5 x 10-5/°C along the x-axis and
+5 x 10-* /°C along y-axis and z-axis. If coefficient of volume expansion of the solid is C x 10° /°C then
+the value of C is
+sR sre afer oa or ate wala Wa yoiG xse b orqfer 5x 105 /°C aa y vd zara & arqfeer
+5x 10° /°C 8) ufe ae O aladd VaR Wie Cx 10° Cs, dt Cao AM ad |
+Ans. 60
+Sol. V = 200+ 1
+=10x 10%+5x105
+= 60 x 10° /°C
+24. A particle is released at point A. Find its kinetic energy at point P. (Given m = 1 kg and all surfaces are
+frictionless)
+we oo or fg AG Bist ora @1 fg PU afar Gol sia wt! fea Fe m=1kg aT VA Gas woRfed
+1
+A P
+2m | c ~ f tm
+B
+Ans. 10
+Sol. KE =PE;—PE2=mgh: —mghz
+=1«10x2-1*10*«1=410J
+JEE Exam Solution www.esaral.com 12
+\ 4 —
+eC fal ir =| JEE | NEET | Clas 8 - 10 Download eSaral APP_ B k
+25. On a photosensitive metal of area 1 cm? and work function 2eV, light of intensity 6.4 x 10-§ W/cm? and
+wavelength 310 nm is incident normally. If 1 out of every 10% photons are successful, then number of
+photoelectrons emitted in one second is 10*. Find x
+Wh VER Gaal Mg ow Aap 1 cme ae HHA 2ZeV S| SAW 6.4 x 105 Wem? daa Fart 310 nm
+Trees GT WHER ceatad arafac 1 Ure 103 wiles FG Haat vH Biels, UH WH sclagh Varo He
+Ud 8 a we ors F veaeia wel scraela HT Wea 10S, aa x sa He
+Ans. 11
+Sol. — Energy of photon. E = — =4eV > 2eV (so photoelectric effect will take place)
+=4x1.6 x 10-9 =6.4 x 10-'9 Joule
+No. of photons falling per second
+_ 6.4x10° x1 —19"4
+64x10
+No. of photoelectron emitted per second
+1014
+= —_ =10"
+10°
+Hindi. Iels Ht Got E = ae 4eV > 2eV (sic: Were flea WAI SI eM)
+=4x1.6 x 10-9 =6.4 x 10-'9 Joule
+ufos anufta wrels
+_ GA x16" a1 _10"4
+6.4x107
+ufedars vata wrelsctaeta
+14
+10
+JEE Exam Solution www.esaral.com 13
+

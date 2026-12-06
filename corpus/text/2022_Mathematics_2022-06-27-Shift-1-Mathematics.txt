@@ -1,0 +1,588 @@
+\
+WS alfa JEE | NEET | Class 8 - 10 Download eSaral APP B
+FINAL JEE—-MAIN EXAMINATION — JUNE, 2022
+Held On Monday 27th June, 2022
+TIME: 9:00 AM to 12:00 PM
+SECTION-A
+1. The area of the polygon, whose vertices are the
+0, 1
+non-real roots of the equation Z = iz” is: 1)
+3y3 33
+A) — B) ——
+(A) 4 (B) ,
+3 3
+C) = D) —
+(C) 5 (D) 4
+Official Ans. by NTA (A) (- v3 1 (S.-3|
+a 2 2 2
+Ans. (A)
+Sok => Letz=x+tiy,x,yeER
+Now Z =iz* \ 3
+then x —iy =i (x"-y’ + 2xyi) Area=>.(V3)(3|
+x-iy =i(x'-y)-2 xy 33
+>x=-2xy & -y=x'-y’ a.
+=> x(1 + 2y)=0 2 Let the system of linear equations x + 2y + z = 2,
+x=Oor y= — ax + 3y -Z=4, -ax + y + 2z = -a be inconsistent.
+2 Then @ is equal to :
+Put x=Oin-y=x?-y? 5 5
+, (A) 5 B) -5
+We get ~
+7 7
+=> y=0,1 Cc) = D) -=
+(C) 5 (D) 5
+Similarly
+Official Ans. by NTA (D)
+1
+Put 7 in-y=x?-y° Ans. (D)
+oe a 1 2 1
+2 4 Sok A=|2 3 -l
+21 2
+x 3
+S27 a=
+4 =(6+y)-2((2a—a)+1(a+3a)
+V3 =7-2a+4a
+x =t—
+2 =7+2a
+zZ= 0,231, 31, Astsae-
+2 @ 2 2 2
+JEE Exam Solution www.esaral.com 1
+NU
+~e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP B
+dy ax-—by+a
+2 ai 4. Let = = oa where a, b, c are constants,
+A=|a@ 3 -1 dx bx+cyt+a
+-a 1 2 represent a circle passing through the point (2, 5).
+= 1443e Then the shortest distance of the point (11, 6) from
+this circle is :
+a=-x,=7
+(A) 10 (B) 8
+A, #0 (C)7 (D) 5
+o o o Official Ans. by NTA (B
+3. If p=) a 97>) eH) es where a, b, c ferab ans. DY (B)
+n=0 n=0 n=0 Ans. (B)
+are in A.P. and lal < 1, Ib < 1, Icl< 1, abc #0, then | Sol. Let equation of circle is
+(A) x, y, z are in A.P. xX +y + 2ex + 2fy+c=0
+(B) x, y, z are in G.P. dy —(2x+2g)
+> =
+111 dx 2y+2
+(C) —,—,— are in A.P. ( - f)
+¥y2 d —by+
+Comparing with s-=
+1 1 1 dx bx+cy+a
+(D) —+—+—=1-(a+b+c)
+x y Z >b=0,a=-2,c=2
+Official Ans. by NTA (C) >-2g=-2 >g=1 2f = -2
+Ans. (C) f=-1
+Sok x=ltata =... Now circle will be
+1 1 x +y +2x-2y+c=0
+x=— > a=l-—-
+l-a x its passes through (2, 5)
+1 1 which will give c = -23
+Y =. b = 1 ~~ : « 2 4
+1-b y so circle will be x + y + 2x-—2y—23=0
+1 1 centre C = (-1, 1)
+a and radius 5
+a, b,c are in A.P. Now P is (11, 6)
+1 1 1 So minimum distance of P from circle will be
+=> 1--—,1-—,1-— are in AP. ; ;
++ ¢ @ = /(11+1) +(6-1)° -s
+1 1 1
+=>-—,-—,-— are in AP. = 13-5
+x y 2 =8
+111
+a= = : 18-jl-x
+~ x y'z meee 5. Let a be an integer such that By |
+x37 [x 2s 3a]
+exists, where [t] is greatest integer < t. Then a is
+equal to :
+(A) -6 (B) -2
+(C)2 (D) 6
+Official Ans. by NTA (A)
+Ans. (A)
+JEE Exam Solution www.esaral.com 2
+\
+wS alfa | JEE | NEET | Class 8 - 10 Download eSaral APP B
+18-]1-
+so. tim /®@=l-*]
+x7 [x] —3a
+_ 18-[1-x]
+L.H.L. lim: ————=
+x>7- [x] —3a
+_18-(-6) l
+~ 6-3a is
+__ 24 0 x
+6-3a
+__ 18-[1-x]
+R.H.L. lim ——+—=
+37+ [x] —3q aD, |peseeeesssssnnnnnnensnsenseny
+7 18- (-7) Hence 2 solutions.
+7-3a
+= 25 7. The lengths of the sides of a triangle are 10 + x’,
+7—3a 10 + x’ and 20 — 2x’. If for x =k, the area of the
+Now L.H.L. = R.HLL. triangle is maximum, then 3k’ is equal to :
+24 25 (A) 5 (B) 8
+6-3a 7-3a (C) 10 (D) 12
+= 168 - 72a =150-75a Official Ans. by NTA (C)
+= 18=-3a Ans. (C)
+>a--6 Sol.
+6. The number of distinct real roots of x* — 4x +1 = 0 A
+iS : f
+vl WR x" 10+x°
+&
+(C) 1 (D) 0
+Official Ans. by NTA (B)
+Ans. (B) B 00 - 2x Cc
+Sol. Let f(x) =x*-4x+1 a=20-2x’,b=10+x,c=10+x
+f(x) =4x°-4 _atb+e
+P(xy)=0> x=1 2
+x = 1 is point of minima. = 20
+f(1) = - 2 A=,/s(s—a)(s—b)(s—c)
+f(0) = 1
+= ,|20(2x”)(10—x")(10-x”)
+=2y10 J/x°(10-°)
+= 2V/10 |x(10-x")}
+JEE Exam Solution www.esaral.com 3
+\
+wSa ral JEE | NEET | Class 8 - 10 Download eSaral APP B
+= 2,10 [Ox — 2°| (x° +1)e"
+9. |r = f (x)e"+C, Where C is a
+S =10x-x° (x+1)
+ds 3
+ae =10-3x" constant, then oe at x = | is equal to:
+ds _ 2. 10 3 3
+aS (A) 7 B) 2
+3x’ = 10
+3 5
+5 (C) —— (D) =
+-1{ ¥ x 2 2
+8. If cos | — |=log,| — ,|»| <2, then :
+2 a Official Ans. by NTA (B)
+(A) x’y"+xy'-25y=0 Ans. (B)
+(B) x'y"-ay'-25y=0 Sol. } tl un e*.dx
+24." ' _ (x+1)
+(C) x y"—xy'+25y =0
+(D) x? y"+2"425y =0 - (ea a
+Official Ans. by NTA (D) (x+1)
+Ans. (D)
+. : (+o ax
+Sol. cos"! [2 }-toe, (=) x41 (x+1)
+= (fF) +f)" ax
+eos” () =Slog, (=)
+z . = f(x) e+e
+Fag ly) x-1
+ee —
+‘ f'(x)= 2
+_,_=y'__5 (x+1)
+J4-y? x _4
+f"(x)=—>
+—xy'=5 [4-y? (x+1)
+" ' 5 1 ( i) ) = 12
+—xy"- y'=5.———(-2y y =e
+2 [4-y (x+1)°
+ny gt SY nf) = 2”
+>xAy +y ~ Tan f ( ) 16
+3
+—5 i
+y's y'=3(=]y 4
+x
+x’y"+xy'=—25y
+JEE Exam Solution www.esaral.com 4
+\
+wS alfa | JEE | NEET | Class 8 - 10 Download eSaral APP B
+4 [x° +.| dy 2 (2” - 1)
+10. The value of the integral [(—e is equal | Sol. —-+——_~—_—=0,
+is (e"" +1) dx 2*-1
+xX, y>0,yd)=l,y Q)=?
+to:
+(A) 5e? (B) 3c” d_ 2 (2” -1)
+4 (D)6 dx 2 (2*-1)
+Official Ans. by NTA (D) y x
+ke dy = — [ae
+Ans, (D) Q” —] 2 -1
+[x* +2] 1 -2”In2 1 2° In2
+Sol. x)=7>——_~ dx — Jo dy = —— | x
+Pe) (e""' +1) nile] ar rom
+2 2 St in|2” <1] =—"in|2*—1]+c
+[7 (x)ae= [(F(%)+ F(-x)) ae In2 In2
+~ ° At x=l,y=1
+| [x + x |-x" —3| d Putting this values in above relation we get C = 0
+= 7 +> ] dx
+a ((e% +1) (e+) in|2” -1]+In|2" -1|=0
+2 [x* +. [x* +] (2° -1)(2”-1)=1
+=o ele
+; (e*" +1) (e"" + 1) > -1- 1
+2* +1
+ef x ee x x Pix ae Atx=2
+0 (e* +1) (e" +1) 2” _ ee
+3 3
+af 3 e (xe +x 4
+raf 2t2 2!) dx y=log, —=log, 4—-log, 3=2-log, 3
+j\ l+e l+e 3
+; 12. Inan isosceles triangle ABC, the vertex A is (6, 1)
+= I(x ae x) dx and the equation of the base BC is 2x + y = 4. Let
+’ the point B lie on the line x + 3y = 7. If (a, B) is
+2
+= ee the centroid AABC, then 15(a@ +B) is equal to :
+4 2],
+(A) 39 (B) 41
+=e 8 (C) 51 (D) 63
+2°" (2*-1 Official Ans. by NTA (C
+11. If ay tye Op(1)el. then ? ©
+dx 2* -1 Ans. (C)
+y(2) is equal to :
+(A) 2 + log, 3 (B) 2 + log, 2
+(C) 2 - log, 3 (D) 2 - log, 3
+Official Ans. by NTA (D)
+Ans. (D)
+JEE Exam Solution www.esaral.com 5
+\
+wSa ral JEE | NEET | Class 8 - 10 Download eSaral APP B
+Sol. 13. Let the eccentricity of an ellipse
+A(6, 1) 2 1
+. hgh a>b, be 1 If this ellipse passes
+B . 2 3 2s
+(1,2)\ 2xty=4  C(h,2-2h) through the point | —4 ri , then a + b is equal
+- to:
+“A, (A) 29 (B) 31
+” (C) 32 (D) 34
+Point B (1, 2) Official Ans. by NTA (B)
+Now let C be (h, 4 - 2h) Ans. (B)
+(As C lies on 2x + y = 4) 2 2
+* 4+ =1 ab
+* A is isosceles with base BC pol. a r ke a
+“. AB = AC
+e= 1-2
+J25+1 =,|(6-h) +(2h-3) a
+1 b
+126 = 36+? -12h+4h? +9-12h Tie
+2 2
+26 = Sh’ —24h+ 45 = 5h —-24h+19=0 by 1 15 wis,
+; = —_ ay = —a
+=> 5h -Sh-19h+19=0 a 16 16 16
+2 2
+h=" orh= 1 rigged
+a
+Thus (2.2) 1a”
+5° 5 5,91
+a VB ~
+64142 142-= 39 9
+iq | ——, ——____).. —t+—>=l
+Centroid 3 5 3 5a.
+32 9
+sa? * 15
+(28 BS) Sa} 8
+is’ 15 6
+(4 =3) all
+15°15 oo
+lo=a
+54 3 P
+ge Bo b’=15
+15 p 15
+15(a+B)=51
+JEE Exam Solution www.esaral.com 6
+NU
+~e Sa fa JEE | NEET | Class 8 - 10 Download eSaral APP B
+14. If two straight lines whose direction cosines are Now a.c =2-—3-2=-3#0
+given by the relations | + m—n = 0, 31’ + m’ + cnl This fue =F ts nor pose,
+= 0 are parallel, then the positive value of c is : “
+No. of vectors b =0
+(A) 6 (B) 4
+(C)3 (D) 2
+. 16. Five numbers x,, x,, X,, X,, X, are randomly selected
+Official Ans. by NTA (A) “ °
+from the numbers 1, 2, 3,......, 18 and are arranged
+Ans. (A)
+in the increasing order (x, < x, < x, < x, < x,). The
+So. 1+m-—n=0 . . ,
+, 5 probability that x, = 7 and x, = 11 is:
+3 +m +cl(l+m)=0 °
+1 1
+n=l+m (A) — (B) —
+3 > 136 72
+3 +m +cl +clm=0
+2 1 1
+(34+c)P+clm+m’=0 (Cc) — (D) —
+; 68 34
+(3 Ay (2) hs (2) +1=0.....(1) Official Ans. by NTA (C)
+m m Ans. (C)
+in peel Sol. No. of ways to select and arrange x,, X,, X,, X,, X;
+Roots of (1) must be equal fOih: 1 OA Se edenesersghemele
+=> D=0 n(s) = "6,
+c’-4(3+c)=0
+c -4c-12=0
+(c-6) (c +2) =0 % (2) 5 (%) %
+- 7 11
+c=6 orc=-2
+_ 6 3 7
++ve value of c=6 0) =
+» © & -£ i a n ‘- 6x3x7
+15. Let d=i+j—k and €=2i-37+2k. Then the P(E)\= ae
+5
+number of vectors 6 such that bx@=a and 1 1
+JB) E11, 2s 10} is 17x4 68
+(A) 0 (B) 1 17. Let X be a random variable having binomial
+(C)2 (D) 3 distribution B(7, p). If P(X = 3) = 5P(X = 4), then
+Official Ans. by NTA (A) the sum of the mean and the variance of X is :
+105 7
+Ans. (A) (A) — (B) —
+ook a 16 16
+So. a=i+j-k
+eo ead, ies (C) 77 (D) 49
+€ =2i-3j7+2k 36 16
+bxé=a Official Ans. by NTA (C)
+[>| € {1,2.......10} duties (EY
+Sol. B(7, p)
+. bxé=a n=7 p=p
+=>G is perpendicular to b as well as @ is given
+perpendicular to @ P(x=3)=5P(x=4)
+JEE Exam Solution www.esaral.com 7
+\
+wS alfa | JEE | NEET | Class 8 - 10 Download eSaral APP B
+2sin (=
+7 3 4 7 4 3 = AT) x COS sn
+C,x p*(1-p) =5.’C,p* (1-p) 7 7
+. 2sin 7
+TG Pp
+7 =
+5x C, I-p sin) sin[
+1-p=5p pt
+_ 2 sin
+6p = 1 7
+1 _5 1
+P= 6 a= é —sin
+—- 7
+aay 2sin 7
+17 7
+Mean = np = 7x—=—
+6 6 _ _t
+2
+Va omg = Tee ee 5
+6 6 36 19. sin sin ) 005" (cos 2} tan tn | is
+Serre 3 6 4
+7 35 equal to :
+=—+—
+llz 17x
+oe y BO
+_ 42435
+~ 31x 3x
+ae i (D) -==
+7 12 4
+~ 36 Official Ans. by NTA (A)
+Ans. (A)
+2. 4
+18. The value of cos (== +cos (=) +cos (= op It 3x
+e 7 7 Sol. sin”! (sin2#s cos [cos 22 | tan tan (=)
+is equal to :
+1 sin! sin{ 2 =n 22-2
+(A) -1 (B) "5 3 3 3
+20 Tx 52
+1 1 cos | [cos | =27 -— =—
+(C) = (D) “4 6 6 6
+Official Ans. by NTA (B) a ( 3a 3m ae
+Ans. (B) rt 4 at
+2 4n 6 i el ( , =) +1 70 “A 37
+Sol. cos—+cos—+cos— sin’ | sin— |+cos cos—+tan tan—
+7 7 7 3 6 4
+sin( 37 2a, bn _ia
+~—\ 4 / yg} 7 7 12
+sin = 2
+7
+JEE Exam Solution www.esaral.com 8
+NW
+~e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP B
+20. The Boolean expression (~(p*4))va is f ag) 2 +(S tut f 99
+100 100 100 100
+equivalent to :
+1 99 2 98 49 51 1
+(A) q>(p*q) () p>4q -{¢(sta)* “(ita ¢(at)*/ (i) *~-*7 G00) “Caos +3)
+C) p> (p> D) p> (py
+©) p>(p>4) ©) p>(Ppv4) =(24+24+24--~-49times) +
+Official Ans. by NTA (D) owe
+Ans. (D) =98+1=99
+Sol. (~(p*q)) vq
+=i eee 2. If the sum of all the roots of the equation
+=~Ppv~qvq 81
+=~pvt e* —L le! —45e* += 0 is log, P, then p is
+= this statement is a tautology option D
+equal to ;
+p= (p v q) is also a tautology.
+Official Ans. by NTA (45)
+OR
+Ans. (45)
+ee a a a] 7 . : ” ; “e d z } ;
+q
+Saale aps Ble"
+a
+x =t
+2t° — 22t° + 81t-90=0
+SECTION-B byt, = 45
+1. Let f:R—-R bea function defined f(s)= 2e™
+, e+e e* .e” e% = 45
+Then 1 =) (3) (= is equal
+Ags +f] 100 tesa b Yl 100 emi tt2 4% ee 45
+to. log, emtttts log, 45
+Official Ans. by NTA (99)
+Ans. (99) x, +x, +x, =log, 45
+Sol. log, P = log, 45
+2e?* Qe?-* e* e
+Ie) +102) 3 oa P=45
+2x-1
+e 1
+= 2} ——_—__ + ——____| =2
+gee +1 1+e*"
+JEE Exam Solution www.esaral.com 9
+NU
+~e Sa fa JEE | NEET | Class 8 - 10 Download eSaral APP B
+3. The positive value of the determinant of the matrix | 5. If the coefficient of x'° in the binomial expansion
+14 28 -14 id
+dat vx V5| 4
+A, whose Adj ( Adj(A)) = -14 14 28], of | —-+—— | is 5°, where /, k € N and / is co-
+28 -14 14 St x?
+ie prime to 5, then k is equal to .
+Official Ans. by NTA (14) Official Ans. by NTA (5)
+Ans. (14) Ans. (5)
+60
+14 18 -14 vx . V5
+4 ” Sol. wiL ee 4/3
+Sol Adj(AdjA)=|-14 14 28 5 x
+28 -14 14
+xl? 80-7 5V2
+14 28 -14 1 2 -1 T=" C, & “ae |r
+|Adj(AdjA)|=|-14 14 28 |=14x14x14}-1 1 2 me
+28 -14 14 2-11
+60 ¢ 587-60, 180-5r
+-(14)'[3—2(-8)-1(-1)]= (14)'[14]- (4) ro 6
+180-5" 105 7r=24
+4 4 6
+|A| =(14) = |A|=14
+10 _ 60 3 [60 3
+4. The number of ways, 16 identical cubes, of which Coeff. of x" =" C,,5° = [24|36 5
+11 are blue and rest are red, can be placed in a row
+so that between any two red cubes there should be Powers of Sin = °°C,,.5° = e =x 53 —5>
+at least 2 blue cubes, is : 5x5
+Official Ans. by NTA (56) 6 Let
+Ans. (56) A= (x,y) :|x|< y,|x|+ 2y < 8\ and
+11 Blue
+16 cubes A, ={(x,y):|x|+|y|<k}. If 27 (Area A) = 5
+Sol. 5 Red
+(Area A,), then k is equal to :
+Bg Hg hg By By ell Official Ans. by NTA (6)
+HiXy 2 Q, Kaa Xy Ligx hye 22 Ans. (6)
+= ‘ 2
+a = 48 Sol. A, ={(x,y):[x]< ,[x]+2y <8} and
+A, =4(x,y):|x]+]y} Sk}.
+xy =t, +2 2={(x):p1+[] <4}
+4
+x,=t,+2 > yo
+0
+Ki slostgrtiutes Xe 20
+No. of solutions =°*°" C, =" C, =56
+JEE Exam Solution www.esaral.com 10
+\
+wS alfa | JEE | NEET | Class 8 - 10 Download eSaral APP B
+2 4 n n
+2 =F a = pe
+area( A,) = 2 dy + [(8 -29) (2n2+4)2—(2n)? (2n2+2n41(2n2—2n +1)
+0 2
+1 1 _ 1
+3) ~ 4L2n?-2n+1 2n?+2n+1
+=D =) +(8y-y*),
+° = 1]1 11 1 1
+Sip = »T, tem
+at 411 5 5 13 200+20+1
+k
++ 1 1 1 220 55 m
+x =— {—-— =<
+J. 4 221} 4 221 221 n
+4
+m+n=55 +221 =276
+k 8. A rectangle R with end points of the one of its dies
+as (1, 2) and (3, 6) is inscribed in a circle. If the
+equation of a diameter of the circle is 2x -y+4=
+0, then the area of R is P
+Official Ans. by NTA (16)
+20 40 Ans. (16)
+area(A,) = 2x— =
+3 3
+(1, 2)A D
+1
+Area (A,) = 4x—k?
+. 2,
+_ 4732
+Area (A,) = 2k B C
+Now Sol. @, 6) —-» 2x-y+4=0
+27 (Area A,) = 5 (Area A
+Eifion Eq. of line AB
+— L2
+9x4=k po Os
+k=6
+Slope of AB = 2
+7. If the sum of the first ten terms of the series
+Slope of given diameter = 2
+1 2 3 4 5 ‘y en
+565325” 1025 = 2501 Tare OF n Be So the diameter is parallel to AB
+m and n are co-prime numbers, then m + n is equal Distance between diameter and line AB
+to , -[ 4 ) 4
+Official Ans. by NTA (276) ¥2?412) v5
+. Ans. (276) 4 8
+Thus BC =2 x —~=——
+12,3 4 5 V5 V5
+Sol. Sta tea tee tS Pes
+5 65 325 1025 2501
+AB = (1-3)? + (2-6)? = /20 =2V5
+Pt
+" An‘ +1 8
+Area = AB x BC = —=x 2V5 =16 Ans.
+V5
+JEE Exam Solution www.esaral.com 11
+NW
+~e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP B
+9. Accircle of radius 2 unit passes through the vertex V63 8+/63
+and the focus of the parabola y’ = 2x and touches a=2+ 4 ~ 4
+2
+1 _— — Vv
+the parabola y= [x-) +a, where a>O. 4a—8 63
+(4a -8) =63
+25
+Tis (4a - 8) is-eqjial't.___. 10. Let the mirror image of the point (a, b, c) with
+Official Ans. by NTA (63) respect to the plane 3x — 4y + 12z + 19 = 0 be
+Ans. (63) (a- 6, B, y). Ifa+b+c=5, then 7B - 9y is equal
+Sol. Vertex and focus of parabola y” = 2x to____
+1 Official Ans. by NTA (137)
+are V (0, 0) and S| —,0 | resp.
+2 Ans. (137)
+Let equation of circle be Sol.
+(x - hy” +(y- ky =4 P (a,b,c)
+*: Circle passes through (0, 0) Cee
+>h+k=4......(1)
+: 1
+** Circle passes through | —,0
+2 P’ (a - 6,B,y)
+1 2
+a
+(5-*) +k° =4 Me pa! tae
+2, 2
+1s BE 15
+>h'+k>—-h See) Since M lies on 8x +4y+12z+19=0
+On solving (1) and (2) =>6a-4b+12c-48 +127 +20=0 (1)
+LS
+4-h= ‘4 Since PP’ is parallel to normal of the plane then
+Seah ye -y
+h=4- Is — 1 3. -4 12
+4 4
+=> B=b+8, y=c-24
+63
+k =+—
+4 at+b+c=5>a+fB-8+y4+24=5
+N 63 x ‘ 5 ‘ SE = -B — = 1 1
+k= | is rejected as circle with centre y
+Now putting these values in (1) we get
+1 63 : i
+7. —T can’t touch given parabola. 6(-B-y-11) —4( B-8) +12(7+24) —4B+12y+20=0
+Equation of circle is PTE Op L088 197
+: 2
+o— | 4] e—| og
+4 4
+From figure
+JEE Exam Solution www.esaral.com 12
+

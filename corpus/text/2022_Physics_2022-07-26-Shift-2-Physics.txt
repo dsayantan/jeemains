@@ -1,0 +1,495 @@
+wSaral
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP [> acd
+FINAL JEE-MAIN EXAMINATION - JULY, 2022
+Held On Tuesday 26 July,2022
+TIME :3:00 PM to 06:00 PM
+SECTION-A 3. A ball of mass 0.15 kg hits the wall with its initial
+1. Two projectiles are thrown with same _ initial speed of 12 ms” and bounces back without
+velocity making an angle of 45° and 30° with the changing its initial speed. If the force applied by
+horizontal respectively. The ratio of their the wall on the ball during the contact is 100 N.
+respective ranges will be calculate the time duration of the contact of ball
+(A) 1:V2 (B) V2:1 with the wall.
+(C) 2: B (D) 3:2 (A) 0.018 s (B) 0.036 s
+Official Ans. by NTA (C. (C) 0.009 s (D) 0.072 s
+\ SC ns. by NTA (C) Official Ans. by NTA (B)
+ns. (C ) Ans. (B)
+Sol. Let projection speed is u . 5
+a _¥Sin(90°), _ u°sin(60°) Sol. B, =0.15x12(i)
+ro AN ~ A
+g g P, =0.15x12(-i)
+Ro _
+R, 3 JAP] =3.6 kg—m/s
+2. In a Vernier Calipers. 10 divisions of Vernier scale 3.6=FAt
+is equal to the 9 divisions of main scale. When 3.6= 100 At
+both jaws of Vernier calipers touch each other, the At = 0.036 sec
+zero of the Vernier scale is shifted to the left of | 4: A body of mass 8 kg and another of mass 2 kg are
+zero of the main scale and 4" Vernier scale moving with equal kinetic energy. The ratio of
+divisi 1 incid th th . 1 their respective momenta will be :
+ivision exactly coincides with the main scale (A) 1:1 (B) 2:1 (C) 1:4 (D) 4:1
+reading. One main scale division is equal to 1 mm. .
+While measuring diameter of a spherical body, the Official Ans. by NTA (B)
+body is held between two jaws. It is now observed Ans. (B)
+that zero of the Vernier scale lies between 30 and p2
+31 divisions of main scale reading and 6" Vernier Sol. KE= om
+scale division exactly. coincides with the main p? p?
+scale reading. The diameter of the spherical body K,=—4 ;Kk,=—
+; 2(8) 2(2)
+will be :
+(A) 3.02 cm (B) 3.06 cm K,=K,
+(C) 3.10 cm (D) 3.20 cm So,
+Official Ans. by NTA (C) 4P,2=P,
+Ans. (C) p
+Sol. 1M.S.D= 1mm 1-72
+9 M.S.D = 10 V.S.D P,
+1 V.S.D=0.9M.S.D=0.9 mm 5. Two uniformly charged spherical conductors A
+L.C of vernier caliper = 1-0.9 = 0.1 mm = 0.01 cm and B of radii 5 mm and 10 mm are separated by a
+, _ oe , distance of 2 cm. If the spheres are connected by a
+Zero error —{(10-4)*0.1mm = — 0.6 mm conducting wire, then in equilibrium condition, the
+Reading = M.S.R + V.S.R — Zero error ratio of the magnitudes of the electric fields at
+= 3cm + 6 x 0.01 — [-0.06] the surface of the sphere A and B will be :
+=3 + 0.06 + 0.06 (A)1:2 (B)2:1 ()l:1  W)1:4
+= 3.12 cm Official Ans. by NTA (B)
+Nearest given answer in the options is 3.10 Ans. (B)
+JEE Exam Solution www.esaral.com 1
+wSaral
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP_ B acd
+Sol. Va=Vp _. _15x10° 1.5
+sini, = a a
+KQ, _ KQ, 2x10
+R, R, _. 3
+sini, =—
+4
+Qa Ra 1
+Qs Re 2 tan i, = a —s
+Je-3 "V7
+KQ, KQ,
+Pa RB RS 3
+A B i, = tan” (=.
+, v7
+E, Qa Re _Re 2
+Ey 7 Q, Ry 7 R, “4 8. A body is projected vertically upwards from the
+surface of earth with a velocity equal to one third
+6. The oscillating magnetic field in a _ plane of escape velocity. The maximum height attained
+electromagnetic wave is given by B, = 5 x 10° sin by the body will be:
+1000 x (5x - 4 x 10° t)T. The amplitude of electric (Take radius of earth = 6400 km and g=10 ms” )
+field will be : (A) 800 km (B) 1600 km
+2 -l —6 -l
+(A) 15 * 10° Vm (B) 5 « Te (C) 2133 km (D) 4800 km
+12 -1 2 1
+(C) 16 x 10° Vm (D) 4 = 10S Official Ans. by NTA (A)
+Official Ans. by NTA (D) Ans. (A)
+Ans. (D) v,
+Sol. By=5x10° m¢ 3
+8
+v = Speed of wave = a 8x10 v=
+Sol.
+Eo = VBo = 40x10!
+2 2Gm
+=4x 10° V/m V.= a
+7. Light travels in two media M, and M) with speeds 3
+1.5 x 10° ms and 2.0 x 10° ms” respectively. The —GMm 1 V0 ___ GMm
+critical angle between them is: R 2 9 R+h
+(A) tan? (=. (B) tan” (=| GM _GM_V,"
+V7 3 R+h R18
+©) cos! 3 D) sin (2 GM _GM GM
+(C) cos "| 7 (D) sin" 5 R+h ROR
+Official Ans. by NTA (A) GM _ _8GM
+R+h OR
+Ans. (A)
+1 8
+R+h OR
+rarer 90° 9R = 8R+ 8h
+Sol. : R__ 6400
+denser ; a h= 3 > a => 800km
+|
+9. The maximum and minimum voltage of an
+C amplitude modulated signal are 60 V and 20 V
+v=— respectively. The percentage modulation index will
+n
+be:
+Ng sin i, =n, sin90° (A)0.5%  (B)50%  (C)2% (D) 30%
+-. nov Official Ans. by NTA (B)
+sini, = — =—¢
+nV, Ans. (B)
+JEE Exam Solution www.esaral.com 2
+wSaral ”
+JEE | NEET | Clas 8 - 10 Download eSaral APP |B acd
+Sol. Vinax = 60 = 2(0.3 + 0.1 + 0.12)
+Vinin = 20 = 2(0.4 + 0.12)
+% modulation = = 2(0.52)
+_ _ = 1.04 m*
+Vox Vain }} 99 5 | 29=29 | 99 { 49 }100
+Vinax + Vinin 60 + 20 80 L 1 x 10° 10°
+Rn KA 005x104 0.052
+50% 05 x1. .
+10. A nucleus of mass M at rest splits into two parts dQ = AT > 40x 0.052 >2.08x107J/s
+. M' 2M' . dt R,, 107
+having masses — and ——(M'<M). The ratio
+3 3 2.08 x 10? =m x 3.4 x 10°
+of de Broglie wavelength of two parts will be :
+(A) 1:2 (B)2:1 m= 50.6110" kg/s
+(C)1:1 (D) 2:3 “_
+_ —5
+Official Ans. by NTA (C) ~ 61 x 10" Ke/s
+Ans. (C) 12. A gas has n degrees of freedom. The ratio of
+ns. specific heat of gas at constant volume to the
+M specific heat of gas at constant pressure will be :
+Sol. Ovo (A) on (B) n+2
+n+2 n
+M' 2M' n n
+aah “ae (C) —— (D) ——
+2 2n+2 n-2
+LZ <€ ) (> Ma Official Ans. by NTA (A)
+-) Is Ans. (A)
+Pl=E oe
+. soc -BR c (nt 2R
+Here P is momentum ‘2 P 2
+So A= h q _ i
+P C, n+2
+Hence both will have same de broglie wavelength. 13. A transverse wave is represented by y = 2sin
+11. Anice cube of dimensions 60 cm x 50 cm x 20 cm (ct —kx) cm. The value of wavelength (in cm) for
+is placed in an insulation box of wall thickness which the wave velocity becomes equal to the
+1 cm. The box keeping the ice cube at 0°C of maximum particle velocity, will be ;
+temperature is brought to a room of temperature (A) 4x (B) 2n
+40°C. The rate of melting of ice is approximately: Cc D)2
+(Latent heat of fusion of ice is 3.4 x 10° J kg! and (©) ™ (D)
+thermal conducting of insulation wall is Official Ans. by NTA (A)
+0.05 Wm '°C'') Ans. (A)
+(A) 61x10' kgs" (B) 61x10° kgs"
+(C) 208 kg s" (D) 30x10° kgs! Sol. y =2 sin (wt — kx)
+Official Ans. by NTA (B) Maximum particle velocity = A
+Ans. (B) Wave velocity = x
+Sol. =
+, @=A@
+“os ig a k
+dQ _ KAAT k- 1-28
+dt A 4
+A=2 (0.6 x 0.5+0.5 x 0.2 +0.2 x 0.6) A= 2nA
+=4ncm
+JEE Exam Solution www.esaral.com 3
+wSaral
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP_ B
+14. A battery of 6 V is connected to the circuit as | 15. A source of potential difference V is connected to
+the combination of two identical capacitors as
+shown below. The current I drawn from the battery shown in the figure. When key 'K’ is closed, the
+is: total energy stored across the combination is Ej.
+, Now key ‘K’ is opened and dielectric of dielectric
+constant 5 is introduced between the plates of the
+30 30 capacitors. The total energy stored across the
+combination is now E>. The ratio E,/E, will be:
+oe —_— |
+V C
+60 60 C
+I 20, A i B 2
+we (A) = (B) =
+5 5
+(C) = (D) —
+(A) 1A (B) 2A 13 26
+6 4 Official Ans. by NTA (C)
+(C) —A (D) ~A Ans. (C)
+11 3
+e K
+Official Ans. by NTA (A)
+Ans. (A)
+Sol. Balanced wheat stone bridge in circuit so there is —_—
+. v| @ cm |c
+no current in 5 Q resistor so it can be removed
+from the circuit. Sol.
+30 30 (1) Switch is closed
+Cay ©
+Energy E, = SCV
+= tocxv?
+62 6Q ao
+E,)=CV
+I 30 (ii) When switch is opened charge on right
+6V
+capacitor remain CV while potential on left
+R - 6x12 42 capacitor remain same
+ 6+12 Dielectric K = 5
+6x12 C =KC
+=—— +2 ,
+18 C =5C
+2
+_ CV
+R,, =6Q E, == (5c)V? tev)
+2 2(5C)
+V6
+]=—=-—=1 Amp. 2 2
+R, 6 ham p, Sev ov
+2 10
+JEE Exam Solution www.esaral.com 4
+wSaral
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP > gs
+E 13CV? 17. A velocity selector consists of electric field
+a5 E=Ekand magnetic field B=Bj with B=12 mT.
+, The value E required for an electron of energy
+E,_ CV 5 798 eV ; ws .
+t= = eV moving along the positive x-axis to pass
+E, 13CV" 13 undeflected is :
+5 (Given, mass of electron = 9.1x10~'kg)
+E,_ 5 (A) 192kVm" (B) 192 m Vm!
+E, 13 (C) 9600 kVm" (D) 16 kVm'
+, . Official Ans. by NTA (A)
+16. Two concentric circular loops of radii r;=30 cm
+and r.=50 cm are placed in X-Y plane as shown in Ans. (A)
+the figure. A current I = 7A is flowing through = oe _
+them in the direction as shown in figure. The net Sol. E=Ek B= 12 mr
+magnetic moment of this system of two circular B=B] Energy = 728 eV
+loops is approximately :
+Energy = din?
+2
+Cs 728eV =4+x9.1x107! xv?
+2
+I
+728 x1.6x10°” =5*9.1x10" xv
+v= 16 x 10° m/s
+E=vB
+(A) Zi Am? (B) -2k Am! E = 16*105 x 12 x 10°
+- - E = 192 x 10° V/
+(C) 7k Am? (D)—7k Am? m
+. 18. Two masses M, and .M) are tied together at the
+Official Ans. by NTA (B) two ends of a light inextensible string that passes
+Ans. (B) over a frictionless pulley. When the mass M) is
+twice that of Mj). the acceleration of the system is
+a,. When the mass M,z is thrice that of M,;. The
+acceleration of The system is a). The ratio St will
+a,
+a I be:
+Sol. M, |
+. M,
+Magnetic moment 2
+1 2
+M-=-in(0.5)° k+in(0.3) k (A) 5 (B) 3
+3 1
+_. A C) = D) =
+m=722( 25.2) OF ) 5
+7 \100 100 Official Ans. by NTA (B)
+Ans. (B)
+= _22 16 k m,g-m
+100 Sol. a= 28s
+m,+m,
+M=-3.52k Am? Case] M)=2m,
+2m,g-m,g
+7. 3 a, = oe
+= “5k Am 3m,
+a, = 2/3
+JEE Exam Solution www.esaral.com 5
+wSaral .
+JEE | NEET | Clas 8 - 10 Download eSaral APP > acd
+Case -2 Sol. Since breaking stress (Maximum lifting capacity)
+M2 = 3m, is the property of material so it will remain same.
+_ 3m,.g-m,g . hitti .
+a, = — breaking stress = Maximum ifting capacity
+1 Area of cross section of rope
+a =F 10-25
+2.5x10* A
+& _ -6
+a3 2 A =625 x 10
+a, & 3 = 6.25 x 107 m*
+2
+SECTION-B
+19. Mass numbers of two nuclei are in the ratio of 4:3.
+Thei lear densiti ill be in the ratio of - rs = (2
+eir nuclear densities will be in _—° 1. 1f A=(2i+3}—R)m and B=(1+2}+28) m. The
+3
+(A) 43 (B) (2) .
+4 magnitude of component of vector A along vector
+l -
+3 ;
+(1:1 (D) [<) B will be m.
+Official Ans. by NTA (C) Official Ans. by NTA (2)
+Ans. (C) Ans. (2)
+1 vi ae, 3 , , .
+Sol. Radius of nucleus R=R,A? Sol. A=(2i1+3)-k)m and B=(i+2}+2k)m
+Density of nucleus = Mass of nucleus Component of A alongB= A-B
+volume of nucleus .
+_AB_ 2+6-2
+p= axa. Where m : mass of proton or neutron BI VP 42742?
+3 mR?
+~6_,
+mxA 3
+p= 4...
+
+3 mR, A 2. The radius of gyration of a cylindrical rod about an
+po AY axis of rotation perpendicular to its length and
+Hence density of nucleus is independent of mass passing through the center will be____—_sm.
+number Given, the length of the rod is 10/3 m.
+
+20. The area of cross section of the rope used to lift a .
+load by a crane is 2.5 x 10‘m’. The maximum Official Ans. by NTA (5)
+lifting capacity of the crane is 10 metric tons. To
+increase the lifting capacity of the crane to Ans. (5)
+25 metric tons, the required area of cross section of
+the rope should be : Cuts
+(take g =10 ms *) eae
+(A) 6.25 x 10m? Sol.
+42 ———— Te
+(B) 10 x 10 “‘m 10/3m
+(C) 1 x 10*m?
+D) 1.67 x 104m? 2 2
+(D) I. pam ot p= Lt NB
+Official Ans. by NTA (A) 12 12 Vi2 23-23
+Ans. (A)
+JEE Exam Solution www.esaral.com 6
+wSaral
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP > gs
+3. In the given figure, the face AC of the equilateral | 5. A uniform heavy rod of mass 20 kg. Cross
+prism is immersed in a liquid of refractive index sectional area 0.4 m° and length 20 m is hanging
+‘n’. For incident angle 60° at the side AC, the from a fixed support. Neglecting the lateral
+refracted light beam just grazes along face AC. contraction, the elongation in the rod due to its
+a. — Vx own weight is x x 10” m. The value of x is .
+The refractive index of the liquid n= The (Given. Young’s modulus Y=2 x 10'' Nm~ and
+_ 2
+value of x is . g 10 ms )
+(Given refractive index of glass = 1.5) Official Ans. by NTA (25)
+‘A Ans. (25)
+=> n
+Soe Ba aces OK ) 60° | T
+Soo aed
+eg glass so. | Avdx
+yy B
+| x
+Official Ans. by NTA (27)
+y-L&
+Ans. (27) A dy
+A m= 20 kg
+db A=0.4 m’
+ae 1=20m
+let extension is dy in length dx
+Sol.
+C B Y= stress
+strain
+T
+Using snell’s law at face AC y- A _T dx
+1.5 sin 60° = n x sin 90° dy <A dy
+d
+V3 __ vk *
+1.5x — =n= — Td
+2 4 dy =~
+AY
+3/3 =vx
+x=27 Tension at a distance x from lower end = ms x
+£
+4. Two lighter nuclei combine to form a Al ‘me dx
+comparatively heavier nucleus by the relation So. [ay = [Ax
+given below: 0 » & AY
+{X+{X=,Y me [x2]
+The binding energies per nucleon {X and }Y are Af mele
+1.1 MeV and 7.6 MeV respectively. The energy °
+released in this process is . MeV. AL mg?
+Official Ans. by NTA (26) ~ DAY
+Ans. (26) Al= 20x10x 20
+~ 11
+Sol. Energy released in the given process = Binding 2x0.4x2x10
+11
+energy of product — Binding energy of reactants 2500 x 10
+_ -9
+= 76x 4—(1.1x2)x2 Al = 25x10
+=304-4.4 =x x 10"
+=26 MeV x= 28
+JEE Exam Solution www.esaral.com 7
+wSaral
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP > gs
+The typical transfer characteristic of a transistor in 0.3C
+CE configuration is shown in figure. A load 3V2 om
+3.cm
+resistor of 2 kQ is connected in the collector Sol. F 0.16 nC
+2°A B
+3
+branch of the circuit used. The input resistance of F, -
+the transistor is 0.50 kQ. The voltage gain of the pb
+R= kx5x0.3x10
+transistor is t 9x104
+Y _ 9x10" x5x0.3x107
+q 9x104
+Vw
+=
+=1.5xl10=15N
+20} -----4 74-77
+| 9 -12
+9x10° x5x0.16x10
+15q7------- | = ————,—_ =
+1 " 9x104 8N
+10+---~-- !
+I I
+5T-- | | ! ! force experienced by charge at A =,/F,’+F,’
+»—, :
+100 200 300400 1(uA) * = VIS +8"
+Official Ans. by NTA (200) —/289=17N
+Ans. (200) 8. In a coil of resistance 8Q, the magnetic flux due
+Sol. Current gain in C-E configuration ; ;
+to an external magnetic field varies with time as
+AI
+> B =—o 2
+AI d= 59-t’), The value of total heat produced in
+Re = 2kQ., Rg=0.50 kQ
+the coil, till the flux becomes zero, will
+AL.R,  5x10° — 2
+Voltage gain = ——S = ———__ x —
+se ba ALR, 100x10° 0.5 be
+102 1000 Official Ans. by NTA (2)
+= ——~ = = 200
+5x10 5
+Ans. (2)
+7. Three point charges of magnitude 5uC, 0.16uC 5
+. Sol. b==(9-t*) =0
+and 0.3uC are located at the vertices A, B, C of a 3
+right angled triangle whose sides are AB = 3cm,
+t=3 sec
+BC =3V2 cm and CA=3 cm and point A is the
+right angle corner. Charge at point A experiences e= —db __ 2 (0-2t) = At
+N of electrostatic force due to the other at 3 3
+two charges. 3 34.2
+. e 16t
+Heat produced in 3 sec = } —dt= fat = 2J
+Official Ans. by NTA (17) r 1 9x8
+Ans. (17)
+JEE Exam Solution www.esaral.com 8
+wSaral
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP_ B
+9. A potentiometer wire of length 300 cm is | 10. As per given figures, two springs of spring
+connected in series with a resistance 780 © anda
+standard cell of emf 4V. A constant current flows constants K and 2K are connected to mass m. If the
+through potentiometer wire. The length of the null period of oscillation in figure (a) is 3s, then the
+point for cell of emf 20 mV is found to be 60 cm. ; oo, ;
+The resistance of the potentiometer wire is Q. period of oscillation in figure (b) will be Vx s. The
+Official Ans. by NTA (20) value of x is .
+Ans. (20)
+4V 780Q, S
+S k
+y+ 300 cm ———————»
+— 60 cm ——> = 2k k= = ak
+C = = =
+A B
+i=0 figure (a) figure (b)
+Sol. 20 mV Official Ans. by NTA (2)
+. . oe Ans. (2)
+Let resistance of potentiometers wire is R
+j-— 4 _ S
+R+780 S k
+Potential difference across AB S51 a J
+= ks =
+_ 4R
+“m™
+Potential difference across AC Sol. figure (a) figure (b)
+_ AR x 60 _ 4R For figure (a) :
+eq -— av.
+This should be equal to 20 mV Ky2K 3
+4R T=2n OW 2_ | = 25, |
+——— = 20x10 = 2x10 K., 2K /3 2K
+5(R + 780)
+For figure (b):
+4R=10 (R+780)
+m
+K.g= 3K, T'=22,/—
+4R= = +78 3K
+T _ mx2K _ V2
+R T 3Kx3m = 3
+4R -—=78
+10 T' _ J2
+x=2
+39R _ 72
+10
+R=20Q
+JEE Exam Solution www.esaral.com 9
+

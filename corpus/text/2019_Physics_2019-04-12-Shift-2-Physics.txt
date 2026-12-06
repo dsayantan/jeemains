@@ -1,0 +1,503 @@
+wSa fa | JEE | NEET | Class 8 - 10 Download eSaral APP-_ BP EY
+FINAL JEE—-MAIN EXAMINATION — APRIL, 2019
+Held On Friday 12th APRIL, 2019
+TIME: 02 : 30 PM To 05 : 30 PM
+1. The electron in a hydrogen atom first jumps Official Ans. by NTA (2)
+from the third excited state to the second
+excited state and subsequently to the first Sol. Q=Pxt
+excited state. The ratio of the respective Q = meAT + mL
+wavelengths, 1,/A,, of the photons emitted in v2
+this process is : P= Rr
+(1) 9/7 (2) 7/5
+(3) 27/5 (ee 4200 x 80 + 2260 x 103 = 2007"
+Official Ans. by NTA (4) t = 1298 sec
+1 1 1 t ~ 22 min
+Sol. 4 > ee 3. A tuning fork of frequency 480 Hz is used in
+an experiment for measuring speed of sound
+1 1 1 (v) in air by resonance tube method. Resonance
+hy ~ Re is observed to occur at two successive lengths
+of the air column, /, = 30 cm and /, = 70 cm.
+1 7 Then v is equal to :
+» R55 (1) 332 ms“! (2) 379. ms-!
+(3) 384 ms-! (4) 338 ms-!
+oo R(>s -) Official Ans. by NTA (3)
+he a3 Sol. v = 2f (, —- l,)
+5 v = 2 x 480 x (70 — 30) x 10-2
+= RG) v = 960 x 40 x 10-2
+v = 38400 x 102 m/s
+5 v = 384 m/s
+A 36 4. Two sources of sound S, and S, produce sound
+do - 7 waves of same frequency 660 Hz. A listener is
+9x16 moving from source S, towards S, with a
+constant speed u m/s and he hears 10 beats/s.
+_ 20 The velocity of sound is 330 m/s. Then, u
+7 equals:
+2. One kg of water, at 20°C, is heated in an electric (1) 2.5 m/s (2) 15.0 m/s
+kettle whose heating element has a mean (3) 5.5 m/s (4) 10.0 m/s
+(temperature averaged) resistance of 20 Q. The Official Ans. by NTA (1)
+rms voltage in the mains is 200 V. Ignoring heat
+loss from the kettle, time taken for water to | Sel. f= 660 Hz, v = 330 m/s
+evaporate fully, is close to : S, u S
+[Specific heat of water = 4200 J/kg °C), rv Be ve {(((”
+Latent heat of water = 2260 kJ/kg]
+(1) 3 minutes (2) 22 minutes v—-u
+(3) 10 minutes (4) 16 minutes f= (=)
+JEE Exam Solution www.esaral.com 1
+\ a
+wSa fa JEE | NEET | Class 8 - 10 Download eSaral APP. BP EG
+vtu Sol. 2zr, = nA,
+f, = f| —_
+V 2n(4.65x107'°)
+3 =
+f 3
+f-f=TIv+u-(v-u) 43=9.7A
+7. A moving coil galvanometer, having a
+f resistance G, produces full scale deflection
+10 =f, -f, = y ul when a current I, flows through it. This
+1 =2.5 mis galvanometer can be converted into (1) an
+ammeter of range 0 to Ip (Ip > I,) by connecting
+5. A particle is moving with speed v = bvx along a shunt resistance Ry, to it and (ii) into a
+positive x-axis. Calculate the speed of the voltmeter of range 0 to V(V = GIy) by
+particle at time t = t(assume that the particle is connecting a series resistance Ry to it. Then,
+at origin at t = 0). 5
+I Ra Ih 7 I,
+b’t b’t (1) RaRy =G* (| and -(
+> 2) > I, -I, Ry ( I,
+2 R I ;
+b*t A g
+2 = 2) RARy = Gand G =|) 7
+(3) b2 t (4) Ta (2) RaRy Ry [=]
+Official Ans. by NTA (2) I
+(3) RaRy = G? and Aa =e
+= an
+Sol. v= pVx _ Ry ()-I,)
+dv bd I, -I R,_(_k)
+Vv X 2} “0 7 *g
+OV __ Dox R,R, =G?| 2-2 Na _}| 8
+dt 2x dt (4) ey f I, | and =]
+bv Official Ans. by NTA (2)
+a= ax
+2Vx Sol. When galvanometer is used as an ammeter
+shunt is used in parallel with galvanometer.
+b(bvx)
+a= —
+ws 5—©
+I
+dv a= be I,-I
+dt 2 C _
+b? Ry
+v= 5 *
+6. Consider an electron in a hydrogen atom,
+revolving in its second excited state (having Re I, G
+radius 4.65A). The de-Broglie wavelength of A (Ip -1,
+this electron is : .
+° ¢ When galvanometer is used as a voltmeter,
+(1) 12.9A (2)3.5 A . ; .
+; . resistance is used in series with galvanometer.
+(3) 9.7 A (4) 6.6 A
+Official Ans. by NTA (3) I, G Ry
+JEE Exam Solution www.esaral.com 2
+N ar
+wSa fa | JEE | NEET | Class 8 - 10 Download eSaral APP-_ BP EY
+I,(G + Ry) = V = Gly (given V = Gl) Official Ans. by NTA (4)
+(I, -1,)G
+“ Ry=
+V I,
+Ra I, ° Sol.
+“ RaRv=@ & DD T!7_ 7, N cos 0
+A‘wv Ry (1-1,
+8. The number density of molecules of a gas
+depends on their distance r from the origin as, a
+een [ES
+n(t)=nye" - Then the total number of She”
+molecules is proportional to :
+(1) ngal/4 (2) nya-3
+(3) nga-3/4 (4) ny a”?
+ee r
+Official Ans. by NTA (3) N sin 0 = m~@ A)
+Sol. Given number density of molecules of gas as 2
+a function of r is N cos 0 = mg seeeeee(2)
+-or* 2
+n(r) = nye ro
+tan 0 = >_
+2g
+.. Total number of molecule = [ncyav 2
+0 ro _f@
+5v3r 2g
+ee) 4 5 2
+= [noe 4m” dr
+0 2g
+.. Number of molecules is proportional to o = VJ3r
+3/4
+noe! . . ; , 10. Find the magnetic field at point P due to a
+9, A smooth wire of length 2zr is bent into a circle traight i t AB of 1 th 6
+strai ine segmen of len cm
+and kept in a vertical plane. A bead can slide s 6 £5 A. (See fi 6
+smoothly on the wire. When the circle is carrying a current © - Gee figure)
+= -7 N-A-2
+rotating with angular speed @ about the vertical (Ho = 4 x 10-7 N-A~™*)
+diameter AB, as shown in figure, the bead is |
+at rest with respect to the circular ring at P
+position P as shown. Then the value of 2 is *”
+equal to : ed
+° Se Xe,
+(1) (ev3} /r a *
+(2) or 6 cm
+> (1) 3.0 x 10 T (2) 2.5 x 105 T
+(3) 2g/r E1S P
+B (3) 2.0 x 105 T (4) 1.5 x 105 T
+(4) 28/ (rv3 Official Ans. by NTA (4)
+JEE Exam Solution www.esaral.com 3
+\ pom
+wSa fa | JEE | NEET | Class 8 - 10 Download eSaral APP-_ BP EY
+; Bt
+sinc =
+\ Hy
+5 0 5 Lu, sin 8 = py sin (90° — C)
+Sol.
+: \ 1 hy
+Hs 2
+<— 3—><_ 3 —> >
+sin 8 = —~———
+Hy
+Lol 2.2
+Hy
+d= 4 cm For TIR
+0 3 5
+sin 0 = —
+5 0 < sin"! a
+11. A transparent cube of side d, made of a material '
+of refractive index 1, is immersed in a liquid | 12. Let a total charge 2Q be distributed in a sphere
+of refractive index 1,(u; < p,). A ray is incident of radius R, with the charge density given by
+on the face AB at an angle @(shown in the p(r) = kr, where r is the distance from the centre.
+figure). Total internal reflection takes place at Two charges A and B, of —Q each, are placed
+point E on the face BC. on diametrically opposite points, at equal
+distance, a, from the centre. If A and B do not
+7 C experience any force, then :
+veeenage C 3R
+6 (l) a= (2) a=R/v3
+Hy (3) a= 8'4R (4)a=214R
+A D Official Ans. by NTA (3)
+The 0 must satisfy :
+. [ kr 4 nr? dr
+. Sol. E 4na2 = ——_____
+(1) 9<sin 1 Fr (2) Q<sin” (P21 ° m Eo
+a) Hy
+iu 5 k 4na*
+(3) 8>sin'—* (4) O>sin- [42-1 E= 4xdne,
+Ho Hy
+kr Aan? dr
+Official Ans. by NTA (2) 2Q = | kr4m
+2Q
+: k= mR‘
+H, co
+Hy :
+Sol Gar sessed 1 QQ
+ol. =~
+6 QE= ane, (ay
+R = a8i/4
+JEE Exam Solution www.esaral.com 4
+\ a
+wSa fa | JEE | NEET | Class 8 - 10 Download eSaral APP-_ BP EG
+13. Two particles are projected from the same point | 15. A block of mass 5 kg is (i) pushed in case (A)
+with the same speed u such that they have the and (ii) pulled in case (B), by a force F = 20 N,
+same range R, but different maximum heights, making an angle of 30° with the horizontal, as
+h, and h,. Which of the following is correct ? shown in the figures. The coefficient of friction
+
+1 2: ? ;
+(1) R2 =2 hh, (2) R2 = 16h;h, between the block and floor is = 0.2. The
+(3) R2=4 hh (4) R2 = hhh difference between the accelerations of the
+7 um te block, in case (B) and case (A) will be :
+Official Ans. by NTA (2) (g = 10 ms~)
+u u F=20N
+30°
+Ko he re I
+F=20N
+A B
+For same range angle of projection will be 0 & (A) ®)
+90-8 (1) 0 ms? (2) 0.8 ms~2
+u22sin@ cos0 (3) 0.4 ms~2 (4) 3.2 ms?
+R= g Official Ans. by NTA (2)
+20:2 10
+p= ee N, Nog
+8 |_| 30°
+Sol. 6 Ata ns fi, Ns
+by = u’ sin? (90 - 8) ey 0 y
+g
+R? N, = 60 Np = 40
+— =16
+hh, .- 10V3 -0.2x60 , 10V3 —0.2x40
+1= eS 25
+14. A spring whose unstretched length is / has a 7 7
+force constant k. The spring is cut into two a, — a, = 0.8
+pieces of unstretched lengths L, and l, where, 16. Consider the LR circuit shown in the figure. If
+1, = nl, and n is an integer. The ratio k,/k, of the switch S is closed at t = 0 then the amount
+the corresponding force constants, k, and k, of charge that passes through the battery
+will be : L
+between t = 0 andt = — is:
+1 + 2) n?2 3 1 4 &
+> @m @)— @n 7 R
+Official Ans. by NTA (3)
+1
+c _—.
+EL EL
+C () 73R? (2) 9 7R?
+2
+(3) 7.3EL (4) 2.7EL
+k _CG p L, 1 R* R?
+k, C0 77 nf, A Official Ans. by NTA (2)
+JEE Exam Solution www.esaral.com 5
+\ om
+wSa fa | JEE | NEET | Class 8 - 10 Download eSaral APP-_ BP EG
+18. Half lives of two radioactive nuclei A and B are
+Sol. q= [lat 10 minutes and 20 minutes, respectively. If,
+initially a sample has equal number of nuclei,
+LIR Rt then after 60 minutes, the ratio of decayed
+q= J Elivet | numbers of nuclei A and B will be :
+oR (1) 9:8 (2)1:8
+(3) 8:1 (4.3 :8
+EL 1 Official Ans. by NTA (1)
+IR
+at N N
+Sol. Ny =None™ =5,0% = 28
+- it. *. Number of lei d d
+q 27R2 .. Number of nuclei decaye
+_ yn, Noa _ 63Noa
+17. A system of three polarizers P,, P,, P3 is set up ~ “(OA 46 64
+such that the pass axis of P; is crossed with
+respect to that of P,. The pass axis of P, is Nz =Noge = Sos__ Nos
+1/2 ~
+inclined at 60° to the pass axis of P;. When a se
+beam of unpolarized light of intensity Ip is -. Number of nuclei decayed
+incident on P,, the intensity of light transmitted a Nos _ 7Nog
+by the three polarizers is I. The ratio (Ip/I) equals ~ “OB 3g
+(nearly) : Since No, = Nop
+(1) 16.00 (2) 1.80 .. Ratio of decayed numbers of nuclei
+3) 5.33 4) 10.67 63Noa x8 _ 9
+(3) (4) Aw Ba oo NoaX8 9
+64x 7No, 8
+Official Ans. by NTA (4)
+19. A solid sphere, of radius R acquires a terminal
+Sol. Since unpolarised light falls on P,; > intensity velocity v, when falling (due to gravity) through
+a viscous fluid having a coefficient of viscosity
+I . The sphere i ken into 27 i ical soli
+of light transmitted from P, = lo 7. The sphere is broken into 27 identica . solid
+2 spheres. If each of these spheres acquires a
+terminal velocity, v,, when falling through the
+Pass axis of P, will be at an angle of 30° with same fluid, the ratio (v,/v,) equals :
+P, (1) 1/27 (2) 1/9
+.. Intensity of light transmitted from (3) 27 (4) 9
+Official Ans. by NTA (4)
+I, 31, Sol. We have
+P, = — cos? 30° = —
+2 8 >
+2 (p,-p,) 2
+Pass axis of P3 is at an angle of 60° with P, Vr= 9 7H PoT PE => vr xt
+.. Intensity of light transmitted from since mass of the sphere will be same
+31 31 . gt aps-07 4 _R&
+P; = = cos? 60° = 35 a po MR? = 27. mrp r=
+v, R
+I, \_ 32 . —t=—=9
+oo (+) ~ 3 = 10.67 Vo r
+JEE Exam Solution www.esaral.com 6
+\ on
+wSa fa | JEE | NEET | Class 8 - 10 Download eSaral APP-_ BP EG
+20. The ratio of the weights of a body on the Earth's | So), Maximum current will flow from zener if input
+
+surface to that on the surface of a planet is ; ;
+voltage is maximum.
+1
+9 : 4. The mass of the planet is 9 th of that of I,
+the Earth. If 'R' is the radius of the Earth, what
+is the radius of the planet ? (Take the planets R,=2 kQ
+to have the same mass density)
+I,
+R R R R 16V
+1) > 2) = 3) — 4) —
+OF OF OF 5 \
+Official Ans. by at (2) . ix R, =4kQ
+Sol. Since mass of the object remains same
+.. Weight of object will be proportional to 'g'
+(acceleration due to gravity) When zener diode works in breakdown state,
+Given . .
+voltage across the zener will remain same.
+Wearth _9 = Searth o. V across 4kQ = 6V
+Woianet 4 S planet 6 6
+. GM “. Current through 4KQ = 4000 ° > 4
+SO, face = 9. (M is mass planet, G is
+Ssurface ~  R? Since input voltage = 16V
+universal gravitational constant, R is radius of -. Potential difference across 2KQ = 10V
+planet)
+10
+2 .. Current through 2kQ = ——=5mA
+9 GMear Rone, —_Messn y, Ronet — 9 Rhtanet . 2000
+oe 2 = 2 2
+4 GMoranct Rearth Motanct  Rearth Rear .. Current through zener diode
+= (I, — ,) = 3.5 mA
+Rewn RB dU, - I.) = 3.5 m
+“+ Rotanet = 7 2 22. A Carnot engine has an efficiency of 1/6. When
+21. Figure shown a DC voltage regulator circuit, the temperature of the sink is reduced by 62°C,
+with a Zener diode of breakdown voltage = 6V. its efficiency is doubled. The temperatures of
+If the unregulated input voltage varies between the source and the sink are, respectively
+10 V to 16 V, then what is the maximum Zener (1) 124°C, 62°C (2) 37°C, 99°C
+9
+current (3) 62°C, 124°C (4) 99°C, 37°C
+I
+- Official Ans. by NTA (2)
+R,=2kQ . ; Tyink
+Sol. Efficiency of Carnot engine = 1 — 7
+I, source
+L Given,
+R, = 4 kQ 1 _ Tyink Tyink _5
+/\ - ep Spee)
+Al
+(1) 2.5 mA (2) 3.5 mA °°
+(3) 7.5 mA (4) 1.5 mA 2 _ 1 Taint —62 62 1
+Official Ans. by NTA (2) 6 Tose = TO 6)
+JEE Exam Solution www.esaral.com 7
+\ =a
+wSa fa JEE | NEET | Class 8 - 10 Download eSaral APP. BP EG
+“. Teouree = 372 K = 99°C 25. A uniform cylindrical rod of length L and radius
+5 r, is made from a material whose Young's
+Al T . a 2 = 1 K = °
+80> sink = 6G 372 = 310 3PC modulus of Elasticity equals Y. When this rod
+(Note :- Temperature of source is more than is heated by temperature T and simultaneously
+temperature of sink) subjected to a net longitudinal compressional
+23. A diatomic gas with rigid molecules does force F, its length remains unchanged. The
+10 J of work when expanded at constant coefficient of volume expansion, of the
+pressure. What would be the heat energy material of the rod, is (nearly) equals to :
+absorbed by the gas, in this process ?
+2 2
+(1) 353 (2) 40 J (1) F/(3ar2YT) (2) 3F/(ar?YT)
+(3) 25 J (4) 30 J (3) 6F/(mr? YT) (4) 9F/(nr2YT)
+Official Ans. by NTA (1) Official Ans. by NTA (2)
+; ; 7
+Sol. For a diatomic gas, C, = 7R
+. . ; Sol.
+Since gas undergoes isobaric process
+=> AQ =nC,AT
+Also, AW = nRAT = 10J(given) L
+7 7
+. AQ= ne RAT = 5 (RAT) = 35 J
+24. A small speaker delivers 2 W of audio output. <r?
+At what distance from the speaker will one
+detect 120 dB intensity sound ? [Given
+reference intensity of sound as 10-!2W/m2] *: Length of cylinder remains unchanged
+(1) 10 cm (2) 30 cm
+(3) 40 cm (4) 20 cm F _({F
+SO A 7 A
+Official Ans. by NTA (3) Compressive Thermal
+Sol. Loudness of sound is given by
+F
+I Lis intensity of sound —; = YaT
+dB = 10 log I, Up is reference intensity of sound mm
+(co is linear coefficient of exp ansion)
+I
+“ 120 = 10 oe
+0
+_F
+=> 1=1 Wm OS VT ay?
+P 2
+Also T= 73a .The coefficient of volume expansion y = 3a
+, |= = |= 0.399 40 Ff
+“TS Van Von mam om “ Y= 3 y Tar
+JEE Exam Solution www.esaral.com 8
+\ a
+wSa fa JEE | NEET | Class 8 - 10 Download eSaral APP-_ BP EY
+26. Three particles of masses 50 g, 100 g and 150 g | 27. An electron, moving along the x-axis with
+are placed at the vertices of an equilateral an initial energy of 100 eV, enters a region
+triangle of side 1 m (as shown in the figure). of magnetic field B=(1.5x10°T)k at S
+The (x, y) coordinates of the centre of mass will ;
+be - (See figure). The field extends between x = 0
+and x = 2 cm. The electron is detected at the
+Xx point Q on a screen placed 8 cm away from the
+| .gm; = 150g point S. The distance d between P and Q
+(on the screen) is :
+(electron's charge = 1.6 x 10-19 C, mass of
+lectron = 9.1 x 10-31 k
+50 g=m, A 60° : m, = 100¢ ereciron * 8)
+0 0.5m 1.0m a ‘)
+a d
+7.3 135 “
+(1) |p5™_ ™ (2) |-g ™p™ a |
+S P
+7 V3 37 ‘e
+(3) pm 4 ™ (4) gD <€2cm>
+8 cm
+Official Ans. by NTA (3) (1) 12.87 cm (2) 1.22 cm
+(3) 11.65 cm (4) 2.25 cm
+Official Ans. by NTA (1)
+Y
+mv
+150g = (1/2,,/3/2) Sol. R= B
+2m (KE)
+Sol. i =" B
+50 g=m, [A 60° : m, = 100g q
+0 0.5m 1.0m
+R= 2x9.1x 107! x (100 x1.6x107!’)
+- 1.6x10° x1.5x107
+The co-ordinates of the centre of mass R = 2.248 cm
+oe tsox| $9 j }ss00%%
+6. = he
+300
+7 _ 7 v3. oe
+m™ 12 A J P55 U
+t
+7 VB
+“. Co-ordinate fade Seem
+12 4
+8 cm
+JEE Exam Solution www.esaral.com 9
+\ coon
+wSa fa JEE | NEET | Class 8 - 10 Download eSaral APP. BP EG
+7 Sol. Modulation index is given by
+sin 0 = ———
+2.248 A 2
+m=—™ =—=0.5
+Qu A, 4
+tan 0 = —_ . oo
+TU & (a) carrier wave frequency is given by
+5 U = 2nf,=2x 104 2
+ie = f, = 10 kHz
+, (b) modulating wave frequency (f,,)
+QU = 11.69 2nf,, = 2000 x
+PU = R(1 — cos 8) —> f, =1 kHz
+d ~ a lower side band frequency => f, — fy
+08 Me ate navi = 10 kHz — 1 kHz = 9 kHz
+, plane electromagnetic wave having a 30. In the given circuit, the charge on 4 LF
+frequency v = 23.9 GHz propagates along the it Hb
+capacitor will be :
+positive z-direction in free space. The peak P m
+value of the electric field is 60 V/m. Which
+among the following is the acceptable a 1 uF
+magnetic field component in_ the H 5 uF
+electromagnetic wave ? it
+(1) B=2x10’ sin(0.5x10°z+1.5x10"'t)i
+3 pF
+(2) B=2x107 sin(1.5x107x +0.5x10"'t)j
+. r 10V
+(3) B=2x10 7 sin(0.5x10°z-1.5x10"'t)i
+(4) B=60sin(0.5x10°x +1.5x10!'t)k (1) 5.4 pC (2) 24 uC
+Official Ans. by NTA (3) (3) 13.4 uc (4) 9.6 pC
+Sol. Magnetic field when electromagnetic wave Official Ans. by NTA (2)
+propagates in +z direction
+. 2.4 uF
+B = By sin (kz — at) 4 uF 6 uF q,
+where ab
+. 60, are Sol. 3 uF > q 3 UF
+07 3x10° _ x
+10 V 10V
+Qn 3
+k= 4, 7 09x10 So total charge flow = q = 5.4 pF x 10V
+w = Inf = 1.5 x 1011 = a BC |
+29. In an amplitude modulator circuit, the carrier The charge will be distributed in the ratio of
+wave is given by, capacitance
+C(t) = 4 sin (20000 xt) while modulating signal q, 24 4
+is given by, m(t) = 2 sin (200 nt). The values > qo ~ 30°°~5
+of modulation index and lower side band
+frequency are : “ 9X=54yC > X=6yuC
+(1) 0.5 and 9 kHz (2) 0.5 and 10 kHz “. charge on 4 WF capacitor
+(3) 0.3 and 9 kHz (4) 0.4 and 10 kHz will be = 4X = 4 x 6 pC
+Official Ans. by NTA (1) = 24 uC
+JEE Exam Solution www.esaral.com 10
+

@@ -1,0 +1,315 @@
+\ pom
+WS alfa | JEE | NEET | Class 8 - 10 Download eSaral APP-_ BP EY
+FINAL JEE—-MAIN EXAMINATION — JANUARY, 2019
+Held On Thursday 10th JANUARY, 2019
+TIME: 2:30 AM To 5:30 PM
+1. If the point (2, a, B) lies on the plane which passes | Sol. f(x) = sin|x|-|x| + 2(x — 1) cosx
+through the points (3, 4, 2) and (7, 0, 6) and is ‘. sin|x| — |x| is differentiable function at x=0
+perpendicular to the plane 2x — 5y = 15, then 2a k=6
+— 3B is equal to :- 4. Let the length of the latus rectum of an ellipse with
+(1) 5 (2) 17 (3) 12 (4) 7 its major axis along x-axis and centre at the origin,
+Ans. (4) be 8. If the distance between the foci of this ellipse
+Sol. Normal vector of plane is equal to the length of its minor axis, then which
+one of the following points lies on it ?
+ee (1) (43, 2V3) (2) (4V3, 2v2)
+=|2 -5 0 = -4(5i+2}-3k)
+4-4 4 (3) (4,/2, 2v2) (4) (4V2, 2V3)
+. ; Ans. (2)
+equation of plane is 5(x—7)+ 2y—3(z- 6) = 0
+5x + 2y —-3z=17 2
+; . 2b
+2. Let aand f be the roots of the quadratic equation | Sol. —— =8 and 2ae =2b
+x2 sin 8 — x (sin 9 cos 8+ 1) + cos 0 =0 a
+=( . (-1)")
+° a, Vo b 1
+(0 <0 < 45°), and a < B. Then d\° eR >? =e and 1 =e Se=
+is equal to :-
+1 1 + p=4/2 anda=8
+d) 7 +7.
+l1—cosO 1+sin0
+2 —! jt ti f ellipse i xy Ly
+(2) 1+cos@ 1-sin®@ secon OPES “64” 32
+1 1
+(3) T-cos0 1asind 5. If the area of the triangle whose one vertex is at
+1 1 the vertex of the parabola, y? + 4(x — a2)=0 and
+() T0080 1osind the other two vertices are the points of intersection
+Ans. (1) of the parabola and y-axis, is 250 sq. units, then
+Sol. D = (1+ sin®@ cos0)?4sinOcos0= (1—sin8 cos@)2 a value of ‘a’ is :-
+=> roots are B = cosecO and a = cos0 (1) 575 ~— (2) (10)? (3). 5(2"8)_ (4) 5
+Sloe A) ] Zooey -anoy | O
+> a" +)—-—]| |=) (cos@) + > (sin
+n=0 B n=0 n=0 Sol. Vertex is (a2,0)
+1 1 y* = -(x — a) and x = 0 => (0, +2a)
+=————__ + ———_
+l-cos®@ 1+sin@ 1 ta (a?) =250
+3. Let K be the set of all real values of x where the Area of triangle is = 2 a(a ) 7
+function f(x) = sin |x| — |x| + 2(x — 7) cos |x| is not
+differentiable. Then the set K is equal to :- >a’ =125 ora=5
+(1) {x} (2) {0}
+(3) @ (an empty set) (4) {0, x}
+Ans. (3)
+JEE Exam Solution www.esaral.com 1
+\ —
+wSa fa | JEE | NEET | Class 8 - 10 Download eSaral APP-_ BP EG
+‘6 The int ; i dx Is: Ans. (Bonus)
+, nL. sin 2x (tan’ x + cot? x) “quae 1-x O<x<l
+1 Ix - 1| x ~
+1 (Ean J} Sol. f(x)= a ~ x «xed
+(1) 10 [ 4 9/3 ) — x21
+1m an! (— J] ! °
+2) 3\4 33)
+© yo TI 0)
+—tan | —= H x
+4 50 9/3
+Ans. (1) => f(x) is not injective
+nl4 dx but range of function is [0,)
+t= | — . - le .
+Sol. J sin 2x(tan° x +cot? x) Remar : If co-domain is [0,00), then f(x) will be
+surjective
+1° tan? x sec? xdx 9. Let S = {1, 2, ......, 20}. A subset B of S is said
+I= 5 J a) ~Put tandx =t to be "nice", if the sum of the elements of B is 203.
+216 (1 + tan x) Then the probability that a randomly chosen subset
+of S is "nice" is :-
+jo f dt (1/m ot 6 5 4 7
+10,7140 10\4 9/3 QD 50 Qs B50 A 50
+) Ans. (2)
+7. Let (x + 10)90 + (x — 10) = ay +. a,x +a,x2+..... | Sol 7,
+1,6 5
+ao 2,5 P=
++ a5, x>9, for all xeR, then ~~ is equal to:- ° 2
+ao 3,4
+(1) 12.50 (2) 12.00 (3) 12.75 (4) 12.25 12,4
+x—-3 +1 z-6
+Ans. (4) 10. Two lines a-* Yt and
+Sol. (10 + x)5° + (10 — x)59 1 3 -l
+= = +5 —2 —3
+=> ay = 2.50C 1048, ay = 2.10% AY? a per 5 a= 4 intersect at the point R. The
+a, ~C reflection of R in the xy-plane has coordinates :-
+2 =— =12.25
+a 10 (1) (2, 4, 7) (2) 2, 4,7)
+; fi (3) (2, -4, -7) (4) (2, -4, 7)
+8. Let a function f : (0, 0) — (0, 0) be defined by Ans. (3)
+f(x) = 4]. Then f is :- Sol. Point on L, (A + 3, 34-1, -2 + 6)
+| x Point on L, (7u — 5, —-6u + 2, 4p. + 3)
+(1) Injective only 4327-5 _@
+(2) Not injective but it is surjective 3. -1=-6p +2 (ii) > A =-1, pal
+" Nera en as well as seein’ point R(2,-4,7)
+(4) Neither injective nor surjective Reflection is (2,-4,-7)
+JEE Exam Solution www.esaral.com 2
+\ om
+WS alfa | JEE | NEET | Class 8 - 10 Download eSaral APP BP EY
+
+11. The number of functions f from {1, 2, 3, ..., 20}
+onto {1, 2, 3, ....., 20} such that f(k) is a multiple 1 in a) =x+h given y(1)=1
+of 3, whenever k is a multiple of 4, is :- 2 \ln-xty
+(1) (15)! x 6! (2) 56x 15 1
+(3) 5! x 6! (4) 65 x (15)! sy in(Ij=1th a= -l
+
+Ans. (1) 1
+
+Sol. f(k) =3m (3,6,9,12,15,18) = 10 XY) o0-1
+fork=4,8,12,16,20  6.5.4.3.2 ways ~XFY
+For rest numbers 15! ways _
+
+* = -¢n| =**¥ |~2(x-1)
+Total ways = 6!(15!) l+x-y
+
+12. Contrapositive of the statement 14. Let A and B be two invertible matrices of order
+"If two numbers are not equal, then their squares 3 x 3. If det(ABAT) = 8 and det(AB-!) = 8, then
+are not equal." is :- a . _ ,
+
+(1) If the squares of two numbers are equal, then det (BA™' BM) is oe to: '
+the numbers are equal. D1 2) — = 4) 1
+(2) If the squares of two numbers are equal, then (1) 16 2) 16 B) 4 4)
+the numbers are not equal. Ans. (2)
+(3) If the squares of two numbers are not equal, A 1
+then the numbers are equal. Sol. |A[2.|B| = 8 and l4l =8 => |A|=4 and \B -—
+(4) If the squares of two numbers are not equal, |B| 2
+then the numbers are not equal. 11 1
+
+Ans. (1) .. det(BA7!.BT) “4° “16
+
+Sol. Contrapositive of p > q is ~q > ~p x+1 _————
+
+13. The solution of the differential equation, 15. If J nx] dx = f(x)V2x -1+C , where C is a
+d . . . l :
+oy _ (x—y)?, when y(1) = 1, is :- constant of integration, then f(x) is equal to
+dx 1 1
+
+(1) 7x +4) (2) 7+)
+1 27Y}_ 3 3
+(1) log, =2(y-1) 2 2
+2-x
+(3) {(«+2) (4) {(«-4)
+2-x 3 3
+(2) log. Q-y =X-y Ans. (1)
+Sol. J2x-1=t>2x-1=t? > 2dx = 2tdt
+~log |LEX=Yl ix gy 2
+(3) “|l-x+y +1
+l1-x+y freien =f tat = fa
+(4) —log, | lexoy | = 2(x -1) J2x-1 t 2
++xX-y
+Ans. (4) e
+d d =-|~ 43 =*(t?+9)+c
+Sol x-y=t> 2=1-= 2\ 3 6
+" dx dx
+dt_ dt =V2x-1 oxaly9 +c=V2x-1 x+4 +¢
+s1- Hee sj = fia Y 6 3
+dx 1-t
+x+4
+a1 in iit =xt+ir = f(x)= 3
+2 1-t
+JEE Exam Solution www.esaral.com 3
+\ om
+wSa fa | JEE | NEET | Class 8 - 10 Download eSaral APP-_ BP EG
+16. A bag contains 30 white balls and 10 red balls. 16
+balls are drawn one by one randomly from the bag y
+with replacement. If X be the number of white balls (2,5)
+drawn, the ____meanof X is equal \
+on standard deviation of X ar) 4,6) 0)
+, Sol. i
+4V3
+(1) 4 (2) 3 (3) 4/3 (4) 3V2
+Ans. (3) 4x—y=3!
+Sol bability of getti hite ball 30 r 1/5 37
+ol. p (probability of getting white ball) = 40 Area = f(x +t)ax-3{F (9-2
+4 2\4 24
+1
+=— andn=16 ae mn n n .
+4 4 20. Let J3i+ j,1+-/3] and Bi + (1—f)jrespectively
+16 3 2 be the position vectors of the points A, B and C
+mean =np = 10.7 = . 7 ;
+4 with respect to the origin O. If the distance of C
+and standard diviation from the bisector of the acute angle between OA
+3
+d OB is 7, then th f all ible val
+= fapq = 634-3 an is “75 > then the sum of all possible values
+4 4 of B is :-
+17. Ifina parallelogram ABDC, the coordinates of A, (1) 2 (2) 1 (3) 3 (4) 4
+B and C are respectively (1, 2), (3, 4) and (2,5), | Ans. (2)
+then the equation of the diagonal AD is:- Sol. Angle bisector is x — y = 0
+(1) 5x +3y-11=0 (2)3x-5y+7=0
+(3) 3x +5y—-13=0 (4) 5x -3y+1=0 IB-(1-B)| 3
+=> ———————— =—_—
+Ans. (4) J2 V2
+Sol. co-ordinates of point D are (4,7)
+; . _ =>|2B-1]=3
+=> line AD is 5x -3y+1=0
+18. Ifahyperbola has length of its conjugate axis equal => PB =2or-1
+to 5 and the distance between its foci is 13, then
+. a-—b-c 2a 2a
+the eccentricity of the hyperbola is :-
+2b b-c-a 2b
+21. If
+13 13 13
+(1) 2 (2) — (3) => (4) — 2c 2c c-a-b
+6 8 12 =(at+b+c)(x+a+b+4+c)?, x # 0 and
+Ans. @ a+b +00, then x is equal to =
+Sol. 2b =5 and 2ae = 13 a+b+c #0, then x is equal to :-
+95 169 (1) (a+b+c) (2) 2(a+b +c)
+b2 = a(e2-1)> aoa (3) abc (4) -2(a + b +c)
+Ans. (4)
+13
+>a=6 eT a-—b-c 2a 2a
+19. Thearea (in sq. units) in the first quadrant bounded | Sol. 2b b-c-a 2b
+by the parabola, y = x? + 1, the tangent to it at the 2c 2c c—a—b
+point (2, 5) and the coordinate axes is :- R,; > R, +R, +R;
+14 187 37 8 at+tb+c a+b+c a+b+c
+) > Qa, Oa 3
+=| 2b b-c-a 2b
+Ans. (3) 2c 2c c—a-—b
+JEE Exam Solution www.esaral.com 4
+\ vm
+wSa fa | JEE | NEET | Class 8 - 10 Download eSaral APP-_ BP EG
+1 0 0 g*-—c=4a2 > c=(g° —4a’)
+=(a+b+c)/2b —(a+b+c) 0 Putting in equation (1)
+2c 2c c-a-b => db? + 4f + g2 — 4a2 =0
+=(a+bt+c)\(at+b+c) => x? + 4y + 4(b2 — a2) = 0, it represent a parabola.
+>x=-2(a+btc) 24. If 19th term of a non-zero A.P. is zero, then its
+22. LetS,=1l+q+q?+....... + q? and (49th term) : (29th term) is :-
+2 n . . .
+nr, =14(444),(a44) bance (SH) (1) 3:1 (2)4:1 (3) 2:1 (41:3
+2 2 2 Ans. (1)
+where q is a real number and q # 1. | Sol. a+18d=0 .(1)
+If mci + 101C,.S, +i 101C 191-5100 = AT 100; a + 48d ~18d + 48d 3
+then o is equal to :- a+ 28d ~ Tea 428d “7
+(1) 2100 = (2)200 (3) 2» (4) 202 ar —
+Ans. (1) f(x) = x d-x
+Sol. 101C, + 101C5S, +i + 101C 915100 25. Let (x)= Ia? +x? a Ih? +(d—x)y ? xeR,
+= aT
+101C, S101C,(1 +) + MIC (1 +q+q2) 4 where a, b and d are non-zero real constants.
+vee $ OIC (AL + q to... + 00) Then :-
+(1) f is a decreasing function of x
+l+q 101 (2) f is neither increasing nor decreasing
+1- 7 function of x
+= 20° _ a (3) f' is not a continuous function of x
+(1—q) (4) f is an increasing function of x
+= HC CL — gq) + TIC (1 — q?) + Ans. (4)
+eeeee + 101C 19,1 —_ ql0l)
+101 x d-x
+1+ So. f(x)=— - >
+=2a{ 1-(449) ) *) Va’ +x? fb? +(d-x)
+2 2
+= (211 — 1) — (1 +g)! - 1) f'(x)- —* + = > 0vxer
+2 2\ 2 2\
+101 (a +X ) b’ +(d-x)
+l+q
+=2a| 1-| ——
+2 f(x) is an increasing function.
+101 101 26. Let z be a complex number such that
+101 l+q l+q
+= 2 | 1- > =2a| 1- a \z| + z= 3 +i (where i= ./_] ). Then |z| is equal
+> g = 2100 to :-
+23. A circle cuts a chord of length 4a on the x-axis
+and passes through a point on the y-axis, distant (1) > (2) 41 (3) 34 (4) >
+2b from the origin. Then the locus of the centre 4 4 3 3
+of this circle, is :- Ans. (4)
+(1) A hyperbola (2) A parabola Sol. |z)+z=3+i
+(3) A straight line (4) An ellipse z =3-[2)+i
+Ans, (2) 0 a Let 3 — |z] =a > [|= 3 —a)
+Sol. Let equation of circle is
+x2 + y2 + 2fx + 2fy +e =0, it passes through > z=a+i=|z)=Va' +1
+(0, 2b)
+=> 0+ 4b? + 2g x0+4f+c=0 30 402-bacawtloaneet
+=> 4b?+4f+c=0 . (1) 6 3
+2g? -c =4a ...ii) )7|=3-4 =>
+3 3
+JEE Exam Solution www.esaral.com 5
+\ ar
+wSa fa JEE | NEET | Class 8 - 10 Download eSaral APP-_ BP EY
+27. All x satisfying the inequality 29. Let x, y be positive real numbers and m, n positive
+(cot-! x)?— 7 (cot-! x) + 10> 0, lie in the interval:- integers. The maximum value of the expression
+(1) (x0, cot 5) U (cot 4, cot 2) x™y"
+(2) (cot 5, cot 4) (1+ x°™) (l+y’") 1S --
+(3) (cot 2, 0)
+1 1 m+n
+(4) (0, cot 5) U (cot 2, 0) (1) = (2) — (3) —— (41
+2 4 6mn
+Ans. (4)
+Sol. cot-!lx>5, cot-lx <2 Ans. (2)
+=> x <cot5, x > cot2 mon
+S l ee A = tT < 1
+b+c cta atb ol. 2m on) =
+28. Given ——=—— =—— for a AABC with (1+x™™)(L+y"*) (ym, Tye, b) 4
+11 12 13 x™ y"
+cosA cosB_ cosC using AM > GM
+usual notation. If ~~ =~, =—__., then —
+a B Y
+li xcot(4x)
+the ordered triad (a, B, y) has a value :- 30.0 sin? x cot?(2x) is equal to :-
+(1) (3, 4, 5) (2) (19, 7, 25)
+(3) (7, 19, 25) (4) (5, 12, 13) OF Ole Oe ©
+28. Ans. (3) 2
+tan“ 2x 2
+Sol b+c=1lA,c+a=12A,a+b= 130 3 x] ——,— |4x
+. x tan’ 2x . 4x
+>a=7h, b= 6A, c= 5A lim — —— = lim a. = 1
+: , Sol. <>°tan4xsin’x °° (tan4x sin’?x | 5
+(using cosine formula) —— |4x| —,— |x
+4x x
+1 1
+cosA =—,cosB =) osc _>
+5 35 7
+a:B:y>7: 19:25
+JEE Exam Solution www.esaral.com 6
+

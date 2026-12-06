@@ -1,0 +1,302 @@
+’Saral
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP B acd
+FINAL JEE-MAIN EXAMINATION - JULY, 2022
+Held On Monday 25 July, 2022
+TIME :9:00 AM TO 12:00 NOON
+SECTION-A 3. The depression in freezing point observed for a
+1. SO,Cl, on reaction with excess of water results formic acid solution of concentration 0.5 mL L" is
+into acidic mixture 0.0405°C. Density of formic acid is 1.05 g mL".
+SO.Cl, + 2H,0 — H,SO,+ 2HCl The Van't Hoff factor of the formic acid solution is
+16 moles of NaOH is required for the complete nearly : (Given for water k= 1.86 K kg mol ')
+neutralisation of the resultant acidic mixture. The (A) 0.8 (B) 1.1
+number of moles of SO,Cl, used is : (C) 1.9 (D) 2.4
+(A) 16 (B) 8 Official Ans. by NTA (C)
+(c)4 (D) 2 Ans. (C)
+_ -l
+Official Ans. by NTA (C) Bal. [HCO = 0.5 aa
+-1 .
+Ans. (C) = (0.5 ml x 1.05 g ml) HCOOH in 1L
+Sol. Let n(SO2Cl,) = x moles = 0.525 g HCOOH in IL
+0.525 / 46
+“. n(H)SOx) = x, n(HCl) = 2x m= (0.525146) sno [Assuming dilute solution]
+=> n(Ht+) = 4x e
+For Neutralisation . AT, =iK,m> i= AT, = 0.0405 x 46 =1.9
+. - k,m_ 1.860.525
+= n(H') = n(OH )
+=> 4x = 16 4, 20 mL of 0.1 M NH,OH is mixed with 40 mL
+of 0.05 M HCl. The pH of the mixture is
+>x=4
+. . . nearest to:
+2. Which of the following sets of quantum numbers is
+(Given: K,(NH,OH) = 1 x 10°, log 2 = 0.30,
+not allowed ?
+1 log 3 = 0.48, log 5 = 0.69, log 7 = 0.84,
+A)n=3,1=2,m,=0,s=+-
+(A)n=3,1=2,m=0,s=+5 log 11 =1.04)
+(B) n=3,1=2,m=-2,s=+5 (A) 3.2 (B) 4.2
+(C)n=3,1=3,m=-3, s=—+ (C) 5.2 (D) 6.2
+1 Official Ans. by NTA (C)
+(D) n= 3,1=0, m= 0, s=—> Ans. (C)
+Official Ans. by NTA (C) Sol. NH,OH + HCl — NH,CI+H,0
+Ans. (C) mmole 2 2
+Sol. 1=0, 1,2...... (n—1) - - 2 mmole
+“ forn=3 2mmole 1
+(we; ]=2mmele 1
+1=0, 1,2 60 ml 30
+> 1=3, K —pK,—-logC 14—5+1.48
+pH = PAw 7 Py T108K _ PT OTE AS _ 5 94
+not possible for n = 3 2 2
+JEE Exam Solution www.esaral.com 1
+wSaral |
+JEE | NEET | Clas 8 - 10 Download eSaral APP |} ES
+5. 9. Choose the correct order of density of the alkali
+Match List - I with List - II metals :
+List - I List - II
+(A) N,(g) +3H,(g) > 2NH,(g) ) Cu (A) Li< K < Na<Rb<Cs
+(B) CO(g) +3H,(g) > CH,(g) +H,0(g) = (),_- Cu/ZnO -Cr,0, (B) Li< Na<K<Rb<Cs
+(C) CO(g)+H,(g) > HCHO(g) (Il) Fe,O,+K,0+Al,0,
+(D) CO(g) +2Hy(g) + CH,OH(g) (Vv) Ni (C) Cs<Rb<K<Na<Li
+Choose the correct answer from the options given (D) Li< Na<K<Cs<Rb
+below: Official Ans. by NTA (A)
+(A) (A) - (ID, (B) - IV), (C) - @, (D) - HD Ans. (A)
+(B) (A) - (ID, (B) - @), (©) - (IV), (D) - CI) Sol. Factual
+(C) (A) - (IID, (B) - (IV), (C) - (1), (D) - (ID 10. The geometry around boron in the product 'B'
+(D) (A) - CIID, (B) - (D, (C) - (IV), (D) - dD formed from the following reaction is
+Official Ans. by NTA (C) BF, + NaH —0K_ A +NaF
+Ans. (C)
+A+NMe, >B
+Sol. Factual
+6. The IUPAC nomenclature of an element with (A) trigonal planar (B) tetrahedral
+electronic configuration [Rn]5f\“6d'7s’ is : (C) pyramidal (D) square planar
+(A) Unnilbium (B) Unnilunium Official Ans. by NTA (B)
+(C) Unnilquadium (D) Unniltrium Ans. (B)
+Official Ans. by NTA (D) Sol. BF, +NaH—* > BH, + NaF
+Ans. (D) (diborane)
+Sol. Atomic Number 103 B,H, +NMe, ——>2|BH, < NMe, |
+7. The compound(s) that is(are) removed as slag “yminelriealcteavage
+during the extraction of copper is : |
+M
+(1) CaO (2) FeO ut XY’ ©
+(3) ALO; (4) ZnO H \ are
+e
+(5) NiO
+. . 11. The interhalogen compound formed from the
+Choose the correct answer from the options given
+below : reaction of bromine with excess of fluorine is a :
+(A) (3) (4) Only (B) (1), (2), (5) Only (A) hypohalite (B) halate
+(C) (1), (2) Only (D) (2) Only (C) perhalate (D) halite
+Official Ans. by NTA (D) Official Ans. by NTA (B)
+Ans. (D) Ans. (B)
+Sol. FeO+Si0, > FeSiO; Sol. Br, +5 F, + 2BrF, —th° }HBrO, (Forms bromate)
+(excess)
+8. The reaction of H,O, with potassium .
+; i ; 12. The photochemical smog does not generally
+permanganate in acidic medium leads to the .
+. . contain :
+formation of mainly:
+(A) Mn2* (B) Mn* (A) NO (B) NO,
+(C) Mn** (D) Mn* (C) SO, (D) HCHO
+Official Ans. by NTA (A) Official Ans. by NTA (C)
+Ans. (A) Ans. (C)
+Sol. Factual
+Sol. H,O,+MnO;—> Mn +0, (unbalanced) .
+JEE Exam Solution www.esaral.com 2
+wSaral .
+JEE | NEET | Clas 8 - 10 Download eSaral APP B
+13. A compound 'A' on reaction with 'X' and 'Y | 15. Which one of the following reactions does not
+produces the same major product but different by represent correct combination of substrate
+product ‘a' and 'b'. Oxidation of 'a’ gives a and product under the given conditions ?
+substance produced by ants. oO oO
+x GHs Cis Cl Hp H
+a+O=C-—CH)—C-—CH, (A) ——_
+a aa cH Pd.BaSO,
+H,C=C—CH,—C-CH, me
+cu TF 9
+Sanne sn Y_. b+0= C-CH;~C-CHs CN
+CH; (B) (i) DIBAL-H H
+(ii) H,O
+‘X’ and ‘Y’ respectively are :
+Oo
+(A) KMn0O,/H' and dil. KMnO,, 273 K CO,CHy
+(B) KMnO,,(dilute), 273 K and KMn0,/H* (©) Sr oo Ate, "
+il 2
+(C) KMnO,/H' and O3, H,O/Zn 5
+D) 03, H,O/Zn and KMnO,/H™
+(D) O3, Hp 4 (D) OH (i) NayCr,0, H
+Official Ans. by NTA (D) (i) SO, H,0"
+Ans. (D) Official Ans. by NTA (D)
+Sol. Ans. (D)
+Oo Ba HC O
+7 aly oo |
+44 OH .
+os = og @ cH, Sol. OH is formed
+H,C=C-CH,—C—cH,
+i ar os
+“eS nt +0=t-ct,—¢—n,
+@* i 16. An organic compound 'A' on reaction with NH;
+foll heati i B. Which
+14. Most stable product of the following reaction is: ollowed by heating gives compound B. Which on
+ox further strong heating gives compound C
+aC (i) Hyc  \-s,. Pyridine (CsH;NO,). Compound C on sequential reaction
+ayneNy rane with ethanolic KOH, alkyl chloride and hydrolysis
+a with alkali gives a primary amine. The compound
+1 Ais:
+(A) “aC @ ~ 1 :
+= CHO
+3 OOK
+CHO
+CN i CHO
+: B
+(C) (D) cg (8) Cl
+a COOH
+, 0X
+Official Ans. by NTA (B) CooH
+Ans. (B) CHO
+Sol.
+. oO
+OTs CN OH
+HC hoo cH, SNP .
+3 > H,C a HC Official Ans. by NTA (C)
+Ans. (C)
+CN
+JEE Exam Solution www.esaral.com 3
+wSaral "
+JEE | NEET | Clas 8 - 10 Download eSaral APP Ss acd
+Sol. Gabriel Pthalimide reaction 18. During the denaturation of proteins, which of these
+COOH NH, CONH 2 structures will remain intact ?
+_ .
+coon A conn (A) Primary
+2
+(A) (B) (B) Secondary
+(C) Tertiary
+| strong heating (D) Quaternary
+i j/ Official Ans. by NTA (A)
+KOH Ans. (A)
+N- K<«*— NH
+( EtOH \ Sol. Primary structure remains intact during
+O (C) 0 denaturation of proteins
+S.2 |r 19. Drugs used to bind to receptors, inhibiting its
+O
+natural function and blocking a message are
+8g 8
+OH ~
+N-R ———s» RNH, called :
+H,O
+\ (A) Agonists
+O .
+. . . (B) Antagonists
+17. Melamine polymer is formed by the condensation
+; C) Allosterists
+of
+HN 7 NH, (D) Anti histaminists
+a
+¥ TT + ERR Official Ans. by NTA (B)
+SY
+(A) W Ans. (B)
+NE Sol. Factual
+H)N Sr NH) 20. Given below are two statements :
+B) Nx  N + HCHO Statement I : On heating with KHSO,, glycerol is
+L dehydrated and acrolein is formed.
+2
+Statement II : Acrolein has fruity odour and can
+HN NH
+. . 4 READ be used to test glycerol's presence.
+C Choose the correct option.
+(C) P
+NH, (A) Both Statement I and Statement II are correct.
+NH, (B) Both Statement I and Statement II are incorrect
+A
+C) Statement I is correct but Statement II is
+HCHO
+N ~
+(D) " incorrect.
+NH) (D) Statement I is incorrect but Statement II is
+Official Ans. by NTA (A) correct.
+Ans. (A) Official Ans. by NTA (B)
+H>N N NH Ans. (C)
+Sol. Melamine : a Sol. Acrolein has a pungent, suffocating odour.
+NH, Acrolein is used to detect presence of glycerol
+Formaldehyde HCHO
+Melamine formaldehyde Resin is melamine
+polymer
+JEE Exam Solution www.esaral.com 4
+Vw
+“e S a fa | JEE | NEET | Clas 8 - 10 Download eSaral APP |} ES
+SECTION-B SoL E=E°- 2.303 RT logQ
+1. Among the following species nF
+No, No’, Ny, N>2, On, On", Or, On?” Here, E=+0.801V, E° = 0.008 — (0.763)
+the number of species showing diamagnetism is = 40.771 V
+Official Ans. by NTA (2) 0.801 = +0.771 “ne log107
+Ans. (2) sn=4
+Sol. Diamagnetic species are: Nz, 02 5. The half life for the decomposition of gaseous
+2. The enthalpy of combustion of propane, graphite compound A is 240 s when the gaseous pressure
+and dihydrogen at 298 K are: —2220.0 kJ mol’, — was 500 Torr initially. When the pressure was 250
+393.5 kJ mol! and —285.8 kJ mol" respectively. Torr, the half life was found to be 4.0 min. The
+The magnitude enthalpy of formation of propane order of the reaction is....... (Nearest integer)
+(C3Hg) is.........kJ mol’. (Nearest integer) Official Ans. by NTA (1)
+Official Ans. by NTA (104) Ans. (1)
+Ans. (104) Sol. (t12)s00 tor = 240 sec =4 min.
+(ti/2 )250 tor = 4 min.
+Sol. 3C(,,) + 4H () > CsA. ty oa
+=—103.7 kJ mol AS ti is independent of initial pressure. Hence,
+3. The pressure of a moist gas at 27°C is 4 atm. The order is Ist order.
+volume of the container is doubled at the same | © Consider the following metal complexes :
+temperature. The new pressure of the moist gas is [Co(NH3)]”"
+.... 107 atm. (Nearest integer) [CoCKNHS)3]"
+(Given : The vapour pressure of water at 27°C is [Co(CN)o] 34
+0.4 atm) [Co(NHs)s(H20)] .
+The spin-only magnetic moment value of the
+Official Ans. by NTA (22) complex that absorbs light with shortest
+Ans. (22) wavelength is B.M. (Nearest integer)
+Sol. [ Peas |, +VP.=4 Official Ans. by NTA (0)
+Ans. (0)
+[ Peas J, =4-0.4=3.6 1
+Sol. A, «< —
+As volume is doubled, [ Peas |. = 1.8 atm A _—
+Here, CN’ being SFL will have maximum CFSE
+New Total Pressure = 1.8 + 0.4 = 2.2 atm So, [Co(CN)«]*" will be dsp’, p= 0
+4. The cell potential for Zn|Zn”” (aq)||Sn*"|Sn is 0.801 | 7. Among Co™, Ti’, V** and Cr’“ions, one if used as
+V at 298 K. The reaction quotient for the above a reagent cannot liberate H, from dilute mineral
+reaction is 10. The number of electrons involved acid solution, its spin-only magnetic moment in
+in the given electrochemical cell reaction is.... .. gaseous state is ......B.M. (Nearest integer)
+(Given E°,, =-0.763V, E°.. =+0.008V Official Ans. by NTA (5)
+Zn?" |Zn Sn**|Sn Ans. (5)
+and 2303RT _ 0.06V ) Sol. Co” can’t liberate Hy.
+F It has d° configuration,
+Official Ans. by NTA (4) Number of unpaired electrons = 4
+Ans. (2) u= 4x6 =4.92 BM.
+JEE Exam Solution www.esaral.com 5
+wSaral
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP B
+8. While estimating the nitrogen present in an organic | 10. In the given reaction
+compound by Kjeldahl's method, the ammonia H3C @
+evolved from 0.25 g of the compound neutralized C-OFt En
+tt FA
+2.5 mL of 2 M H,SO,. The percentage of nitrogen
+. . . CHy-C—CH3
+present in organic compound is ...... . A
+Official Ans. by NTA (56) (Where Et is -C)Hs)
+Ans. (56) The number of chiral carbon/s in product A is
+1.4(N,V,
+Sol. %N=——__LAN) Official Ans. by NTA (2)
+massof organic compound
+1.4(2.5x2x2) -
+x2x
+%N =————__——— = 56 Sol.
+0.25 :
+9. The number of sp’ hybridised carbons in an acyclic i Os O
+~ VNa2
+neutral compound with molecular formula C,H;N ay — sie
+is : No %
+Official Ans. by NTA (1) H
+Ans. (0 or 1) 2 chiral carbons
+5-1
+Sol. DU= an-(24) =3
+2
+to
+sp°
+or
+CH, =C=CH=CH=NH
+Zero sp carbon
+JEE Exam Solution www.esaral.com 6
+

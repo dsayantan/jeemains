@@ -1,0 +1,406 @@
+e S ara | JEE | NEET | Class 8 - 10 Download eSaral APP DP EQ
+FINAL JEE-MAIN EXAMINATION — FEBRUARY, 2021
+Held On Wednesday 25th February, 2021
+TIME: 3:00 PM to 6:00 PM
+SECTION-A 3. The shortest distance between the line x — y = 1
+1. Let A be a3 x 3 matrix with det(A) = 4. Let R; and the curve x? = 2y is :
+denote the i" row of A. If a matrix B is obtained 1 1 1
+by performing the operation R, > 2R, + 5R; on qd) > (2) 2/2 (3) V2 (4) 0
+2A, then det(B) is equal to : .
+Official Ans. by NTA (2)
+(1) 16 (2) 80 (3) 128 (4) 64
+Official Ans. by NTA (4)
+Sol. |Al = 4 ~
+J —-y=1
+= 2Al = 23 x 4 = 32 gs an
+‘ B is obtained by R, > 2R, + 5R, Sol.
+= IBI = 2 x 32 = 64
+option (4)
+e2lo8e2x 4 5 —2lo8. 2x Shortest distance between curves is always along
+2. The integral Fear seine 7 ea sei x 792108 % dx ,x>0, common normal.
+Ito: d .
+ms equee® ¥ = slope of line =1
+(where c is a constant of integration) dx|,
+(1) log. |x? +5x-7l+c 1
+> Xo -] o. Yo = 9
+(2) 4log, |x? +5x-7l+c
+1
+1 > P(1.5]
+(3) qlog.lx? +5x-T +e 2
+(4) log. Vx? +5x-7+c 1-1-1
+*, Shortest distance = 2 __ - 1
+Official Ans. by NTA (2) - [yp +P 2/2
+3log, 2x 2log,2x
+ere ™™ + Sere
+Sol. lame + 5e lose x _ Te loge x dx, x>0 option (2)
+4. If a, B © R are such that 1 — 2i (here i2 = —1) is
+5 _ _ ay;
+(2x)° +5(2x) Ax? (2x +5) a root of z2 + az + B = 0, then (a — B) is equal
+= ge ote dx= | (x7 45 7" o
+x? (x? +5x (1) -3 (2) -7 (3) 7 (4) 3
+Official Ans. by NTA (2)
+d(x? +5x-7) Sol. -- a,B € R = other root is 1 + 21 .
+=4|—.—___* =4log, |x’ +5x-7|+c ao = —(sum of roots) = -(1 — 21+ 1 + 21) = -2
+(x +5x-7) B = product of roots = (1— 2i) (1 + 2i) =5
+“ a-B=-7
+option (2) option (2)
+JEE Exam Solution www.esaral.com 1
+e S =| r ‘al | JEE | NEET | Class 8 - 10 Download eSaral APP_ |B acd
+5. | Ahyperbola passes through the foci of the ellipse 3
+xy? Sol. cosx + cosy — cos(x + y) “5
+— +-— =1 and its transverse and conjugate axes
+25 16 o(xt+y x+y X-y
+coincide with major and minor axes of the ellipse, cos 2 ~ COS 7 “COS 7
+respectively. If the product of their eccentricities
+in one, then the equation of the hyperbola is : dd cog? [ xX ‘) 4 low [ xX ‘) -~0
+ey ey 4 2) 4 2
+(1) 99571 (2) 0 16 X+ 1 x-y)) 1 X—
+> cos $22) ——cos (25%) +—sin’ (2) =0
+ey? 2) 2 2 4 2
+(3) x2-y2=9 (4) 7s! -
+Official Ans. by NTA (2) 2
++ 1 -
+cos| ~~*¥ | =—=cos| ==*
+Pel f aS
+Sol.
+UY 1
+NZ | A =>x=y and cosx=— = cosy
+v3
+b? 3 .. Sin x =—
+For ellipse €, =,{1-—> = 2
+a . 1+ 3
+5 => sinx + Cosy = a_i
+e, ==
+for hyperbola ©, 3 option (2)
+Let hyperbola be 7. A plane passes through the points ACL, 2, 3), B(2, 3, 1)
+3 3 and C(2, 4, 2). If O is the origin and P is (2, —1, 1),
+= - o =] then the projection of OP on this plane is of length :
+a
+(1) 2 (2) 2 (3) (2 (4) 2
+*" it passes through (3,0) > 2 =] 7 3 1 5
+a, Official Ans. by NTA (3)
+>a=9 q?
+2
+=9 (2 - i =16 O
+; 7 1 j k
+“. Hyperbola is Normal to plane n=|1 1 -2
+2 2
+xy . 01 1
+—-—=l ... option 2.
+9 16 P aa
+=31-j+k
+3 —_—— A A A
+6. If0<x,y<zandcosx + cosy — cos(x + y) = % , then OP =2i1-j+k
+i : 6+1+1 8 . 2
+sinx + cosy is equal to : cos 0 = _ > sin@—./+
+1 143 Jovi1 66 \ 66
+() 2 (2) 2 .. Projection of Op on plane = oP) sin 0
+v3 1-3
+@) > (4) = {2
+11
+Official Ans. by NTA (2) option (3)
+JEE Exam Solution www.esaral.com 2
+e S =| fs | JEE | NEET | Class 8 - 10 Download eSaral APP. BP EY
+8. Ina group of 400 people, 160 are smokers and non- 4
+vegetarian; 100 are smokers and vegetarian and | 9- —_-cosec 2 cot '(5)+cos” (4) is equal to :
+the remaining 140 are non-smokers and vegetarian.
+Their chances of getting a particular chest disorder 56 65 65 15
+are 35%, 20% and 10% respectively. A person is Q) 33 (2) <6 3) 33 (4)
+chosen from the group at random and is found to .
+. . Official Ans. by NTA (2)
+be suffering from the chest disorder. The
+probability that the selected person is a smoker and a (3
+non-vegetarian is : Sol. cosec} 2 tan [2 ) tan (2
+(1) ! (2) i“ (3) 8 (4) °
+AS AS AS AS 5 3
+45 45 45 45 cosec an" (=) +tan! (2)
+Official Ans. by NTA (3)
+Sol. Consider following events (56 65
+=cosec| tan” | — |)/=— ont;
+A : Person chosen is a smoker and non 33 56 OPtion (2)
+vegetarian.
+10. If the curve x? + 2y? = 2 intersects the line
+B : Person chosen is a smoker and vegetarian. x + y = | at two points P and Q, then the angle
+C : Person chosen is anon-smoker and vegetarian. subtended by the line segment PQ at the origin is :
+E : Person chosen has a chest disorder q 1 n 1
+-1 -1
+(1) —+tan (+) (2) —- tan (+)
+Given 2 3 2 3
+160 100 140 T (4) ™ (4)
+P(A)=— P(B)=— P(C)=— 3) —-tan™ | — 4) —+tan™ | —
+(A) = 799. P0B)= Zag P&)= Z00 O45 4 5 4
+Official Ans. by NTA (4)
+pi E\_3> pfE\_ 20 pp Ej\_10
+A) 100 B) 100 C 100
+To find
+om Sol.
+E
+Pp} —
+(= |- P(A) W
+E p(aye(£ \+P(ayr( £]+P(c)P( &| Homogenising
+A B C
+x’ +2y? -2(x+y) =0
+160 35 => —-x’? —4xy =0> x’ +4xy =0
+—_____ x —__—
+_ 400 100
+160 35 100 20 140 10 ; __x
+—— x — + — x — +— x— Lines are x = 0 and Y=
+400 100 400 100 400 100 4
+- Angle b li == stant
+_ 28 .. Angle between lines 7 4
+= 45 option (3)
+option (4)
+JEE Exam Solution www.esaral.com 3
+e S =| fs | JEE | NEET | Class 8 - 10 Download eSaral APP. BP EY
+11. Th itive of th "If ill x x
+Son con en or the Statement » 14. The minimum value of f(x)=a* +a'* , where
+work, you will earn money" is : ;
+(1) You will earn money, if you will not work a,x € R and a > 0, is equal to :
+(2) If you will earn money, you will work (1) 2a (2) ava
+(3) If you will not earn money, you will not work 1
+(4) To earn money, you need to work (3) a+— (4)a+1
+a
+Official Ans. by NTA (3)
+Lo . Official Ans. by NTA (2)
+Sol. Constrapositive of p > q is ~qg > ~p
+; ; Sol. A.M. >G.M.
+=> If you will not earn money, you will not work.
+option (3) f(x) =a" 4a" =a" +4 >2Va
+x a*
+12. A function f(x) is given by f(x)=——,
+5* +5 z
+then the sum of the series 15. IfI,= [eot" x dx, then :
+(5) +S) +13] ++) is equal to :
+20 20 20 20
+19 49 29 39 (1) i are in G.P.
+(1) > (2) > (3) > (4) > I+], 1+], +],
+Official Ans. by NTA (4) (2) I, + Ty, 15 + Is, Iy + Ig are in A.P.
+So. f(x)=—— f(2-x)=—
+5° +5 5* +5 (4) 1 1 1 in AP
+—— > >: are in ALP.
+f@) + f2@—-x)=1 L+l, 1,41, 1+],
+=f 1 +f 2 + +f 39 Official Ans. by NTA (4)
+20 20 20 a ai
+(s 1 oF 39 seal § 19 2 +2 Sol. I, = [ cot” xdx = [ cot? x(cosec’x —1)dx
+~(" (20 20)) 20)“ 20)" * (20 na ne
+-j9,1_39 |e
+2 2 n—-l m/4 ~~
+. 1 -a
+13. If for the matrix, A= , AAT = 1, then ol
+a 6 nl T2
+the value of a4 + B4 is : 1
+(1) 4 (2) 2 (3) 3 (4) 1 > 1,t+.= nol
+Official Ans. by NTA (4)
+1
+1 - _ =
+Sol. a-| | AAT =1, >L+l= 3
+a 8B
+1
+1 - 1 1 0 _ =
+_, o oy I+1,= ri
+a £B |ij-a £B 0 1
+l+oa”’ a-af 1 0 L+I _i
+=> 5 5 = 4 6 5
+a-ap a +B 0 1
+=a? =0& P= 1 am —!o tt are in A.P.
+- of + Bt= 1 L+l, +1, +k
+JEE Exam Solution www.esaral.com 4
+e S =| fs | JEE | NEET | Class 8 - 10 Download eSaral APP. BP EY
+18. Let a and B be the roots of x2 — 6x — 2 = 0. If
+. fl n n n
+16. Hin tt | a. —2a
+sein (n+l (n+2) (2n—1) a,=a— B"forn > 1, then the value 6
+a
+is equal to : °
+iS:
+1 1) 2 2) 1 3) 4 4) 3
+wt 0) 1 2 @) 3) (4)
+2 Official Ans. by NTA (1)
+' ' Sol. o —-6a-2=0
+3) 5 4) 7 a! — 6a? — 208 = 0
+Similarly  B!°- 66° — 2B8 = 0
+Official Ans. by NTA (1) (a0 — 81%) — 6(a9 — B%) — 2(a8 — B8) = 0
+lim 1,2 4—7 4.47 _ > Soy =
+Sole etn (ntl (nt2 Qn)? yy — 25
+=,
+ay
+n-1 n-1
+=lim > =lim —— 19. Let x denote the total number of one-one functions
+mero(ntr)y  seon’ +2nr+r from a set A with 3 elements to
+a set B with 5 elements and y denote the total
+-lim 1 y 1 number of one-one functions from the set A to the
+ent (r/n) +2(r/n) +1 set A x B. Then :
+(1) y = 273x (2) 2y = 91x
+=| dx [ -1 7 1 (3) y = 91x (4) 2y = 273x
+(x41 L&+D], 2 Official Ans. by NTA (2)
+17. Let A beaset ofall 4-digit natural numbers whose | 50" * = Ca * 3!= 60
+. Let easeto -digit natural numbers whose y ="C, x 3!= 15x 14x 13 = 30x91
+exactly one digit is 7. Then the probability that a | Qy = 91x
+randomly chosen element of A leaves remainder 20. The following system of linear equations
+2 when divided by 5 is :
+2x + 3y+2z=9
+2 122 3x + 2y+2z=9
+Q) > (2) S05 _
+9 297 x-y+4z=8
+(1) has a solution (a, B, y) satisfying
+3) — 4) + a+ Bet y= 12
+297 5 (2) has infinitely many solutions
+Official Ans. by NTA (3) (3) does not have any solution
+Sol. n(s) = n(when 7 appears on thousands place) (4) has a unique solution
++n(7 does not appear on thousands place) Official Ans. by NTA (4)
+=9x9x94+8x9x9x3 Sol. 2x + 3y + 2z=9 C1)
+=33x9x9 3x + 2y+2z=9 ...(2)
+n(E) = n(last digit 7 & 7 appears once) x-yt+4z=8 GB)
++ n(last digit 2 when 7 appears once) ()-Q>-xt+y=O0>x-y=0
+=8x9x9+9x948x9x 2) from (3) 4z = 8 => z= 2
+from (1) 2x + 3y =5
+. P(E) = Bx 2x9 49x25 97 >x=y=l
+33x9x9 297 .. system has unique solution
+JEE Exam Solution www.esaral.com 5
+e S =| fs | JEE | NEET | Class 8 - 10 Download eSaral APP. BP EY
+SECTION-B 4. If the remainder when x is divided by 4 is 3, then
+1. The total number of two digit numbers 'n’, such that the remainder when (2020 + x)? is divided by
+32 + 79 is a multiple of 10, is . 8is_
+Official Ans. by NTA (45) Official Ans. by NTA (1)
+Sol. for 3° + 7" to be divisible by 10 Sol. x =4k +3
+n can be any odd number x00 x00
+.. Number of odd two digit numbers = 45 “, (2020 + x)" = (2020 + 4k + 3)
+2. A function f is defined on [—3, 3] as = (4(505 + k) + 3)2022
+=(4 2022 — 1 2 24 1011
+ime min {|xl,2-x?},-2<x <2 (4X + 3) (16A* + 24A + 9)
+us [lx] 2<IxI<3 = (8(2A? + 3A + 1) + 1)!9!!
+= (8 1 1011
+where [x] denotes the greatest integer < x. The (8p +)
+number of points, where f is not differentiable in ~. Remainder when divided by 8 = 1
+(-3,3) is. 5. If the curves x = y4and xy =k cut at right angles,
+Official Ans. by NTA (5) then (4k)® is equal to .
+min {ix| 2-x?} <x <2 Official Ans. by NTA (4)
+x)= > > = 4S
+Sol. f(x) [lx] - 2<Ixl<3 Sol. x =ytxy =k
+. . 5 _
+sx e[3,2U 2,3] forintersection y°=k...(1)
+Also x = y*
+! dy dy 1
+1 ' _! 3) —- =
+k
+for xy =k > xX=—
+y
+Number of points of non-differentiability in
+(3,3) =5 ek
+3. Let a=itaj+3k and b=3i-aj+k. If the y dx
+area of the parallelogram whose adjacent sides are
+2
+represented by the vectors a and b is > x =a
+xX
+8/3 square units, then 4-b is equal to :
+*. Curve cut orthogonally
+Official Ans. by NTA (2)
+Sol. 4=i+a)+3k -y’
+0 ‘ 1 +0 + 3k = 1(S)-4
+b=3i-ajt+k dy \ k
+area of parallelogram = |g x 6] =8V3 . 1
+A A A > y=—
+i j k y 4k
+axb=/1 Qa 3) = i(4a)— j(-8)+k(—4a) -. from (1) y =k
+3 -a |
+- 1
+“ |dxbl=V64 +3207 =8V3 > Gp *
+>2+¢0=6>0=4
+“ 9-b=3-a°43=2 = 4 = (4k)
+JEE Exam Solution www.esaral.com 6
+wSaral a
+eC =| fs JEE | NEET | Class 8 - 10 Download eSaral APP. [BP acd
+6. A line is a common tangent to the circle
+4x
+(x — 3)? + y* = 9 and the parabola y* = 4x. | 7, If Lim exists and is equal to b, then
+If the two points of contact (a, b) and (c, d) are ax(e" -1)
+distinct and lie in the first quadrant, then the value of a — 2b is _
+2(a + c) is equal to _.
+Official Ans. by NTA (9) Official Ans. by NTA (5)
+Sol. Let coordinate of point A(t?, 2t) ("a= 1)
+equation of tangent at point A i ax — (e* 7 1) 0
+Sol, 2m ax (e* -1) 0
+yt=x+t?
+x-ty+?=0 Ma?)
+Bed
+centre of circle (3, 0) >)
+Vas i ax —(e* -1) ; eo 1 ;
+Now PD = radius Ny, ~ 4x Use lim an
+3-O0+t?|_ 3
+hae? 7 Apply L'Hospital Rule
+22 — 2
+(3+ tt) =9€1 +t’)  aadet (s=4 )
+= lim ———_ — form
+9+t4+ 6 =9 4+ 9? x0 Bax 0
+t=0, -v3, v3
+limit exists only whena—-4=O0>a=4
+So point A(3,2V3)
+_ 4-4e*
+= lim ————
+>a=3, b=2v3 x30 32x
+(Since it lies in first quadrant)
+For point B which is foot of perpendicular from i 1-e** (2)
+= lim ——— ~
+centre (3, 0) to the tangent x — By +3=0 x79 8x 0
+c-3_d-0_ -~(3-0+3) “tim en 1 pt
+1 3 4 “x00 8 2 2
+>c -3 d= 3V3
+2 2 _L
+a-2b=4-2 7
+> (2 + 3| =9
+2 =5
+JEE Exam Solution www.esaral.com 7
+e Sa fs | JEE | NEET | Class 8 - 10 Download eSaral APP-_ BP EY
+8. If the curve, y = y(x) represented by the solution | 10. A line'l’ passing through origin is perpendicular to
+of the differential equation the lines
+2 = A A A
+(2xy y)dx + xdy 0, passes through the |: F=(34t)i+(-14+20}+(4420k
+intersection of the lines, 2x — 3y = 1 and
+3x + 2y = 8, then ly(1)l is equal to__. l, :¥ =(3+2s)i+(B42s)j+(2+5)k
+Official Ans. by NTA (1) If the co-ordinates of the point in the first octant
+Sol. (2xy — y)dx + xdy = 0
+4 on ‘/,' at a distance of V17 from the point of
+2xy~ dx-—y dx +xdy=0
+intersection of ‘/' and '/,' are (a, b, c), then 18(a
+y dx —x dy x +b +c) is equal to .
+2x dx = ~——~3- = d] — Offici
+y y icial Ans. by NTA (44)
+Now integrate Sol. £, :F=(3+t)i+(-1+2t)j+(4+2t)k
+axa £,:F =(3+2s)i+(3+2s)j+(4+s)k
+y DR of ¢, = (1, 2, 2)
+Now point of intersection of lines are (2, 1) DR of £, = (2, 2, 1)
+5 DR of £ (line 1 to £, & £,)
+4=7+¢ >c=2 = (-2, 3, -2)
+a —2ui + 31) - 2Quk
+x2 = x 42 for intersection of ¢ & ¢,
+y 34+t=-2u
+Now y(1) = -1 -1+2t=3u
+=> ly”) = 1 44+2t=-2u
+>t=-1&irA=-1
+2 . . .
+9. The value of [l3x° ~3x—6ldx is a. .. Point of intersection P = (2, —3, 2)
+2 Let point on /, be Q (3 + 2s, 3 + 2s, 2 +s)
+Official Ans. by NTA (19) Given PQ = V17 => (PQ)? = 17
+2 = (2s + 1)? + (6 + 2s)* + (s)? = 17
+2
+Sol. | 3x? -x-2| dx => 952 + 28s + 20 = 0
+2
+10
+2 D>Ss= —2, 9
+=3 | |x? ~x—2|dx
+2 s # —2 as point lies on 1° octant.
+‘ .a=3+2 0)_7
+-3) | (x¢=n~2) an f(x" x2) an 9} 9
+2 -1
+10) 7
+3 2 -1 3 2 2 b=342(-2)=7
+=3||~-* 9x] -| = -* -2x
+3 2 5 3 2 4
+c=2+ (-F] = 8
+5 9 9
+[7-5]
+22
+o 18(a-+b+e)=18{ 2) —44
+=19 9
+JEE Exam Solution www.esaral.com 8
+

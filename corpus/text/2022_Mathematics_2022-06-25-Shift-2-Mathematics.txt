@@ -1,0 +1,404 @@
+\ —_
+wS alfa | JEE | NEET | Class 8 - 10 Download eSaral APP B
+FINAL JEE-MAIN EXAMINATION — JUNE, 2022
+Held On Saturday 25th June, 2022
+TIME: 3:00 PM to 06:00 PM
+SECTION-A 3. Let z, and z, be two complex numbers such that
+1. Let A={xeR:|x+]|<2} and
+Z, =1Z, and ae( 2 =n. Then
+B={xeR:|x—1]22}. Then which one of the Z,
+following statements is NOT true ? T 3n
+(A) arg z, =— (B) arg z, =——-
+(A) A-B=(-1L)) (B) B-A=R-(-3,1) 4 4
+(C) AAB=(-3,-1] ~— (D) AUB=R-[1,3) (©) arg n=8 D) arg 2-8
+Official Ans. by NTA (B)
+Ans. (B) Official Ans. by NTA (C)
+Sol. A:xe(-3, 1) B:x €(-«, —1]U[3, 0) Ans. (C)
+Sol. 7%, =iz,
+B-A=(-, —3]U[3,0) = R-(3, 3) °
+: Z, =—1Z,
+2. Let a,beR be such that the equation
+ax’ —2bx +15=0 has a repeated roota. If a and arg (=) =T
+Z2
+B are the roots of the equationx’ -2bx+21=0,
+then ct” +B” is equal to: ae] =a arg(z,)=0
+2:
+(A) 37 (B) 58
+(68 (D) 2 B040=n
+Official Ans. by NTA (B)
+Ans. (B) 20= 3n
+2
+Sol. ax’ —2bx +15=0
+3m 7
+dq =e a? _15 arg(Z,)=Q=—— > aw
+a a
+o IS 4. The system of equations
+2° 2b -kx +3y—14z=25
+a) —15x+4y-—kz=3
+b
+—-4x+y+3z=4
+x’ —2bx +21=0
+F is consistent for all k in the set
+15 15
+) -2[ F |+21=0 (A)R (B) R —{-11,13}
+be =25 (C) R-£13} (D) R-f{-11,110
+a+f=2b, of =21 Official Ans. by NTA (D)
+a +B’ =4b? — 42 Ans. (D)
+=58
+JEE Exam Solution www.esaral.com 1
+Nu eam
+“eC Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP B
+-k 3 -I4 6. The area of the region enclosed between the
+2
+Sol. A=|-15 4 —k| = 121-k parabolas y* =2x—1 and y* =4x-—3 is
+4 1 3
+(a) + (B) +
+A#0 keR-({l1,-11} (Unique sol.) 3 6
+Ifk=11 2 3
+(C) 3 (D) 4
+-l1 3 25
+A, =|-15 4 3/40 Official Ans. by NTA (A)
+4 1 4 Ans. (A)
+1 2 2:
+No solution Sol. Required area = 2 re - a dy
+Ifk=—-l1 0
+lt-y?, 1] y'] 1
+11 3 25 = 2 y sy=3h 2 =!
+A,=|-15 4 3|#0 0 4 2/3), 3
+4 1 4 4
+°=2x-1
+No solution 1 yg oe
+5. tnt? (23m) “(sx 6s) ZI
+ee ZZ
+‘ 0 1 3 x
+is equal to » QZ
+ZZ
+(ay + (By 4 4
+12 18 >.
+1 1 ‘
+(C) -—— (D) -—
+12 6 ds The coefficient of x'”' in the expression
+Official Ans. by NTA (A) (5+xy +x(5 +x) +x7(54+x) 4+....K™,
+Ans. (A)
+x > 0, is
+Sol.
+A pole 5 399 B solo 5 400
+lim tan® x] V2sin® x +3sinx +4 —Vsin® x +6sinx +2 |= (A) i) @) i)
+a (C) 501 Ci (5) (D) MC. (sy
+i tan’ x [sin’ x —3sinx +2]
+ot Jo+J9 Official Ans. by NTA (A)
+2
+2 cin y —1Veiny — Ans. (A)
+= lim tan* x(sinx - 1)(sin x — 2)
+one Sol. (5+x)™ +x(5+x)? +x7(5 +x) +...4%™
+= glimian’ x(1—sinx) _ (5+ xy" _ 501 _ (5+ a yl
+2 (5+x)-x 5
+_1; sin’ x (I-sinx) 1
+~ 42 (l-sinx)(1+sinx) _ 12 => coefficient x' in given expression
+— ie =u a = 501 Cn 59?
+JEE Exam Solution www.esaral.com 2
+NW aa
+~e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP [B
+8. Thesum1+2°3+3-3°+.....+10-3° isequalto | Sol. Let (h, k) is centre of circle
+2-37 +10 19-3! +1 po _Ih
+ay ) Boll
+31° k? -h’ + 2hk =0
+(C) 5-3 _9 (D) a3 tl
+2 . Equation of locus is y> —x* + 2xy =0
+Official Ans. by NTA (B) y
+Ans. (B)
+Sol. S=1-39+23'4+3-37 +.....410.3°
+0 Xx
+BSH 1-3) $2.37 eeecccccesseseeeeee $9X3? +103"
+—28 =(1:3° +3! +37.....3°)—10.3"
+§=5x3! (= =) 11. Water is being filled at the rate of 1 cm’ /sec ina
+4 right circular conical vessel (vertex downwards) of
+g 90.3 — 3 +1 _ 19.3!° +1 height 35 cm and diameter 14 cm. When the height
+4 4 of the water level is 10 cm, the rate (incm’ /sec )
+9. Let P be the plane passing through the intersection at which the wet conical surface area of the vessel
+of the planes increases is
+F-(1+3j-k)=5 and t-(2i-j+k)=3, and the (A) 5 @ 2
+point (2,1,—-2). Let the position vectors of the © (6 o) 26
+points X and Y be i-2j+4k and 5i—j+2k 5 10
+. . Official Ans. by NTA (C)
+respectively. Then the points
+Ans. (C
+(A) X and X + Y are on the same side of P ns-{C)
+(B) Y and Y — X are on the opposite sides of P Sol. From figure ; =, =>h=5r
+(C) X and Y are on the opposite sides of P
+(D) X + Y and X — Y are on the same side of P
+Official Ans. by NTA (C) 35
+Ans. (C)
+Sol. P,+AP, =0
+. dV =] d{ mh =]
+= (x +3y —z-5)+A(2x —y+z-3) =0 Given al ga dF
+2,1,—2) lies on this plane
+er P _, 45m 2)_, 2d 1
+/.4=1 => plane is 3x +2y—8=0 a3. |} v dt 5n
+10. A circle touches both the y-axis and the line Let wet conical surface area = S
+x + y =0. Then the locus of its center is = m= ce
+(A) y=V2x (B) x =v2y ds d
+= V26m’? = =2V26mr—
+(C) y’ -x? = 2xy (D) x? ~y? = 2xy a ab
+Official Ans. by NTA (D) Whenh=lhenres — ‘s _ wi26
+Ans. (D) !
+JEE Exam Solution www.esaral.com 3
+WW .
+~e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP [B
+= cos’ nx dy y  3fy)
+12. If b, = 7——dx, neN, then Sol ——-2=-—|= y = Vx
+sin x dx x 2\x
+(A)b, —b,, b, —b,,b,; —b, are in an A.P. with dv _ 3dx
+; Vv 2x
+common difference —2
+1 3
+l l l ; ; ——=-=fn|x|+C
+(B) ———, ———, ——— aare in an AP. with v 2
+b, —b,’ b, —b,’ b, —b,
+oe Sakl+c
+common difference 2 y 2. x
+(C) b, —b,, b, —b,, b, —b, are ina GP. e
+x=e, y=
+1 1 1 2
+(D) ———, ———_, ——— are in an AP. with
+b,—b,’ b,—b,’ b, —b, c-3
+2
+common difference —2 ,
+Official Ans. by NTA (D) When x = I, y= 3
+Ans. (D) 14. If the angle made by the tangent at the point
+ne Xoo on the curve x = 12(t + sin t cos t),
+Sol. b, = (a dx (X95Yo) ( )
+*  sinx r
+y =12(1+sint)’,0<t<—, with the positive x-axis
+Bo fh, t cos’(n+ Dx — cos’ nx dx ; 2
+SIX is 4° then y, is equal to
+m/2 : e
+—sin(2n+1)x sinx
+= (seat dx
+J — (A) 6(3+2V2) (B) 3(7+.43)
+kK C) 27 D) 48
+_ (cos(2n+)x J" 1 ©) 7)
+= n+] ; ~ On4] Official Ans. by NTA (C)
+Ans. (3)
+1 1 1
+———., ———., ——— _ are in A.P. with c.d.= —2 i
+b, —b,’ b,—b,’ b,—b, so, 2% —2U tsint)xcost
+dx 1+ cos2t
+. <5 tem oos _/3
+13. If y = y(x) is the solution of the differential 2cos° t
+™
+equation 2x” x —2xy+3y°=0 such _ that >t aw =27
+xX
+e 15. The value of 2sin(12°) — sin(72°) is :
+y(e) =—, then y(1) is equal to
+- V5(1-v3 _ fs
+1-v5
+5 (A) (B) ——
+(A) 3 (B) 3
+B(i-W5) BV)
+3 (Cc) —.—— (D) ———_——
+(C) 3 (D) 3 2 4
+Official Ans. by NTA (D)
+Official Ans. by NTA (B)
+Ans. (D)
+Ans. (B)
+JEE Exam Solution www.esaral.com 4
+WW re
+~e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP [B
+Sol. sin12°+sin12°-sin72° So. ~pvq=p—->q
+= sinl2°—2cos42°sin 30° ~qap=~(p>q)
+= sin12°—sin48° Negation of ~ (p> q) > (p> q)
+= “Pe0s300sin 8 is ~ (pq) (~ (pq) ie. ~(p >a)
+= 9085-1 18. If the line y=4+kx,k > 0, is the tangent to the
+2 4
+B parabola y=x-—x° at the point P and V is the
+~ “yp a-NS) vertex of the parabola, then the slope of the line
+16. A biased die is marked with numbers 2,4, 8, 16, through P and V is :
+32, 32 on its faces and the probability of getting a (A) 6)
+face with mark n is s . If the die is thrown thrice,
+n 5 23
+(C) a (D) S
+then the probability, that the sum of the numbers
+obtained is 48, is Official Ans. by NTA (C)
+7 7 Ans. (C)
+(A) = (B) => A
+2 2 Sol. Slope of tangent at P = Slope of line AP
+3 13 2
+(©) So ) oa y|,=1-20=-2-4 ="
+or
+Official Ans. by NTA (D)
+Ans. (D) Solving a =—2 => P(-2,-6)
+1 5
+Sol P(m)=— Slope of PV = —
+n 2
+1 1 Y
+PQ2)=— = P(B) = — /
+=; PR)=; |
+1 1 ACO, 4) / V2, 1/4)
+P(4)=— Pd6)=— »))/ \
+()=7  Pde)=— yo \
+| / \
+P(32) =— | 0 ,*
+32 _| \
+P(a, a-o2)/ \
+Possible cases / ‘
+16, 16, 16 and 32, 8, 8
+Probability = 7 +x oxo x31 cos( 5)
+19. The value of tan '| ——~—~— | is equal to
+17. The negation of the Boolean expression sin( ¥]
+4
+((~ q) Ap) => ((~ p) vq) is logically equivalent to
+T T
+(A) p>q (B) q=>p (A) 7 (8)
+(C) ~(p>4q) (D) ~(q=>p) «c) (py 4%
+Official Ans. by NTA (C) Z
+Ans. (C) Official Ans. by NTA (B)
+Ans. (B)
+JEE Exam Solution www.esaral.com 5
+Wy 7
+~e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP [B
+SECTION-B
+cos{ 4x) 1 coste.—j
+Sol. tan“'| —~——*4 — | = tan '] —4— 2 3 “1 2
+° an . 1 = fan . 1 1. Let A= and B= . Then the
+sin sin— 1 -1 -1 2
+4 4
+‘ _ 2) 1 number of elements in the set
+tan '| ——— |=-—
+I 8 {(n,m):n,m € {1,2,......10} and nA"+mB™ =I}
+2 2
+20. The line y=x-+1 meets the ellipse = +o =1 at is___
+fficial Ans. TAQ
+two points P and Q. If r is the radius of the circle Official Ans. by N a)
+with PQ as diameter then (3r)” is equal to ane. (0)
+2 2_
+(A) 20 (B) 12 Sol. A’ =A and B“ =B
+C) 11 D)8
+© (D) Therefore equation nA +mB™ =I becomes
+Official Ans. by NTA (A)
+Ans. (A) nA + mB =I, which gives m=n= 1
+Sol. Ellipsex? +2y’ =4 Only one set possible
+Line y=x+1 2x-3, x<0
+a 2. Let f(x)=[2x? +I] and e(x)=)"
+Point of intersection 2x+3, x20
+x’ +2(x+ly =4 where [t] is the greatest integer <t. Then, in the
+3x? +4x -2=0 open interval (—1, 1), the number of points where
+og 1s discontinuous 1s equal to
+J40 fog is di i i ]
+X, —X,|=—
+bss 4] 3 Official Ans. by NTA (62)
+AB =2r=|x, —x,|V1+m’, Ans. (62)
+m is slope of given line Sol. f(g(x))= [287 (x)| +1
+AB= V40 5 +1 2
+3 | 2(2x-3) |rix<o
+80 80 ~
+2p = M80, 80 [2(2x +3)" |+tx 20
+, 80) _ 80 “a
+(3r) = 2 2) -7 > 20 .”. fog is discontinuous whenever 2(2x - 37° or
+| 2(2x+ 3)° belongs to integer except x = 0.
+aS 7 .. 62 points of discontinuity.
+eo
+(_ 0 3. The value of b > 3 for which
+a : <P : e value of b > 3 for whic
+VO we is Natt 1
+{ A / ) b
+\\ al 1 49 ‘
+Se 72,0) 12 ox = log, & , is equal to
+faa Me =e -4) 40
+AB =9r Official Ans. by NTA (6 )
+Ans. (6)
+JEE Exam Solution www.esaral.com 6
+NW —
+ee Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP B
+12 1 1 49 axb).b=
+so, 2 i dN cto? Sol (axb).b=0
+3}, °\x°-4 x°-l 40
+5 => 13-11-40. =051=3
+12} 1, |x-2} 1, |x-1 49
+— 1 — ¢n}—_|-— fn| | | =log—— ~ A RO =. # x ow OA
+3 [4 [x+2} 2 |x+l]], 40 =>b=itjt+3k > axb=13i-j—-—4k
+2 ——e ar a aa
+py P= 2b +1) _ 9 49 = (axb)xb=(13i—j-4k)x(i+}+3k)
+(b+ 2)(b-1)’ 50
+b=6 => -21b-11a =i — 43+ 14k
+4. If the sum of the coefficients of all the positive - 4=-214+2j-7k
+even powers of x in the binomial expansion of
+3)" Now (b-a).(k—j)+(b+a)(i-k)=14
+[>< +3) is 5'’ —B 3°, then B is equal to
+x Ms The total number of three-digit numbers, with one
+Official Ans. by NTA (83) digit repeated exactly two times, is
+“Ans. (83 ) Official Ans. by NTA (243)
+3) Ans. (243)
+_10 3yl0-1{ 2
+sok Tas Oe) (2) Sol. If 0 taken twice then ways = 9
+= "C23 If 0 taken once then ?C, x2 =18
+Put r=0, 1, 2, .... 7 and we get B = 83 ThOnot taken then Bc §c,3 -~216
+5. If the mean deviation about the mean of the Total = 243
+. . Sint]
+numbers 1, 2, 3, ....., n, where n is odd, is ,. 8. Let F(x) =|(x - (x? - 2x -3)|+x-3, xeR. Ifm
+then n is equal to and M are respectively the number of points of
+Official Ans. by NTA (21) local minimum and local maximum of f in the
+interval (0, 4), then m + M is equal to
+Ans. (21)
+Official Ans. by NTA (3)
+Sol. Mean deviation about mean of first n natural
+Ans. (3)
+bers j n -1
+MgTDETS 1. (x? -1)(x-3)+(x-3),x€(0,11UL3,4)
+Sol. f (x)=
+-n=21 -(x? =1)(x=3)+(x=3),x €f1,31
+6. Let b=i +j+akr E€R.If a is a vector such that 2
+F(x) 3x* —6x, x €(0,INUG,4)
+= a A aA = > =
+axb=13i-j-—4k and a-b+21=0, then ~3x? +6x +2, x €(1,3)
+(b —a] {k -j) + (b + a) (i -k) is equal to f(x) is non-derivable at x = 1 and x =3
+Official Ans. by NTA (14) also P(x) = 0 at x “nf =. tb MS
+3
+Ans. (14)
+JEE Exam Solution www.esaral.com 7
+NU, ;
+~e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP [B
+2 2
+9. Let the eccentricity of the hyperbola = = =1 aol oa ay/2y =L 2-0
+a
+1
+5 _, "8 _y-0_z-0_,
+be A’ If the equation of the normal at the point 1 2 0
+8 12 ~8x -6V3z=1,y=0
+—,— | on the hyperbola is 8V5x + By =A, then 1
+V5’5 X+—
+- gs _y-9 z-0
+X.—f is equal to 3/3 «20. 4
+3 1
+Official Ans. by NTA (85) a 0 9
+Ans. (85) 1 -V2 0/= V2
+b? 25 b 9 33 0 4
+Soe? =14+-5 ==> =—
+a“ 16 ar 16 1
+d=——
+— V51
+(2) satisfies ~-5=1 ts)
+(5° 5 a’ ob ra
+64 144
+ogg seoeee(2)
+5a“ 25b
+Solving (1) & (2) be” gat
+5 5
+2 2,
+Normal at A is V5a°x , Sb*y _ 42 +b
+8 12
+Comparing it 8V5x + By =2
+Gives 4 =100, B=15
+1-8 =85
+10. Let /, be the line in xy-plane with x and y
+intercepts i and — respectively, and /, be the
+pts 8 4/2 sp y> 2
+ee : ; 1
+line in zx-plane with x and z intercepts “=F and
+—s respectively. If d is the shortest distance
+63 P y-
+between the line /, and /,, then d~ is equal to
+Official Ans. by NTA (51)
+Ans. (51)
+JEE Exam Solution www.esaral.com 8
+

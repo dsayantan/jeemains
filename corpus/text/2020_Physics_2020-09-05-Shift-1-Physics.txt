@@ -1,0 +1,360 @@
+’Saral
+“ —
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss
+FINAL JEE-MAIN EXAMINATION - SEPTEMBER, 2020
+Held On Saturday, 5 September 2020
+TIME : 9: 00 AM to 12 : 00 PM
+1. _ A balloon is moving up in air vertically above | 2, In a resonance tube experiment when the tube
+a point A on the ground. When it is at a height is filled with water up to height of 17.0 cm from
+hj, a girl standing at a distance d (point B) from bottom, it resonates with a given tuning fork.
+A (see figure) sees it at an angle 45° with respect When the water level is raised the next
+to the vertical. When the balloon climbs up a resonance with the same tuning fork occurs at
+further height hy, it is seen at an angle 60° with a height of 24.5 cm. If the velocity of sound
+respect to the vertical if the girl moves further in air is 330 m/s, the tuning fork frequency is:
+by a distance 2.464 d (point C). Then the height
+hy is (given tan 30° = 0.5774) : (1) 1100 Hz (2) 3300 Hz
+(3) 2200 Hz (4) 550 Hz
+h, Official Ans. by NTA (3)
+Sok >’A=2(,-1,) >2 x (24.5 - 17)
+‘ => 2x 7.5 = 15 cm
+As—7 Ba a640"” ©
+& v= fA = 330 =A x 15 x 10?
+(1) d (2) 0.732d
+(3) 1.464d (4) 0.464d 330 1100x100
+: x= ——x100 = ————
+Official Ans. by NTA (1) 15 5
+=> 2200 Hz
+h, wm 3. A helicopter reises from rest on the ground
+h . Me vertically upwards with a _ constant
+Sol. © “sy, sii acceleration g. A food packet is dropped from
+— = the helicopter when it is a height h. The time
+taken by the packet to reach the ground is close
+to [g is the acceleration due to gravity] :
+h,
+ques =>h,=d... (1) _ 2h
+() tWi55
+h, +h,
+d+2.464q ~ ‘30 h
+(2) t=1.8
+g
+=> (h, + hy) x.J3 = 3.46 d
+h
+3.46d @) t=3.44| —
+(hy + hy) = 3 &
+3.46d (a) ta2 (2)
+d+h=—F,
+od+h= BR 3V\g
+h, =d Official Ans. by NTA (3)
+JEE Exam Solution www.esaral.com 1
+’Saral
+~,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss
+j uw? =0 + 2gh 5. A hollow spherical shell at outer radius R floats
+=u =/2eh just submerged under the water surface. The
+Sol. h inner radius of the shell is r. If the specific
+27
+a gravity of the shell material is 8 w.r.t. water,
+2gh
+fe the value of r is :
+h 4 8
+1) —R 2) —R
+—4y (5 5
+v =u +2as
+v =2gh+ 2gh 1 2
+v= Jagh @) 3R (4) 3R
+=> /4gh =./2gh + et Official Ans. by NTA (2)
+4 4
+4h /2h h Sol. 3u(R-r) Pm 8 = 3 BRA
+st=J—-|— = 34/7
+& & 8
+r) 8
+4. = Activities of three radioactive substances A, B (3) “99
+and C are represented by the curves A, B and
+C, in the figure. Then their half-lives rt! 19 3 d 19!
+T,(A):T,(B):T,(C) are in the ratio : 7-R (27 3
+2 2 2
+0.88 =
+” aes = 9
+A 6. Three different processes that can occur in an
+3 ideal monoatomic gas are shown in the
+2 P vs V diagram. The paths are labelled as
+_—_ 10 A — B, AC and A > D. The change in
+t (yrs) internal energies during these process are taken
+as Eap, Eac and Ean and the workdone as Wap,
+(1)3:2:1 (2)4:3:1 Wac and Wap.
+(3) 2:51:33 (22131 The correct relation between these parameters
+Official Ans. by NTA (3) are :
+Sol. R=R, e* D
+In R = In Ry -At P c TT,
+B
+5B 10 A T,
+Ma= 79 > Ta= 6 In 2 7
+Vv>
+6 51n2 (1) Egg = Egc = Eap, Wap > 9, Wac = 0,
+Age > Tp= Wap > 0
+(2) Exp < Egg < Ean, Wap > 9, Wac > Wap
+a 51n2 (3) Egg = Eac < Eqn, Wap > 9, Wac = 0,
+Agh |G > Tes 2 Wap <0
+(4) Egg > Egc > Egy: Wap < Wac < Wap
+10 5 15 Official Ans. by NTA (1)
+— Se higelss
+6 6 6
+JEE Exam Solution www.esaral.com 2
+’Saral
+~,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss
+Sol. AU = nC, AT = same 8. With increasing biasing voltage of a
+AB —> volume is increasing => W > 0 photodiode, the photocurrent magnitude :
+AD — volume is decreasing > W < 0 (1) increases initially and saturates finally
+AC = volume is constant > W = 0 (2) increases initially and after attaining certain
+7. A solid sphere of radius R carries a charge value, it decreases
+(Q + q) distributed uniformly over its volume. (3) increases linearly
+A very small point like piece of it of mass m (4) remains constant
+gets detached from the bottom of the sphere and Official Ans. by NTA (1)
+falls down vertically under gravity. This piece | Sol. I-V characteristic of a photodiode is as follows:
+carries charge q. If it acquires a speed v when mA
+it has fallen through a vertical height y (see
+figure), then : (assume the remaining portion
+to be spherical). Vv
+Reverse
+bias
+pA
+\ On increasing the potential difference the
+j current first increases and then attains a
+YT ly saturation.
+9, For a concave lens of focal length f, the relation
+between object and image distance u and v,
+respectively, from its pole can best be
+qQ represented by (u = v is the reference line):
+w ¥ =2y)7 a tf co e
+me,R(R+y)m L y, A
+2_ qQ 1 2
+(2) ¥ -»| ee] ° 7 ” VY
+0 y u
+f fo
+(3) v= 2y 5 +g
+4ne,(R+yym
+(3) (4)
+2 qQ f u f uU
+(4) Vv =y|——— +8 Official Ans. by NTA (4)
+4ne,R(R+y)m
+Sil at
+Official Ans. by NTA (1) ol, v= ust
+kQq Case-I
++m
+Sol. R ey If v=u
+=> f+tu=f
+k 1, =
+_ Qq 4 => u=0
+R+y 2 Case-II
+Ifu=2
+2kQaqy then v =f
+v? = 2gy + ‘ i : wv
+mR(R+y) Only option (4) satisfies this condition.
+JEE Exam Solution www.esaral.com 3
+NW
+“ec S a fa | JEE | NEET | Clas 8 - 10 Download eSaral APP Ss kad
+10. An electrical power line, having a total 1 1
+resistance of 2Q, delivers 1 kW at 220 V. The | Sol, —mv’ x—=msAT
+efficiency of the transmission line is 2 2
+approximately: v? 210°
+(1) 72% = (2) 96% (3)91% = (4) 85% AT = 3 2 = Foanl nn
+Official Ans. by NTA (2) ae reel
+Sol. vi = 103 = 87.5°C
+1000 13. Number of molecules in a volume of 4 cm? of
+i= 290. a perfect monoatomic gas at some temperature
+50 \" T and at a pressure of 2 cm of mercury is close
+loss = 2R = (*) x2 to ? (Given, mean kinetic energy of a molecule
+M1 (at T) is 4 x 10-4 erg, g = 980 cm/s?, density
+efficfomey = aoe x100 = 96% of mercury = 13.6 g/cm3)
+1000+1R (1) 5.8 x 1018 (2) 5.8 x 1016
+11. Assume that the displacement(s) of air is (3) 4.0 x 1018 (4) 4.0 x 1016
+proportional to the pressure difference (Ap) Official Ans. by NTA (3)
+created by a sound wave. Displacement(s)
+further depends on the speed of sound (v), | Sol. n= im 3 pe 4x lo!
+density of air (p) and the frequency (f). RT 2
+If Ap~l0Pa, v~300 m/s, p~l kg/m? and pV
+f~1000Hz, then s will be the order of (take N= =
+multiplicative constant to be 1)
+(1) 10 mm (2) iy — 2%13.6x980%4 _ 5 99 y gis
+1 810"
+(3) 1 mm (4) io ™™ 3
+Official Ans. by NTA (2) 14. A square loop of side 2a, and carrying
+Sol. Ap = BkSy current I, is kept in XZ plane with its centre at
+© origin. A long wire carrying the same current
+= pv? x 7 Tis placed parallel to the z-axis and passing
+Ap through the point (0, b, 0), (b > > a). The
++ 4,=—__ magnitude of the torque on the loop about z-
+pv@ axis is given by:
+e——"_w, ' 2u,|’a’ 5 ula’
+1x300x1000 (1) xb (2) nb?
+= amt = oom bla” 2u,[’a’
+30 100 oe 3) 2nb 4 mb*
+12. A bullet of mass 5g, travelling with a speed of 210 Official Ans. by NTA (1)
+m/s, strikes a fixed wooden target. One half of its
+kinetic energy is converted into heat in the bullet y
+while the other half is converted into heat in the wood. F
+The rise of temperature of the bullet if the | Sol. :
+specific heat of its material is 0.030 cal/(g—°C) I I
+(1 cal = 4.2 x 107 ergs) close to :
+(1) 83.3°C (2) 87.5°C 7=MxB
+(3) sdesaeli (4) 38.4°C ~ dal tol
+Official Ans. by NTA (2) nb
+JEE Exam Solution www.esaral.com 4
+’Saral
+~,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss kad
+15. A physical quantity z depends on four 31
+a’b} Sol. I
+observables a, b, c and d, as Z=—j=_, . The
+vc d By anglar momentum conservation
+percentage of error in the measurement of ol + 31x 0 = 4a! > o'- 2
+a, b, c and d 2%, 1.5%, 4% and 2.5% 4
+respectively. The percentage of error in z is: (KE), = J ad
+(1) 12.25% (2) 14.5% 2
+(3) 16.5% (4) 13.5% 1 o) Io
+Official Ans. by NTA (2) (KE) = 5x GD x [Qe
+AZ 2Aa 2Ab 1 Ac , 3Ad 3
+Sol, — =——+-—— + = — +— = 14.5% AKE = & Io”
+"Za 3b 2e ad ° 8
+16. A galvanometer of resistance G is converted AKE 3 he? 3
+into a voltmeter of range 0 — 1V by connecting fractional loss = KE, = $— =
+a resistance R, in series with it. The additional 5 lo tt
+resistance that should be connected in series , a
+. : 18. The value of the acceleration due to gravity is
+with R, to increase the range of the voltmeter if
+to 0 — 2V will be: g, at a height h a (R = radius of the earth)
+3 . G , a ™ from the surface of the earth. It is again equal
+(3) - (4) to g, at a depth d below the surface of the earth.
+Official Ans. by NTA (2)
+R, |e
+The ratio equals :
+Sol. * O—WwwW— R
+1,
+>1=i(G+R) .. (0) 7 4 1 5
+g 1 wv 3 4
+(1) 9 (2) 9 (3) 3 (4) 9
+R, R, Official Ans. by NTA (4)
+‘ °
+—_ i(R, +R, +G)_...(2) }h=R/2
+1% Q '
+(1) % (2) fa GM
+> 2 G+R,+R, :(R-d) [Ree
+G+R, +R, = 2G + 2h,
+(R, =G+R,) g, = EM(R~d) Q)
+17. <A wheel is rotaing freely with an angular speed R
+@ on a shaft. The moment of inertia of the wheel 81 = 82
+is I and the moment of inertia of the shaft is _GM — _ GM(R —d)
+negligible. Another wheel of momet of inertia 3R R’
+3] initially at rest is suddenly coupled to the 2
+same shaft. The resultant fractional loss in the 4 (R-d)
+kinetic energy of the system is : > 9 oR
+1 3 5 4R = 9R - 9d
+1) 0 2) 7 3) > 4) 7
+(1) (2) 4 (3) 4 (4) 6 d 5
+Official Ans. by NTA (3) oR = 2h = y
+JEE Exam Solution www.esaral.com 5
+’Saral
+~,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP_ B
+19. Anelectron is constrained to move along the = By conservation of charge
+y-axis with a speed of 0.1 c (c is the speed of qd; = de
+light) in the presence of electromagnetic wave,
++Q,=q,+
+whose electric field is Qi FQ = di + de
+E = 30] sin(1.5x10't—5x10°x)V/m. 4CV —CV = (C + 20) Vo
+The maximum magnetic force experienced by
+the electron will be : V.= 3CV => Vv
+5 =
+(given c = 3 x 108 ms! and electron charge 3C
+= 16x 10-19 C)
+(1) 1.6 x 10-719 N (2) 4.8 x 10-19 N Cc
+(3) 3.2 x 10-718 N (4) 2.4 x 10-18 N
+Official Ans. by NTA (2)
+Sol. >E=£ =30jsin(1.5x10’t-5x10°x)V/m Le
+30
+——— x5x10°
+>=>B>EV> 1.5x10’ I ,
+=> —x(3C)x V.
+=> 10-7 Tesla 2
+> Page = q(VxB) = lqVB| 1 af yi 3 Ce
+= 1.6 x 10-19x 0.1 x 3 x 108 x 10-7 la |
+= 4.8 x 10-19N a
+20. Two capacitors of capacitances C and 2C are 21. Two concentric circular coils, C, and C,, are
+charged to potential differences V and 2V, placed an the 20Y plane. C, has S00 tiene, and
+respectively. These are then connected in a radius of 1 cm. G has 200 ‘toms end radios
+parallel in such a manner that the positive of 20 cm. C;, carries a time dependent current
+terminal of one is connected to the negative i) di (ptr — at fe 3) A where t isin 8. The emf
+terminal of the other. The final energy of this induced in Cy (in mV), at the instant t = 1s
+. oo 4
+eenD RURAL st is x The value of xis ____.
+9 aed D9. Anes
+(1) road (2) ere Official Ans. by NTA (5.00)
+3 ayy
+(3) zero (4) aot Sol.
+Official Ans. by NTA (4)
+NI
+c. 2c pote
+Sol, — 1/-— TF — a
+Vv 2V
+Q,=CV Q,=2C x 2V=4CV u,NN'T_,
+> =——_ or
+oy 2R
++
+mn) 2x10" x10° xmx107
+dt — 0.2
+— INS
+4CV =8 x 10*=0.8 mV
+JEE Exam Solution www.esaral.com 6
+’Saral
+~,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss
+22. A force (2097. 2¢ acts at a point 24. A particle of mass 200 MeV/c? collides with a
+° F= (i +2) +3k)N P hydrogen atom at rest. Soon after the collision
+a ; the particle comes to rest, and the atom recoils
+(41 +3) -k)m. Then the magnitude of torque and goes to its first excited state. The initial
+: rT ceri ‘ N
+about the point (i +2j+ k) m will be kinetic energy of the particle (in eV) is 7: The
+Vx Nem. The value of xis. value of N is :
+Official Ans. by NTA (195) (Given the mass of the hydrogen atom to be
+ee 1 GeV/c?) ____
+Sol t=(i,-1)xF Official Ans. by NTA (51.00)
+AR A RA Sol. mV, =MV =p
+=((41+3j-—k)-(i+2j+k)]xF
+2 2 2
+a * S mf at _ ta Fo _ a
+= (31+ j-2k)x(i+2)+3K) 02 = eT on = Ff M
+nw an aA p
+ij k = (1-02)
+t=|3 1 -2 ne
+12 3 . 10.2
+=, 42k = 10.2
+2m 0.8
+= 7i-11j+5k 25. A compound microscope consists of an
+objective lens of focal length 1cm and an eye
+[z| = V195 piece of focal length 5 cm with a separation of
+23. A beam of electrons of energy E scatters from 10 cm.
+a target having atomic spacing of 1A. The first The distance between an object and the
+maximum intensity occurs at 9 = 60°. Then E objective lens, at which the strain on the eye
+(in eV) is __ . n
+(Planck constant h = 6.64 x 10-34 Js, is minimum is 40 cm. The value of nis__.
+leV = 1.6 x 10-19 J, electron mass
+m = 9.1 x 10-3! kg) Official Ans. by NTA (50.00)
+Official Ans. by NTA (50.00) Sol. Final image aa
+=> obj. for eye piece at 5cm
+= image for objective at 5 cm
+Sol SH 1 iil
+6 THK 0 Vv ou - f
+é 1 1 f
+Jeg, Sg
+2dsin 9 =) =_—— 5 x
+Vv2mE
+1 1 1 4 x 5
+3 Sb Ss oS —
+sacle, . SoNN = #&: i
+2 V2mE
+1 6.64° x 10*
+E =—x——-" *\— ____ 59,47
+2 9.1x10™ x3x1.6x10
+JEE Exam Solution www.esaral.com 7
+

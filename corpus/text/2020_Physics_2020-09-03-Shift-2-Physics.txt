@@ -1,0 +1,344 @@
+’Saral
+“ a
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss
+FINAL JEE-MAIN EXAMINATION - SEPTEMBER, 2020
+Held On Thursday, 3 September 2020
+TIME : 3: 00 PM to 6 : 00 PM
+1. A perfectly dimagnetic sphere has a small | 3. Concentric metallic hollow spheres of radii R
+spherical cavity at its centre, which is filled with and 4R hold charges Q, and Q, respectively.
+a paramagnetic substance. The whole system Given that surface charge densities of the
+is placed in a uniform magnetic field B. Then eonsentrio spheres are equal, the potential
+the field inside the paramagnetic substance is: eterna VRS — WER) dee
+_3Q_ Q
+() T6ne,R (2) ane,R
+_3Q,_ _3Q,_
+(1) Zero (3) 4ne,R (4) 4ne,R
+(2) B Official Ans. by NTA (1)
+(3) much large than IB] but opposite to B
+(4) much large than BI and parallel to B Sol. Os)
+Official Ans. by NTA (1)
+Sol. A perfect diamagnetic substance will
+completely expel the magnetic field. Therefore, KQ
+_ 1
+there will be no magnetic field inside the cavity E= r
+of sphere. Hence the paramagnetic substance
+kept inside the cavity will experience no force. AV = [OE ae = a
+2. The radius of R of a nucleus of mass
+number A can be estimated by the formula | 4. | Hydrogen ion and singly ionized helium atom
+R = (1.3 x 10-15)A!3 m. It follows that the mass are accelerated, from rest, through the same
+. . potential difference. The ratio of final speeds
+density of a nucleus is of the order of: . : :
+of hydrogen and helium ions is close to:
+(Mv. & Mae. =1.67*10" kg) (5:7 (2) 1:2
+(3) 10:7 (4)2:1
+(1) 104 kg m-3 (2) 103 kg m-3 Official Ans. by NTA (4)
+(3) 10!7 kg m-3 (4) 10!° kg m-3
+Sol. gAV==mV? >v=,/-¥
+Official Ans. by NTA (3) 2 m
+Sol.
+v,_ [e4m_,
+Prscas =——— = ; = > =2.3x10""ke/m Vs Vii 5
+volume (4/3)m,A 471,
+JEE Exam Solution www.esaral.com 1
+’Saral
+~,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss
+5. The mass density of a planet of radius R varies
+with the distance r from its centre as Sol. GK _ Pecost KK =pte-e mv?
+5 dE 2
+r
+pt) =p,(1-5 Then the gravitational field
+is maximum at: 3
+«va, g_ [P28
+m dt m 3
+1 3
+() T= GR (2) r= OR
+7. If a semiconductor photodiode can detect a
+5 photon with a maximum wavelength of
+(3) r= BR (4)r=R 400 nm, then its band gap energy is:
+Official Ans. by NTA (2) Planck's constant h = 6.63 x 10-34 J.s.
+; Speed of ligh c=3x 108 m/s
+Sol. E 4nr2 = Jeo4zr dr
+(1) 2.0 eV (2) 1.5 eV
+r r (3) 3.1 eV (4) 1.1 eV
+—» Fe = 4nG |p, (1 Ja
+0 R Official Ans. by NTA (3)
+ror Ac
+-4 ee Sol. AE=—=3.leV
+=> E *Gp,( 3 5R? 9 re
+dE 4 fe 7 8. To raise the temperature of a certain mass of
+“9. ra Jo
+dr - 9 gas by 50°C at a constant pressure, 160 calories
+6. A particle is moving unidirectionally on a of heat is required. When the same mass of gas
+horizontal plane under the action of a constant is cooled by 100°C at constant volume,
+power supplying energy source. The 240 calories of heat is released. How many
+displacement (s) - time (t) graph that describes degrees of freedom does each molecule of this
+the motion of the particle is (graphs are drawn gas have (assume gas to be ideal) 2
+schematically and are not to scale) :
+(1) 5 (2) 3 (3) 6 (4) 7
+: i Official Ans. by NTA (3)
+Sol. nC ,(50) =160
+(1) o (2) °
+t t nC, (100) = 240
+s s C, _160_¥
+— 2c, 240 2
+(3) (4)
+t t
+. v5 and f= x6
+y-
+Official Ans. by NTA (3)
+JEE Exam Solution www.esaral.com 2
+’Saral
+~,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss
+9. A block of mass m attached to massless spring | 11, Two light waves having the same wavelength
+is performing oscillatory motion of amplitude . ‘ — ‘
+h lly. Then the f
+'A' on a frictionless horizontal plane. If half of 4 in vacuum are in phase initially. Then " © trst
+the mass of the block breaks off when it is wave travels a path L, through a medium of
+passing through its equilibrium point, the refractive index n, while the second wave
+amplitude of oscillation for the remaining travels a path of length L, through a medium
+system become fA. The value of f is: oo. :
+of refractive index nj. After this the phase
+1 1 difference between the two waves is:
+M5 i @!1 4) 5
+Official Ans. by NTA (4) ay Bmt,—n) @ 2njl, Lb,
+Sol. At equilibrium position rr A\n, nN,
+K
+Vo =0a=[Ea wee (i)
+m 2n(L, L, on
+(3) oe non, (4) ab — mike)
+v=oA'= Ka!
+a wees (HL) Official Ans. by NTA (1)
+2
+; Aba” Sol. Ap=n,L,;-m L,
+10. A block of mass 1.9 kg is at rest at the edge of Ad = on
+a table, of height 1 m. A bullet of mass 0.1 kg x
+collides with the block and sticks to it. If the dA .
+velocity of the bullet is 20 m/s in the horizontal 12. The electric field of a plane electromagnetic
+direction just before the collision then the wave propagating along the x direction in
+kinetic energy just before the combined system — a .
+strikes the floor, is [Take g = 10 m/s?. Assume vacuum is E =F, jcos(@t—kx). The magnetic
+there is no mesial, mnueaiicun and loss of energy Helge ot tha moment t =O Js :
+after the collision is negligable.]
+1) 21 J 2) 23 J = 4
+() (2) (1) B=Ep/Hy €) cos(kx)j
+(3) 19 J (4) 20 J
+Official Ans. by NTA (1) E
+B =—=—cos(kx)k
+(2) /
+O1kg y 1.9 ke Ho €o
+> —_
+Sol. (3) B=Ej/Hy & cos(kx)k
+(4) Bt cost}
+Pi = Py > O.1 x 20 = 2v [Uy €y
+“ V= 1 m/s
+1 Official Ans. by NTA (3)
+KE; = mgh + 7 =213
+JEE Exam Solution www.esaral.com 3
+’Saral
+~,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss kad
+EQ)
+Sol r=2mm
+c(i) ol. |<
+Sol. a=7.5cm
+. QQ 1
+. B(k) d(Ba?) dB
+gq, = =a
+dt dt
+=> B=B,cos(wt- kx)k >
+a a dB/dt
+Now put t = 0. ~R- p(40)
+13. A metallic sphere cools from 50°C to 40°C in a
+300 s. If atmospheric temperature around is | 15. Amount of solar energy received on the earth's
+20°C, then the sphere's temperature after the surface per unit area per unit time is defined a
+next 5 minutes will be close to : solar constant. Dimension of solar constant is:
+(1) 33°C (1) ML*T? (2) MLT
+(2) 35°C (3) NM2?L°T-! (4) ML°T-3
+(3) 31°C Official Ans. by NTA (4)
+P_MLT?
+4) 28° Sol. S=—=———=MT°
+(4) 28°C 0 A L
+Official Ans. by NTA (1) 16. Which of the following will NOT be observed
+Sol 50 — 40 =9( 2 -20| when a multimeter (operating in resistance
+" 300 2 measuring mode) probes connected across a
+component, are just reversed?
+40—-T  ,(40+T 20
+300 =B 2 ~ (1) Multimeter shows NO deflection in both
+cases i.e. before and after reversing the
+. T= 100 probes if the chosen component is capacitor.
+ss 3
+(2) Multimeter shows a deflection,accompanied
+14. A uniform magnetic field B exists in a direction by a splash of light out of connected
+perpendicular to the plane of a square loop component in one direction and NO
+made of a metal wire. The wire has a diameter deflection on reversing the probes if the
+of 4 mm and a total length of 30 cm. chosen component is LED.
+Th tic field ch s with ti at
+=a ee ee ee ee ele (3) Multimeter shows NO deflection in both
+steady rate dB/dt = 0.032 Ts-!.The induced ; :
+cases i.e. before and after reversing the
+current in the loop is close to . .
+probes if the chosen compoenent is metal
+(Resistivity of the metal wire is 1.23 x 10-8 Om) wire.
+(1) 0.61 A (2) 0.34 A (4) Multimeter shows an equal deflection in both
+(3) 0.43 A (4) 0.53 A cases i.e. before and after reversing the
+. probes if the chosen component is resistor.
+Official Ans. by NTA (1)
+Official Ans. by NTA (1)
+JEE Exam Solution www.esaral.com 4
+’Saral
+&,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss
+Sol. (1) Multimeter shows deflection when it | 18. Two sources of light emit X-rays of wavelength
+th . 1 nm and visible light of wavelength 500 nm,
+connects with capacitor respectively. Both the sources emit light of the
+(2) If we assume that LED has negligiable same power 200 W. The ratio of the number
+ist ey ltimeter sh deflecti density of photons of X-rays to the number
+FESISTANCE MED MUUMELEE SHOWS NO Cemecston densitty of photons of the visible light of the
+for the forward blas but when it connects in given wavelengths is :
+reverse direction, it break down occurs so
+. 1
+splash of light out. —
+P 8 (1) 500
+(3) The resistance of metal wire may be taken
+oo . (2) 500
+zero, so no deflection in multimeter
+(4) No matter, how we connect the resistance (3) 250
+across multimeter It shows same deflection. I
+() 550
+17. Two resistors 400Q and 800Q are connected
+in series across a 6 V battery. The potential Official Ans. by NTA (1)
+difference measured by a voltmeter of 10 kQ é
+nhc
+across 400 Q resistor is close to: Sol. a
+()2V
+ty ty
+(2) 1.95V “nm Ay 5
+(3) 2.05 V 19. A calorimeter of water equivalent 20 g contains
+(4) L8 V 180 g of water at 25°C. 'm' grams of steam at
+100°C is mixed in it till the temperature of the
+Official Ans. by NTA (2) mixure is 31°C. The value of 'm' is close to
+(Latent heat of water = 540 cal g-!, specific heat
+of water = 1 cal g-! °C-!)
+10KQ voltmeters
+(1) 2.6
+(2) 2
+Sol. 800Q
+400Q, (3) 4
+6v
+(4) 3.2
+Official Ans. by NTA (2)
+A B C Cal H,O Sterm
+3850, 8002 Sol 20gm 180gm m
+= c
+6v 25°C, 2SC 100°C
+at He . 200 x 1 x (31 - 25)
+So the potential difference in voltmeter across
+=m x 540+ mx | x (100 — 31)
+th ints A d Bis —-—x385 = 1.949 v
+e points A an is 1185 Sh,
+JEE Exam Solution www.esaral.com 5
+’Saral
+~,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP_ B
+20. cy® 21. When an object is kept at a distance of 30 cm
+Pf from a concave mirror, the image is formed at
+F, x a distance of 10 cm from the mirror. If the object
+A is moved with a speed of 9 cms~!, the speed
+(in cms-!) with which image moves at that
+instant is
+Official Ans. by NTA (1)
+A uniform rod of length 'T' is pivoted at one of
+its ends on a vertical shaft of negligible radius. dy v?lldu
+When the shaft rotates at angular speed w the | Sol. (=) =f
+rod makes an angle 0 with it (see figure). To
+find 6 equate the rate of change of angular
+momentum (direction going into the paper ) -(2)2.9- Im /s
+30
+ml” 9 is
+ee ee about the centre of mass
+22. A galvanometer coil has 500 turns and each turn
+(CM) to the torque provided by the horizontal has an average area of 3 x 10-4 m2. If a torque
+and vertical forces Fy and Fy about the CM. The of 1.5 Nm is required to keep this coil parallel
+value of 8 is then such that: to magnetic field when a current of 0.5 A is
+flowing through it, the strength of the field
+g 3g (in T)is_
+1) cos@=—=— 2) cos =—=—
+(1) Mw (2) Woe
+Official Ans. by NTA (20)
+22 g ae
+3) cos8=—>> 4) cos8=—>~ Sol. t=mxB
+G) 3la @) lay
+Official Ans. by NTA (2) =
+Fy
+105 = 500 x 3x10+ x +.B
+F, 2
+Sol. oS sind —
+B = 20
+mg
+By sang 23. If minimum possible work is done by a
+ee
+refrigerator in converting 100 grams of water
+FE, = mo £ in at O°C to ice, how much heat (in calories) is
+we
+e released to the surrounding at temperature
+, 27°C (Latent heat of ice = 80 Cal/gram) to the
+L., rf. Ae mf 4.
+nag, SLs ary gees sin Q@cosO nearest integer?
+Official Ans. by NTA (8791)
+3g '
+ar weve (Li)
+JEE Exam Solution www.esaral.com 6
+’Saral
+~,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss
+heat rejected
+t Q ve
+‘Ag
+a,
+w—
+Sol. a, = g(sin® + pt cos8)
+* V
+Q, Vy
+heat absorbed a,
+o %
+2A,
+>t
+w +Q,; =Q 5 3
+Vo '
+yeaa LN
+cop-%-_%___ BG
+w Q-Q, 300-273 W
+1 VW El Vo
+ee See
+7 2 a, 242 /\2a;
+w =——x80x100 x 4.2 .
+273 => 3 sin 0 =5 ucos 8
+Q=w+ 0, “MW =N3/5
+25. An massless equilateral triangle EFG of side ‘a’
+Q,= 27 x80x100x4.2+80x100x 4.2 (As shown in figure) has three particles of mass
+* 273 m situated at its vertices. The moment of intertia
+of the system about the line EX perpendicular
+300 N_,
+Q= aa 100 =8791.2 cal to EG in the plane of EFG is ap where N
+24. A block starts moving up an inclined plane of is an integer. The value of N is ______,
+inclination 30° with an initial velocity of Vo. Xx Z
+It comes back to its initial position with
+velocity ~o. The value of the coefficient of
+2
+kinetic friction between the block and the E a G
+' Official Ans. by NTA (25)
+oa. . x
+inclined plane is close to 7000 The nearest E
+; . a/2
+integer toTis tt
+Official Ans. by NTA (346) zs 7\
+E * 6G
+av 2
+1=0+m(2) +ma*
+Sol. a 2
+=a?
+a, = g(sin® + pt cos0) at
+JEE Exam Solution www.esaral.com 7
+

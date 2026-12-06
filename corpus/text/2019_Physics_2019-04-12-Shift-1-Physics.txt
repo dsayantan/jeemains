@@ -1,0 +1,535 @@
+\ —
+wS alfa JEE | NEET | Class 8 - 10 Download eSaral APP B acd
+FINAL JEE—-MAIN EXAMINATION — APRIL, 2019
+Held On Friday 12th APRIL, 2019
+TIME: 09:30 AM To 12:30 PM
+1. —‘ The value of numerical aperature of the objective | 3. A circular disc of radius b has a hole of radius a
+lens of a microscope is 1.25. If light of wavelength at its centre (see figure). If the mass per unit area
+5000 A is used, the minimum separation between co
+two points, to be seen as distinct, will be : of the disc varies as (=) , then the radius of
+(1) 0.24 um (2) 0.48 um
+(3) 0.12 um (4) 0.38 um gyration of the disc about its axis passing through
+, the centre is :
+Official Ans. by NTA (1) -
+. | ok 4 L4ir?
+Sol. Numerical aperature of the microscope is given as BY,
+0.610 YGF
+NA=—— VY
+Where d = minimum sparation between two points
+to be seen as distinct (1) a+b (2) a+b
+2 3
+g 0:14 _ 0.61) x (5000 x 10m '°)
+NA 1.25 a’ +b> +ab a’ +b’ +ab
+(3) 4} —_._ (4) J —__,__
+=2.4x 107m 2 3
+= 0.24 wm Official Ans. by NTA (4)
+2. A progressive wave travelling along the positive
+x-direction is represented by y(x, t) = A sin
+(kx — wt + >). Its snapshot at t = 0 is given in the dm
+figure:
+y Sol. dr
+x
+A
+x
+dI = (dm)r?
+For this wave, the phase ¢ is : = (0 dAjr
+T Go 2
+M0 @-> Br @F = [ : 2a
+Official Ans. by NTA (3) = (6 2n)r°dr
+b
+Y t=0 l= far = [o.2nr°dr
+x
+Sol. a)
+= o,2n P|
+3
+y = A sin (kx - wt + ) m = [dm = fodA
+at x = 0, t= 0, y = 0 and slope is negative
+_ b
+Fen =0,20 far
+JEE Exam Solution www.esaral.com 1
+\ a
+WS alfa | JEE | NEET | Class 8 - 10 Download eSaral APP-_ BP EG
+m= Go 2n (b-a) So, for any abserver outside the shell, the resultant
+Radius of gyration electric field is due to Q uniformly distributed on
+. EE (b° a") outer surface only and it is equal to.
+E=—
+r
+_ a’ +b* +ab 5.  Aperson of mass M is, sitting on a swing of length
+~ 3 L and swinging with an angular amplitude 0p. If
+. . the person stands up when the swing passes
+4. Shown in the figure is a shell made of a conductor. . . .
+. ; ; : through its lowest point, the work done by him,
+It has inner radius a and outer radius b, and carries . .
+assuming that his centre of mass moves by a
+charge Q. At its centre is a dipole p as shown. distance / (0 < <L), is close to:
+In this case : (1) Mgé
+Va 4 (2) Mgé (1 + 0,2)
+Z Z (3) Mgé (1 - 6,2)
+®, J)
+LIP 05
+— (4) Mgé | 1+
+(1) Electric field outside the shell is the same as 2
+that of a point charge at the centre of the shell.
+(2) Surface charge density on the inner surface Ofegmeby NTA (2)
+of the shell is zero everywhere. Sol. Angular momentum conservation.
+(3) Surface charge density on the inner surface MV,L = MV,(L-4)
+/2
+is uniform and equal to QP) V=-V ( L
+Ana 1 Yolo
+(4) Surface charge density on the outer surface w, + w, = AKE
+depends on |p| 1
+—mg/+w, =sm(vi -V,)
+Official Ans. by NTA (1)
+2
+1 L
+w, = mg? +—mvV, ) -1
+Q x +H 2 L-£
+x x
+% x
+4 * 1 e)°
+4 + -onetLong (1-2) -1
+Sol. ~* +
+x A
+» K Now, £ <<L
+* + By, Binomial approximation
+Total charge of dipole = 0, so charge induced on — mgl ++mv? (1 2 _ i
+outside surface = 0. 2 L
+But due to non uniform electric field of dipole, the
+charge induced on inner surface is non zero and =mgl ++mve (=)
+non uniform. 2 L
+JEE Exam Solution www.esaral.com 2
+\ a
+WS alfa | JEE | NEET | Class 8 - 10 Download eSaral APP-_ BP EG
+_ ot 20
+W, =mge+ mv Vv; =+Z em
+here, Vo = maximum velocity This image will act as object for light getting
+=axA
+refracted at water surface
+. . 20 35
+= {e (8,L) So, object distance d=5+—=—cm
+L a)
+below water surface.
+V, =9,V gb After refraction, final image is at
+2¢
+so, w, =mg/+m(0,/gL } — d'-a| #2
+L Hy
+_ 2
+=mg/ (1 + 0; ) _(35)( 1
+6. A concave mirror has radius of curvature of (3 «Jl 4/3
+40 cm. It is at the bottom of a glass that has water
+filled up to 5 cm (see figure). If a small particle _35 8 75cm
+is floating on the surface of water, its image as 4 ,
+seen, from directly above the glass, is at a distance ~ 88cm
+d from the surface of water. The value of d is close 7. Two identical parallel plate capacitors, of
+to : (Refractive index of water = 1.33) .
+capacitance C each, have plates of area A,
+separated by a distance d. The space between the
+particle plates of the two capacitors, is filled with three
+PITT @ in dielectrics, of equal thickness and dielectric
+wrrrrtrrrrcte constants K,, K, and K;. The first capacitor is
+rorets tresses filled as shown in fig. I, and the second one is filled
+DIDTIDITII IT 5em a.
+rrriiriiirii as shown in fig. II.
+IIDITTIIDIII If these two modified capacitors are charged by
+Pye == - ss cat the same potential V, the ratio of the energy stored
+(1) 8.8 cm (2) 11.7 cm in the two, would be (E, refers to capacitor (I) and
+(3) 6.7 cm (4) 13.4 cm E, to capacitor (II) :
+Official Ans. by NTA (1) YW Y —— NY
+Sol. Light incident from particle P will be reflected at CLL, Ui — WN
+mirror ———=—= Yj ==
+WE LZEEN
+p ) cin
+rir @ririr: E, 9K.K,K,
+DIDIIIIIIIII Ip-wanaukevevrikeaikK
+Fesbtietetiss (DB, (K, +K, +K,) (KK, +K,K, +K,K,)
+Sem[ 2222222221122) 7 water
+SSTEETIE] Geis) oy B-Boy
+| TIDDIEIIITIT E, (K,+K,+K,) (K,K, +K,K, +K,K,)
+a el 3) E, _ (K, +K,+K,) (K,K, +K,K, +K,K,)
+R E, K,K,K,
+u=—Sem, f =-— =-20cm
+2 (4) EE, _ (K, + K, +K,) (K,K, +K,K, +K,K,)
+1.14 E, 9K,K,K,
+—+4+—=—
+vou f Official Ans. by NTA (1)
+JEE Exam Solution www.esaral.com 3
+\ pot
+wSa fa | JEE | NEET | Class 8 - 10 Download eSaral APP-_ BP EY
+Sol. V=0 Z
+c 360K, —
+GY tg __KP
+d3 Cc, — 220
+oo. SSS ar
+G =
+WML", _ BAK, __b_ —<
+= 4ne,d°
+Joti it 9. | When M, gram of ice at —10°C (specific heat
+Cc, G G CG, = 0.5 cal g-!°C-!) is added to M, gram of water
+at 50°C, finally no ice is left and the water is at 0°C.
+3c, AK,K,K , a
+>C =e ss (1) The value of latent heat of ice, in cal g~! is:
+eq d(K,K, +K,K, + K,K,) ee ceeeee
+5M, 50M,
+ye 2)
+C= €,K,A 2 1
+WV —V ' 3d
+=— e K.A 50M, 5 5M, 5
+| — 70°*2 = —_ >
+IL ij/jpor Yj C= 3) M, 4) ME
+I
+—1
+ZZ c, = foKsA Official Ans. by NTA (3)
+ad Sol. Heat lost = Heat gain
+EyA 50M, —5M,
+= aq, (K, + K, + K;) veveeee (2) > Ly= — M
+Now,
+50M,
+*C.,.V? -™
+E _ 20 _ 9K\K,K, 1
+E 5c v2 (8 +R +3) (RK, + KK; +6) 10. The trajectory of a projectile near the surface of
+the earth is given as y = 2x — 9x?. If it were
+8. Apoint dipole p =—p,x is kept at the origin. The launched at an angle 0) with speed vy then
+potential and electric field due to this dipole on the (g = 10 ms~) :
+y-axis at a distance d are, respectively:
+(Take V = 0 at infinity) : af 1 5
+. . * (1) 0, = cos” V5 and Vo ~3ms
+1 Ip| —P
+() dned?” 4ne,d°
+. af 1 5
+. Q, =sin || = =-ms!
+» ob oy rosin) ant vo
+(2) 4ne,d°
+. -. . 4( 2 3
+|p| p (3) 8, =sin ($] and v, =—ms”
+—; —_——____ 0
+3) dne,d?’ 4ne,d° V5 5
+_ =P _ 4f 2 30
+(4) 9 Ane,d° (4) 9) =cos (<.) and Vv) =Zms
+Official Ans. by NTA (4) Official Ans. by NTA (1)
+JEE Exam Solution www.esaral.com 4
+\ _—
+wSa fa | JEE | NEET | Class 8 - 10 Download eSaral APP-_ BP EY
+Sol. Equation of trajectory is given as
+y = 2x — 9x2 seseeeee (1) A
+Comparing with equation : A y
+Sol.
+y=xtan0-— =x’... (2) B ©
+2u’ cos’ 8
+We get; C=A+B
+tan 0 =2 and y= AC
+1
+™ AC
+5 A|B|/C=(A+B)|AC.|/y=AC
+0/0 0 0 1
+g 0/1 1 0 1
+Also, 33x = 9
+*° u? cos? 0 1|0 1 1 0
+1/1 1 1 0
+_ —0 iy
+2x9x (=. 12. A shell is fired from a fixed artillery gun with an
+V5 initial speed u such that it hits the target on the
+35 ground at a distance R from it. If t, and t, are the
+=> uw =o values of the time taken by it to hit the target in
+two possible ways, the product t,t, is:
+_ _ (3) 2R/g (4) R/2g
+11. The truth table for the circuit given in the fig. is:
+Official Ans. by NTA (3)
+A Y Sol. Range will be same for time t, & t,, so angles of
+B projection will be '0' & '90° — 0'
+A BY A BY 6 ma, <5 0-0 a,
+0 0 1 0 0 0 <—R— <—R——
+0 1 1 0 1 0
+(1) 10 0 (2) 101 t 2usin 0 t 2usin(90°—-8)
+nn 2
+1 1 #0 1 1 1 g g
+u’ sin 20
+A B Y A B Y and R = ge
+0 0 1 0 0 1
+0 1 0 0 1 1 ; >
+(3) 1 0 0 (4) 101 tthe 4u’ sin8cosO _ 2 2u° sin 8cosO
+14 = 2 = ¢ g
+1 1 0 1 1 1
+Official Ans. by NTA (1) _ 2R
+g
+JEE Exam Solution www.esaral.com 5
+\ —
+wSa fa | JEE | NEET | Class 8 - 10 Download eSaral APP-_ BP EG
+13. A submarine (A) travelling at 18 km/hr is being | 15. The stopping potential Vy (in volt) as a function
+chased along the line of its velocity by another of frequency (v) for a sodium emitter , 1S shown
+submarine (B) travelling at 27 km/hr. B sends a in the figure. The work function of sodium,
+sonar signal of 500 Hz to detect A and receives from the data plotted in the figure, will be :
+
+a reflected sound of frequency v. The value of v (Given : Planck's constant
+is close to : (h) = 6.63 x 10-34 Js, electron
+(Speed of sound in water = 1500 ms-!) charge e = 1.6 x 10-!9 C)
+(1) 499 Hz (2) 502 Hz ' 3.0
+(3) 507 Hz (4) 504 Hz yo
+°1.0
+Official Ans. by NTA (2)
+2 4 6 8 10
+10" Hz)
+7.5m/; 5m/s v¢
+Sol. => —_ md
+qa) qy (1) 1.95 eV (2) 1.82 eV
+B A (3) 1.66 eV (4) 2.12 eV
+fy = 500 Hz Official Ans. by NTA (3)
+frequency recieved by A Sol. hv = 6 + evg
+1500—5 bat y _hv 6
+— (4500-75) 0771 ee e
+i - 14
+and frequency recieved By B again = Vo Is zero for v = 4 x 10! Hz
+h
+<— 1500 oa _ 9 ge hy
+(B) (A) & > ee
+7.5 m/s —> — 5 m/sec 6.63x10™ x 4x10"
+=————_— = 1.66 ev.
+1500+7.5 1500-5 1.6x10
+f, = 1500+5 } ~ \1500—7.5 fy = 502 Hz. | 16. At40°C, abrass wire of 1 mm radius is hung from
+the ceiling. A small mass, M is hung from the free
+14. Two moles of helium gas is mixed with three moles end of the wire. When the wire is cooled down
+of hydrogen molecules (taken to be rigid). What from 40°C to 20°C it regains its original length of
+is the molar specific heat of mixture at constant 0.2 m. The value of M is close to :
+volume ? (R = 8.3 J/mol K) (Coefficient of linear expansion and Young's
+(1) 21.6 J/mol K modulus of brass are 10-5/°C and 101! N/m2,
+respectively; g = 10 ms~?)
+(2) 19.7 J/émol K
+(1) 1.5 kg (2) 9 kg
+(3) 17.4 J/mol K (3) 0.9 kg (4) 0.5 kg
+(4) 15.7 Jimol K Official Ans. by NTA (2)
+Official Ans. by NTA (3) Ay
+Sol. Mg= [* Jar
+nf,tn,f, 2x3+3x5 21
+So tw em SS Al
+i — =aAT
+t
+fR 21 R - -
+Cy = =x =174)/molK Mg = (Ay)aAT = 2n
+2 5 2 It is closest to 9.
+JEE Exam Solution www.esaral.com 6
+N are
+wSa fa | JEE | NEET | Class 8 - 10 Download eSaral APP-_ BP EY
+17. A uniform rod of length @ is being rotated in | 18. Which of the following combinations has the
+
+a horizontal plane with a constant angular speed dimension of electrical resistance (€ is the
+about an axis passing through one of its ends. If permittivity of vacuum and py is the permeability
+
+the tension generated in the rod due to rotation is of vacuum) ?
+T(x) at a distance x from the axis, then which of
+the following graphs depicts it most closely? Eo Ho
+yy 2);
+0 0
+T(x)
+Lo &o
+Fo 4) —
+a) B) fe 4
+Xx
+e Official Ans. by NTA (3)
+Sol. [&)] = M-! L°3 T4 A?
+T(x) [Uo] = ML T-? A?
+[R] = M L2 T? A2
+(2) Ho |
+RJ] = }4/ 2
+Ls IRI= | 4/5,
+19. Ina double slit experiment, when a thin film of
+T(x) thickness t having refractive index p is introduced
+in front of one of the slits, the maximum at the
+(3) centre of the fringe pattern shifts by one fringe
+x width. The value of t is (A is the wavelength of
+é the light used) :
+TH) rn rn
+x 1 — 2 —_—
+) o(n=1) 2) (2u-1
+(4) 20 r
+= 4) —<
+5x ©) (=  u-1
+Official Ans. by NTA (4)
+Official Ans. by NTA (4)
+x dx |
+so, [=
+T= [ dmo*x = [ —dx@'x
+K=X K=x |
+ma
+oar 2_ 2 _ _
+=F (¢ x’) AX = (u— Dt= 1A
+for one maximum shift
+2
+T= B® (/2_ x?) lk
+2 ul
+JEE Exam Solution www.esaral.com 7
+\ a
+wSa fa | JEE | NEET | Class 8 - 10 Download eSaral APP-_ BP EG
+20. An electromagnetic wave is represented by the | Sol. Since it is a balanced wheatstone bridge, its
+electric field 4
+= . . . i = —-Q
+£ = E,fisin[ot + 6y —8z)] . Taking unit vectors in equivalent resistance 3
+AAA = = 4
+x, y and z directions to be i, j,k , the direction of €= Bly =5x 10% V
+So total resistance
+propogation §, is:
+4
+nA nA R=7+4+17 x 30
+~ 4j—-3k ~ 31-4] 3
+1 s =— 2 Ss =———_
+(1) 5 (2) 5
+. &
+. “1=—2166uA ~ 170NA
+._{ ~3i+4k 4k +33 x
+(3) 5 (4) S= 5 22. The transfer characteristic curve of a transistor,
+having input and output resistance 100 © and
+Official Ans. by NTA (3) 100 kQ respectively, is shown in the figure. The
+Sol E-= E, fisin(at + (6y -82)) Voltage and Power gain, are respectively :
+=E,fisin(@t+ ki)
+nA A (400, 20)
+where f = xi+ yj+zk t
+_ Io (300, 15)
+and k.f =6y—8z
+y (mA) (200, 10)
+=> k=6)-8k
+(100, 5)
+direction of propagation
+§=-k I, (uA) —>
+(1) 5 x 104, 5 x 105
+_(-3)+4k (2) 5 x 104, 5 x 106
+(5 (3) 5 x 104, 2.5 x 106
+(4) 2.5 x 104, 2.5 x 10°
+21. The figure shows a square loop L of side 5 cm _
+tae ’ Official Ans. by NTA (3)
+which is connected to a network of resistances.
+The whole setup is moving towards right with a AL.\)R
+_— Cc oul
+constant speed of 1 cms~!. At some instant, a part | Sol. Veain = [2] R *
+of L is in a uniform magnetic field of 1T, . ™
+perpendicular to the plane of the loop. If the 5x103
+resistance of L is 1.7 Q, the current in the loop at =| | x 103
+; . 100 x10
+that instant will be close to :
+v=lem/sec 1 5
+=— = 4
+©O©OCOL B 59 «19 = 5 x 10
+Oo C/O © A Cc AI
+Prain = —< (Vain)
+© ©/O © ISX g [a] g
+OOO © D
+sem 5 10°
+x
+=| ————_|(5x10*
+(1) 115 pA (2) 170 pA ee )
+(3) 60 pA (4) 150 pA
+Official Ans. by NTA (2) = 2.5 x 10°
+JEE Exam Solution www.esaral.com 8
+\ a
+wSa fa | JEE | NEET | Class 8 - 10 Download eSaral APP [B acd
+23. A galvanometer of resistance 1009 has | 24. To verify Ohm's law, a student connects the
+50 divisions on its scale and has sensitivity of voltmeter across the battery as, shown in the figure.
+20 wA/division. It is to be converted to a voltmeter The measured voltage is plotted as a function of
+with three ranges, of 0-2 V, 0-10 V and 0-20 V. the current, and the following graph is obtained:
+The appropriate circuit to do so Is : )
+mt R, = 1900
+R, 4 R, _ interna
+(1) ® _ 000 50 Resistance (7) Ammeter
+2V. 10V 20V 3 —
+R
+R, R, R, 1.5V a
+R, = 2000 Q a
+(2) R, = 8000 Q wm
+Iv 10V_ _20v_ Bs = 10000 2 J me
+0
+I——> 1000 mA
+If V, is almost zero, identify the correct statement:
+mt R, = 19900
+(3) R, 2| R; R, = 9900 Q (1) The value of the resistance R is 1.5 O
+R, = 1900 Q
+20v 10V 2v * (2) The emf of the battery is 1.5 V and the value
+of Ris 1.50
+R, R, R; (3) The emf of the battery is 1.5 V and its internal
+R, = 1900 Q resistance is 1.5 Q
+(4) R, = 8000 Q
+= 4) The potential difference across the battery is
+sy ov 29y Bs= 10000 2 (4) Pp : ry
+1.5 V when it sends a current of 1000 mA.
+Official Ans. by NTA (4) Official Ans. by NTA (3)
+Sol. 20x50 x 10 = 10-3 Amp. (V)
+2 oat
+Vis 10°. =100+R, internal
+Sol. Resistance (7) Ammeter
+1900 =R,
+10 R
+V2 = Joa 7 2000+R2) V=E_It
+Ry = 8000 when V=V,=0>0=E-Ir
+. Ee=r
+20 3
+V3 = Toa = 10 x 10° + R; when I= 0, V=E=1.5V
+10 x 103 = R, e r= 1.5Q.
+JEE Exam Solution www.esaral.com 9
+\ on
+wSa fa | JEE | NEET | Class 8 - 10 Download eSaral APP-_ BP EG
+25. An excited Het+ ion emits two photons in
+; ; Sol. AE | AW _| 4Q
+succession, with wavelengths 108.5 nm and 30.4 b 350
+a
+nm, in making a transition to ground state. The b 0 60
+quantum number n, corresponding to its initial .
+excited state is (for photon of wavelength A, energy ca] —180
+pa 2d0ev ap [aw | a0
+Gn nm) ab| 120 | 130 | 250
+be} 60 0 60
+()n=5 (2)n=4 ca} —180
+(3) n=6 (4)n=7 _ ; ; ;
+27. A thin ring of 10 cm radius carries a uniformly
+Official Ans. by NTA (1) distributed charge. The ring rotates at a constant
+angular speed of 40 2 rad s~! about its axis,
+lo R 1st 2 perpendicular to its plane. If the magnetic field at
+Sol. » \m nv? its centre is 3.8 x 10-9 T, then the charge carried
+by the ring is close to ([) = 42 x 10-7 N/A?) :
+1 =r 1 1 je (1)2 x 10°C (2)3 x 105C
+1085 m n° (3)4x105C (4)7x 10°C
+Official Ans. by NTA (2)
+1 1 1),
+304 Gm)
+Ba tol _ _HoI®
+Sol. = =
+; _ 2R 2R2n
+“ m=2
+“~ n=5 => q=3x105C
+6. A Je of an ideal eas is taken throush th i 28. A magnetic compass needle oscillates 30 times per
+. Sampic or an rea Bas 8 “ <n Ek minute at a place where the dip is 45°, and 40 times
+process abca as shown in the figure. The change per minute where the dip is 30°. If B, and B, are
+in the internal energy of the gas along the path ca respectively the total magnetic field due to the
+is -180J. The gas absorbs 250 J of heat along the earth at the two places, then the ratio B ,/B, is best
+path ab and 60 J along the path bc. The work done given by :
+by the gas along the path abc is : (1) 2.2 (2) 1.8 (3) 0.7 (4) 3.6
+Official Ans. by NTA (3)
+] c Sol.
+P
+45°/S 30°
+a b B, B,
+V—
+(1) 100 J (2) 120 J f 1 [EB, cos45° f 1 [B,cos30°
+17 2
+2m I 2m I
+(3) 140 J (4) 130 J
+Official Ans. by NTA (4) fi _ [Bicos45° 507
+f, B, cos30° B,
+JEE Exam Solution www.esaral.com 10
+\ :
+wSa fa JEE | NEET | Class 8 - 10 Download eSaral APP B gs
+29. A man (mass = 50 kg) and his son (mass = 20 | 30. The resistive network shown below is
+kg) are standing on a frictionless surface facing connected to a D.C. source of 16V. The power
+each other. The man pushes his son so that he consumed by the network is 4 Watt. The value
+starts moving at a speed of 0.70 ms~! with of R is:
+respect to the man. The speed of the man with 4 R 6R
+respect to the surface is : R R
+(1) 0.20 ms7! (2) 0.14 ms7!
+(3) 0.47 ms7! (4) 0.28 ms~! 4R DR
+Official Ans. by NTA (1)
+V, Vv
+Sol. 50 [20] ° e=16V
+Man Son (1) 8Q (2) 6Q (3) 10 (4) 160
+= 0 = 50V, — 20V, and V, + V2 = 0.7 Official Ans. by NTA (1)
+2R R 4R R
+Sol.
+16. 16V
+P=— =4 ..R=80
+8R
+JEE Exam Solution www.esaral.com 11
+

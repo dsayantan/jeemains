@@ -1,0 +1,297 @@
+WS alfa JEE | NEET | Class 8 - 10 Download eSaral App > EY
+JEE-Main-31-01-2024 (Memory Based)
+[MORNING SHIFT]
+Mathematics
+Question: Solve differential equation:
+S=x(inx—iny +1)
+Answer:
+Solution:
+oe “i x, 7
+dy y\ y
+Put x =vy
+=>v+ ® (inv)
+y dy
+dv _ dy
+~ J vinv =! y
+=> In|In v| = In|y|+Inc
+> bh + =C | y|
+y
+. — ek —2|sin x|-1
+Question: lim ——,—_— =?
+x>0 x
+Options:
+(a) Does not exist
+(b) 2
+(c) 1
+(d) -1
+Answer: (b)
+Solution:
+ek 9 |sin x|—1
+lim ——_———
+x>0 x
+— ebiml_g [sin x| -1 sin’ x
+= lim —_H—_,—— x ——
+x0 |sin x| x
+. e'-2t-1 .
+= lim ———___ t= |sing|
+t>0 t
+t 2 2t —]
+jim 22 2 = im oo) -~2
+t>0 2t t>0 2t
+JEE (Main)-2024 : Shift-1 (31-01-2024) www.esaral.com 1
+\ on
+wSa fa JEE | NEET | Class 8 - 10 Download eSaral App DB
+192sin’* a.
+Answer: 48.00
+Solution:
+la|=1,|b|=4, 7.5 =2>cosd-1 50-2
+2 3
+c =2axb—3b
+_)2 — r/? —|2
+lel =4|axo] +9/5]
+—)2 — rf 2
+lef =4|axo] +9/5]
+= 4Ja| Jay sin’ a+9/b)
+=4x1x16x2 +916
+= 48+122=192
+bz =0-3|]
+4x83 cosa =—3x16
+3
+cos @ = ——
+2
+192sin* a = 48
+Question: Let ‘S’ be the set of positive integral values of a for which
+*4+2(at+l1)x+9a+4
+ax’ + 2(a+ Ix 944 <0, Vx € R. Then, the number of elements in ‘S’ is
+x +8x +32
+Answer:
+Solution:
+a t+ 2(a +1)x+4a
++ _ < 0Vx
+x +8x+32
+D' >0Vx
+N’can be -ve for all x only if
+a 1s -ve so no +ve integral vaue of a.
+—1)(x-2
+Question: There was on area 4 y° <4x,x< 4 2G Der=2) <0}.
+(x - 3)(x - 4)
+Answer: 32
+3
+Solution:
+JEE (Main)-2024 : Shift-1 (31-01-2024) www.esaral.com 2
+wSa ral JEE | NEET | Class 8 - 10 Download eSaral App D> EG
+ale 5
+(4, 4)
+al
+NWA 7
+y>0
+x(x -1)(x-2)(x-3)(x-4)> 0
+y<0
+x(x-1)(x-2)(x-3)(x-4)<0
+Area = 2 16 = 32
+3 3
+x 2x7 +1 143x
+Question: If f(x)=|3x°+2 2x x +6
+3 _ 2 _
+vax 4 21 sor all x € R, then 2£(0) + (0) is equal to
+Answer: 42.00
+Solution:
+01 1
+f(0)=|2 0 6{=8+4=12
+0 4 -2
+0 0 3; 10 1 #1 0 1 1
+r(0)=|2 0 6l+fo 2 ol+f2 0 6
+0 4 -2) |0 4 -2) |-1 0 0
+=24+0+(-6)=18
+2f(0)+ f'(0) =42
+Question: If f(x) toe =. Find (fof )(x) = g(x), where cir-[2ooe > {2}
+then (¢(z((4)))) is equal to
+Answer: 4.00
+Solution:
+4x+3
+I= Gna
+JEE (Main)-2024 : Shift-1 (31-01-2024) www.esaral.com 3
+\ —
+wS alfa JEE | NEET | Class 8 - 10 Download eSaral App DB
+[tte
+xXx-
+(x)= F(/(x)) = —
+6 2-4
+6x-4
+— 16x+12+18x—-12 _ 34x _
+24x+18-24x+16 34
+e(2(e(4)))=4
+10 r
+tion: ) ———-=S. Find S.
+Question Lae
+Answer: =>
+109
+Solution:
+10 r 10 r
+Lae “Layer
+10 r
+“LP arci)(r ora)
+-y+}|_+_- + —
+2)r-r-l r4+r-l
+1j(/1 1 c . ( 1 )
+= —| | —-—- }+] --=]-+...) -——
+2\\-1 1 1 5 109
+1-1-1 ]_ atte $5
+2 109} 2x109 109
+Question: If the system of linear equation x - 2y + z= -4; 2x + ay + 3z=5 and 3x - y+ {z=
+3 has infinitely many solutions then 12a + 13 is equal
+Answer: 58.00
+Solution:
+x-2y+z=4
+2x+ay+3z=5
+3x= y+ fz =3
+1 2 1
+2 a 3)=a-18-2-3a+3-4f8=0
+3 -l1 B
+ap—-3a+4B-17=0
+(a+4)(B-3)=5
+JEE (Main)-2024 : Shift-1 (31-01-2024) www.esaral.com 4
+\ a
+wS alfa | JEE | NEET | Class 8 - 10 Download eSaral App DB
+1 -4 1
+Also, D,=|2 5 3/=0
+3 3 B
+=> 58 -36+6—-15-9+88 =0
+138-54=0
+1 2 -4
+D,=|2 a@ 5\=0
+3 -l 3
+—> 3a —-304+8+12a+54+12=0
+Isa-5=0>a-+
+3
+12a +138 =44+54=58
+msi
+3 13
+_B Ib _s
+3. 13
+Also,
+4 2 1
+D,=|5 a 3
+3 -1 B
+= deaf —18-5-3a-12+108
+=_4af ~3a +108 —35
+--“F_1+10p-35
+- 268 36 _9
+3
+g(x), x<0
+Question: f(x)=}/ .44 , where g(x) is linear function and f(x) is
+—|, x>0
+(4) *
+continuous at x=0. Also f'(1)=g(-1),g¢(0)= (0) then find the value of g(3)?
+a, {a ~
+If ans is —In| —e? | find a+ B+a+b
+b \B
+Answer: 15.00
+Solution:
+JEE (Main)-2024 : Shift-1 (31-01-2024) www.esaral.com 5
+\ =
+wS alfa | JEE | NEET | Class 8 - 10 Download eSaral App DB
+g(x), xs<0
+1
+f (x) = ( x+1 J
+—|, x>0
+x+2
+F(0°)=0; £(0 )=g(0 )=0
+=> g(x)=mx
+d 1 [in(x+1)-In(x+2)]
+'(1)=—e
+f ( ) dx
+2, (3-5) -i{ n=)
+3 2 3 3
+2| 1 2} 1 2,2
+=—| —-In=/=—-=In—
+316 3} 9 3 3
+=g (-1) =-m
+2 1
+3) =3m =2In—-—
+(3) 33
+1
+= ain tne!
+3
+. co I
+2e3
+=In as
+9e?
+a=b=l1,a=4, B=9
+at+B+a+b=15
+Question: 3 rotten apples are mixed with 15 normal apples. Let the random variable be
+defined as number of rotten apples on picking 3 apples with replacement. Find variance of x
+Answer: >
+12
+Solution:
+3 rotten apples, 15 good apples
+-!,->
+P 6 »f 6
+1 5 5
+V 1 = = 3 x-x-=—
+ariance = npg 66 D
+JEE (Main)-2024 : Shift-1 (31-01-2024) www.esaral.com 6
+\ a
+wS alfa | JEE | NEET | Class 8 - 10 Download eSaral App DB
+drawn with replacement. Find the probability such that the first drawn ball is red and second
+
+drawn ball is white?
+Answer: 4
+75
+Solution:
+10 R, 30 W, 15 O, 10 or 20 B
+P(1 Red 2™ W) = 1030 2
+65 65 169
+10 30 12 4
+or = — x — = — = —
+75 75 225 75
+Question: Using the word “DISTRIBUTION “ . Find the no of ways of selection of 4 letters
+Answer: 191.00
+Solution:
+D, 31, 2T, R, B, U, O, N, S
+4 different: °C, =126
+2 alike, 2 different: °C, x*C, =2x28=56
+3 alike, 1 different = 1x *C, =8
+2 alike, 2 alike = 1
+Total = 191
+n "Cc .."C n "Cc mC
+uestion: ) —*—‘=a, ) —*—\— = .If 48=7a, then find n.
+Q 2, r+l 2, r+l B P
+Options:
+(a) 2
+(b) 4
+(c) 6
+(d) 5
+Answer: (c)
+Solution:
+n "C. "C.
+yO
+~~ rttil
+non C nla
+ys =
+r=0 r+l
+1 1 ane o
+a=— nt C "C = an
+n+l 2 mo 2 n+l
+1 a a ant2
+—_ n C n C _ Yn
+B n+l 2» a " 2» n+l
+2n+2
+7 (sromac yA")
+(S""C,)=
+n+1 n+l
+JEE (Main)-2024 : Shift-1 (31-01-2024) www.esaral.com 7
+wSara | JEE | NEET | Class 8 - 10 Download eSaral App DB
+nt 4x3n+2 nt
+7? 'C, == —=( °C,4)
+7 n antl oO
+———_ x ——__" =]
+8nt+l ""'C,
+2n+1-(n)+1 _ 8(n+1) "C, n-rtl
+n Tn "Ci or
+nt+2_ 8(n+1)
+r Tr
+7n+14=8n+8
+n=6
+JEE (Main)-2024 : Shift-1 (31-01-2024) www.esaral.com 8
+

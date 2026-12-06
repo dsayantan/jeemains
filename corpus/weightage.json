@@ -1,0 +1,1062 @@
+{
+ "Physics": {
+  "classified": 1765,
+  "total": 2427,
+  "papers": 100,
+  "coverage": 72.7,
+  "chapters": [
+   {
+    "chapter": "Ray Optics",
+    "count": 158,
+    "pct": 9.0,
+    "band": "HIGH",
+    "per_paper": 2.24,
+    "by_year": {
+     "2022": 8.3,
+     "2023": 6.5,
+     "2024": 7.5,
+     "2025": 12.1,
+     "2026": 11.4
+    }
+   },
+   {
+    "chapter": "Capacitance",
+    "count": 154,
+    "pct": 8.7,
+    "band": "HIGH",
+    "per_paper": 2.18,
+    "by_year": {
+     "2022": 12.5,
+     "2023": 7.3,
+     "2024": 9.6,
+     "2025": 8.1,
+     "2026": 7.3
+    }
+   },
+   {
+    "chapter": "Rotational Motion",
+    "count": 108,
+    "pct": 6.1,
+    "band": "HIGH",
+    "per_paper": 1.53,
+    "by_year": {
+     "2022": 3.2,
+     "2023": 6.3,
+     "2024": 5.3,
+     "2025": 10.2,
+     "2026": 5.3
+    }
+   },
+   {
+    "chapter": "Semiconductor Electronics",
+    "count": 87,
+    "pct": 4.9,
+    "band": "MEDIUM",
+    "per_paper": 1.23,
+    "by_year": {
+     "2022": 5.8,
+     "2023": 3.9,
+     "2024": 5.7,
+     "2025": 4.7,
+     "2026": 5.3
+    }
+   },
+   {
+    "chapter": "Thermodynamics",
+    "count": 76,
+    "pct": 4.3,
+    "band": "MEDIUM",
+    "per_paper": 1.08,
+    "by_year": {
+     "2022": 5.8,
+     "2023": 3.5,
+     "2024": 2.8,
+     "2025": 6.2,
+     "2026": 3.5
+    }
+   },
+   {
+    "chapter": "Dual Nature of Matter and Radiation",
+    "count": 75,
+    "pct": 4.2,
+    "band": "MEDIUM",
+    "per_paper": 1.06,
+    "by_year": {
+     "2022": 3.2,
+     "2023": 4.3,
+     "2024": 5.3,
+     "2025": 4.3,
+     "2026": 4.1
+    }
+   },
+   {
+    "chapter": "Electrostatics",
+    "count": 72,
+    "pct": 4.1,
+    "band": "MEDIUM",
+    "per_paper": 1.02,
+    "by_year": {
+     "2022": 3.2,
+     "2023": 3.5,
+     "2024": 4.3,
+     "2025": 6.8,
+     "2026": 2.9
+    }
+   },
+   {
+    "chapter": "Current Electricity",
+    "count": 66,
+    "pct": 3.7,
+    "band": "MEDIUM",
+    "per_paper": 0.93,
+    "by_year": {
+     "2022": 3.5,
+     "2023": 3.9,
+     "2024": 5.0,
+     "2025": 2.5,
+     "2026": 3.8
+    }
+   },
+   {
+    "chapter": "Wave Optics",
+    "count": 65,
+    "pct": 3.7,
+    "band": "MEDIUM",
+    "per_paper": 0.92,
+    "by_year": {
+     "2022": 3.2,
+     "2023": 2.2,
+     "2024": 5.0,
+     "2025": 4.0,
+     "2026": 5.0
+    }
+   },
+   {
+    "chapter": "Oscillations",
+    "count": 62,
+    "pct": 3.5,
+    "band": "MEDIUM",
+    "per_paper": 0.88,
+    "by_year": {
+     "2022": 3.2,
+     "2023": 4.7,
+     "2024": 3.2,
+     "2025": 2.2,
+     "2026": 3.5
+    }
+   },
+   {
+    "chapter": "Units, Dimensions, Errors and Experimental Skills",
+    "count": 60,
+    "pct": 3.4,
+    "band": "MEDIUM",
+    "per_paper": 0.85,
+    "by_year": {
+     "2022": 3.8,
+     "2023": 2.0,
+     "2024": 5.0,
+     "2025": 2.8,
+     "2026": 4.4
+    }
+   },
+   {
+    "chapter": "Laws of Motion",
+    "count": 60,
+    "pct": 3.4,
+    "band": "MEDIUM",
+    "per_paper": 0.85,
+    "by_year": {
+     "2022": 4.5,
+     "2023": 2.4,
+     "2024": 4.6,
+     "2025": 1.6,
+     "2026": 4.7
+    }
+   },
+   {
+    "chapter": "Mechanical Properties of Fluids",
+    "count": 58,
+    "pct": 3.3,
+    "band": "MEDIUM",
+    "per_paper": 0.82,
+    "by_year": {
+     "2022": 3.5,
+     "2023": 3.0,
+     "2024": 3.2,
+     "2025": 2.2,
+     "2026": 4.7
+    }
+   },
+   {
+    "chapter": "Gravitation",
+    "count": 57,
+    "pct": 3.2,
+    "band": "MEDIUM",
+    "per_paper": 0.81,
+    "by_year": {
+     "2022": 1.6,
+     "2023": 3.5,
+     "2024": 3.6,
+     "2025": 4.0,
+     "2026": 3.2
+    }
+   },
+   {
+    "chapter": "Nuclei",
+    "count": 57,
+    "pct": 3.2,
+    "band": "MEDIUM",
+    "per_paper": 0.81,
+    "by_year": {
+     "2022": 2.9,
+     "2023": 4.7,
+     "2024": 2.8,
+     "2025": 1.9,
+     "2026": 2.9
+    }
+   },
+   {
+    "chapter": "Electromagnetic Induction",
+    "count": 53,
+    "pct": 3.0,
+    "band": "MEDIUM",
+    "per_paper": 0.75,
+    "by_year": {
+     "2022": 2.6,
+     "2023": 3.3,
+     "2024": 2.1,
+     "2025": 1.6,
+     "2026": 5.0
+    }
+   },
+   {
+    "chapter": "Moving Charges and Magnetism",
+    "count": 52,
+    "pct": 2.9,
+    "band": "LOW",
+    "per_paper": 0.74,
+    "by_year": {
+     "2022": 2.2,
+     "2023": 3.9,
+     "2024": 2.8,
+     "2025": 2.5,
+     "2026": 2.6
+    }
+   },
+   {
+    "chapter": "Kinematics",
+    "count": 50,
+    "pct": 2.8,
+    "band": "LOW",
+    "per_paper": 0.71,
+    "by_year": {
+     "2022": 3.2,
+     "2023": 4.1,
+     "2024": 1.8,
+     "2025": 3.1,
+     "2026": 1.2
+    }
+   },
+   {
+    "chapter": "Atoms",
+    "count": 50,
+    "pct": 2.8,
+    "band": "LOW",
+    "per_paper": 0.71,
+    "by_year": {
+     "2022": 1.9,
+     "2023": 3.5,
+     "2024": 3.9,
+     "2025": 2.8,
+     "2026": 1.8
+    }
+   },
+   {
+    "chapter": "Mechanical Properties of Solids",
+    "count": 46,
+    "pct": 2.6,
+    "band": "LOW",
+    "per_paper": 0.65,
+    "by_year": {
+     "2022": 1.9,
+     "2023": 3.5,
+     "2024": 2.1,
+     "2025": 1.9,
+     "2026": 2.9
+    }
+   },
+   {
+    "chapter": "Electromagnetic Waves",
+    "count": 46,
+    "pct": 2.6,
+    "band": "LOW",
+    "per_paper": 0.65,
+    "by_year": {
+     "2022": 2.2,
+     "2023": 3.0,
+     "2024": 2.1,
+     "2025": 2.2,
+     "2026": 3.2
+    }
+   },
+   {
+    "chapter": "Work, Energy and Power",
+    "count": 42,
+    "pct": 2.4,
+    "band": "LOW",
+    "per_paper": 0.59,
+    "by_year": {
+     "2022": 1.3,
+     "2023": 2.2,
+     "2024": 2.1,
+     "2025": 3.7,
+     "2026": 2.6
+    }
+   },
+   {
+    "chapter": "Kinetic Theory of Gases",
+    "count": 42,
+    "pct": 2.4,
+    "band": "LOW",
+    "per_paper": 0.59,
+    "by_year": {
+     "2022": 3.2,
+     "2023": 3.3,
+     "2024": 2.1,
+     "2025": 1.2,
+     "2026": 1.5
+    }
+   },
+   {
+    "chapter": "Waves and Sound",
+    "count": 40,
+    "pct": 2.3,
+    "band": "LOW",
+    "per_paper": 0.57,
+    "by_year": {
+     "2022": 3.2,
+     "2023": 2.4,
+     "2024": 1.4,
+     "2025": 2.2,
+     "2026": 2.0
+    }
+   },
+   {
+    "chapter": "Alternating Current",
+    "count": 40,
+    "pct": 2.3,
+    "band": "LOW",
+    "per_paper": 0.57,
+    "by_year": {
+     "2022": 2.9,
+     "2023": 2.0,
+     "2024": 3.6,
+     "2025": 1.9,
+     "2026": 1.5
+    }
+   },
+   {
+    "chapter": "Centre of Mass and Collisions",
+    "count": 26,
+    "pct": 1.5,
+    "band": "LOW",
+    "per_paper": 0.37,
+    "by_year": {
+     "2022": 1.3,
+     "2023": 1.4,
+     "2024": 2.1,
+     "2025": 1.2,
+     "2026": 1.5
+    }
+   },
+   {
+    "chapter": "Thermal Properties and Calorimetry",
+    "count": 24,
+    "pct": 1.4,
+    "band": "LOW",
+    "per_paper": 0.34,
+    "by_year": {
+     "2022": 1.9,
+     "2023": 1.2,
+     "2024": 0.4,
+     "2025": 1.6,
+     "2026": 1.8
+    }
+   },
+   {
+    "chapter": "Magnetism and Matter",
+    "count": 19,
+    "pct": 1.1,
+    "band": "LOW",
+    "per_paper": 0.27,
+    "by_year": {
+     "2022": 2.2,
+     "2023": 1.4,
+     "2024": 0.4,
+     "2025": 0.6,
+     "2026": 0.6
+    }
+   },
+   {
+    "chapter": "Communication Systems",
+    "count": 20,
+    "pct": 1.1,
+    "band": "LOW",
+    "per_paper": 0.28,
+    "by_year": {
+     "2022": 1.6,
+     "2023": 3.0,
+     "2024": 0.0,
+     "2025": 0.0,
+     "2026": 0.0
+    }
+   }
+  ]
+ },
+ "Chemistry": {
+  "classified": 1929,
+  "total": 2421,
+  "papers": 100,
+  "coverage": 79.7,
+  "chapters": [
+   {
+    "chapter": "Equilibrium",
+    "count": 177,
+    "pct": 9.2,
+    "band": "HIGH",
+    "per_paper": 2.29,
+    "by_year": {
+     "2022": 8.6,
+     "2023": 8.1,
+     "2024": 8.2,
+     "2025": 10.2,
+     "2026": 11.0
+    }
+   },
+   {
+    "chapter": "Coordination Compounds",
+    "count": 173,
+    "pct": 9.0,
+    "band": "HIGH",
+    "per_paper": 2.24,
+    "by_year": {
+     "2022": 6.5,
+     "2023": 9.4,
+     "2024": 8.2,
+     "2025": 11.3,
+     "2026": 9.0
+    }
+   },
+   {
+    "chapter": "Aldehydes, Ketones and Carboxylic Acids",
+    "count": 158,
+    "pct": 8.2,
+    "band": "HIGH",
+    "per_paper": 2.05,
+    "by_year": {
+     "2022": 10.4,
+     "2023": 6.4,
+     "2024": 9.5,
+     "2025": 7.8,
+     "2026": 8.1
+    }
+   },
+   {
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "count": 131,
+    "pct": 6.8,
+    "band": "HIGH",
+    "per_paper": 1.7,
+    "by_year": {
+     "2022": 7.1,
+     "2023": 3.7,
+     "2024": 8.8,
+     "2025": 9.3,
+     "2026": 7.1
+    }
+   },
+   {
+    "chapter": "Biomolecules, Polymers and Everyday Chemistry",
+    "count": 125,
+    "pct": 6.5,
+    "band": "HIGH",
+    "per_paper": 1.62,
+    "by_year": {
+     "2022": 9.8,
+     "2023": 8.3,
+     "2024": 4.4,
+     "2025": 5.5,
+     "2026": 3.7
+    }
+   },
+   {
+    "chapter": "Basic Principles of Organic Chemistry",
+    "count": 117,
+    "pct": 6.1,
+    "band": "HIGH",
+    "per_paper": 1.52,
+    "by_year": {
+     "2022": 4.7,
+     "2023": 3.7,
+     "2024": 9.5,
+     "2025": 7.3,
+     "2026": 6.8
+    }
+   },
+   {
+    "chapter": "Some Basic Concepts of Chemistry",
+    "count": 107,
+    "pct": 5.5,
+    "band": "MEDIUM",
+    "per_paper": 1.39,
+    "by_year": {
+     "2022": 4.1,
+     "2023": 4.4,
+     "2024": 4.1,
+     "2025": 6.1,
+     "2026": 8.8
+    }
+   },
+   {
+    "chapter": "Chemical Thermodynamics",
+    "count": 73,
+    "pct": 3.8,
+    "band": "MEDIUM",
+    "per_paper": 0.95,
+    "by_year": {
+     "2022": 4.7,
+     "2023": 4.0,
+     "2024": 2.4,
+     "2025": 4.7,
+     "2026": 2.9
+    }
+   },
+   {
+    "chapter": "Organic Compounds containing Nitrogen",
+    "count": 70,
+    "pct": 3.6,
+    "band": "MEDIUM",
+    "per_paper": 0.91,
+    "by_year": {
+     "2022": 1.8,
+     "2023": 2.8,
+     "2024": 3.4,
+     "2025": 4.9,
+     "2026": 5.4
+    }
+   },
+   {
+    "chapter": "Redox Reactions",
+    "count": 66,
+    "pct": 3.4,
+    "band": "MEDIUM",
+    "per_paper": 0.86,
+    "by_year": {
+     "2022": 3.0,
+     "2023": 2.9,
+     "2024": 6.8,
+     "2025": 2.9,
+     "2026": 2.4
+    }
+   },
+   {
+    "chapter": "Electrochemistry",
+    "count": 66,
+    "pct": 3.4,
+    "band": "MEDIUM",
+    "per_paper": 0.86,
+    "by_year": {
+     "2022": 3.8,
+     "2023": 2.9,
+     "2024": 4.4,
+     "2025": 3.2,
+     "2026": 3.2
+    }
+   },
+   {
+    "chapter": "Chemical Kinetics",
+    "count": 65,
+    "pct": 3.4,
+    "band": "MEDIUM",
+    "per_paper": 0.84,
+    "by_year": {
+     "2022": 3.3,
+     "2023": 3.7,
+     "2024": 3.1,
+     "2025": 2.6,
+     "2026": 3.9
+    }
+   },
+   {
+    "chapter": "Atomic Structure",
+    "count": 64,
+    "pct": 3.3,
+    "band": "MEDIUM",
+    "per_paper": 0.83,
+    "by_year": {
+     "2022": 3.3,
+     "2023": 2.0,
+     "2024": 5.4,
+     "2025": 3.8,
+     "2026": 3.2
+    }
+   },
+   {
+    "chapter": "Classification of Elements and Periodicity",
+    "count": 63,
+    "pct": 3.3,
+    "band": "MEDIUM",
+    "per_paper": 0.82,
+    "by_year": {
+     "2022": 1.8,
+     "2023": 1.7,
+     "2024": 4.1,
+     "2025": 4.7,
+     "2026": 4.9
+    }
+   },
+   {
+    "chapter": "Alcohols, Phenols and Ethers",
+    "count": 59,
+    "pct": 3.1,
+    "band": "MEDIUM",
+    "per_paper": 0.76,
+    "by_year": {
+     "2022": 2.7,
+     "2023": 2.2,
+     "2024": 2.7,
+     "2025": 2.9,
+     "2026": 4.9
+    }
+   },
+   {
+    "chapter": "Solutions",
+    "count": 58,
+    "pct": 3.0,
+    "band": "MEDIUM",
+    "per_paper": 0.75,
+    "by_year": {
+     "2022": 3.8,
+     "2023": 2.8,
+     "2024": 2.0,
+     "2025": 2.6,
+     "2026": 3.7
+    }
+   },
+   {
+    "chapter": "d- and f-Block Elements",
+    "count": 56,
+    "pct": 2.9,
+    "band": "LOW",
+    "per_paper": 0.73,
+    "by_year": {
+     "2022": 0.3,
+     "2023": 2.0,
+     "2024": 5.1,
+     "2025": 4.1,
+     "2026": 3.7
+    }
+   },
+   {
+    "chapter": "Hydrogen and s-Block Elements",
+    "count": 54,
+    "pct": 2.8,
+    "band": "LOW",
+    "per_paper": 0.7,
+    "by_year": {
+     "2022": 3.0,
+     "2023": 6.6,
+     "2024": 0.3,
+     "2025": 0.9,
+     "2026": 1.0
+    }
+   },
+   {
+    "chapter": "p-Block Elements",
+    "count": 54,
+    "pct": 2.8,
+    "band": "LOW",
+    "per_paper": 0.7,
+    "by_year": {
+     "2022": 3.8,
+     "2023": 3.7,
+     "2024": 2.7,
+     "2025": 1.5,
+     "2026": 2.0
+    }
+   },
+   {
+    "chapter": "Solid State and Surface Chemistry",
+    "count": 47,
+    "pct": 2.4,
+    "band": "LOW",
+    "per_paper": 0.61,
+    "by_year": {
+     "2022": 4.7,
+     "2023": 5.3,
+     "2024": 0.7,
+     "2025": 0.0,
+     "2026": 0.0
+    }
+   },
+   {
+    "chapter": "Isolation of Metals and Environmental Chemistry",
+    "count": 38,
+    "pct": 2.0,
+    "band": "LOW",
+    "per_paper": 0.49,
+    "by_year": {
+     "2022": 5.6,
+     "2023": 3.1,
+     "2024": 0.3,
+     "2025": 0.0,
+     "2026": 0.2
+    }
+   },
+   {
+    "chapter": "Hydrocarbons",
+    "count": 35,
+    "pct": 1.8,
+    "band": "LOW",
+    "per_paper": 0.45,
+    "by_year": {
+     "2022": 1.2,
+     "2023": 2.6,
+     "2024": 1.4,
+     "2025": 1.2,
+     "2026": 2.2
+    }
+   },
+   {
+    "chapter": "Haloalkanes and Haloarenes",
+    "count": 27,
+    "pct": 1.4,
+    "band": "LOW",
+    "per_paper": 0.35,
+    "by_year": {
+     "2022": 0.9,
+     "2023": 2.8,
+     "2024": 1.7,
+     "2025": 0.9,
+     "2026": 0.2
+    }
+   },
+   {
+    "chapter": "States of Matter",
+    "count": 24,
+    "pct": 1.2,
+    "band": "LOW",
+    "per_paper": 0.31,
+    "by_year": {
+     "2022": 0.6,
+     "2023": 2.2,
+     "2024": 0.3,
+     "2025": 1.2,
+     "2026": 1.2
+    }
+   },
+   {
+    "chapter": "Practical and Analytical Chemistry",
+    "count": 22,
+    "pct": 1.1,
+    "band": "LOW",
+    "per_paper": 0.29,
+    "by_year": {
+     "2022": 0.6,
+     "2023": 2.8,
+     "2024": 0.3,
+     "2025": 0.6,
+     "2026": 0.5
+    }
+   }
+  ]
+ },
+ "Mathematics": {
+  "classified": 1926,
+  "total": 2499,
+  "papers": 100,
+  "coverage": 77.1,
+  "chapters": [
+   {
+    "chapter": "Vector Algebra",
+    "count": 248,
+    "pct": 12.9,
+    "band": "HIGH",
+    "per_paper": 3.22,
+    "by_year": {
+     "2022": 12.1,
+     "2023": 15.1,
+     "2024": 12.1,
+     "2025": 11.2,
+     "2026": 12.3
+    }
+   },
+   {
+    "chapter": "Matrices and Determinants",
+    "count": 208,
+    "pct": 10.8,
+    "band": "HIGH",
+    "per_paper": 2.7,
+    "by_year": {
+     "2022": 14.7,
+     "2023": 9.6,
+     "2024": 9.9,
+     "2025": 10.0,
+     "2026": 10.4
+    }
+   },
+   {
+    "chapter": "Conic Sections",
+    "count": 143,
+    "pct": 7.4,
+    "band": "HIGH",
+    "per_paper": 1.86,
+    "by_year": {
+     "2022": 7.4,
+     "2023": 4.2,
+     "2024": 7.0,
+     "2025": 10.9,
+     "2026": 9.6
+    }
+   },
+   {
+    "chapter": "Complex Numbers and Quadratic Equations",
+    "count": 136,
+    "pct": 7.1,
+    "band": "HIGH",
+    "per_paper": 1.77,
+    "by_year": {
+     "2022": 7.4,
+     "2023": 6.1,
+     "2024": 7.7,
+     "2025": 6.4,
+     "2026": 8.3
+    }
+   },
+   {
+    "chapter": "Limits, Continuity and Differentiability",
+    "count": 133,
+    "pct": 6.9,
+    "band": "HIGH",
+    "per_paper": 1.73,
+    "by_year": {
+     "2022": 7.4,
+     "2023": 5.3,
+     "2024": 7.0,
+     "2025": 7.3,
+     "2026": 8.5
+    }
+   },
+   {
+    "chapter": "Trigonometry and Inverse Trigonometry",
+    "count": 115,
+    "pct": 6.0,
+    "band": "MEDIUM",
+    "per_paper": 1.49,
+    "by_year": {
+     "2022": 4.4,
+     "2023": 6.0,
+     "2024": 8.6,
+     "2025": 5.5,
+     "2026": 5.6
+    }
+   },
+   {
+    "chapter": "Sequences and Series",
+    "count": 112,
+    "pct": 5.8,
+    "band": "MEDIUM",
+    "per_paper": 1.45,
+    "by_year": {
+     "2022": 4.4,
+     "2023": 6.1,
+     "2024": 5.8,
+     "2025": 8.5,
+     "2026": 4.3
+    }
+   },
+   {
+    "chapter": "Sets, Relations and Functions",
+    "count": 109,
+    "pct": 5.7,
+    "band": "MEDIUM",
+    "per_paper": 1.41,
+    "by_year": {
+     "2022": 3.8,
+     "2023": 5.1,
+     "2024": 6.7,
+     "2025": 7.9,
+     "2026": 5.3
+    }
+   },
+   {
+    "chapter": "Definite Integration and Areas",
+    "count": 99,
+    "pct": 5.1,
+    "band": "MEDIUM",
+    "per_paper": 1.29,
+    "by_year": {
+     "2022": 4.1,
+     "2023": 4.7,
+     "2024": 5.1,
+     "2025": 5.5,
+     "2026": 6.4
+    }
+   },
+   {
+    "chapter": "Circles",
+    "count": 92,
+    "pct": 4.8,
+    "band": "MEDIUM",
+    "per_paper": 1.19,
+    "by_year": {
+     "2022": 5.9,
+     "2023": 4.6,
+     "2024": 5.8,
+     "2025": 3.0,
+     "2026": 4.8
+    }
+   },
+   {
+    "chapter": "Probability",
+    "count": 83,
+    "pct": 4.3,
+    "band": "MEDIUM",
+    "per_paper": 1.08,
+    "by_year": {
+     "2022": 2.7,
+     "2023": 3.9,
+     "2024": 5.4,
+     "2025": 4.6,
+     "2026": 5.3
+    }
+   },
+   {
+    "chapter": "Statistics",
+    "count": 74,
+    "pct": 3.8,
+    "band": "MEDIUM",
+    "per_paper": 0.96,
+    "by_year": {
+     "2022": 3.8,
+     "2023": 4.2,
+     "2024": 3.5,
+     "2025": 2.4,
+     "2026": 4.8
+    }
+   },
+   {
+    "chapter": "Three Dimensional Geometry",
+    "count": 71,
+    "pct": 3.7,
+    "band": "MEDIUM",
+    "per_paper": 0.92,
+    "by_year": {
+     "2022": 6.5,
+     "2023": 6.8,
+     "2024": 0.3,
+     "2025": 0.9,
+     "2026": 1.6
+    }
+   },
+   {
+    "chapter": "Application of Derivatives",
+    "count": 59,
+    "pct": 3.1,
+    "band": "MEDIUM",
+    "per_paper": 0.77,
+    "by_year": {
+     "2022": 5.9,
+     "2023": 1.8,
+     "2024": 4.2,
+     "2025": 2.4,
+     "2026": 2.1
+    }
+   },
+   {
+    "chapter": "Binomial Theorem",
+    "count": 57,
+    "pct": 3.0,
+    "band": "LOW",
+    "per_paper": 0.74,
+    "by_year": {
+     "2022": 1.5,
+     "2023": 3.9,
+     "2024": 2.6,
+     "2025": 3.3,
+     "2026": 2.9
+    }
+   },
+   {
+    "chapter": "Straight Lines",
+    "count": 56,
+    "pct": 2.9,
+    "band": "LOW",
+    "per_paper": 0.73,
+    "by_year": {
+     "2022": 2.1,
+     "2023": 2.5,
+     "2024": 1.9,
+     "2025": 5.8,
+     "2026": 2.7
+    }
+   },
+   {
+    "chapter": "Differential Equations",
+    "count": 53,
+    "pct": 2.8,
+    "band": "LOW",
+    "per_paper": 0.69,
+    "by_year": {
+     "2022": 2.9,
+     "2023": 3.2,
+     "2024": 3.5,
+     "2025": 1.8,
+     "2026": 2.1
+    }
+   },
+   {
+    "chapter": "Permutations and Combinations",
+    "count": 44,
+    "pct": 2.3,
+    "band": "LOW",
+    "per_paper": 0.57,
+    "by_year": {
+     "2022": 1.2,
+     "2023": 3.9,
+     "2024": 1.6,
+     "2025": 1.8,
+     "2026": 1.9
+    }
+   },
+   {
+    "chapter": "Mathematical Reasoning",
+    "count": 23,
+    "pct": 1.2,
+    "band": "LOW",
+    "per_paper": 0.3,
+    "by_year": {
+     "2022": 1.5,
+     "2023": 2.8,
+     "2024": 0.3,
+     "2025": 0.0,
+     "2026": 0.3
+    }
+   },
+   {
+    "chapter": "Indefinite Integration",
+    "count": 11,
+    "pct": 0.6,
+    "band": "LOW",
+    "per_paper": 0.14,
+    "by_year": {
+     "2022": 0.3,
+     "2023": 0.4,
+     "2024": 1.0,
+     "2025": 0.6,
+     "2026": 0.8
+    }
+   }
+  ]
+ }
+}

@@ -1,0 +1,466 @@
+NW om
+~e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP Ss acd
+FINAL JEE-MAIN EXAMINATION — MARCH, 2021
+Held On Thrusday 18th March, 2021
+TIME: 3:00 PM to 06:00 PM
+SECTION-A
+1. Which of the following statements are correct? V,
+(A) Electric monopoles do not exist whereas ; ee o>
+magnetic monopoles exist. Sol.
+(B) Magnetic field lines due to a solenoid at its
+ends and outside cannot be completely
+straight and confined. mV; = —MyV + Mov
+(C) Magnetic field lines are completely confined m,
+within a toroid. vyavt i,
+(D) Magnetic field lines inside a bar magnet are
+not parallel.
+(E) x = — 1 is the condition for a perfect (u+y)_m
+diamagnetic material, where y is its
+magnetic susceptibility. QW
+Choose the correct answer from the options i
+given below :
+(1) (C) and (E) only v,
+(2) (B) and (D) only veo
+(3) (A) and (B) only
+(4) (B) and (C) only vty, /2 _m,
+Official Ans. by NTA (1) v,/2  m,
+Sol. Statement (C) is correct because, the magnetic
+field outside the toroid is zero and they form 3 _™,
+closed loops inside the toroid itself. mi
+Statement (E) is correct because we know that | 3. For an adiabatic expansion of an ideal gas, the
+super conductors are materials inside which the fractional change in its pressure is equal to
+net magnetic field is always zero and they are (where y is the ratio of specific heats):
+perfect diamagnetic. dv V
+H= 1+ x () 1 2) Wy
+x= -l1
+u, = 0 1 dV dV
+For superconductors. (3) oy Vv (4) Vv
+2. An object of mass my collides with another Official Ans. by NTA (1)
+object of mass m,, which is at rest. After the Sol. PV = constant
+collision the objects move with equal speeds Differentiating
+in opposite direction. The ratio of the masses
+m,: mM, is: dP __yP
+(1)3:1 (2)2:1 dv Vv
+(3) 1:2 (4)1:1 aP yaV
+Official Ans. by NTA (1) —_=-
+P Vv
+JEE Exam Solution www.esaral.com 1
+wSaral 3
+e a ra JEE | NEET | Class 8 - 10 Download eSaral APP S acd
+4. A proton and an a-particle, having kinetic | 6. | Consider a uniform wire of mass M and length
+energies K, and K,, respectively, enter into a L. It is bent into a semicircle. Its moment of
+magnetic field at right angles. inertia about a line perpendicular to the plane
+
+The ratio of the radii of trajectory of proton to of the wire passing through the centre is :
+that of a-particle is 2: 1. The ratio of K, : K, 1 MI2 2 MI
+is: Oa Ose
+(1) 1:8 (2) 8:1
+2 2
+(3) 1:4 (4)4:1 (3) M (4) iM
+Official Ans. by NTA (4) n 2m
+Official Ans. by NTA (3)
+mv p m,
+r=——=— —#=4 L
+Sol. qB gB m, Sol, m=L>r=—
+™
+mn Ppq, 2 2
+“p _ Pp Qa _ = =r =ML
+T% dp Pa | T
+7. The velocity-displacement graph of a particle
+Pp _ 24, _ (3) is shown in the figure.
+Pu da 2
+v
+Poy v4
+Pa
+Ky _ Pp my a x
+K, ppm,
+5. A plane electromagnetic wave propagating The acceleration-displacement graph of the
+along y-direction can have the following pair same particle is represented by :
+of electric field (E) and magnetic field (B) a a
+components.
+(1) (2)
+(1) E,, B, or E,, B, O x O X
+(2) Ey, B, or Ey, By
+(3) E,, B, or E,, B,
+(4) E,, By or E,, B, a a
+Official Ans. by NTA (3) 0 x
+(3) (4)
+EN BN? ° *
+t t| X
+y — sy Official Ans. by NTA (3)
+So. py, —_
+K wy v
+x x Sol. v=—|—* |x+v,
+Xo
+JEE Exam Solution www.esaral.com 2
+’Saral rs
+eC a fa JEE | NEET | Class 8 - 10 Download eSaral APP > acd
+9. Three rays of light, namely red (R), green (G)
+a _ dv and blue (B) are incident on the face PQ of a
+dx right angled prism PQR as shown in figure.
+x x
+0 0 B
+2 2 G
+Vo Vo
+a=|—- | x-— R
+[= Xo
+Q R
+8. The correct relation between a (ratio of
+collector current to emitter current) and B (ratio — .
+The refractive indices of the material of the
+of collector current to base current) of a :
+prism for red, green and blue wavelength are
+transistor 1s 1.27, 1.42 and 1.49 respectively. The colour
+0. of the ray(s) emerging out of the face PR is :
+(1) B= (1) green (2) red
+(3) blue and green (4) blue
+B Official Ans. by NTA (2)
+(2) @=———
+l-a
+P
+1 yo
+l-a o
+B Sol.
+a =——
+(4) 1+f =
+Q R
+Official Ans. by NTA (4)
+I. I. Assuming that the right angled prism is an
+Sol. & = 8 1 isoceles prism, so the other angles will be 45°
+° ° each.
+Ir=Igp t+ Ic => Each incident ray will make an angle of 45°
+with the normal at face PR.
+Ii 1 = The wavelength corresponding to which the
+os I, +I¢ ~ ty incidence angle is less than the critical angle,
+I, will pass through PR.
+=> 0c¢ = critical angle
+a= => 0, =sin’ (=|
+1 Ll
+—+1
+B = If 0. > 45°
+the light ray will pass
+p 1
+a=—— sot
+0 =sin | —— |=51.94°
+1+8 = (c)rea al
+JEE Exam Solution www.esaral.com 3
+wSaral 2
+e a ra JEE | NEET | Class 8 - 10 Download eSaral APP Ss acd
+Red will pass. 11. The decay of a proton to neutron is :
+(1) not possible as proton mass is less than the
+afl 5 neutron mass
+=> (9c enon = Sin 1.42 = 44.76 (2) possible only inside the nucleus
+(3) not possible but neutron to proton
+Green will not pass conversion is possible
+(4) always possible as it is associated only with
+af Ll). 5 B+ decay
+= (cane = sin Ge = 42.15 Official Ans. by NTA (2)
+Sol. It is possible only inside the nucleus and not
+Blue will not pass otherwise.
+=> So only red will pass through PR. 12. Ina series LCR circuit, the inductive reactance
+10. If th 1 locity of th’ Zz (X,) is 10 Q and the capacitive reactance (X;)
+. © angular velocity OF eartiy's spin 1s is 4 Q. The resistance (R) in the circuit is 6 Q.
+increased such that the bodies at the equator The power factor of the circuit is :
+start floating, the duration of the day would be I 1
+approximately : (1) > (2) 2/2
+(Take : g = 10 ms~, the radius of earth, 1 B
+R = 6400 x 103 m, Take x = 3.14) 3) = (4) 33
+V2 2
+(1) 60 minutes .
+Official Ans. by NTA (3)
+(2) does not change
+(3) 1200 minutes L C R=62
+(4) 84 minutes
+we X,=10Q xX =40
+Official Ans. by NTA (4) c
+Sol. For objects to float Sol.
+mg = m@’R
+@ = angular velocity of earth.
+R = Radius of earth We know that power factor is cosd,
+cosd = R ]
+g Z .. CL)
+o@= R .. (1)
+Z=\R?+(X,-X,) « 2)
+Duration of day = T
+(@L-1/a@C)
+2m
+T=— ... (2)
+o
+Z
+=> T= ane
+g b
+R
+3
+on [6400 x 10 +7 = lo? +(10-4)°
+10
+6
+> Z=6y2 | cosh=—=
+T 6V2
+=> — =83.775 minutes
+60 1
+cos =—=
+= 84 minutes $ V2
+JEE Exam Solution www.esaral.com 4
+wSaral 2
+e a ra JEE | NEET | Class 8 - 10 Download eSaral APP Ss acd
+13. The angular momentum of a planet of mass M on
+moving around the sun in an elliptical orbit is Sol. Time period T ~ oy!
+L. The magnitude of the areal velocity of the >
+am 20
+planet is : o Or
+i 4L 5 L @' = 20 — Angular frequency of SHM
+() M (2) M Option (3)
+a) l/, 1
+2L L sin ot =—(2sin ot) =—(1-cos2at)
+(3) WF (4) 5G 2 2
+M 2M
+es 11
+Official Ans. by NTA (4) Angular frequency of [5 —oos20 is 20
+ds Option (4)
+ee {> Angular frequency of SHM
+Sol. T
+soos{ 42a is 2.
+4
+. | So option (3) & (4) both have angular
+For small displacement ds of the planet its area frequency 2 but option (4) is direct answer.
+can be written as 15. A solid cylinder of mass m is wrapped with an
+a inextensible light string and, is placed on a
+rough inclined plane as shown in the figure.
+r The frictional force acting between the cylinder
+and the inclined plane is :
+dA = 1 rdé
+2
+1
+= —rdssin0
+2
+Avel dA _1 ing ds = Vrsin®
+we dt 2 dt oS
+dA imVrsind_ L
+dt 2 m 2m
+14. The function of time representing a simple /
+T
+harmonic motion with a period of — is:
+® [The coefficient of static friction, u,, is 0.4]
+(1) sin(@t) + cos (at)
+(2) cos(@t) + cos (2wt) + cos (3at) (1) Jing (2) 5 mg
+(3) sin2(ot) 2
+mg
+(4) soos{ 42a (3) (4) 0
+4
+Official Ans. by NTA (4) Official Ans. by NTA (3)
+JEE Exam Solution www.esaral.com 5
+wSaral 2
+e a ra JEE | NEET | Class 8 - 10 Download eSaral APP Ss acd
+17. A particle of mass m moves in a circular orbit
+. . —C
+under the central potential field, U(r) =~,
+T r
+where C is a positive constant.
+(+) The correct radius — velocity graph of the
+Sol. particle's motion is :
+/™ r Tt
+Let's take solid cylinder is in equilibrium (1) (2)
+T + f = mg sin60 wo (d)
+TR —{R =0 ii) 0 v 0 v
+Solving we get
+i r r
+T=f,, = mgsin 8
+2
+But limiting friction < required friction (3) (4)
+mg sin 60°
+umgcos60° < a O Vv O Vv
+“. Hence cylinder will not remain in Official Ans. by NTA (1)
+equilibrium cf
+Hence f = kinetic Sol. U=-——
+= HN .
+= p,mgcos 60°
+Hy.mg re du Cc
+_ ms dr or
+5
+16. The time taken for the magnetic energy to reach IF _ mv
+25% of its maximum value, when a solenoid +
+of resistance R, inductance L is connected to
+a battery, is : C mv
+L ror
+(1) rR” (2) infinite
+vo 1
+L L
+(3) —fn2 (4) —fn10 r
+R R 18. An ideal gas in a cylinder is separated by a
+Official Ans. by NTA (3) piston in such a way that the entropy of one part
+1 . . . .
+Sol. Magnetic energy = ~Li? =25% is S, and that of the other part is S,. Given that
+2 S, > S,. If the piston is removed then the total
+._ ig entropy of the system will be :
+ME = 25% = 1=7 (1) $, x S (2) S;- S,
+i=i,d-R™”) for charging S,
+Qs (4) S, +S
+L
+t=—fn2
+R Official Ans. by NTA (4)
+JEE Exam Solution www.esaral.com 6
+wSaral 2
+e a ra JEE | NEET | Class 8 - 10 Download eSaral APP Ss acd
+Piston L= h = hh
+Be P mv
+Z mv
+So (RP) a
+After piston is removed
+RP «<P
+s ~ s * s RP cin
+> “total 1 2 RP om
+19. Consider a sample of oxygen behaving like an SECTION-B
+ideal gas. At 300 K, the ratio of root mean | 1- —_‘ The projectile motion of a particle of mass 5 g
+square (rms) velocity to the average velocity is shown in the figure.
+of gas molecule would be :
+(Molecular weight of oxygen is 32 g/mol;
+= = -l
+R= 8.3 JK! mol!) Kase 45)
+() 5 2 45 | | ——
+The initial velocity of the particle is
+23r Sr 5/2 ms! and the air resistance is assumed to
+GQ) Ve yz be negligible. The magnitude of the change in
+Official Ans. by NTA (3) momentum between the points A and B is
+x x 10-2 kgms-!. The value of x, to the nearest
+Sol. V..= 3RT integer, is ts
+M Official Ans. by NTA (5)
+[8 RT
+Vay =a{_
+° VanM
+u
+an KS
+Vavg 8 Sol. /\
+Xase
+20. The speed of electrons in a scanning electron
+microscope is | x 107 ms-!. If the protons y
+having the same speed are used instead of
+electrons, then the resolving power of scanning |u| = |v .. C1)
+proton microscope will be changed by a factor A a
+of: wu =ucos45i+usin45j ... (2)
+1) 1837 , 1 ¥ =vcos45i—vsin 45] .. B)
+() 2) Ta a
+; [AP| =|m (¥ ii) . (4)
+(3) 1837 (4) 1837 AP = 2mu sin 45°
+Official Ans. by NTA (1) =9x5x107 x 5/2 x
+' V2
+Sol. Resolving power (RP) an - 50 x 1023
+=5x 10°
+JEE Exam Solution www.esaral.com 7
+wSaral 2
+e a ra JEE | NEET | Class 8 - 10 Download eSaral APP Ss acd
+2. <A ball of mass 4 kg, moving with a velocity of | 4. Consider a water tank as shown in the figure.
+10 ms-!, collides with a spring of length 8 m It's cross-sectional area is 0.4 m2. The tank has
+and force constant 100 Nm-!. The length of the an opening B near the bottom whose cross-
+compressed spring is x m. The value of x, to section area is 1 cm2. A load of 24 kg is applied
+the nearest integer, 1s_____. on the water at the top when the height of the
+Sol ee ans. by NTA (6) h no b water level is 40 cm above the bottom, the
+. t' t t Ly.
+° ers Say Me compression i the Spling ©Y + ¥ velocity of water coming out the opening B is
+So, by work energy theorem we have .
+v ms~!. The value of v, to the nearest integer,
+a! ww? a] yy? is___. [Take value of g to be 10 ms~2]
+2 2
+_y_[m 24kg
+y= k v A
+[ 4
+=>y=,/— x10
+y 100
+= y =2m BSS,
+=> final length of spring By’
+=8-2=6m
+3. The typical output characteristics curve for a Official Ans. by NTA (3)
+transistor working in the common-emitter
+configuration is shown in the figure.
+Py
+I,(mA) Oe
+8 fonsssneen I, =40nA
+Sol. yy
+6 Poe I, = 30nA P,
+0) Vv
+4 pov I, = 20nA 7
+267 I, = 10pA
+0 m= 24 kg
+Va(V) A = 0.4 m?
+a= 1 cm?
+H = 40cm
+The estimated current gain from the figure is . ., .
+.. Using Bernoulli's equation
+Official Ans. by NTA (200)
+AI 2x10° 0
+— htc _ mg 1 2
+=— =——_ >| P,+— |+pgH + —
+Sol. B Al, 10x10°° ( 0 ) pgs + Leh;
+1
+=—x10° 1
+B 5. =P, +0+>pv" (1)
+B =2 x 102
+B = 200 => Neglecting v,
+JEE Exam Solution www.esaral.com 8
+wSaral 2
+e a ra JEE | NEET | Class 8 - 10 Download eSaral APP Ss acd
+7. An infinite number of point charges, each
+=> V= jag +8 carrying | uC charge, are placed along the
+p y-axis aty =1m,2m,4m, 8m...
+The total force on a 1 C point charge, placed
+> v=v8+1.2 Lo,
+at the origin, is x x 103 N. The value of x, to
+=> v = 3.033 m/s the nearest integer, is_ tt;
+=> v=3m/s 1
+5. A TV transmission tower antenna is at a height [Take 47 Ee, 9 x 10° Nm?/C?]
+of 20 m. Suppose that the receiving antenna is
+at Official Ans. by NTA (12)
+(i) ground level 1c{ 1pC 1pc 1uC 1pC >
+(ii) a height of 5 m. oo 1 2 4 By
+The increase in antenna range in case (ii)
+relative to case (1) is n%. Fe KUOUHO| Marge tgs |
+The value of n, to the nearest integer, is .
+Official Ans. by NTA (50)
+Sol. Range = /2Rh 1
+=9 x 10°) | 1 | = 12 x 103N
+Range (i) = J2Rh 4
+Range (i) = J2Rh +V2Rh' 8. Consider a 72 cm long wire AB as shown in
+where h = 20 m & h' = 5m the figure. The galvanometer jockey is placed
+at P on AB at a distance x cm from A. The
+Ans = V2RH" ogg - 5x 100% = 50% galvanometer shows zero deflection.
+v2Rh V20
+6. The radius of a sphere is measured to be 120 C 6Q
+(7.50 + 0.85) cm. Suppose the percentage error
+in its volume is x. The value of x, to the nearest
+X,is_
+Official Ans. by NTA (34)
+A B
+P
+Sok «v= So?
+VO VEG
+taking log & then differentiate
+The value of x, to the nearest integer, is
+dv _ dr Official Ans. by NTA (48)
+Vv r Sol. In Balanced conditions
+3x 0.85 120 0x
+= G5 *100% =34% 6 72—-x
+x = 48 cm
+JEE Exam Solution www.esaral.com 9
+wSaral n
+e a ra JEE | NEET | Class 8 - 10 Download eSaral APP S
+9. Two wires of same length and thickness having | 10. A galaxy is moving away from the earth at a
+
+specific resistances 602 cm and 3Q cm speed of 286 kms—!. The shift in the wavelength
+respectively are connected in parallel. The of a red line at 630 nm is x x 10-!9 m. The value
+effective resistivity is p Q cm. The value of p, of x, to the nearest integer, is___.
+to the nearest integer, is_. [Take the value of speed of light c, as 3 x 108
+Official Ans. by NTA (4) ms-!]
+Sol. +: in parallel Official Ans. by NTA (6)
+Ad
+e_ [I
+Rnet = R +R, 386
+Vv
+l AXK=—xA = ———x630x10" =6 x 10-10
+c 3x10° *
+oot
+pe _ Pry “Pay
+2A oe
+Py A Pz A
+2 6+3
+p=4
+JEE Exam Solution www.esaral.com 10
+

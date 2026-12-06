@@ -1,0 +1,518 @@
+’Saral
+~, .
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP_ B
+FINAL JEE-MAIN EXAMINATION - SEPTEMBER, 2020
+Held On Wednesday, 2 September 2020
+TIME : 3: 00 PM to 6 : 00 PM
+1. The figure shows a region of length ‘7’ with a | 2. The displacement time graph of a particle
+uniform magnetic field of 0.3 T in it and a executing S.H.M. is given in figure :
+proton entering the region with velocity 4 x 105 ms"! (sketch is schematic and not to scale)
+making an angle 60° with the field. If the proton 5
+completes 10 revolution by the time it cross the § “t
+8 .
+region shown, 'l' is close to (mass of proton £0 T 30 T ST time (Ss)
+= 1.67 x 10-27 kg, charge of the proton 3 4 4 4
+= 1.6 x 10°19 C) Which of the following statements is/are true
+for this motion ?
+B
+—— . 3T
+(A) The force is zero t=——
+— 4
+60S ——> (B) The acceleration is maximum at t = T
+—— T
+> (C) The speed is maximum at =
+a i (D) The P.E. is equal to K.E. of the oscillation
+(1) 0.11 m (2) 0.22 m T
+at to
+(3) 0.44 m (4) 0.88 m
+Cessna don, Macs (1) (A), (B) and (D)
+icial Ans. by
+(2) (B), (C) and (D)
+So, T= (3) (A) and (D)
+q
+‘2 i, (4) (A), (B) and (C)
+total ti t=
+ora tine Official Ans. by NTA (4)
+Sol. (A) F= ma a = —w2x
+3T
+at a displacement zero (x = 0), soa = 0
+60° Vv F=0
+V COS 60° = (B) att=T displacement (x) = A
+X maximum, So acceleration is maximum.
+<< qo (C) V-a [2 _x?
+Kinematics Vinax at X = 0
+Vinax = A@
+1X :
+2
+att= a X=0, SO Vinax.
+e=S10x7 (D) KE = PE
+" *. at oo
+: 3.14x1.67x 107 V2
+=4x10° x 10 x ———____ T
+16x10" x0.3 at t=— x=-A_ (So not possible)
+= 0.439 2
+. 1
+JEE Exam Solution www.esaral.com
+’Saral
+~,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss
+3. A wire carrying current I is bent in the shape | 4. A potentiometer wire PQ of | m length is
+ABCDEFA as shown, where rectangle ABCDA connected to a standard cell E,. Another cell
+and ADEFA are perpendicular to each other, E, of emf 1.02 V is connected with a resistance
+. 'r and switch S (as shown in figure). With switch
+If the sides of the rectangles are of lengths a _. . .
+
+; S open, the null position is obtained at a
+and b, then the magnitude and direction of distance of 49 cm from Q. The potential
+magnetic moment of the loop ABCDEFA is : gradient in the potentiometer wire is :
+
+17 E,
+LiF
+a P I Q
+iD t
+a ASB E
+Xx 2 S
+4 A (1) 0.02 V/em (2) 0.04 V/cm
+abl, along) 4
+(1) Weal Bone! a | a (3) 0.01 V/em (4) 0.03 V/em
+Official Ans. by NTA (1)
+5 of Sol. Balancing length is measured from P.
+§ ge So 100-49 =51 cm
+(2) V2abl, sog| +
+V5 V5 E, =x 51
+Where ¢ = Potential gradient
+j k 1.02 = > x 51
+abl, along) —= +—= =
+(3) {zd 5 od = 0.02 V/em
+5. A heat engine is involved with exchange of
+. . heat of 1915 J, -40 J, +125 J and QJ, during
+(4) abl aon FE one cycle achieving an efficiency of 50.0%.
+V5 V5 The value of Q is:
+Official Ans. by NTA (1) (1) 640 J (2) 400 J
+Sol. M=NIA (3) 980 J (4) 40 J
+N=1 Official Ans. by NTA (3)
+For ABCD
+. . _ Work done
+M, =abl K. Sol, 7 Heat supplied
+For DEFA
+1 1915-40+125-Q
+M, =abl j 2 49154125
+M=M,+M, 1 2000-Q
+« 2 2040
+= ab I (K+})
+2040 = 4000 — 2Q
+j : 2Q = 1960
+=abI V2 [44] Q = 980 J
+. 2
+JEE Exam Solution www.esaral.com
+’Saral
+~,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss
+6. Ina Young's double slit experiment, 16 fringes (n+1) =n?
+are observed in a certain segment of the screen A= hys E,( n’(n+1)
+when light of wavelength 700 nm is used. If
+the wavelength of light is changed to 400 nm, hv=E, —2ne+t
+the number of fringes observed in the same n‘(1+4)
+segment of the screen would be : n
+(1) 28 (2) 24 (3) 18 (4) 30 (2+)
+Official Ans. by NTA (1) hy = E, | ——"
+Sol. Let the length of segment is "¢" ni(14 ‘)
+Let N is the no. of fringes in "¢" n
+and w is fringe width. Since n a> 1
+i 1
+— We can write Hence, 320
+Nw-=e n
+2
+NC) hE
+d
+4 1
+yo
+N,A,D =6 n°
+d 8. In the following digital circuit, what will be the
+N.2..D output at 'Z', when the input (A, B) are (1,0),
+oe =
+“a (0,0), (1,1), (0.1):
+NjAy = NoAg A
+16 x 700 = N, x 400 a4
+N, = 28
+7. In a hydrogen atom the electron makes a B
+iti h h
+transition from (n + 1) level to the n'® level. (1) 1,0, 1,1 (2) 0, 1, 0, 0
+If n>>l, the frequency of radiation emitted is
+; (3) 0, 0, 1,0 (4) 1,1, 0,1
+proportional to :
+Official Ans. by NTA (3)
+OF O5 OF @- a
+n! n 1 n Sol. A [pe P > -
+Official Ans. by NTA (2) p 2
+Sol. In hydrogen atom, p> Q—R
+= Q
+B
+-E, —
+E,= 2 Z=(P+R)
+Where Ej is Ionisation Energy of H. Z=(P+PQ)
+> in inant einai (n + 1) ton, ane energy Z = (PA+Q))
+of emitted radiation is equal to the difference
+in energies of levels. Z=(P) [Using Identity (1+ A) =1]
+_ — [A |B |Z
+AE=E,.,-E —=
+a Z~(AB) ri fo [o,
+1 1 Z = AB 10 |o [0 |
+oe nm (n+l) Truth table for Z = AB
+- [o |i Jo |
+; 3
+JEE Exam Solution www.esaral.com
+’Saral
+~,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss
+9. If momentum (P), area (A) and time (T) are r
+taken to be the fundamental quantities then the From figure, R = cos30°
+dimensional formula for energy is :
+2r 2x0.15x10°
+1) [PA-! T? 2) [PA!?T-! R-—-20
+(1) [ ] (2) [ ] B B
+(3) [P2AT~] (4) [PI@AT-]
+Official Ans. by NTA (2) “5 x107°m
+Sol. Let [E] = [P]* [A]y [T} 3
+ML2T = [MLT-!]x [L2]¥ [T# Ileight of capillary
+ML2T-2 = Mx Lxt2y T-x+z
+fe ener
+> x=l pgR
+>x+2y=2
+1+2y=2 in eae —
+I 661%10s( “
+y=5 V3
++ —xig=-—2 h = 0.087 m
+-lt+z=2 11. The height 'h' at which the weight of a body
+z=-l will be the same as that at the same depth ‘h'
+[E] = [PA!2 T-] from the surface of the earth is (Radius of the
+10. A capillary tube made of glass of radius earth is R and effect of the rotation of the earth
+0.15 mm is dipped vertically in a beaker filled is neglected) :
+with methylene iodide (surface J5R-R 5
+tension = 0.05 Nm-!, density = 667 kg m-) (1) a (2) q BE
+which rises to height h in the tube. It is observed
+that the two tangents drawn from liquid-glass (3) R (4) V3R-R
+interfaces (from opp. sides of the capillary) 2 2
+make an angle of 60° with one another. Then Official Ans. by NTA (1)
+; 0
+h is close to (g = 10 ms~). ‘fp
+(1) 0.137 m (2) 0.172 m ™
+(3) 0.087 m (4) 0.049 m oP,
+. Sol. i 0 }
+Official Ans. by NTA (3) Ms a
+Ro
+> ; R71 f + M = mass of earth
+otha 9304 f M, = mass of shaded portion
+4 ee * a R = Radius of earth
+ho Et ‘i iat
+Sol. |_ + F= SS M 4
+ee As + M, = Ty zy
+SSSSESSSS i e ER
+eae f ‘| 3
+r — radius of capillary M(R—h)*
+R — Radius of meniscus. —
+. 4
+JEE Exam Solution www.esaral.com
+’Saral
+~,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss
++ Weight of body is same at P and Q Average collision time
+Le. MEp = MEQ _ mean free path _ x
+Bp = &Q Vv, (avg speed of molecules)
+GM, _ GM
+(R-h) (R+h)’ -- avg speed aVT
+GM(R - h)’ _ GM .. Avg coll. time ae
+(R-hYR*> (R+hy T
+(R—h) (R+ hy? = R? Hence with increase in temperature the average
+R3 — hR2— h2R — h3 + 2R2 h — 2Rh2 = RB collision time decreases.
+R2— Rh? _-h3 -0 13. A charge Q is distributed over two concentric
+R2—-Rh—-h2=0 conducting thin spherical shells radii r and R
+(R > 1). If the surface charge densities on the
+—-Rt, R?+4R? hell 1. the el . :
+h2+Rh-R2=O0>he= two shells are equal, the electric potential at the
+2 common centre is :
+eh -RVSR _(L5-1)p
+ene 2 2
+12. An ideal gas in a closed container is slowly (3
+heated. As its temperature increases, which of
+the following statements are true ?
+(A) the mean free path of the molecules 1 (R+2nQ
+decreases. (1) 4ne, 2(R° +r’)
+(B) the mean collision time between the
+molecules decreases. 1 (R+r)
+; (2) Gne 2R? 41°)
+(C) the mean free path remains 0
+unchanged.
+(D) th llision ti i _+ B+) 9
+e mean collision time remains (3) Ane, (R? +1”)
+unchanged.
+(1) (C) and (D) (2) (A) and (B) 1 QR+r)
+(4) 7. me? Ln
+(3) (A) and (D) (4) (B) and (C) 4me, (Ro +r")
+Official Ans. by NTA (4) Official Ans. by NTA (3)
+Sol. Theanean free path of molecules of an ideal gas Sol. Let the charges on inner and outer spheres are
+is given as: Q, and Q,.
+ya
+J2nd?N Q
+V = Volume of container CH)
+WEEE N =No of molecules
+Hence with increasing temp since volume of s
+container does not change (closed container), Since charge density 'o' is same for both
+so mean free path is unchanged. spheres, so
+; 5
+JEE Exam Solution www.esaral.com
+’Saral
+~,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss
+5-2 -_& Qi Putting in eqn (i) : ./X? +X? =100
+4m” 41R? Q, R?
+J2X, =100=> X, =50V2
+Q,+2,=95 2" +09, =9
+a RS) ie wl = 50V2
+9, - 1 202 _50V2 __25V2_
+> +R’) o 2nf =x 1000
+3 5 5 = 1.125 x 102 H
+_f QR — Qr
+QR Ra) Re 15. Two uniform circular discs are rotating
+independently in the same direction around
+kQ, kQ their common axis passing through their
+Potential at centre 'O' = > he centres. The moment of inertia and angular
+velocity of the first disc are 0.1 kg-m? and
+7 R? 10 rad s-! respectively while those for the
+~ 1| second one are 0.2 kg-m? and 5 rad s-!
+er) BR HT) respectively. At some instant they get stuck
+together and start rotating as a single system
+_ kKQG+R)__ 1 (Rr) Q about their common axis with some angular
+~ (R’+r) 46, (R’ +r’) speed. The Kinetic energy of the combined
+tem is :
+14. An inductance coil has a reactance of 100 Q. en
+When an AC signal of frequency 1000 IIz is 10 2 5 20
+applied to the coil, the applied voltage leads the (1) 3 (2) 3 (3) 3" (4) 37
+current by 45°. The self-inductance of the coil
+is: Official Ans. by NTA (4)
+(1) L.l x 102 H (2) Lx 107 H Sol. + Both discs are rotating in same sense
+(3) 5.5 x 105 H (4) 6.7 x 10-7 H + Angular momentum conserved for the system
+Official Ans. by NTA (1) he, Dy + La = Crna
+Sol, aan 1, + 1,0) = ( + 1a;
+RL 0.1 x 10 + 0.2 x 5 = (0.140.2) x @;
++ Reactance of inductance coil
+0, =22
+= JR’? +x; =100 veee(i) i" "3
+« f = 1000 Hz of applied AC signal + Kinetic energy of combined disc system
++ Voltage leads current by 45° 1
+ssh +1,)o;
+iX,;
+iX, oL = hoa+02){*)
+ie tan45° = —4*=— 2 3
+=45° iR R
+ik _ fA aoe 128 _ 20.
+ieR =X, = oL 2 9 18 3
+; 6
+JEE Exam Solution www.esaral.com
+’Saral
+~,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss
+16. A small point mass carrying some positive | Sol. Initially
+charge on it, is released from the edge of a table.
+There is a uniform electric field in this region 10 pF
+in the horizontal direction. Which of the
+following options then correctly describe the
+trajectory of the mass ? (Curves are drawn 50V
+schematically and are not to scale). + Charge on capacitor 10 pF
+. Q = CV = (10 uF) (50V)
+e x Q = 500 uC
+q | 10 pF
+y
+20 V
+y y
+() (2) od |
+x x + Final Charge on 10 uF capacitor
+Q = CV = (10 uF) (20V)
++ From charge conservation,
+(3) (4) Charge on unknown capacitor
+x x C = 500 uC — 200 uC = 300 uC
+. 300 uC
+Official Ans. by NTA (4) => Capacitance (C) = 2 = “ae =15 uF
+u=0 u-0 18. When the temperature of a metal wire is
+qk = x increased from 0°C to 10°C, its length increases
+Sol. | q = qo . by 0.02%. The percentage change in its mass
+meg Fin (Constant) y density will be closest to:
+(1) 0.008 (2) 0.06
+Since initial velocity is zero and acceleration (3) 0.8 (4) 2.3
+of particle will be constant, so particle will Official Ans. by NTA (2)
+travel on a straight line path. AL
+. Pp Sol. Given Leil 0.02%
+17. A 10 uF capacitor is fully charged to a potential AL
+difference of 50 V. After removing the source “AL = LaAT T= aAT = 0.02%
+voltage it is connected to an uncharged “. B = 2a (Areal coefficient of expansion)
+capacitor in parallel. Now the potential => BAT = 20AT = 0.04%
+difference across them becomes 20 V. The Volume = Area x Length
+capacitance of the second capacitor is: Density(p) = Mass _ Mass _M
+Volume AreaxLength AL
+(1) 10 uF 0
+(2) 15 uF SP AME AA AL as remains const
+p M A L
+(3) 20 uF
+(2) ee
+(4) 30 uF p) AL
+= 0.04% + 0.02%
+Official Ans. by NTA (2) = 0.06%
+. 7
+JEE Exam Solution www.esaral.com
+’Saral
+~,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss
+19. Ina plane electromagnetic wave, the directions | Sol. Let mass of particle = m
+of electric field and magnetic field are Let speed of e- = V
+a on => speed of particle = 5V
+represented by , and 2i—2j, respectively.
+. h oh
+What is the unit vector along direction of Debroglie wavelength i, ~P)  inv
+propagation of the wave.
+h
+> (A4)p =——
+lysis ly. at ar m(S5V) -Q)
+(1) zli+5) (2) elit)
+h
+>(A,). =——=
+; Age m,.V wvansll)
+(3) J (2+i) (4) plirk) According to question
+1) m
+Official Ans. by NTA (1) Ose 1.878 x 107
+Sol. E=k
+m,
+B 2-27 7 3x 1.878x 10"
+= .s ~~  « B  2i-2 x1.
+B=2i-2j =3=5
+|B 9.1x107!
+> n= —wW2W_,J
+1 5x 1.878x 107
+> Bea d) > m = 9.7 x 1028 kg
+21. An ideal cell of emf 10 V is connected in circuit
+Direction of wave propagation =C = ExB shown in figure. Each resistance is 2 Q. The
+potential difference (in V) across the capacitor
+mK ls &s = :
+C=kx|/—~(i- p| when it is fully chargedis__
+Le
+R, C
+~a Lon sr nian
+Cog eke R, R,
+R,
+~ Lass R
+C=—=(i+ j) 4
+V2 J
+10V
+20. A particle is moving 5 times as fast as an Official Ans. by NTA (8.00)
+electron. The ratio of the de-Broglie C
+wavelength of the particle to that of the electron ‘ D
+is 1.878 x 10-4. The mass of the particle is close R,
+R, Rs
+to:
+Sol. E B
+(1) 4.8 x 1027 kg R, R,
+(2) 1.2 x 10-8 kg 10V
+(3) 9.1 x 103! kg + R,; to Rs > each 2Q
+” + Cap. is fully charged
+(4) 9.7 x 10% kg + So no current is there in branch ADB
+Official Ans. by NTA (4) + Effective circuit of current flow :
+; 8
+JEE Exam Solution www.esaral.com
+’Saral
+~,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss
+20 14 A 23. A particle of mass m is moving along the x-axis
+with initial velocity ui . It collides elastically
+1A 20
+DATIA ic3A with a particle of mass 10 m at rest and then
+20 E 20 B moves with half its initial kinetic energy (see
+3A=i
+figure). If sin®, = Vnsin6, then value of n is
+10V
+R = ( 4x 2) 9 m
+1 \44+2
+Bo eaane
+Ry=st2=—0 mui 10 mm’
+10 10m
+tara =3A Official Ans. by NTA (10.00)
+So potential different across AEB -
+>2x1+2x3=8V i u,
+Hence potential difference across u am fi
+Capacitor = AV = Vagpp = 8V Sol. m +a : re
+= =10mi 0,
+22. A light ray enters a solid glass sphere of .
+refractive index p= /3 at an angle of UW
+incidence 60°. The ray is both reflected and By momentum conservation along y :
+refracted at the farther surface of the sphere. m,u,sin6,; = m,u,sinO,
+The angle (in degrees) between the reflected Le, mu,sin@; = 1Omu,sin0,
+and refracted rays at this surface is_____. = |n) sin 6) = 100, sind, Ai)
+Official Ans. by NTA (90.00) -
+“ kf, orn 18; 4 en ee
+wy 60° 2 2 2 2
+AN] Refracted
+CN ie.Ju, == (ii)
+Sol al-<Sa0 J Reflseted v2 _
+, “a moh Also collision is elastic : kj = Ks
+pel =
+bs de mnt ++ tomu2
+e 2 2 °
+By Snell's law at A: smu’ = xpmu" + 10m.u2
+1 x sin60° = f3 x sin8
+1 , 1
+3 —muw =—x10x mu?
+= = 3 sind 4 2 :
+Al
+sind-1 3 0=30° *_V20 aly
+2 Putting (ii) & (iti) in (i)
+So at B: us, us,
+6 + 60° + a = 180° oe, = a
+30° + 60° + a = 180°
+a = 90° sin0, =V10sin0, — Hence n = 10
+; 9
+JEE Exam Solution www.esaral.com
+’Saral
+&,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP_ B
+a 25. A wire of density 9 x 10-3 kg cm-? is stretched
+24. A square shaped hole of side i=. is carved between two clamps | m apart. The resulting strain
+in the wire is 4.9 x 10+. The lowest frequency of
+out at a distance d = from the centre 'O' of the transverse vibrations in the wire is (Young's
+modulus of wire Y = 9 x 10!9 Nm),
+a uniform circular disk of radius a. If the .
+(to the nearest integer), ==.
+distance of the centre of mass of the remaining
+a Official Ans. by NTA (35.00)
+portion from O is "x , value of X (to the
+; ; 4 kg _ 9x10"
+nearest integer) is____. Sol. Pyire = 910 a oe kg/m*
+= 9000 kg/m?
+a |
+: (A =CSA of wire)
+d j=a/2 (Y =9 x 10!0 Nm?) L=le
+(Strain = 4.9 x 10-4)
+Official Ans. by NTA (23.00) n
+4 a = a
+Sol fo} svana Pan
+Fa/2
+T/A
+Where Y= TIA — => T= Y.A. strain
+x = m,X,—-M,x, strain
+com m, —m,
+where : Y.A. strain Y.A.L. strain
+. => ,}— —__ =f x2 =>,,| ———_=f x2
++ m, = mass of complete disc m/L M
+* My = removed mass
++ Let o = surface mass density of disc material
+, ty MAW stein p95 | Y x strain =fx2
+ona'(O)-0." 4 ,
+wit ‘O' Xcom = og ge
+ona’ —o— na” ——
+4 4 pet Yxstrain 1 19 x 10"° x 4.9 x10“
+7 p a 9000
+_ -d sa
+4n-1 2(4n—-1)
+3
+So, X = 2(4n-1) = (8n-2) = 23.12 pad (SRO a gone wer,
+So, nearest integer value of X = 23 a 9 2 2
+; 10
+JEE Exam Solution www.esaral.com
+

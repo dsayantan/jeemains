@@ -1,0 +1,398 @@
+’Saral
+“ ——
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss
+FINAL JEE-MAIN EXAMINATION - SEPTEMBER, 2020
+Held On Thursday, 3 September 2020
+TIME : 3: 00 PM to 6 : 00 PM
+1. Among the statements (I — IV), the correct ones | 3. Consider the hypothetical situation where the
+are: azimuthal quantum number, /, takes values 0,
+(1) Be has smaller atomic radius compared to 1, 2, ......n + 1, where n is the principal
+Mg. quantum number. Then, the element with
+(II) Be has higher ionization enthalpy than Al. atomic number :
+(III) Charge/radius ratio of Be is greater than (1) 13 has a half-filled valence subshell
+that of Al. (2) 9 is the first alkali metal
+(IV) Both Be and Al form mainly covalent (3) 8 is the first noble gas
+compounds. (4) 6 has a 2p-valence subshell
+(1) (), (ID and (IV) Official Ans. by NTA (1)
+(2) (ID, (I) and (IV)
+(3) (1), (I) and (I) Sol. 1 =0 to (n+ 1)
+(4) (1), CID and (IV ncn n=2
+Official Ans. by NTA (3)
+1=0, 1,2 1=0, 1, 2, 3
+Sol. I, Ay: Be < Mg
+ITTE: Be > Al ls lp 1d 2s 2p 2d 2f
+a) = Sa = ye
+Ill Charge/radius ratio of Be w less than that of Al 12 3 23 45
+IV Be, Al mainly form covalent compounds ae
+2. The strengths of 5.6 volume hydrogen peroxide
+(of density 1 g/mL) in terms of mass percentage ite
+and molarity (M), respectively, are: 3s 3p 3d 3f 3g
+(Take molar mass of hydrogen peroxide as 34567
+34 g/mol) ; ; ; ;
+Now, in order to write electronic configuration,
+(1) 1.7 and 0.25 (2) 1.7 and 0.5
+we need to apply (n + J) rule
+(3) 0.85 and 0.5 (4) 0.85 and 0.25
+Official Ans. by NTA (2) Energy order: 1s < Ip < 2s < 1d<2p<3s< 2d...
+Sol. Volume strength = 11.2 « molarity Option 1) 13: 1s?1p2s21d? is not half filled
+5% Option 2) 9: — 1s?1p®2s! is the first alkali
+=> molarity = Tia =0.5 metal because after losing
+. . . one electron, it will achieve
+Assuming | litre solution;
+mass of solution = 1000 ml x 1 g/ml = 1000 g first noble gas configuration
+mass of solute = moles < molar mass Option 3) 8:  1s?Ip® is the first noble gas
+= 0.5 mol x 34 g/mol because after 1p® e~ will
+= 17 gm. enter 2s hence new period
+17 Option 4) 6: 1s? Ip* has 1p valence
+% = ——x100=1.7%
+> mass” = 7999 ° subshell.
+. 1
+JEE Exam Solution www.esaral.com
+’Saral
+~,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss
+4. Three isomers A, B and C (mol. formula | 5. 100 mL of 0.1 M HCI is taken in a beaker and
+CgH,,N) give the following results : to it 100 mL of 0.1 M NaOH is added in steps
+of 2 mL and the pH is continuously measured.
+A and C mai P Qing, Product ay) Which of the following graphs correctly depicts
+(kmno,+H*) S(product of C) the change in pH?
+R has lower boiling point than S
+7 a gi:
+B __Golls80,¢1_, alkali-insoluble product pH AG pH 7 of
+A, B and C, respectively are : ()
+vol. of NaOH vol. of NaOH
+—>- —-
+NH, CH,CH, NH,
+OC, On" OF
+CH,CH, a
+CH, CH,CH, oft af 7 7
+NH CH,NHCH CH,CH @) oe
+(2) (OL : (or : : Sor “eS vol. of NaOH vol. of NaOH
+CH,CH, HN ' .
+Official Ans. by NTA (3)
+corr" or or Sol. Steep rise in pH around the equivalence point
+(3) HN CH,CH, for titration of strong acid with strong base.
+6. The incorrect statement(s) among (a) — (d)
+CH,CH, CH,NHCH, NH, regarding acid rain is (are) :
+«) oa
+epee lel (a) It can corrode water pipes.
+NH,
+(b) It can damage structures made up of stone.
+Oficial aus, by BS ae (c) It cannot cause respiratory ailments in animals.
+ee, (d) It is not harmful for trees
+@ (1) H-Bonding
+NH: NaNO, N: * “H'/H,0 OH (1) (c) and (d)
+Sol. (2) KmnO, COOH
+P (R) (2) (a), (b) and (d)
+A
+“ (3) (c) only
+(4) (a), (c) and (d)
+NH, x. OH Official Ans. by NTA (2)
+So ? Le ° Soy Sol. (1) Acid rain corrodes water pipes resulting in the
+c Q Coon (S) leaching of heavy of heavy metals such as iron,
+a “pening lead and copper into the drinking water.
+(2) Acid rain damages buildings and other
+structures made of stone or metal.
+Me
+Za . . .
+Ph-CH,-NH-Me Ph-SO,CI Ph-S-NZ (3) It causes respiratory aliments in human
+CH,-Ph beings and animals.
+Solid sulphonamicle
+(not ital Aa) (4) It is harmful for agriculture, trees and plants
+as it wasshes down the nutrients needed for
+its growth.
+. 2
+JEE Exam Solution www.esaral.com
+’Saral
+~,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss
+7. The five successive ionization enthalpies of an | 9- The d-electron configuration of [Ru(en)3]Cl,
+element are 800, 2427, 3658, 25024 and 32824 and [Fe(H,0),]Cl,, respectively are :
+kJ mol-!. The number of valence electrons in (1) tee and 6,
+the element is : (2) tS, e° and tS e°
+1) 2 2) 3
+(1) (2) (3) te and the?
+(3) 4 (4) 5
+4) t3,e. and t},e.
+Official Ans. by NTA (2) ® tae® “
+Official Ans. by NTA (3)
+Sol. Let suppose element X > Sol. [Ru(en);|Cl, R, => 4d series
+=> chelating ligand
+7 2 - hedral sot mn ‘ elai = igen
+Xt > X (2) OX) CN = 6, octahedral splitting hence laye splitting
+of d-subshell
+43 IE, +4 IE, +5 i
+X(8) sasha X (8) —apgia > X(8) R,*2 = [Kr]4d85s
+X'3 has stable inert gas configuration as there ;
+t
+is high jump after IE, 8
+So valence electrons are 3 [Fe(H,0)]CL = 7 > ear ligand
+Fe*? = [Ar] 3d%4s
+8. A mixture of one mole each of H,, He and O, less plitting
+each are enclosed in a cylinder of volume V at CN = 6 octahedral splitting
+temperature T. If the partial pressure of H, is
+; {1},
+2 atm, the total pressure of the gases in the 4 t
+cylinder is : | TT tt |
+(1) 14 atm (2) 22 atm t
+&
+(3) 6 atm (4) 38 atm
+10. An ionic micelle is formed on the addition of :
+Official Ans. by NTA (3)
+. ’ excess water to liquid
+Sol. According to Dalton's law of partial pressure i \
+py = % ® Py (1) N N° PF?
+£\7N.,
+p; = partial pressure of the it component HC CH,
+x; = mole fraction of the itt component
+py = total pressure of mixture excess water to liquid
+/ _ \ “~/4YYY. 8:0;
+ny (2) N we SO,
+=> 2atm =| ~-—?—_—_ |x 1\A
+[m, +My, 5, " nd ~ You,
+(3) liquid diethy] ether to aqueous NaCl solution
+3 (4) sodium stearate to pure toluene
+a fp 2 ahite Hy abet Official Ans. by NTA (2)
+Sol. Correct Ans. is (2)
+; 3
+JEE Exam Solution www.esaral.com
+’Saral
+~,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss
+11. The decreasing order of reactivity of the Polar protic Bond
+following compounds towards nucleophilic 1 a . .
+oo ye. Sol. A t-BuOH NX 1, 2H° ~e~ 1 2H
+substitution (Sy7) is : A H Shit” Shin”
+CH,Cl CH,Cl a A A
+. H
+more subtituted
+NO, Alkene (major)
+(1) ail) 13. The increasing order of the reactivity of the
+following compound in nucleophilic addition
+CH,Cl CH,Cl reaction is :
+oO. Propanal, Benzaldehyde, Propanone, Butanone
+NO, O.N NO, (1) Butanone < Propanone < Benzaldehyde <
+NO, Propanal
+(IT) (IV) (2) Benzaldehyde < Butanone < Propanone <
+Propanal
+(1) (IV) > GD > (ID > (D
+(3) Propanal < Propanone < Butanone <
+(2) UD > dD) > (IV) > @) Benzaldehyde
+AS) QD) GUL) & Uy > (TW) (4) Benzaldehyde < Propanal < Propanone <
+(4) (ID = (D = dv) > Butanone
+Official Ans. by NTA (2) Official Ans. by NTA (1)
+Sol. Reactivity order of various carbonyl
+Cl Cl Cl Cl
+80 compounds — Aldehydes > Ketones
+Sol. "> = =
+NO, t NO: on NO, 0 0 O O
+T&R less 1&-R —Only2-1 “C-H > Ph-C-H> AN » AVY
+rate of SN’ reaction
+14. The incorrect statement is :
+12. Th j t in the followi tion is : .
+a iaker pide i the ican ise (1) In manganate and permanganate ions, the
+I m-bonding takes place by overlap of p-orbitals
+AN -BuOH of oxygen and d-orbitals of manganese
+“a (2) Manganate ion is green in colour and
+Ot-Bu permanganate ion in purple in colour
+(1) AN (2) anal (3) Manganate and permanganate ions are
+paramagnetic
+(4) Manganate and permanganate ions are
+(3) Ae (4) an tetrahedral
+Official Ans. by NTA (3)
+Official Ans. by NTA (4)
+. 4
+JEE Exam Solution www.esaral.com
+’Saral
+~ ——
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP_
+Sol. Option 1) Manganate > MnO? , 15. The compound A in the following reaction is :
+(i) CH;MgBr/H,0
+Permanganate => MnO, A (ii) Conc. H,S0,/8
+(0;
+i i
+Mn Mn oes, (O)—coo?« +
+sm a 1
+07 | So 07% Il So ne
+O O
+hybridisation hybridisation (O)- CH,OH
+ofMn=d’s  ofMn=d's
+i O
+4 II
+vin = p > HLC-C=CH-C-CH,
+3d° 4s
+O
+After excitation II CH
+(1) C.H.-C-CHZ
+CH,
+Ma=[1hTit] GGL | Mno, I
+5 eee | |__| Mno, (2) C,H-C-CH,CH,
+a 2 oO oO (3) C,H-CH,-C-CH,
+i
+2 * 2p, — 3dno (4) CH.-C-CH,
+Ee Official Ans. by NTA (3)
+a] | | Mno.
+“O00 0 t
+2P 2P Sol. ay (1) CH,MgBr/#H,0 ya H,SO,/A >
+Ph Ph Ph
+2 x 2P, — 3d, a 0 =
+1 x 2P_ — 4P ro ee O/Zn
+(D) (C)
+(2) MnO?- => green
+MnO; => purple/violet
+(3) Manganate contains | unpaired electron 9 C
+one. = z=
+hence it is paramagnetic Ph-C-H ae PISCOOR. + Eh-ChaH
+(cannizaro)
+where as permanganetic contains no unpaired
+electrons hence it is diamagnetic.
+O
+(4) Both have ds hybridisation hence both have S=0 OH°/A ye
+tetrahedral geometry. Aldol
+; 5
+JEE Exam Solution www.esaral.com
+’Saral
+~,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss
+16. Consider the following molecules and | 17. Consider the following reaction :
+statements related to them :
+oe e
+(A) c7ONH d@o CH,
+3 OOO.
+a
+O oO
+H Oo~
+b So H Chromic Ip
+(B) ~Nc anhydride
+II
+O
+The product 'P' gives positive ceric ammonium
+(a) (B) is more likely to be crystalline than (A) nitrate test. This is because of the presence of
+(b) (B) has higher boiling point than (A) which of these -OH group(s) ?
+(c) (B) dissolves more readily than (A) in water (1) (c) and (d)
+Identify the correct option from below : (2) (b) only
+(1) only (a) is true (2) (a) and (c) are true oe esl
+(4) (b) and (d)
+(3) (b) and (c) are true (4) (a) and (b) are true i
+Official Ans. by NTA (2)
+Official Ans. by NTA (3)
+‘ i Ou
+Sol. Compound —""> CoC
+H
+7 - BA Of 0.
+ca 0 C7 NH due to pressure of b
+OO 18. Match the following drugs with their
+Sol. ee therapeutic actions :
+O-salicylic acid (i) Ranitidine (a) Antidepressant
+intra molecular HN ey - os : ae
+H-bonding O Ome (ii) Nardil (b) Antibiotic
+p-salicylic acid (Phenelzine)
+inter molecular H-bonding oe . . :
+Gii)Chloramphenicol  (c) Antihistamine
+(iv)Dimetane (d) Antacid
+(a) B will be more crystalline due to more inter (Brompheniramine)
+molecular interactions hence more efficient (e) Analgesic
+packing. (1) (i)-(a); (ai)-(©); (iti)-(b); (iv)-(e)
+(b) B will have higher boiling point due to (2) O-); Ca); CH); (y)-@)
+higher intermolecular interactions. (3) @-(d); G1)-(@); Ga)-(6); Gv)-()
+(c) B will b iniia du seater Yuan de (4) ()-(d); (ii)-(€); (aii)-(a); (iv)-(e)
+i mor in water than A a
+NEE SON IN EES IES Official Ans. by NTA (3)
+B will have more extent of H-bonding in water oo .
+Sol. Raniticline - Antacid
+So all three statements are correct Nardl — Antidepressant
+{Solubility date = O-salicylic acid = 2g/L Chloramphenicol > Antibiotic
+P-salicylic acid = 5g/L} Dimetane > Antihistamine
+; 6
+JEE Exam Solution www.esaral.com
+’Saral
+~,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss
+. 3 . 21. An acidic solution of dichromate is electrolyzed
+19. For the reaction 2A + 3B + —C > 3P, which : :
+2 for 8 minutes using 2A current. As per the
+statement is correct ? following equation
+a) dn, _ dn _ dng Cr,0; +14H* +6e° > 2Cr** +7H,O
+dt dt dt The amount of Cr3+ obtained was 0.104 g. The
+efficiency of the process(in%) is
+(2) dn, = 2 dng = 3 dng (Take : F = 96000 C, At. mass of chromium = 52)
+dt 3 dt 4 dt
+6) dn, 3dn, 3dng Official Ans. by NTA (60)
+dt 2dt 4 dt 5 _(8x60x2
+Sol. Moles of e® =| -~-—**
+96000
+dn, 2dn, 4dn, . .
+(4) ss 3 at - 3 at Using stoichiometry; theoritically
+n,.used ns produced
+Official Ans. by NTA (4) a ~
+Sol. For aA + bB > cC;
+n_.,produced mr
+~ldfA] _ 1 d[B] _ 1 d{C] > Be ~ 6 96000
+a dt b dt c dt
+_ 0.02
+_ zid[A]_-ld[B]_-2d[C]_ 1 d[p] °
+“2 dt 3 dt 3 dt 3 dt => wt_,,theoritically produced
+20. Complex A has a composition of H,;,0,C13Cr. 0.02 <
+— | ——~x
+If the complex on treatment with conc. H,SO, 6
+loses 13.5% of its original mass, the correct
+. 0.104g
+molecular formula of A is : 0 ; = ——— 2 _ x 100
+=> % efficiency 0.02x52 x
+[Given : atomic mass of Cr = 52 amu and 6 8
+l=
+C 35 amu] = 60%
+(1) [Cr(H,0),CIJCl, - H,O 22. 6.023 x 1022 molecules are present in 10 g of
+>) [Cr(H.0).Cl - 36.0 a substance 'x'. The molarity of a solution
+2) Tee BO),Gh] 2 containing 5 g of substance 'x' in 2 L solution
+(3) [Cr(H,0),Cl1,]Cl - 2H,O is x 10°.
+Official Ans. by NTA (25)
+(4) [Cr(H,0)6]C1,
+, number of molecules _ given mass
+Official Ans. by NTA (3) moles = ———___, =
+6x10™ molar mass
+Sol. % mass of water
+10 x 6.023 x 10”
+_ xx18 «100 = 13.5 = molar mas = are Ue mill
+(12+6x16+35x3+52)
+: moles of solute (5/100)
+=> molarity = ————___ =~___
+265 13.5 volume of sol"(¢) 2
+> x=———=2
+18x 100 = 0.025
+. 7
+JEE Exam Solution www.esaral.com
+’Saral
+~,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP_
+23. The volume (in mL) of 0.1 N NaOH required | Sol. Let molar mass of protein A = x g/mol
+Let mol f protein B = y g/mol
+to neutralise 10 mL of 0.1 N phosphinic acid of molar mass OF proveil y gm
+is ( 0.73
+T, = osmotic pressure of protein A = \_* Jer
+Official Ans. by NTA (10) 0.25
+Sol. HPO, + NaOH -> NaH,PO, + H,O [')
+Ty = osmotic pressure of protein B = AY Zeer
+Ny.po, reacted ny ,,,reacted 1
+1 1 Ta ~ Tp
+m ( 0.73 Jer=[2S Jar
+0.1x10 xx 0.25 y
+> a =0.1x VisnoH
+_, (*|_—8 8 _-1.769~1.77
+y} 0.25x1.65
+=> Vyaon = 10 mi. ,
+25. The number of pe =O groups present in a
+‘ : eg
+24, If 250 cm? of an aqueous solution containing tripeptide Asp — Glu — Lys is
+0.73 g of a protein A is isotonic with one litre of Official Ans. by NTA (5)
+another aqucous solution containing 1.65 g of a | Sol. Structure of Tri peptide Asp — Glu — Lys
+protein B, at 298 K, the ratio of the molecular " " t
+mases of A and B is < 10-? (to the nearest ieeiag, eet 0b -Nb- GRC -OE
+5 CH, CH, CH,),
+integer). | |
+= fu, NH,
+Official Ans. by NTA (177) OH C=0
+OH
+; 8
+JEE Exam Solution www.esaral.com
+

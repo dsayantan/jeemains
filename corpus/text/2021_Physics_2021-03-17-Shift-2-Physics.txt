@@ -1,0 +1,405 @@
+WY -
+© Sa ra JEE | NEET | Class 8 - 10 Download eSaral APP Ss acd
+FINAL JEE-MAIN EXAMINATION — MARCH, 2021
+Held On Wednesday 17th March, 2021
+TIME: 3:00 PM to 06:00 PM
+SECTION-A 3. A block of mass 1 kg attached to a spring is
+1. A mubber ball is released from a height of 5 m made to oscillate with an initial amplitude of
+above the floor. It bounces back repeatedly, 12 cm. After 2 minutes the amplitude decreases
+81 . .
+always rising to i00 °! the height through to 6 cm. Determine the value of the damping
+., ; constant for this motion. (take In 2 = 0.693)
+which it falls. Find the average speed of the ball.
+(1) 0.69 x 102 kg s-! (2) 3.3 x 102 kg s“!
+= 2
+(Take g = 10 ms™) (3) 1.16 x 102 kg s-! (4) 5.7 x 10-3 kg s-l
+(1) 3.0 ms“! (2) 3.50 ms”? Official Ans. by NTA (NA)
+(3) 2.0 ms"! (4) 2.50 ms“! Official Ans. by ALLEN (Bonus)
+Official Ans. by NTA (4) Sol. A= A,e*
+Sol. (4) vy= J2gh no = 2-120
+2m
+v= e/2gh = /2gh
+0.693x2x1 _ b
+>e=09 1200
+S=h+ 2e*h + 2e*h +...
+1.16 x 10-2 kg/sec.
+& = , & 4. Which one of the following will be the output
+t= 4f-— + 2e,{—— + 2e? 4) te. i ircuit ?
+g g g of the given circuit 7
+A
+Y
+S
+Vav= 1 2.5 m/s B
+(1) NOR Gate (2) NAND Gate
+2. If one mole of the polyatomic gas is having two (3) AND Gate (4) XOR Gate
+vibrational modes and f is the ratio of molar Official Ans. by NTA (4)
+Cc Sol. (4) Conceptual
+specific heats for polyatomic gas p = =] then | 5. — An object is located at 2 km beneath the surface
+Vv
+the value of B is : of the water. If the fractional compression
+AV
+(1) 1.02 (2) 1.2 vis 1.36% , the ratio of hydraulic stress to
+(3) 1.25 (4) 1.35 the corresponding hydraulic strain will be
+Official Ans. by NTA (2) ee
+Sol @2)f=44+3+4+3=10 [Given : density of water is 1000 kg m-3 and
+assuming non linear g = 9.8 ms?.]
+(1) 1.96 x 107 Nm? (2) 1.44 x 107 Nm?
+p= -142-2 12 (3) 2.26 x 109Nm-2 (4) 1.44 x 109 Nm?
+C, f 100° Official Ans. by NTA (4)
+JEE Exam Solution www.esaral.com 1
+wSaral 2
+e a ra JEE | NEET | Class 8 - 10 Download eSaral APP Ss acd
+Sol. (4) P = hpg 8. Which one is the correct option for the two
+different thermodynamic processes ?
+3 3
+p= D__2x10°x10°x98 f adiabatic
+AV 1.36x 107 P ;
+vy isothermal
+(a)
+= 1.44 x 109 N/m? V—
+6. A geostationary satellite is orbiting around an isothermal
+arbitary planet 'P' at a height of 11R above the
+P
+surface of 'P' , R being the radius of 'P’. The time
+b
+period of another satellite in hours at a height (b) ‘adiabatic
+of 2R from the surface of 'P'is =P’ T—
+has the time period of 24 hours.
+6 l
+62 yz G3  «s \ isothermal
+adiabatic
+Official Ans. by NTA (3) ©)
+Sol. (3) T « R32 T— >
+3/2
+24 (12R
+TT! ( 3R ) = T=3hr 1 isothermal
+P
+7. A sound wave of frequency 245 Hz travels
+with the speed of 300 ms-! along the positive adiabatic
+x-axis. Each point of the wave moves to and T—>
+fro through a total distance of 6 cm. What will
+(1) (c) and (a) (2) (c) and (d)
+be th th tical i f thi
+e the mathematical expression o is (3) (a) only (4) (b) and (c)
+i ?
+travelling wave Official Ans. by NTA (2)
+(1) Y¥(%0 = 0.03 [sin 5.1 x — (0.2 x 10°)t] Sol. (2) Option (a) is wrong ; since in adiabatic
+(2) Y(x,t) = 0.06 [sin 5.1 x — (1.5 x 10%)t] process V ¥ constant.
+(3) Y(x,t) = 0.06 [sin 0.8 x — (0.5 x 10°)t] Option (b) is wrong, since in isothermal process
+(4) Y(x,t) = 0.03 [sin 5.1 x — (1.5 x 103)t] T = constant
+Official Ans. by NTA (4) Option (c) & (d) matches isothermes &
+Sol. (4) o= 27 f adiabatic formula :
+= 1.5 x 103 T
+6 TVy= constant & p= constant
+A= 5 = 3 om = 0.03 m
+JEE Exam Solution www.esaral.com 2
+wSaral 2
+e a ra JEE | NEET | Class 8 - 10 Download eSaral APP Ss acd
+9. The velocity of a particle is v = vy + gt + Ft2. 11. Two cells of emf 2E and E with internal
+Its position is x = 0 at t = 0 ; then its resistance r,; and ry respectively are connected
+‘sol ; bj , in series to an external resistor R (see figure).
+displacement after time (t = 1) is : The value of R, at which the potential difference
+(1) vy + g + F (2) vy + & 4 F across the terminals of the first cell becomes
+2 3 zero iS
+(3) vo + 5 +F (4) vo + 2g + 3F Tp i
+Official Ans. by NTA (2)
+Sol. (2) v =vo+ gt + Ft?
+R
+ds _ Ft2 Yr
+dt Yo* gt + t (1) tT +05 (2) 7h
+1 L
+[ds = J wot at + Fede G3) Zth 41 -h
+0
+Official Ans. by NTA (2)
+2E E
+2 byww—ww|
+s= | Vot st Fe r, tr,
+2 3 |, .
+Sol. (2) Y!
+F R
+s=vwte+— _ _3E
+2 3 = R4+i44,
+. ; TPD = 2E - ir, = 0
+10. A carrier signal C(t) = 25 sin (2.512 x 10!9 t) _.
+2E = ir,
+is amplitude modulated by a message signal 3Exr,
+m(t) = 5 sin (1.57 x 108 t) and transmitted 2E = R+r +4,
+through an antenna. What will be the bandwidth 2R + 2r, + 2r, = 31,
+of the modulated signal ? t
+1
+R=- -f
+(1) 8 GHz 2
+(2) 2.01 GHz 12. A hairpin like shape as shown in figure is made
+by bending a long current carrying wire. What
+(3) 1987.5 MHz . . on .
+is the magnitude of a magnetic field at point P
+(4) 50 MHz which lies on the centre of the semicircle ?
+Official Ans. by NTA (4) I
+Sol. (4) Band width = 2 f,, PE ‘) I
+@, = 1.57 x 108 = 2nf,, I
+Ll Lol
+10° (1) 7 (2-7) (2) 7 (2+)
+BW = 2f,, = —~Hz = 50 MHz n "
+Mol Hol
+3) —(24+72 4) —-(2-12
+(3) 5 (2 +7) (4) 5(2-n)
+Official Ans. by NTA (2)
+JEE Exam Solution www.esaral.com 3
+wSaral 2
+e a ra JEE | NEET | Class 8 - 10 Download eSaral APP Ss acd
+Sol. (2) B=2 X Bawite + Bioop 14. Two particles A and B of equal masses are
+
+. . suspended from two massless springs of spring
+B=2 Hol Poll 2 constants K, and K, respectively.If the
+~** Ane Or lon . re 2 use wey:
+maximum velocities during oscillations are
+Lyi equal, the ratio of the amplitude of A and B is
+B= Gra 2 +m)
+™ K, K, K, K,
+13. The four arms of a Wheatstone bridge have (1) K. (2) K. (3) K (4) K.
+resistances as shown in the figure. A : > ° '
+galvanometer of 15 © resistance is connected Official Ans. by NTA (4)
+across BD. Calculate the current through the | Sol. (4) A,@, = A,@,
+galvanometer when a potential difference of
+10V is maintained across AC. A k, A k,
+B ‘Vm Vm
+CO 4
+Ss 2 c
+Av [ke
+Ur | A,” Vk,
+Db 15. Match List-I with List-II
+List-I List-II
+10V
+(1) 2.44 pA (2) 2.44 mA 1
+(3) 4.87 mA (4) 4.87 pA (a) Phase difference (i) 3° current leads
+Official Ans. by NTA (3)
+X between current and _ voltage
+B , voltage in a purely
+Ss Ke) resistive AC circuit
+A C (b) Phase difference (ii) zero
+10 0 b d
+G oO etween current an
+Sol. (3) OD 9 voltage in a pure
+y inductive AC circuit
+T
+10V (c) Phase difference (iii) 3 ; current lags
+x-10 x-y x-0 between current and voltage
+100 + 15 * 10 =0 voltage in a pure
+capacitive AC circuit
+53x — 20y = 30 .....(1) X.-X,
+(d) Phase difference (iv) tan-! RR
+yol0 y-x y-0_,
+60 5 5 between current and
+voltage in an LCR
+17 y — 4x = 10 ......(2) series circuit
+on solving (1) & (2) Choose the most appropriate answer from the
+x = 0.865 options given below :
+(1) (a}-G),(b)-Gii), (c)-Gv),(d)—-Gi)
+y = 0.792 . . vee .
+AV = 0073 R = 150 (2) (a}-Gi),(b)-(iv),(c)—(iii), (d)—-G@)
+~ 7 (3) (a)-Gi),(b)—-Gaii), (¢)-Gv),(d)-G)
+1 = 4.87 mA (4) (a}-Gi),(b)—Gaii), (¢)-G@), (d)-(Gv)
+Official Ans. by NTA (4)
+JEE Exam Solution www.esaral.com 4
+wSaral e
+e a ra JEE | NEET | Class 8 - 10 Download eSaral APP» acd
+_ . . . .
+Sol. (4) (a) _ V=V, 18. Two identical photocathodes receive the light
+of frequencies f, and f, respectively. If the
+V, velocities of the photo-electrons coming out are
+I v, and v, respectively, then
+(b) (c) 2h
+I Ve (1) vi- v= — If, - f1
+m
+V,-V. XK,-X 2h
+(@) tan = YR @) vis vyj=—— th + fo
+R
+16. Two identical blocks A and B each of mass m ;
+resting on the smoot horizontal floor are (3) vy 4¥3= 2h at 2
+connected by a light spring of natural length L m*! 2
+and spring constant K. A third block C of mass
+m moving with a speed v along the line joining 2
+A and B collides with A.The maximum (4) v,-v>= (4 -2)]
+compression in the spring is a
+C A B Official Ans. by NTA (1)
+pom je om,
+1
+ui ~ Sol. (1) zm = hf, —
+1) YJr-> 2) 4Iay
+(1) Vox (2) Vox
+i
+3 (a 4 ia gmva= Mt
+3) sy (4) xe
+Official Ans. by NTA (1) v2 -v3 = h(E -f,)
+1 1
+Sol. (1) C comes to rest m
+Vv 19. What happens to the inductive reactance and
+Vem of A & B= 2 the current in a purely inductive circuit if the
+frequency is halved ?
+_t is v., _l kx2 (1) Both, inductive reactance and current will
+2 2 be halved.
+(2) Inductive reactance will be halved and
+Uuxv? m
+X= {= aK current will be doubled.
+(3) Inductive reactance will be doubled and
+17. The atomic hydrogen emits a line spectrum current will be halved.
+consisting of various series.Which series of (4) Both, inducting reactance and current will
+hydrogen atomic spectra is lying in the visible
+ag be doubled.
+region 7
+fficial Ans. by NTA (2
+(1) Brackett series (2) Paschen series Official Ans. by N (2)
+(3) Lyman series (4) Balmer series Sol. (2) X, = oL
+Official Ans. by NTA (4) Vo
+Sol. (4) Conceptual 1 oL
+JEE Exam Solution www.esaral.com 5
+wSaral 7
+codalra JEE | NEET | Class 8 - 10 Download eSaral APP-_ BP EY
+20. A sphere of mass 2kg and radius 0.5 mis rolling | 2. A body of mass 1 kg rests on a horizontal floor
+with an initial speed of 1 ms“! goes up an with which it has a coefficient of static friction
+inclined plane which makes an angle of 30° 1
+with the horizontal plane, without slipping. 3° It is desired to make the body move by
+How low will the sphere take to return to the applying the minimum possible force F N. The
+starting point A ? value of F will be ___. (Round off to
+the Nearest Integer)
+[Take g = 10 ms]
+Official Ans. by NTA (5)
+30°
+A F
+(1) 0.60 s (2) 0.52 s ‘9...
+(3) 0.57 s (4) 0.80 s Sol.
+Official Ans. by NTA (3) ‘
+. F cos 8 =uN
+gsin® .
+Sol. (3) ~~ { 5 10 25 F sin 8+ N = mg
+Ol. a= 44——— = 5x DRT
+mR? 7 2 7
+jmg
+>F= j
+cos8+ usin @
+te 2Vy _ 2x1x7
+a 25
+= 0.56 1 10
+SECTION-B F bmg _ 3 =5
+min || 2=
+1. The electric field intensity produced by the I+p 3
+radiation coming from a 100 W bulb at a
+distance of 3m is E. The electric field intensity : At P Ake | di . f
+produced by the radiation coming from 60 W ; —" § IS Standing on a piece ©
+wood having mass 5kg . If the coefficient of
+x fricti h he floor is 0.
+at the same distance is fe E. Where the value riction between the wood and the floor is 0.5,
+5 the maximum force that the boy can exert on
+ofx= the rope so that the piece of wood does not
+Official Ans. by NTA (3) move from its place is N.(Round off
+to the Nearest Integer)
+Sol. ce, E’ _ 100 _ [Take g = 10 ms]
+” ° Anx 3° e*
+2 60 T
+cey{ 3] ~ Anx3? / R
+TX r
+x_3 -
+75° 5
+>x =3 Official Ans. by NTA (30)
+JEE Exam Solution www.esaral.com 6
+wSaral 2
+e a ra JEE | NEET | Class 8 - 10 Download eSaral APP Ss acd
+vo 72
+N
+uN T nh
+Sol. On
+9e
+° ron
+N+T=90 ro nl/3
+T=uN=0.5 G0-T) 3
+1.5T =45
+T = 30 6. The electric field in a region is given by
+4. Suppose you have taken a dilute solution of ~ 2 + 3_4 N
+=— — j _ 3
+oleic acid in such a way that its concentration E 5 Egit+ 5 EoJ with Ep = 4.0 x 10 Cc ‘The
+becomes 0.01 cm? of oleic acid per cm? of the pe
+solution. Then you make a thin film of this flux of this field through a rectangular surface
+solution (monomolecular thickness) of area area 0.4 m? parallel to the Y — Z plane is
+4 cm? by considering 100 spherical drops of CN m?2C-!,
+1
+3 \3 Official Ans. by NTA (640
+radius (se x10° cm. Then the thickness of — (640)
+402
+oleic acid layer will be x x 10-14 m. 2
+Sol. ¢6=E,A > =x 4x 103x 0.4 = 640
+Where xis 5
+Official Ans. bya) 7. The disc of mass M with uniform surface mass
+4 density o is shown in the figure. The centre of
+Sol. 4t; = 100 x = ar ; ;
+3 mass of the quarter disc (the shaded area) is at
+4n 3 xa xa
+= 100 x —x ——x 10° = 10° cm3 er ——.—— :
+3 40n cm the position anak where Xx iS
+= -10
+tr= 25 x 10° cm (Round off to the Nearest Integer)
+= 25 x 10-72 m . . .
+[a is an area as shown in the figure]
+to = 0.01 tp = 25 x 10-14 m
+= 25 Y
+>
+5. A particle of in a circular orbit ZZ
+na ental potential ld Ue) = Uy Bot ED
+in a central potential fie (r) = Upr*. ohr's EA
+quantization conditions are applied, radii of
+possible orbitals r, vary with n'’“, where a
+is_
+Official Ans. by NTA (3) Official Ans. by NTA (4)
+_ 2 4a 4a
+Sol. F= = -4U, 3 = — Sol. C.O.M of quarter disc is at an? an
+mv? = 4Upr4 =4
+JEE Exam Solution www.esaral.com 7
+wSaral 2
+e a ra JEE | NEET | Class 8 - 10 Download eSaral APP Ss acd
+8. The image of an object placed in air formed by | 49, Seawater at a frequency f = 9 x 102 Hz, has
+a convex refracting surface is at a distance of i. a
+10 m behind the surface. The image is real and permittivity € = 80& and resistivity p = 0.25 Qm.
+gn Imagine a parallel plate capacitor is immersed
+is at —of the distance of the object from the
+3 in seawater and is driven by an alternating
+surface .The wavelength of light inside the
+voltage source V(t)=V, sin (27ft). Then the
+_ 2. _
+surface is 3 times the wavelength in air. The conduction current density becomes 10* times
+x the displacement current density after time
+radius of the curved surface is —~ m. the value 1
+13 t= ~~ s. The value of x is
+of 'x' isl, 800 i; —————___—
+Official Ans. by NTA (30)
+x 3 (Given — =9x10’Nm’C”)
+Sol. Ay = =— NE,
+0 m u >uH 7
+wool p-l Official Ans. by NTA (6)
+vou R
+eV
+3, Sol. J,= > pd
+3) 12
+2x10 15 R
+1 dg
+Ja = wae
+30 A dt
+R=—
+13
+= 30 _ Cav,
+; og ~ A dt
+9. A 2 uF capacitor C, is first charged to a potential
+difference of 10 V using a battery.Then the
+battery is removed and the capacitor is _< dv.
+connected to an uncharged capacitor C, of 8uF. dad
+The charge in C, on equilibrium condition
+is____——swC. (Round off to the Nearest V, sin 2nft 80¢,
+=> oq 10% x Vp (2nf) cos 2nft
+Integer) p d
+S, S>
+| 2uF | 8uF ( am 40
+27 x — = x — x 900
+lov I Te T¢ ‘an 300 )= 1* 93408
+Official Ans. by NTA (16) -~x=6
+Sol. 20 = (C,+ C,) V > V =2 volt.
+= 16
+JEE Exam Solution www.esaral.com 8
+

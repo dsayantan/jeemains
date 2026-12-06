@@ -1,0 +1,380 @@
+“Saral
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP_ B
+FINAL JEE-MAIN EXAMINATION - SEPTEMBER, 2020
+Held On Wednesday, 6 September 2020
+TIME : 3: 00 PM to 6 : 00 PM
+1. The set of all real values of 1 for which the | Sol. f(0) = f(1) = f'(0) =0
+function f(x) = (1 — cos2x).(A + sinx), .
+Apply Rolles theorem on y = f(x) in x € [0, 1]
+™ 1
+X (-2 ), has exactly one maxima and f@) = fd) =0
+. . => f'(a) = 0 where a € (0, 1)
+exactly one minima, is :
+Now apply Rolles theorem on y = f'(x)
+(220 @ (42)
+19°95 219" in x € [0, a]
+f'(O) = f(a) = 0 and f'(x) is continuous and
+(-2 >| (-2 >to) aa,
+(3) 279 (4) 09 differentiable
+Official Ans. by NTA (4) — Peg © for soma i (0, cf] < 40, 1)
+_ 2 ;
+Sol. f(x) = C1 — cos*x)(A + sinx) => f(x) = 0 for somex © (0, 1)
+eo (=. =) 3. If the tangent to the curve, y = f(x) = xlog.x,
+(x > 0) at a point (c, f(c)) is parallel to the line
+f(x) = Asin’x + sin’x - segement joining the points (1, 0) and (e, e),
+f'(x) = 2Asinxcosx + 3sin’xcosx then c is equal to :
+f'(x) = sinxcosx(2A + 3sinx) 1
+1
+on OS 2) gles)
+sinx = 0, 37 » (A #0)
+; is 1 e-|
+for exactly one maxima & minima (3) tea) (4) —
+e
+—2r 3 3
+“q & (-lLD>Ae 3°53 Official Ans. by NTA (3)
+Sol. f(x) = xlog.x
+e(-2,3}-t01 e-0
+f Ol. ie) = ai
+2. For all twice differentiable functions
+f#:R OR, with f(0) = f(1) = f') = 0 f(x) = 1 + log.x
+(1) f"() = 0, for some x € (0, 1) a
+(2) f"(0) = 0 f ®A. se = 1+ log, c= e-]
+(3) f"(x) # 0 at every point x e€ (0, 1)
+1
+(4) f"(x) = 0 at every point x € (0, 1) log, c= e-(e-)_ a —. ¢g=et
+Official Ans. by NTA (1) e-T el
+. 1
+JEE Exam Solution www.esaral.com
+’Saral
+&,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss
+4. Consider the statement : "For an integer n, if | 6. A plane P meets the coordinate axes at A, B and
+n° — | is even, then n is odd." The contrapositive C respectively. The centroid of AABC is given
+statement of this statement is : to be (1, 1, 2). Then the equation of the line
+(1) For an integer n, if n3 — 1 is not even, then through this centroid and perpendicular to the
+n is not odd. plane P is :
+(2) For an integer n, if n is even, then n3 - 1 x-1 y-l z-2
+is odd. (1) Hl 2 2
+(3) For an integer n, if n is odd, then n3 — | is
+even. x-l y-l z-2
+a3
+(4) For an integer n, if n is even, then n3 - 1 2 2 1
+is even.
+Official Ans. by NTA (2) 3) x-l_y-l_z-2
+Sol. Contrapositive of (p — q) is ~q > ~p 2 1 l
+For an integer n, if n is even then (n° — l)is
+x-l y-l z-2
+odd (4) —=— =——
+1 1 2
+5. If the normal at an end of a latus rectum of an
+ellipse passes through an extremity of the Official Ans. by NTA (2)
+minor axis, then the eccentricity e of the ellipse xX y Z
+; So —+7+—=1
+satisfies : a be
+(1) e2 | 2e- 1=0 (2)e21e-1=0 A = (a, 0, 0), B = (0, b, 0), C = (0, 0, c)
+(3)e4#+2e27-1=0 (4)e*+e2?-1=0 b
+a c
+Official Ans. by NTA (4) Centroid = G 3° £) = (1, 1, 2)
+(2.2) a=3,b=3,c=6
+Sol. XY) - :
+x Plane : —+2+—=1
+ane 3°36
+(0, b)
+2x+2y+z=6
+ae bey so line L to the plane (DR of line = 2 ej +k)
+—-— =ae
+x y
+x-l_y-l_z-2
+2 2
+ax b 4 2 2. 1
+— 3 =a’e
+ae 7. Ifa and 6B are the roots of the equation
+ax 2.2 x 3 2x(2x + 1) = 1, then B is equal to :
+—-ay=ae + —-y=ae
+€ - (1) 202 (2) 2a(a + 1)
+passes through (0, b)
+3) -2a(a + 1) (4) 2a(a - 1)
+—b = ae” => b? = a’e* @) :
+a(1 — €2) <a’et > et +e? = 1 Official Ans. by NTA (3)
+. 2
+JEE Exam Solution www.esaral.com
+’Saral
+~,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss
+Sol. a and B are the roots of the equation Subtract : 60d = -240 > d = -4
+4x? + 2x-1=0
+using equation (1)
+1 =_
+fo? + 2a=1=> 5-207 +a (1) at RG = See
+a = 156 — 159 = -3
+i | a) = a+ 69d = —3 + 69(-4) = -279 = by,
+=—-O
+2 biog = -279
+using equation (1) Diy te Sl oy — RY
+fio ie? a & b, — 198 = -279 > b, = -81
+B= Be? — Ba 10. The angle of elevation of the summit of a
+mountain from a point on the ground is 45°.
+Pe dake + 1) After climding up one km towards the summit
+8. Let z= x + ly be a non-zero complex number at an inclination of 30° from the ground, the
+such that z = ilzi?, where ; = ,/_], then z lies angle of elevation of the summit is found to be
+60°. Then the height (in km) of the summit from
+on the : :
+the ground is :
+(1) imaginary axis (2) real axis
+1 1
+(3) line, y = x (4) line, y = -x b= 2) a=
+y y (1) 13-1 (2) V341
+Official Ans. by NTA (3)
+Sol. z=x+iy ; afi —1 r V3 +1
+2_ + 2 eas a les
+Z = ilzl @ Bay 4 Boy
++ \2 _ 7,2, 2
+(x + iy) =i +y) Official Ans. by NTA (1)
+(x" — y*) — i(x’ + y° — 2xy) = 0
+(x — y)(&K + y) - i - yy =0 Sol.
+(x — y)(x + y) — 1x - y)) = 0
+h—-x
+>x=y
+‘ 1)
+z lies ony =x
+9, The common difference of the A.P. bj, by, ..., fs gos | a
+LC
+b,, is 2 more than the common difference of on Z y
+A.P. aj, as, «.-, Age If agg = -159, agg = -399 and
+bigy = a7y, then b, is equal to :
+1
+(1) -127 (2) -81 sin30° =x > x= >
+(3) 81 (4) 127
+Official Ans. by NTA (2) 3
+Sol. a,, a,, ..., a, > (CD = d) cos30° =z>Zz= 3
+Bia By; x 6, (CD = d +2)
+Ay = a+ 39d = —-159 (1) h
+tan45° = —— >h=y+z
+Ajpg = at 99d = —399 we(2) y+z
+; 3
+JEE Exam Solution www.esaral.com
+“Saral
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss
+candi? = on, aemepa = OT IB] =2+2cos 3 = 2(1—sin 18)
+y h-z 5
+J3(h-z)=h-x J5-1 5-5 5-5
+|B] = 2| 1-——— |=2] ——— |=———
+4 4 2
+(V3 -1)h =V3z-x
+12. For a suitably chosen real constant a, let a
+4 (/3-1)n-3-1 function, f : R — {-a} > R be defined by
+2 2
+a-X
+f~= mae Further suppose that for any real
+= (/3-1)h=1
+number x # —a and f(x) # —a, (fof)(x) = x. Then
+! 1
+h= 3-1 r(-5) is equal to :
+i. teeta Ae cos8 sin® TT 1
+oo a —sin0 cos |’ 7 () 3 (2) 3
++ A4, then det(B) : 1
+(1) is one (2) lies in (1, 2) (3) -3 (4) 3
+(3) is zero (4) lies in (2, 3) Official Ans. by NTA (2)
+Official Ans. by NTA (2)
+a-x
+cos® sind Sol. f(x) =— x eR-{-a} OR
+Sol. a-| ; arx
+—sin@ cosO
+2-(2)
+cos® sin®@|| cos@ sinO a—f(x
+A=] f(f(x)) = 2M -__Latx/
+—sin® cos@]|/—sin®@ cos@ at f(x) a+(2—*)
+at+x
+>, | cos20  sin20
+A =
+—sin20 cos20 (a? -a)+x(a+1)
+4 ff) =— =x
+B=A+A (a? +a)+x(a-1)
+cos0 sin® cos48  sin40 = (a —a) + x(a t 1) = (a + ax + @— 1)
+=| +| 7. => a(a- 1) + x(1-a’)-x(a- 1) =0
+—sin® cos® —sin40 cos40 34-1
+_ (cos6+cos40) (sin +sin 46) f(xy =—.
+—(sin@+sin40) (cos@+cos40) +x
+IBI = (cosO + cos40) + (sinO + sin40)’ ist
+a >
+f| — |=—_4 33
+™ 2 ii
+IB| = 2 + 2cos38, when 9 =F 2
+. 4
+JEE Exam Solution www.esaral.com
+wSaral
+&,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss
+13. Let f : R ~R be a function defined by | 15. The probabilities of three events A, B and C are
+f(x) = max{x, x2}. Let S denote the set of all given by P(A) = 0.6, P(B) = 0.4 and P(C) = 0.5.
+points in R, where f is not differentiable. If P(A U B) = 0.8, PCA OC) = 0.3, PAN BO
+Then : C) = 0.2, PCB AC) =8 and PA UB UC) =a,
+interval:
+(3) o(an empty set) (4) {1}
+Official Ans. by NTA (1) (1) [0.36, 0.40] (2) [0.35, 0.36]
+Sol. f(x) = max(x, x’) (3) [0.25, 0.35] (4) [0.20, 0.25]
+F(x) Official Ans. by NTA (3)
+Sol. P(A U B) = P(A) + P(B) — P(A 14 B)
+0.8 = 0.6 + 0.4 — P(A m B)
+P(A A B) = 0.2
+(1,0) x PAUBUC)==P(A)-ZP(AN B)+ PA ABAC)
+a= 1.5 - (0.2 + 0.3 + B) + 0.2
+a= 1.2 —8 e [0.85, 0.95]
+Non-differentiable at x = 0, 1 (where @ & [0.850.951
+ae 8 B © [0.25, 0.35]
+Mtn Wh MG RG, A) al Ee 16. if the constant term in the binomial expansion
+by the curves y = x2 — 1 and y = 1 — x? is equal . Ke
+to: of [ve-<) is 405, then Ik equals :
+x
+() (2) : WD 2 21
+(3) 3 (4) 9
+16 7 ;
+3) = (4) = Official Ans. by NTA (3)
+3 2
+10
+Official Ans. by NTA (2) aa [vi -*)
+So. y=x’-landy=1-x’ x
+0-1 (—k
+Lg = CS (Vx) (=)
+x
+(—1,0) (1,0) 10-1 .
+, , T,, = "Ca? [ky a™
+10-5
+T, ="C.x 2? (-k)’
+A= [((1-x?)-(x* -1)) dx
+“i 10-—5r
+Constant term : 3 =Q)>r=2
+1 1
+A= [(2-2x*) dx =4 [(1-x")dx T; = "C,.(-k? = 405
+-l 0
+3\! > 405
+ana(x-©) -4(2}=8 45
+3 Jy 3 3
+k = +3 > |kl = 3
+. )
+JEE Exam Solution www.esaral.com
+’Saral
+&,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP_ B
+2 2
+17. The integral fevx (2+log, x)dx equal : 19. If y= a cosecx is the solution of the
+1
+differential equation,
+(1) e(4e + 1) (2) e(2e - 1)
+dy 2 T
+(3) 4e2 — 1 (4) e(4e — 1) Gat PUMY = eosecx, O<x< 2 then the
+Official Ans. by NTA (4) function p(x) is equal to
+2 (1) cotx (2) tanx
+Sol. Jevx (2+log, x) dx
+; (3) cosecx (4) secx
+Official Ans. by NTA (1)
+2
+Je (2x* ax* log, x) dx Sol. y=( 75-1 Jeoseex (1)
+1 ™
+2 & - Zeoseex -( 7-1 }eoseexcots
+Je x* +x*(1+log, x) ) dx dx m
+hao
+I an al
+dy _ 2 cosecx _feae
+; dx T
+(e*.x*), =4e?-e
+using equation (1)
+18. Let L denote the line in the xy-plane with x and
+y intercepts as 3 and 1 respectively. Then the dy +t 2cosecx
+image of the point (—1, —4) in this line is : dx T
+8 29 29 ‘ ocosecx
+OO ee Qos GY a(x). y = 2e08eex x<(0,2]
+dx T 2
+3 (4 2) 4 (2 <) Compare : p(x) = cot x
+@\SF 4) (35 : |
+Official Ans. by NTA (3) 20. The centre of the circle passing through the
+a point (0, 1) and touching the parabola y = x?
+Sol. L: gtpalsx+3y-3=0 at the point (2, 4) is :
+Image of point (-1, -4) 3 i) (= 38)
+WD [aoe 2 [=F
+1 1
+Bid, ei4 of -I-ta-#) - _
+1 3. 10 6 3) = 8)
+© (S O 1075
+xt] _y+4_ 16 Official Ans. by NTA (2)
+1 3 5 Sol. y=x
+P
+(x )=(4 2) (2,4) | =4
+oy _ 5 ’ 5 X|p
+(y-4) =4-2)
+4x -y-4=0
+; 6
+JEE Exam Solution www.esaral.com
+wSaral
+&,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP_ B
+Circle : (x — 2) +(y - 4) + 2(4x —-y —4) =0 | 22. Suppose that a function f : R > R satisfies
+passes through (0, 1) f(x + y) = f(x)f(y) for all x, y € R and
+13 aor VF0)=38
+449445) = 0 k= fd) =3. If df , then n is equal to
+Circle : x? + y° + x(4A —4) + yA -8) + (20 - 40) =0 —_——
+Official Ans. by NTA (5.00)
+[go 448) _( 16 58
+Centre : > J=l5 To Sol. f(x + y) = f(x) fm)
+—~ve _ 2 92
+21. The sum of distinct values of i for which the put a=y= 1 f2) = FU) = 3
+system of equations putx=2,y=1 f@)= (f())° = 33
+(A — 1x + GA + Dy + 2Az = 0 ;
+(A—Dx + (44 -2y + (A +3)z=0 ,
+Reed _ 2X
+2x + (3A + Ly + 3(A — lz =0, Simmllanly 1X) = 3
+has non-zero solutions, is ____ e n
+Official Ans. by NTA (3.00) Lf (i) = 363 > x p aos
+Sol (A -— Ix + GA + Dy + 2Az = 0
+(A — 1)x + (44 - 2)y + (A + 3)z = 0 Gia’ ... ay = 363
+2x + BA + Dy + GA - 3)z -— 0
+Be = 1) on,
+A-1 38A4+1 2 2
+A-1 44-2 2+38/=0
+2 2441 34-3) 3° -1 = 242 => 3° = 243
+=n=5
+R, > B, — Ry & R, > Ry — Ry
+23. The number of words (with or without meaning)
+0 3-4 1-3 that can be formed from all the letters of the
+A-3 2-3 -2(2—-3)/=0 word "LETTER" in which vowels never come
+2 3.41 32-3 together iS
+Official Ans. by NTA (120.00)
+0 4 1 Sol. LETTER
+(A= 3)” i. 1 —-2 |=0 vowels = EE, consonant = LTTR
+2 8A4+1 34-38
+_L_T_T_R_
+(7 — 3)? [BA + 1) + GA- 1)] = 0 4! 2)
+! « 1 _
+6M - 3) =0=>2=0,3 an” 0,5 as 10 = 120
+Sum = 3
+. 7
+JEE Exam Solution www.esaral.com
+’Saral
+~,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP_ B
+24. Consider the data on x taking the values 0, 2, | 95. [Ff % and ¥ be two non-zero vectors such that
+4, 8, ..., 2" with frequencies "Cp, °C), "Cy, ...,
+nC, respectively. If the mean of this data is \x+y|=[x] and 2X+A¥ is perpendicular to
+7228 y, then the value of A is_
+n> thenn is equalto_
+2 Official Ans. by NTA (1.00)
+Official Ans. by NTA (6.00) Sol. |x +5] =I!
+so. ToT a [ a] [iP osP 239 -I
+° * | o | 2 * ps | | e [xl +5 + 22.5 =|k
+FFL", ["C,|"C["C.| [°C |
+sf + 2%. =0 ww (1
+Mean =< =%ifi 226. Now (2%+A¥).¥=0
+Df; > °C, 8 ss
+a 2%. 7+ AIF =0
+from (1)
+1+2)"-"
+Mean = et 2 "Gs +2)" = "Cy = -|sf +aly/ =0
+DP 2°
+(~-D|y =0
+3°-1 728
+a rs
+2 2 given EAU >iAz=1
+=> 3"=729 > n=6
+; 8
+JEE Exam Solution www.esaral.com
+

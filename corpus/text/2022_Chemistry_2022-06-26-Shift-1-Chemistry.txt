@@ -1,0 +1,396 @@
+’Saral
+&,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP. [B
+FINAL JEE-MAIN EXAMINATION - JUNE, 2022
+Held On Sunday, 26 June 2022
+TIME : 9: 00 AM to 12 : 00 PM
+SECTION-A 3. If the radius of the 3“ Bohr's orbit of hydrogen
+1. A commercially sold cone. HCl is 35% HCI by atom is r3; and the radius of 4" Bohr's orbit is ry.
+mass. If the density of this commercial acid is 1.46 Then :
+g/mL, ine molarity of this solution is : Os, = a 7 (B) 1, = 16 '
+(Atomic mass : Cl = 35.5 amu, H = | amu) 16° 9°
+10.2 B) 12.5
+& Ml KE) M (C) r, ee (D) r, =i
+(C) 14.0M (D) 18.2 M 4 3
+Official Ans. by NTA (C) Official Ans. by NTA (B)
+Ans. (C) Ans. (B)
+Sol. Let total volume = 1000 mL = 1L n
+‘ Sol. r= 0.529x—A
+total mass of solution = 1460 g Z
+35 >
+mass of HCI = ——x1460 r= 0.529 x —
+100 1
+35x 1460 7 4°
+moles of HCl = —————- 14= 0.529 x T
+100 x 36.5
+2
+so molarity = 25% 1460 _ 44 feet. 16
+o molarity = —————_ = 2
+100% 36.5 , 7 9
+2. An evacuated glass vessel weighs 40.0 g when ne 16r,
+empty, 135.0 g when filled with a liquid of density 9
+0.95 g mL and 40.5 g when filled with an ideal | 4, Consider the ions/molecule
+as at 0.82 atm at 250 K. The molar mass of the fi —
+’ -1s Ong OOO.
+gas ing mol is:
+(Given : R= 0.082 L atm K! mol!) For increasing bond order the correct option is :
+(A) 35 (B) 50 (A) OF <0; <0,<0O}
+(C) 75 (D) 125 oo .
+Official Ans. by NTA (D) ao, +o < Oat
+Ans. (D) (C) 0; < On OF < 0,
+Sol. Mass of liquid = 135-40 =95 g (i, 4 ~ OF < O,
+mass 95 i ,
+Volume of liquid = ———= — mL ens. by NTA (A)
+density .95 Ans. (A)
+= 100 mL=0.1L Sol.
+mass of ideal gas = 40.5 —40 g= 0.5 g ion/molecule | Number | Number ofe | Bond
+PV =nRT of e in| inABMO order
+BMO
+_{ 95
+en Pa Sa, | ieee Pee [Oo
+fOr
+JEE Exam Solution www.esaral.com 1
+’Saral
+_ ame
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP_ B
+Bond order 0." < 0,7 < 0, < O07" (B) Both Statement I and Statement II are
+OE incorrect.
+5. The (=) of different types of half cells are as (C) Statement I is correct but Statement II is
+E
+incorrect.
+follows : . .
+(D) Statement I is incorrect but Statement I is
+A B C D correct.
+4 4 4 4 Official Ans. by NTA (D)
+1x 10 2x 10 0.1*x 10" 0.2 x 10 Ans. (D)
+(Where E is the electromotive force) Sol. Metal oxide with lower AG° is more stable
+Which of the above half cells would be preferred Statement II is correct
+8. Consider the following reaction :
+to be used as reference electrode ?
+- (1) Electrolysis +
+(A) A (B) B 2HSO, (aq) —ayinames > 2HSO, +2H*+A
+(C)C (D) D The dihedral angle in product A in its solid phase
+Official Ans. by NTA (C) at 110 Kis:
+(A) 104° (B) 111.5°
+Ans. (C) (C) 90.2° (D) 111.0°
+Sol. A cell with less variation in EMF with temperature Official Ans. by NTA (C)
+5 ‘ Ans. (C)
+is preferred as reference electrode because it can be (1) Electrolysis
+used for wider range of temperature without much | Sol. 2HSO, (aq.)\——_———_52HSO, +2H" +H,0,
+(2) Hydrolysis (A)
+derivation from standard value so a cell with less
+GE) 5. eon
+— | is preferred.
+oT },
+)90.2° Solid phase.
+6. Choose the correct stability order of group 13
+elements in their +1 oxidation state.
+(A) Al<Ga<In<Tl  (B)Tl<In<Ga<Al . ,
+9. The correct order of melting point is :
+(C) Al<Ga<Tl<In (D)AI<Tl<Ga<In
+Official Ans. by NTA (A) (A) Be>Mg>Ca>Sr (B) Sr>Ca>Mg> Be
+Allen Ans. (A) (C) Be>Ca>Mg>Sr (D) Be>Ca>Sr>Mg
+Sol. Moving down the group stability of lower Official Ans. by NTA (D)
+oxidation state increases Ans. (D)
+Al<Ga<In< Tl Sol. MP
+Ts Given below are two statements :
+. . Be 1560 K
+Statement I : According to the Ellingham
+diagram, any metal oxide with higher AG®° is more Me aS
+stable than the one with lower AG°. Ca 124K
+Statement II : The metal involved in the Sr 1062 K
+formation of oxide placed lower in the Ellingham | 49, The correct order of melting points of hydrides of
+diagram can reduce the oxide of a metal placed
+higher in the diagram. group 16 elements is :
+In the light of the above statements, choose the (A) HS < H,Se < HsTe < H,0
+most appropriate answer from the options given
+(B) H,O < HLS < H,Se < H,Te
+below :
+(A) Both Statement I and Statement II are (C) HaS < H2Te < H2Se < H20
+correct. (D) H2Se < H)S < H.Te < H,O
+JEE Exam Solution www.esaral.com 2
+’Saral
+_ ame
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP_ B
+Official Ans. by NTA (A) (C) Statement I is correct but Statement IT is
+Ans. (A) incorrect.
+(D) Statement I is incorrect but Statement II is
+11. Consider the following reaction : correct.
+A + alkali > B (Major Product) Official Ans. by NTA (A)
+If B is an oxoacid of phosphorus with no P—H Ans. (A)
+bond, then A is ; Sol. Both statement I & statement IJ are correct.
+(C) P20; (D) H;PO; 14, (C,H,O,), —“>[X]+2Cs H, +2C0,
+Official Ans. by NTA (B) Consider the above reaction and identify the
+_ Ans. (Bonus) intermediate 'X'
+12. Polar stratospheric clouds facilitate the formation O O
+; I |
+nis (A) CgHs-C® (B) CgH,-C-O°
+(A) CIONO; (B) HOCI
+(C) ClO (D) CH, i q
+Official Ans. by NTA (B) (C) CgHs-C-Q (D) CeH;-C-Q
+. Ans. (B) Official Ans. by NTA (D)
+Sol. Polar stratospheric clouds provide surface on ' Ans. (D)
+which hydrolysis of CIONO, takes place to form {
+HOCI (Hypochlorous acid) Sol. (© }-¢-0-0-c{ © )
+CIONO; (g) + H20(g) > HOCI(g) + HNO3(g) {av
+: O
+13. Given below are two statements : II
+Statement I : In 'Lassaigne's Test, when both lr
+nitrogen and sulphur are present in an organic |
+compound, sodium thiocyanate is formed. CO
+Statement II : If both nitrogen and sulphur are a
+present in an organic compound, then the excess of
+sodium used in sodium fusion will decompose the
+sodium thiocyanate formed to give NaCN and
+NaS.
+In the light of the above statements, choose the
+most appropriate answer from the options given
+below :
+(A) Both Statement I and Statement HI are
+correct.
+(B) Both Statement I and Statement HI are
+incorrect.
+JEE Exam Solution www.esaral.com 3
+’Saral
+&,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP. [B
+15. 16. Which will have the highest enol content ?
+MgBr O O O O
+I 10 -
++ CH, C-CH, C-CH,;—*'A'—» __'B
+Major Product (A) (B)
+MgBr 0
+Consider the above reaction sequence and identify
+the product B. O O
+a O O
+(a) wo Kr, 8) b
+CH, .
+OH Official Ans. by NTA (C)
+OH Ans. (C)
+H,C O. O
+(C) (D) ° Ve
+H.C H3C CH
+: ae - a Sol. wh is tautomer of OL
+Official Ans. by NTA (A) O 0 HO OH
+Ans. (A) , Which is aromatic in nature.
+
+Sol. Although Acetyl Acetone predominantly gives | 17. Among the following structures, which will show
+Acid base reaction with G.R due to Active the most stable enamine formation ?
+methylene group but according to given option ans (Where Me is —CH;)
+should be based on nucleophilic addition reaction =
+(NAR). N COOH
+
+A
+. eS
+“~ ) mgBr OMe
+C
+~~ Co»
+MgB ax f° CEs \ n/ COOH
+B OMe
+0 o= eo
+MgBr A CH a=
+7 \cH, ? n 7 COOH
+O-mgB (C) cies
+CH, ( Me
+[#0 OMe
+7 Ox
+(D) N/’ COOH
+MeO.
+— ’
+Official Ans. by NTA (C)
+OH
+Ans. (C)
+JEE Exam Solution www.esaral.com 4
+’Saral
+_ a
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP. [B
+Sol. All these enamines are interconvertible through | 20. Which statement is not true with respect to nitrate
+their resonating structures. So most stable form is ion test ?
+‘C’ due to steric factor. (A) A dark brown ring is formed at the junction of
+18. Which of the following sets are correct regarding twosolutions:
+I ei
+ee (B) Ring is formed due to nitroferrous sulphate
+(A) Copolymer : Buna—S
+complex.
+(B) Condensation polymer : Nylon—6,6
+: Th lex is [Fe(H2O); (NO)]SOx.
+(©) Fibre : Nylon-6,6 (C) The brown complex is [Fe(H2O)5 (NO)]SO,
+(D) Thermosetting polymer ; Terylene (D) Heating the nitrate salt with conc. H:SOx, light
+(E) Homopolymer : Buna-N brown fumes are evolved.
+Choose the correct answer from given options Official Ans. by NTA (B)
+below: Ans. (B)
+(A) (A), (B) and (C) are correct i, . .
+Sol. Ring is formed due to formation of nitrosoferrous
+(B) (B), (C) and (D) are correct
+sulphate
+(C) (A), (C) and (E) are correct
+(D) (A), (B) and (D) are correct
+Official Ans. by NTA (A) SECT
+Ans. (A,B,C) L, For complete combustion of methanol
+Sol. Which of the following set are correct regardin
+. a CH,OH(1) +20, (g) > CO, (g)+2H,0(1)
+polymer. 2
+Bona - 5 is copolymer of butadiene + styrene the amount of heat produced as measured by bomb
+Nylon 6.6 is condensation polymer of adipic Acid calorimeter is 726 kJ mol” at 27°C. The enthalpy
+and hexanediamine. of combustion for the reaction is —x kJ mol",
+Nylon 6.6 is fiber where x is . (Nearest integer)
+Terylene is fiber not themosetting polymer (Gren R= 891K" mol)
+Buna-N is copolymer nol Homopolymer
+Official Ans. by NTA (727)
+19. A chemical which stimulates the secretion of
+i. Ans. (727)
+pepsin is :
+_ . oo. Sol. AU =-726 KJ/mol
+(A) Anti histamine (B) Cimetidine
+-l
+(C) Histamine (D) Zantac Ang = 1-3/2 = >
+Official Ans. by NTA (C) AH = AU + AngRT
+ans: (C) 1 8.3x300
+726 — — x ———
+Sol. Histamine (It is use for secretion of pepsin & HCl 2 1000
+in stomach) = _—727.245
+JEE Exam Solution www.esaral.com 5
+’Saral
+&,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP. [B
+2. A 0.5 percent solution of potassium chloride was log 3 = 0.48
+found to freeze at —0.24°C. The percentage
+dissociation of potassium chloride is ; log 5 = 0.69
+(Nearest integer) . log 7 = 0.84
+(Molal depression constant for water is 1.80 K kg
+mol | and molar mass of KCI is 74.6 g mol‘) log 11 = 1.04
+Official Ans. by NTA (99 or 98
+acta As. iy NUL (72 OF PS) Official Ans. by NTA (476)
+| Ans. (99 or 98)
+Sol. 0.5% solution of KCI Ans, (476)
+0.5 1 Sol. Moles of CH;COOH = 5 m mole
+Som= — x—
+74.6 0.1 moles of NaOH = 2.5 m mole
+ATs=1i X me NaOH + CH;COOH—>CH;COONa + H,O
+0.5 1.80 2.5mmole 2.5m mole
+0.24 =.- —— X—
+746 0.1 0 2.5 m mole 2.5 m mole
+0.24x 74.6 so buffer is formed
+i= ————-x0.1
+0.51.80 2575
+pH = pKa + log | ——— |= pKa
+= 1.989 pr) 15
+1.989=1+a (nl) pH = 4.76
+1.989=1l+a = 476 x 107
+a= .989 4. A flask is filled with equal moles of A and B. The
+% a = 98.9% half lives of A and B are 100 s and 50 s
+Ans 99% respectively and are independent of the initial
+If mass of H.0 = 99.5 concentration. The time required for the
+mie 0.5 . 1 concentration of A to be four times that of B is
+74.5 .0995 s.
+_ — 0:24%74.6 x.0995 (Given : In 2 = 0.693)
+a Lol Official Ans. by NTA (200)
+= 1.979
+Ans. (200)
+1.979 =1+a(n-1)
+_ In2
+1.979=1+a Sol, ky =O kn In2
+a= .979 50
+-k,
+% a =97.9% A Ke
+—In2
+Ans 98% Oo AHA seh itt”)
+3. 50 mL of 0.1 M CH;COOH is being titrated 0
+against 0.1 M NaOH. When 25 mL of NaOH has (4)
+, . B, =B,.xe ™
+been added, the pH of the solution will be
+x 10°. (Nearest integer) Ao = Bo
+& At=4B,
+(Given : pK, (CH;COOH) = 4.76)
+log 2 = 0.30 @=4xe 0”
+JEE Exam Solution www.esaral.com 6
+’Saral
+~,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP. [B
+xt Sol. CoCl;. 4NH; —[Co(NH3)4 Cl,]Cl
+e =4
+> NiCl.6H20 > [Ni(H20).]Cl
+el = 4 PtCl, . 2HCl > H,[PtCl,]
+In2 xt=In4=2In2 [Ni(H2O),]Cl, —“82 -» 2AgCl J + [Ni(H20).](NO3)>
+100
+t= 200 sec
+5. 2.0 g of H2 gas is adsorbed on 2.5 g of platinum
+powder at 300 K and 1 bar pressure. The volume
+of the gas adsorbed per gram of the adsorbent is He V2(2+2) Se eRe
+mL. 8. On complete combustion 0.30 g of an organic
+(Given : R = 0.083 L bar K! mol ') compound gave 0.20 g of carbon dioxide and
+Official Ans. by NTA (9960) 0.10 g of water. The percentage of carbon in the
+iven organic compound is (Nearest
+Ans. (9960) :
+Integer)
+nRT 2 0.083x300
+Sol. Volume of H, = ——= 3 x a. Official Ans. by NTA (18)
+p
+Ans, (18)
+= 24.92
+_ Z
+BAe00 male Sol. C,HyOz+ [x a -2) 0,>xC0,+ ~ H,0
+24900 o- :
+So 'g platinum adsorb =——— mLH,
+2.5 0.3g 0.2g lg
+= 9960 Noo, — xX | 0.2/44
+6. | The spin—only magnetic moment value of the most Mio Y 12
+basic oxide of vanadium among V 203, V2O4 and | 2x _ 36 _ 9
+V30s is B.M. (Nearest Integer) y 44 Il
+Official Ans. by NTA (3) Oy
+ie
+Ans. (3) 22
+Sol. Most basic oxide is V0; Meno 1
+V3 [A] 3¢ nCO, x
+w= f2(2+2)=2.84 BM 3 —— gy aE
+12x+y+l6z 0.2 x
+le The spin-only magnetic moment value of an | 66, — 12 x +y+16z
+octahedral complex among CoCl;.4NH3, _
+NiCl).6H,O and PtCly.2HCl, which upon reaction S4x=yt 16z
+with excess of AgNO; gives 2 moles of AgCl is | 54x9y
+B.M. (Nearest Integer) 22 ~y=16z
+Official Ans. by NTA (3) 464y
+Ans. (3) i =16z
+JEE Exam Solution www.esaral.com 7
+’Saral
+&,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP. [B
+sa 29y 10. The number of oxygens present in a nucleotide
+22 formed from a base, that is present only in RNA is
+C,H,O, = C,HyO, ‘
+C,,H,O.9, Official Ans. by NTA (9)
+22 22
+Co Ha2 Oo Ans. (9)
+12x9 108 Sol. Uracil is the base which only present is RNA.
+% of C = —————————_ x 100 = —— x 100
+(12x9+22+ 29x16) 594
+0 , A
+18.18% O
+CY 0®P-0-CH on :
+9. Compound 'P' on nitration with dil. HNO; yields ys a | 2
+9,
+two isomers (A) and (B). These isomers can be iF 0 v
+separated by steam distillation. Isomers (A) and Uracil H
+(B) show the intramolecular and intermolecular OH OH
+hydrogen bonding respectively. Compound (P) on
+. . . Structure of nucleotides number of 0-9.
+reaction with conc. HNO; yields a_ yellow
+compound 'C', a strong acid. The number of
+oxygen atoms is present in compound 'C'
+Official Ans. by NTA (7)
+Ans. (7)
+Cl OH OH
+. NO,
+Sol. Dil.HNO, +
+Pe
+Intramolecular NO,
+H-bonding Intermolecular
+H-bonding
+OH OH
+: OH. NO,
+Conc.HNO
+Picric acid
+Strong acid
+(yellow compound)
+JEE Exam Solution www.esaral.com 8
+

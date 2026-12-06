@@ -1,0 +1,72 @@
+{
+ "2025": {
+  "Physics": {
+   "n_test": 322,
+   "tv": 0.195,
+   "top10_overlap": 7,
+   "cov10": 0.59,
+   "cov15": 0.717,
+   "q_scored": 268,
+   "sim50": 0.272,
+   "sim70": 0.071,
+   "sim85": 0.034
+  },
+  "Chemistry": {
+   "n_test": 344,
+   "tv": 0.203,
+   "top10_overlap": 7,
+   "cov10": 0.613,
+   "cov15": 0.77,
+   "q_scored": 243,
+   "sim50": 0.206,
+   "sim70": 0.045,
+   "sim85": 0.012
+  },
+  "Mathematics": {
+   "n_test": 329,
+   "tv": 0.174,
+   "top10_overlap": 8,
+   "cov10": 0.717,
+   "cov15": 0.884,
+   "q_scored": 207,
+   "sim50": 0.473,
+   "sim70": 0.174,
+   "sim85": 0.063
+  }
+ },
+ "2026": {
+  "Physics": {
+   "n_test": 342,
+   "tv": 0.141,
+   "top10_overlap": 6,
+   "cov10": 0.52,
+   "cov15": 0.684,
+   "q_scored": 291,
+   "sim50": 0.22,
+   "sim70": 0.062,
+   "sim85": 0.021
+  },
+  "Chemistry": {
+   "n_test": 409,
+   "tv": 0.175,
+   "top10_overlap": 6,
+   "cov10": 0.631,
+   "cov15": 0.765,
+   "q_scored": 333,
+   "sim50": 0.117,
+   "sim70": 0.015,
+   "sim85": 0.0
+  },
+  "Mathematics": {
+   "n_test": 375,
+   "tv": 0.106,
+   "top10_overlap": 8,
+   "cov10": 0.755,
+   "cov15": 0.92,
+   "q_scored": 227,
+   "sim50": 0.568,
+   "sim70": 0.172,
+   "sim85": 0.031
+  }
+ }
+}

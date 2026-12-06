@@ -1,0 +1,175 @@
+Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP » acd
+FINAL JEE—MAIN EXAMINATION — JULY, 2021
+Held On Sunday 25th July, 2021
+TIME: 3:00 PM to 06:00 PM
+SECTION-A 6. In the given potentiometer circuit arrangement, the
+1. The relation between time t and distance x for a balancing length AC is measured to be 250 cm.
+moving body is given as t = mx” + nx, where m When the galvanometer connection is shifted from
+and n are constants. The retardation of the motion point (1) to point (2) in the given diagram, the
+is : (When v stands for velocity) balancing length becomes 400 cm. The ratio of the
+3 3
+5 oe in ot emf of two cells, 7 is :
+Official Ans. by NTA (1) 4
+2. In a simple harmonic oscillation, what fraction of K V C
+total mechanical energy is in the form of kinetic Bs B
+energy, when the particle is midway between mean
+and extreme position. ® o |
+1 3 1 1
+(1) 5 (2) 4 (3) 3 (4) a & €2
+Official Ans. by NTA (2) am. a? wt @:
+3. A force F = (401 + 10j)N acts on a body of mass —— Ans. Ls ATA (1) ° ?
+5 kg. If the body starts from rest, its position vector | 7. Two ions having same mass have charges in the
+r attime t= 10s, will be: ratio 1 : 2. They are projected normally in a
+(1) (100i 4 400j)m (2) (100i +100j)m uniform magnetic field with their speeds in the
+ratio 2 : 3. The ratio of the radii of their circular
+(3) (4001 +100j)m (4) (4001 +400j)m trajectories is :
+Official Ans. by NTA (3) (1:4 24:3 GBS: (A233
+4. A prism of refractive index p and angle of prism A Official Augiiy NTA @)
+is placed in the position of minimum angle of 8. A 10Q resistance is connected across 220V — 50Hz
+deviation. If minimum angle of deviation is also A, AC supply. The time taken by the current to
+then in terms of refractive index change from its maximum value to the rms value
+is:
+(1) 2cos™ G (2) sin” G (1) 2.5 ms (2) 1.5 ms
+(3) 3.0 ms (4) 4.5 ms
+(3) sin! f [st (4) cos" ( 4 Official Ans. by NTA (1)
+2 2 9. A balloon was moving upwards with a uniform
+Official Ans. by NTA (1) velocity of 10 m/s. An object of finite mass is
+l dropped from the balloon when it was at a height
+5. A heat engine has an efficiency of 6. When the of 75 m from the ground level. The height of the
+temperature of sink is reduced by 62°C, its balloon from the ground when object strikes the
+efficiency get doubled. The temperature of the ground was around :
+source is : (takes the value of g as 10 m/s’)
+(1) 124°C (2) 37°C (1) 300 m (2) 200 m
+(3) 62°C (4) 99°C (3) 125m (4) 250 m
+Official Ans. by NTA (4) Official Ans. by NTA (3)
+JEE Exam Solution www.esaral.com 1
+Aw a
+© Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP Es
+10. If q, is the free charge on the capacitor plates and | 14. The force is given in terms of time t and
+q, is the bound charge on the dielectric slab of displacement x by the equation
+dielectric constant k placed between the capacitor F=Acos Bx +C sin Dt
+plates, then bound charge q, can be expressed as : AD
+The dimensional formula of 3B is :
+1 1
+(1) 4, =4 [1-5] (2) 4, =4 (1-+
+NS ik ek (1) [M°LT (2) [ML?T?]
+1 1 3) [M'L' T? 4) [M?L? T°
+(3) ana,[1+ ze) (4) a-ai(1+y] OL Ol |
+Official Ans. by NTA (2)
+Official Ans. by NTA (2 . . ; ;
+feral ADS. OY 2) 15. The given potentiometer has its wire of resistance
+11. Consider a planet in some solar system which has a
+mass double the mass of earth and density equal to 1082. Wiengine sliding contact is in the middle of
+the average density of earth. If the weight of an the potentiometer wire, the potential drop across
+object on earth is W, the weight of the same object 2Q resistor is :
+on that planet will be :
+; 20V
+(1) 2W (2) W (3) 23W (4) J2 W
+Official Ans. by NTA (3) A B
+12. Two ideal electric dipoles A and B, having their J
+dipole moment p, and p, respectively are placed on 40 40
+a plane with their centres at O as shown in the Q)10V (@)5V (3) 9 Vv A) lL Vv
+figure. At point C on the axis of dipole A, the
+; . . Official Ans. by NTA (3
+resultant electric field is making an angle of 37° pena sans OY (3)
+with the axis. The ratio of the dipole moment of A | 16. An electron moving with speed v and a photon
+and B, Pia. (take sin 37° = 3 ) moving with speed c, have same D-Broglie
+P2 > wavelength. The ratio of kinetic energy of electron
+— to that of photon is :
+. 2
+A~ 0 c OX @X~ @mt ws
++ Vv 3c 2c v
+Official Ans. by NTA (3)
+M2 @> @t ws
+8 2 3 3 17. The instantaneous velocity of a particle moving in
+Official Ans. by NTA (3) a straight line is given as v = at + Bt’, where a and
+13. Two spherical soap bubbles of radii r; and r in .
+; ; . 6B are constants. The distance travelled by the
+vacuum combine under isothermal conditions. The
+resulting bubble has a radius equal to : particle between Is and 2s is :
+nt 3 7
+1) 2) Jnr. (1) 3a + 7B (2) —a+—B
+( ) r, +1, ( ) 172 2 3
++
+G) Jere 4) <2 @) S+F (4) Sa+2p
+2 2 3 2 2
+Official Ans. by NTA (3) Official Ans. by NTA (2)
+JEE Exam Solution www.esaral.com 2
+Aw a
+© Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP Es
+18. A ray of light entering from air into a denser SECTION-B
+; ee 4 ; 1. A system consists of two types of gas molecules A
+medium of refractive index — , as shown in figure. . . % ) 3
+3 and B having same number density 2 x 10° / m’.
+The light ray suffers total internal reflection at the The diameter of A and B are 10 A and 5 A
+; . respectively. They suffer collision at room
+adjacent surface as shown. The maximum value of . .
+temperature. The ratio of average distance covered
+angle @ should be equal to : by the molecule A to that of B between two
+; successive collision is x 107
+I
+a) Official Ans. by NTA (25)
+, 2. A light beam of wavelength 500 nm is incident on
+gr! a metal having work function of 1.25 eV, placed in
+a magnetic field of intensity B. The electrons
+I
+' emitted perpendicular to the magnetic field B, with
+, 4 maximum kinetic energy are bent into circular
+cee. Hl ~ 3 arc of radius 30 cm. The value of B is
+x 107 T.
+Given hc = 20 x 10% J-m, mass of electron
+=9x10"'k
+(1) sin0 7 2) sin 45 9x Tow ke
+3 4 Official Ans. by NTA (125)
+. 4 V7 y V5 3. A message signal of frequency 20 kHz and peak
+(3) sin — (4) sin™ —
+4 3 voltage of 20 volt is used to modulate a carrier
+Official Ans. by NTA (1) wave of frequency 1 MHz and peak voltage of
+20 volt. Th dulation ind ill be :
+19. When radiation of wavelength 4 is incident on a ve pon meek we
+; ; | ; Official Ans. by NTA (1)
+metallic surface, the stopping potential of ejected
+| 4 A 16Q wire is bend to form a square loop. A 9V
+photoelectrons is 4.8 V. If the same surface is : . . ;
+supply having internal resistance of 1 © is
+illuminated by radiation of double the previous connected across one of its sides. The potential
+wavelength, then the stopping potential becomes drop across the diagonals of the square loop is
+1.6 V. The threshold wavelength of the metal is : x10" V
+Official Ans. by NTA (2) 5. Two circuits are shown in the figure (a) & (b). Ata
+. . frequency of rad/s the average power
+20. Two vectors X and Y have equal magnitude. The dissipated in one cycle will be same in both the
+magnitude of (X—Y) is n times the magnitude of circuits.
+(X+Y). The angle between X and Y is: 5. 40uF  5Q 01H
+_ 2 —] n —] R C R L
+1) cos!| = — 2) cos '| ———
+(1) [S) (2) cos} 7
+3 -1 n° +1 4 -1 n +1 ()
+( )cos pn - ( ) COs wl 220 V 220 V
+figure (a) figure (b)
+Official Ans. by NTA (2)
+Official Ans. by NTA (500)
+JEE Exam Solution www.esaral.com 3
+Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP ys acd
+6. From the given data, the amount of energy | 9. In a semiconductor, the number density of intrinsic
+required to break the nucleus of aluminium 77 Al is charge carriers at 27°C is 1.5 x 10'° / m’. If the
+xx 10°). semiconductor is doped with impurity atom, the
+Mass of neutron = 1.00866 u hole density increases to 4.5 x 10% / m’®. The
+electron density in the doped semiconductor is
+Mass of proton = 1.00726 u x 10°/m?.
+Mass of Aluminium nucleus = 27.18846 u Official Ans. by NTA (5)
+(Assume I u corresponds to x J of energy) 10. The nuclear activity of a radioactive element
+(Round off to the nearest integer) ny _ .
+Official Ans. by NTA (27) becomes a of its initial value in 30 years. The
+7. A force of F = (Sy + 20) j N acts on a particle. The half-life of radioactive element is years.
+workdone by this force when the particle is moved Official Ans. by NTA (10)
+fromy=Omtoy=10mis _sidd:.
+Official Ans. by NTA (450)
+8. A solid disc of radius 20 cm and mass 10 kg is
+rotating with an angular velocity of 600 rpm, about
+an axis normal to its circular plane and passing
+through its centre of mass. The retarding torque
+required to bring the disc at restin 10 sis
+mx 10' Nm.
+Official Ans. by NTA (4)
+JEE Exam Solution www.esaral.com 4
+

@@ -1,0 +1,453 @@
+\ a
+wSa fa | JEE | NEET | Class 8 - 10 Download eSaral APP DP EQ
+FINAL JEE—-MAIN EXAMINATION — APRIL, 2019
+Held On Wednesday 10th APRIL, 2019
+TIME: 09: 30 AM To 12: 30 PM
+1. Figure shows charge (q) versus voltage (V) | 3. Ina meter bridge experiment, the circuit
+graph for series and parallel combination of two diagram and the corresponding observation
+given capacitors. The capacitances are : table are shown in figure
+q(uC) R X
+f box c
+’ . / Unknown
+S00p ae B @ resistance
+80 foot L i
+10V V(Volt)
+K
+(1) 50 pF and 30 pF (2) 20 uF and 30 uF E
+(3) 60 uF and 40 pF (4) 40 uF and 10 uF
+Official Ans. by NTA (4) R(Q)
+Sol. As q=CV 1. 1000) 60
+ae . 2. 100 13
+Hence slope of graph will give capacitance. 3 10 15
+Slope will be more in parallel combination. 4. 1 1.0
+Hence capacitance in parallel should be 50uF
+& in series combination must be 8uF. . . , .
+. . Which of the readings is inconsistent?
+Only in option 40uF & 10 pF
+Cyaranet = 40 + 10 = SOF (1) 4 (2) 1 (3) 2 (4) 3
+40 x10 Official Ans. by NTA (1)
+re F
+Cseries = Gq yi ~ 84
+R00 - ¢
+2. A current of 5 A passes through a copper | Sol. as x = a
+conductor (resistivity = 1.7 x 10-8 Qm) of radius
+of cross-section 5 mm. Find the mobility of the
+charges if their drift velocity is 1.1 x 103 m/s. for (1) x= 1000 x (100 — 60) ~ 667
+(1) 1.3 m2/Vs (2) 1.5 m2/Vs 40
+(3) 1.8 m2/Vs (4) 1.0 m2/Vs
+Official Ans. by NTA (4) for (2) x = LOOX G00=19) - 669
+13
+Va
+Sol, p= — E=pJ
+10 x 100 - 1.5)
+for (3 = ———— * 656
+5 or) * 98.5
+_ 1.1x107™
+- L.7x107§ x >> 1x(100 —-1
+| nx 25x10 for (4) x= ON 295
+3 6
+_ 11x10" x2x25x10 ~1.01m2/Vs So option (4) is completely different hence
+1.7x10* x5 correct Ans. (4)
+JEE Exam Solution www.esaral.com 1
+\ a
+wSa fa | JEE | NEET | Class 8 - 10 Download eSaral APP BP EY
+4. One plano-convex and one plano-concave lens d
+of same radius of curvature 'R' but of different | So}, —(g + yv2) = “
+materials are joined side by side as shown in dt
+the figure. If the refractive index of the material
+of 1 is w, and that of 2 is py, then the focal
+length of the combination is :
+g| dv
+= —gdt = = 2
+< 2
+1 ‘ Ly, Y y +V
+Ly, f 2 : .
+a Integrating O >t & Vy > 0:-
+R 2R
+1 2
+() 2—(H, - Hy) (2) Hy ~ Ho Vv.
+& -1| Yo.
+—gt = ff tan
+R R Y iE
+3) 57,0 7 4) y
+(3) 2(H, — Ly) 4) Hy ~H Y
+Official Ans. by NTA (4)
+1 Cae 1 ) pw, -1 I ; fi
+Sol. For 1% lens [= pi —=tan™ | ,|-V,
+_ t=
+f, 1 co =-R R Ve e °
+1 My -1l\ 1 Hy —1 . . . .
+for 2™4 lens , 1 Re =F R 6. A cylinder with fixed capacity of 67.2 lit
+° contains helium gas at STP. The amount of heat
+Tot it needed to raise the temperature of the gas by
+f, fi f 20°C is : [Given that R = 8.31 J mol! K~]
+1 oR . R i R (1) 748 J) (2) 374J) (3) 350 J =(4) 700 J
+fg Mol -Gy-D fg Woh Official Ans. by NTA (1)
+Hy = Ho 3
+Hence feq = RR Sol. AQ = nC, AT = ny RAT
+5. — A ball is thrown upward with an initial velocity
+V, from the surface of the earth. The motion 67.2\(3
+of the ball is affected by a drag force equal to = (4) [38.3120
+myv2 (where m is mass of the ball, v is its 22.4 )\2
+instantaneous velocity and y is a constant). ~ 748 J
+Time taken by the ball to rise to its zenith is : ~
+1 7. A thin disc of mass M and radius R has mass
+(1) —=sin"! [ [Es per unit area o(r) = kr? where r is the distance
+v8 g from its centre. Its moment of inertia about an
+i axis going through its centre of mass and
+(2) — tan"! ftv perpendicular to its plane is :
+vg g
+MR? MR*
+1 el /24 (1) — (2) ——
+(3) tan Vo 6 3
+v278 g
+2MR* MR*
+(4) Feb ts (2% Gg) a) MS
+vg g
+Official Ans. by NTA (2) Official Ans. by NTA (3)
+JEE Exam Solution www.esaral.com 2
+\ nvm
+wSa fa | JEE | NEET | Class 8 - 10 Download eSaral APP-_ BP EG
+I 2
+Sol. E; = dy xo? 4th Ot
+2 22 4
+dr
+S l. I 2
+° = Pi) 2 = 1,03
+2 \8) 16
+Io, — 31,
+R R I,@, + 7 = 5°
+Ibise = [(amyr? => Ipisc = [(o2nraryr?
+0 0 5 31,
+—],0, =—o
+R 4 2
+2 2 ;
+Ipisc = |e 2nrdr)r Mass of disc 5
+0
+= —@
+@ 6 1
+R R
+pice = 27K fra M = [2nrdr kr? 1 31, 25,
+0 0 Er = > X—- X77@
+2 2 36
+° R R
+— 3 25
+pice = 2(©) M = 2rk Jr dr = 21,0)
+R° |" Lo{ 2-2 = 1.6
+Ipise = 27k eer => Er-Bi= (4g 16) 4g 0!
+0
+6 4\p2 -lo,
+mkR” _{ mkR™ \R°2 R‘ - 11
+Ibise = 3 | 2 3 M= aio 24
+9. A particle of mass m is moving along a
+M2R? trajectory given by
+Ipisc = 3
+X = Xp + a cosa@,t
+2 ; yY =Yo + b sinayt
+Ipise = 3 MR The torque, acting on the particle about the
+origin, at t = Ois:
+8. Two coaxial discs, having moments of inertia (1) m (xb + ya) ork
+I, a ve
+I, and ~ are rotating with respective angular (2) +mypawrk
+o _ 2 2r
+velocities @, and > , about their common axis. (3) —m(Xqbo, ~ pao, )k
+Th brought i ith each oth d () Zero
+ey are brought in contact with each other an Official Ans. by NTA (2)
+thereafter they rotate with a common angular
+velocity. If E, and E; are the final and initial total | Sol. F = —m (aa cosa, ti+ ba; sin ©,t))
+energies, then (E; — E,) is : . .
+Loe 3 r =(X,y + acos@,t)it+(y, + bsinw,t)j
+(1) So (2) hoy Qe ba
+12 8 T=frxF=-m(x, + acosq@,t)bo; sino,tk
+2 2 A
+(3) Lo, (4) Lo, +m(y, + bsin@,t)a@; cos@,tk
+6 24
+Official Ans. by NTA (4) = ma@,’yo k
+JEE Exam Solution www.esaral.com 3
+\ a
+wSa fa | JEE | NEET | Class 8 - 10 Download eSaral APP-_ BP EG
+10. A proton, an electron, and a Helium nucleus, | 12. Two wires A & B are carrying currents I, & I,
+have the same energy. They are in circular as shown in the figure. The separation between
+orbits in a plane due to magnetic field them is d. A third wire C carrying a current I
+perpendicualr to the plane. Let r,, r, and ty. be is to be kept parallel to them at a distance x from
+their respective radii, then, A such that the net force acting on it is zero.
+
+(1) tf. > tp > THe (2) fe < tp < THe The possible values of x are :
+(3) te < ty = THe (4) r. > Tp = THe A C B
+Official Ans. by NTA (3)
+mv vV¥2mK I I
+Sol. r= = ~ xt 2
+qB qB i
+d
+THe = Tp > Te
+11. The electric field of a plane electromagnetic (1) x (7 } and x ab 4
+wave is given by i,-L (I, +1)
+E= Eyi cos(kz) cos(at) Ld
+(2) ¥=27
+. — (I, -L)
+The corresponding magnetic field B is then
+given by :
+I, L,
+(3) x =| ——— |d and x =——=—_d
+~ Eyr. L+L (I, -1,)
+(1) B ="G Isin(kz) cos(at)
+I I
+.~ Ex (4) -[} andx-[
+(2) B =o jsin(kz) sin(at) I, +1, I -I,
+Official Ans. by NTA (2)
+-~ Eva
+(3) B= Ksin(kz) cos(ot) Sol.
+= E, 4 .
+(4) B =G Ieos(kz) sin(@t) i
+Official Ans. by NTA (2) Ts | 1,
+- = ied — x
+Sol. -- ExB||¥ I
+Net force on wire carrying current I per unit
+Given that wave is propagating along positive length is
+z-axis and E along positive x-axis. Hence B
+: Holl Holt _
+along y-axis. + =0
+2mx 2n(d—x)
+From Maxwell equation
+-. B Lb
+VxE=-— x x-d
+ot
+CEB E us
+; > x=) 7
+Le. — = —-—_ dB = —2 I,-I
+Z dt o> © Vo?
+JEE Exam Solution www.esaral.com 4
+\ a
+wSa fa JEE | NEET | Class 8 - 10 Download eSaral APP. BP EG
+13. A message signal of frequency 100 MHz and | 15. A ray of light AO in vacuum is incident on a
+peak voltage 100 V is used to execute glass slab at angle 60° and refracted at angle 30°
+amplitude modulation on a carrier wave of along OB as shown in the figure. The optical path
+
+frequency 300 GHz and peak voltage 400 V. length of light ray from A to B is :
+The modulation index and difference between i
+the two side band frequencies are :
+(1) 4; 1 x 108 Hz (2) 0.25; 1 x 108 Hz A
+(3) 4; 2 x 108 Hz (4) 0.25; 2 x 108 Hz al 602!
+Official Ans. by NTA (4) ;O__ Vacuum
+Sol. f,, = 100 MHz = 108 Hz, (V,,)9 = 100V glass
+f, = 300 GHz » (Vo)o = 400V b; 130
+(Vo _ 100 1 td B
+Modulaton Index = —"~ =—— =— =0.25
+. **(v,), 400. 4
+Upper band frequency (UBF) = f, + f,, a+ 2b
+Lower band frequency (LBF) = f. — fir (1) 2a ae (2) <a 3
+.. UBF — LBF = 2f,, = 2 x 108 Hz 3 db
+14. In an experiment, the resistance of a material (3) 2N3 on (4) 2a+—=
+is plotted as a function of temperature (in some a V3
+range). As shown in the figure, it is a straight Official Ans. by NTA (1)
+line. One may conclude that : Sol. From Snell's law
+1.sin60° = py sin30°
+InR(T) NX, A |
+602!
+‘QO Vacuum
+/T? glass
+Ry 130
+1) RV) = a
+(1) R(T) = OAR
+_ 2 pr '
+(2) R(T)=R,e* > p= 3
+(3) R(T) =R,e3'T Optical path = AO + y(OB)
+a 43 b
+2 ppd ——_ | _
+(4) R(T)=R,e" cos 60° cos30°
+Official Ans. by NTA (3) = 2a + 2b
+16. A transformer consisting of 300 turns in the
+i primary and 150 turns in the secondary gives
+Sol, 24 én(T) _, output power of 2.2 kW. If the current in the
+“J énR(Th) secondary coil is 10A, then the input voltage
+TT and current in the primary coil are :
+° (1) 220 V and 10A
+énR(T) (2) 440 V and 5A
+énR(T,) (3) 440 V and 20 A
+., (4) 220 V and 20 A
+. Official Ans. by NTA (2)
+a Sol. Given Np = 300, N, = 150, Py = 2200W
+ws 1 I, = 10A
+vr 4° T Py = Volo > 2200 = Vy x 10 > Vy = 220V
+2
+° V, Np
+Tr vw t= > V, =2x220=440V
+=> ¢nR(T)=[/nR(T,)]} 1-—% Vo ON,
+% 2200
+=> R(T) = -2 I, = ——=SA
+()= Roe 7 4 = “440
+JEE Exam Solution www.esaral.com 5
+wSa fa JEE | NEET | Class 8 - 10 Download eSaral APP BP EY
+17. In a photoelectric effect experiment the | 20. A stationary source emits sound waves of
+threshold wavelength of the light is 380 nm. If frequency 500 Hz. Two observers moving
+the wavelentgh of incident light is 260 nm, the along a line passing through the source detect
+maximum kinetic energy of emitted electrons sound to be of frequencies 480 Hz and 530 Hz.
+will be: Their respective speeds are, in ms-!,
+1237 (Given speed of sound = 300 m/s)
+Given E (in eV) = A(in nm) (1) 16, 14 (2) 12, 18
+(1) 1.5 eV (2) 4.5 eV (3) 12, 16 (4) 8, 18
+(3) 15.1 eV (4) 3.0 eV Official Ans. by NTA (2)
+Official Ans. by NTA (1) 1. £= 480 4 300-v, x 500
+; he he 300
+Ol, Kyax = 7, ho 1440
+5 =300-v,
+=> Knx = nef 0
+Aro 60
+v= rey =12m/s
+380 — 260
+=> Knax = (1237) a | 530 = 2004+%2 500
+300
+= 15 eV
+18. The displacement of a damped harmonic 1590 = 1500 + Sv,
+oscillator is given by Sv, = 90
+x(t ) =e! It cos (1Ont + ). Here t is in seconds. vz = 18 m/s
+The time taken for its amplitude of vibration to
+drop to half of its initial value is close to : 21. Two radioactive materials A and B have decay
+(1) 13s (2)7s8 (3) 27 s (4) 4s constants 10 and A, respectively. It initially
+Official Ans. by NTA (2) they have the same number of nuclei, then the
+A ratio of the number of nuclei of A to that of B
+Sol. A = Age? = will be I/e after a time :
+In2 = O.1t 11 1
+t = 10 In2 = 6.93 = 7 sec Tox ) oH
+19. A moving coil galvanometer allows a full scale
+current of 10A. A series resistance of 2 MQ (3) Ji (4) i
+is required to convert the above galvanometer 10A 11d
+into a voltmeter of range 0-5 V. Therefore the Official Ans. by NTA (2)
+value of shunt resistance required to convert the | go], N, = Nye7!o™
+waa into an ammeter of range N, = Noe
+(1) 200 Q (2) 100 Q TON, _ oom
+(3) 10 Q (4) 500 O e N,
+Official Ans. by NTA (Dropped) —s t= 1
+Sol. 200+ 10*G=5
+G = -ve t= 1
+So answer is Bonus On
+JEE Exam Solution www.esaral.com 6
+N ara
+wSa fa | JEE | NEET | Class 8 - 10 Download eSaral APP-_ BP EG
+22. Annpn transistor operates as acommon emitter | 24. A 25 x 10-3 m3 volume cylinder is filled with
+amplifier, with a power gain of 60 dB. The input 1 mol of O, gas at room temperature (300K).
+circuit resistance is 100Q and the output load The molecular diameter of O,, and its root
+resistance is 10 kQ. The common emitter mean square speed, are found to be 0.3 nm, and
+current gain B is : 200 m/s, respectively. What is the average
+(1) 60 (2) 104 collision rate (per second) for an O, molecule ?
+(3) 6 x 102 (4) 102 (1) ~101! (2) ~10!3
+Official Ans. by NTA (4) (3) ~1010 (4) ~1012
+Sol. A, x B = Poain Official Ans. by NTA (4)
+P Ans. (3)
+60 = 10 log,, [| —— Vy
+‘ OK
+R
+P = 105 = B x= La
+in x = J2n0?N ,P
+4 o=2x 3x 10°
+= B° 107
+100 P RT
+B2 = 104 Vv
+6B = 100 V
+23. In the given circuit, an ideal voltmeter >iAz= V2n0°N,
+connected across the 10Q resistance reads 2V.
+The internal resistance r, of each cell is : 8
+Vay = 4/,_ * Vins
+3n
+15Q
+ge — 200xV2nxo°N, [8
+95x10 3n
+10 = 17.68 x 108/sec.
+= .1768 x 10!%sec. ~ 101°
+| | This answer does not match with JEE-Answer key
+L.5V, 1.5V 25. n moles of an ideal gas with constant volume
+rr heat capcity Cy undergo an isobaric expansion
+(1) 19 (2) 1.5Q by certain volume. The ratio of the work done
+(3) 0Q (4) 0.50 in the process, to the heat supplied is :
+fficial Ans. TA (4
+Official Ans. by N (4) 4nR aR
+15x10 () CG aR (2) C,—nR
+Sol. Reg = “9g 12+ 2r Vv Vv
+= 8+ 2r nR 4nR
+(3) Cy, +nR (4) Cy, +nR
+3
+* 8424 Official Ans. by NTA (3)
+Sol. w = nRAT
+3
+2=iR, = ——~x6 AH = (C, + nR) AT
+t Sea = 94 Or
+16 + 4r = 18 wi_ mR
++ +=050 AH C,+nR
+JEE Exam Solution www.esaral.com 7
+\ om
+wSa fa | JEE | NEET | Class 8 - 10 Download eSaral APP-_ BP EG
+26. <A uniformly charged ring of radius 3a and total | 28. Given below in the the left column are different
+charge q is placed in xy-plane centred at origin. modes of communication using the kinds of
+
+A point charge q is moving towards the ring . the tight col
+along the z-axis and has speed u at z = 4a. The waves given the ment column.
+minimum value of u such that it crosses the A. | Optical Fibre Ultrasound
+origin Is: communication
+> \We2 |B. [Radar Q. [Infrared Light
+ay /2/+—— [C. {Sonar R. [Microwaves _|
+m (15 4mé,a | D. [Mobile Phones
+2(2 @& 12 (1) A-S, B-Q, C-R, D-P
+) Vin (15 dre,a
+m (15 4me,a (2) A-R, B-P, C-S, D-Q
+> \l2 (3) A-Q, B-S, C-R, D-P
+[2,4 9
+(3) Vin 15 4ze,a (4) A-Q, B-S, C-P, DR
+ip Official Ans. by NTA (4)
+(4) \n 5 Ane,a ol. Conceptua
+Official Ans. by NTA (2) 29. The radtio of surface tensions of mercury and
+Sol. U,+K,=U,;+K; water is given to be 7.5 while the ratio of thier
+densities is 13.6. Their contact angles, with
+2 2
+katy _ kq" glass, are close to 135° and 0°, respectively. It
+V16a7+9a? 2 3a .
+is observed that mercury gets depressed by an
+1 kq?(1 1). 2kq? amount h in a capillary tube of radius r,, while
+—-mv =——_| —-— |=—— . . .
+2 a \3 5 15a water rises by the same amount h in a capillary
+tube of radius r,. The ratio, (r,/r,), is then close
+4kq? to:
+v= 4/——— ;
+15ma
+27. The value of acceleration due to gravity at (1) 2/3 (2) 3/5
+Earth's surface is 9.8 ms~. The altitude above (3) 2/5 (4) 4/5
+its surface at which the acceleration due to
+gravity decreases to 4.9 ms~?, is close to : Official Ans. by NTA (3)
+(Radius of earth = 6.4 x 106 m)
+(1) 1.6 x 106 m (2) 6.4 x 10° m 2S, cos 0,
+(3) 9.0 x 10° m (4) 2.6 x 106 m Sol, b= og
+Official Ans. by NTA (4)
+GM GM
+_ 2S, cos0
+Sol. (Reh) 2R? h=———
+T,P.8
+R+h=/2R
+h= (V2-DR 2
+~2.6x10°m h 9
+JEE Exam Solution www.esaral.com 8
+\ a
+wSa ral JEE | NEET | Class 8 - 10 Download eSaral APP_ BB
+30. Two particles, of masses M and 2M, moving, | Sol. M x 10 cos 30° + 2M x 5 cos 45°
+as shown, with speeds of 10 m/s and 5 m/s,
+collide elastically at the origin. After the = 2M x v, cos 30° + M v, cos 45
+collision, they move along the indicated
+directions with speeds v, and v,, respectively.
+P 2 ep » sJ3 +53 =2v, 23 4
+The values of v, and v, are nearly : 2 2
+M 2M
+10 x M sin 30° — 2M x 5 sin 45°
+10m/s v,
+=M v, sin 45° — 2M v, sin 30°
+30° 4 30°
+45° 45°
+—-i
+5m/s v; 5-5V2 = J2 ‘1
+2M M
+(1) 3.2 m/s and 6.3 m/s
+Solvin a5 4 6.5m /
+(2) 3.2 m/s and 12.6 m/s Onin Vi = 7 = OOM
+(3) 6.5 m/s and 6.3 m/s
+v, = 6.3 m/s
+(4) 6.5 m/s and 3.2 m/s
+Official Ans. by NTA (3)
+JEE Exam Solution www.esaral.com 9
+

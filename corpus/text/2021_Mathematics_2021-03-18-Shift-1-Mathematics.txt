@@ -1,0 +1,391 @@
+WW :
+© Sa ra JEE | NEET | Class 8 - 10 Download eSaral APP Ss gs
+FINAL JEE-MAIN EXAMINATION — MARCH, 2021
+Held On Thrusday 18th March, 2021
+TIME: 9:00 AM to 12:00 NOON
+SECTION-A Sol. 3x+4y=9
+1. The differential equation satisfied by the system y=mx+1
+of parabolas y? = 4a(x + a) is: => 3x+4mx+4=9
+2 => (3+ 4m)x =5
+dy dy ; ;
+(1) [2] —2x (*) -y=0 => x will be an integer when
+dx dx
+3+ 4m =5,-5,1,-1
+2
+dy dy
+2) yj | -2x| = |+y =0 -! 4 1
+a »[2] (**) y => m=-—,-2,-~,-1
+2 2
+dy dy so, number of integral values of m is 2
+GB) Yay +2x| — |-y =0 3 Let (1 2x2)20 = 2 40
+X dx . et (1 + x + 2x’) a, + aX + A,X? +...+ a, x".
+then a, + a, + a, +... + a,, is equal to
+dy dy 20/920 _
+4) y| 2% |+2x{ 2¥|-y=0 (1) 28 ~ 21)
+dx dx (2) 22" — 21)
+Official Ans. by NTA (3) (3) 2°Q® + 21)
+Sol. v? = 4ax + 4a? (4) 270(270 + 21)
+oy Se as Official Ans. by NTA (2)
+differentiate with respect to x Sol. (1 +x + 2x) =a, +ax +... a,x" put x =
+1,-1
+=> ay =4a 30
+dx >a,+a, +a, t+... +a, = 2
+a,-a, +a, +... + a, = 2°
+>a= ea 4? _ 20
+2 dx Fa, +A, tone + ayy =
+so, required differential equation is
+4 4 >a, +a, +..+a, = 2% -2'a,,
+2
+y (4X2) xo 422) 201(2)” x1 io
+2 dx 2 dx here a,, = jor 20x
+»( dy 2 5 dy 29 => a ta,t... +a, = 2'°(2% — 1 — 20)
+=>y dx + 2ky dx ~y = = 219(220 — 21)
+4. The solutions of the equation
+2 +2 <2 «2
+=> y dy 42x dy -y=0 1+sin x sin x sin’ x
+dx dx cos*x 1+cos*x —cos*x_ |=0,(0<x<n) are
+4sin2x 4sin2x 1+4sin2x ,
+2. The number of integral values of m so that the
+abscissa of point of intersection of lines ™ 7 nm Sn
+. . : dg) 7 (2) ——
+3x + 4y = 9 and y = mx + 1 is also an integer, is : 12 6 6 6
+M1  @2 @3 0 » RTE oy 1x Ln
+Official Ans. by NTA (2) (3) DD (4) DD
+Official Ans. by NTA (4)
+JEE Exam Solution www.esaral.com {
+wSaral 2
+e a ra JEE | NEET | Class 8 - 10 Download eSaral APP Ss acd
+l+sin?x  sin’x sin’ x a By
+cos’x l1+cos’x  cos’x |=0 Sol. |B y a=0
+Sol. y a B
+4sin2x 4sin2x 1+4sin2x
+=> (a + B+ y) (a? + B? + 7? — Lap) = 0
+use R, > R, + R, +R, = (a) (a2 — 2b — b) =0
+1 1 1 => a(a2 - 3b) = 0
+= (2 +4sin2x) | cos*x 1+cos*x  cos’x |=0 5
+4sin2x 4sin2x 1+4sin2x >2a=3b> 3
+> sin2x= _l
+2 (2x—1)cos,|(2x-1) +5
+7. The integral | — tx is
+1 1 V4x" —4x +6
+=> 2x=n+—,2n-—
+6 6 equal to
+® . 1 1 (where c is a constant of integration)
+= ; ;
+2 12 12 (1) =sin,/(2x-1) +5 +C
+5. Choose the correct statement about two circles 2
+. . . 1
+whose equations are given below : (2) —cos ( x + 1) 1540
+x? + y>— 10x - 10y + 41 =0 2
+x? + y? — 22x — 10y + 137 =0 1 | 2
+(1) circles have same centre (3) 7 (2x-1) pote
+(2) circles have no meeting point
+(3) circles have only one meeting point (4) le (2x + 1) +54¢
+(4) circles have two meeting points 2
+Official Ans. by NTA (3) Official Ans. by NTA (1)
+Sol. x? + y?—- 10x - 10y + 41 =0
+A(5,5), R, =3 Sol pox —1)cos /(2x-1) +5 ax
+x? + y? — 22x — 10y + 137 =0 ” ox-17 +5
+B(11,5), R, =3
+AB =6=R,+R, (2x-1)?+5=t?
+Touch each other externally 2(2x — 1) 2dx = 2t dt
+=> circles have only one meeting point. >
+6. Let a,B,y be the real roots of the equation, ay —Sdx =tdt
+x? + ax? + bx + c = 0, (a,b,c € R and a,b # 0).
+Vt’ —Scost 1,
+If the system of equations (in, u,v,w) given by So {|-——- at = —sint+c
+/42
+au + Bv + yw = 0, Bu + yv + aw = 0; vt" —5 2
+yu+ av + Bw=0 has non-trivial solution, then the 1
+2
+= —sin,/(2x-1
+a 5 sin ( x ) +5+4+¢
+value of — is
+b
+(1) 5 (2) 3 (3) 1 (4) 0
+Official Ans. by NTA (2)
+JEE Exam Solution www.esaral.com 2
+wSaral 2
+e a ra JEE | NEET | Class 8 - 10 Download eSaral APP Ss acd
+8. | The equation of one of the straight lines which
+passes through the point (1,3) and makes an angles [i 4 ‘| _ [5 _ |
+. 3! 3 1
+tan”! (v2) with the straight line, y +1 = 3,/2 xis Sol. lim 3x3 6
+(1) 42x +5y-(15+4V2)=0 So6L+1=2
+10. A vector 4 has components 3p and 1 with respect
+(2) SV2x +4y — (15 + 42) =0 to a rectangular cartesian system. This
+(3) 4/2x+ Sy —4 J2 =0 system is rotated through a certain angle about the
+origin in the counter clockwise sense. If, with
+(4) 42x —5y -(5 + 42) =0 respect to new system, 4 has components p + 1
+Official Ans. by NTA (1
+BEE AWS OY (1) and ./10, then a value of p is equal to:
+Sol, y=mx+c
+= 5 4
+same (1 Q-~ @z @-l
+4 5
+i | m—3/2 | Official Ans. by NTA (4)
+2m Sol iy, =39i+) ;
+a
+=6m+V2 =m-3V2 dy. =(p+1)i+ V10j 6 Brew
+-4,/2 => Ao] = la new
+= sin =—-4/2 > mM | oua| | Ne |
+=> ap?+1=p?+2p+1+10
+= =6m—J2 =m—3V2 8p? — 2p - 10 =0
+4p2?-p-5=0
+22
+_ _ > m=— 5
+7m — 22 7 (4p -5) (p+ 1)=0>p=F.-1
+. . 4/2 : 2 =
+According to options take m= = 11. If the equation a| z| +0@z+az+d=0 represents
+a circle where a,d are real constants then which
+5 -4/2x 344 /2 of the following condition is correct ?
+0 y=—— +——_
+5 5 (1) Ja)’ —ad #0
+_ (2) lal? — ad > 0 and a € R — {0}
+42x +5y—(15+4V2)=0 (3) la? —ad > 0 anda eR
+(4) a = 0, a,d € R*
+__ sin”! x—tan7!x Official Ans. by NTA (2)
+9. If lim——Y—_.— is equal to L, then the value ee .
+x0 3x Sol. azz+az+az+d=0 — Circle
+f (6L + 1)i
+of ( is —a aa d aa —ad
+1 1 centre = NY a
+1) > 2) =
+() & 2) 5
+(3) 6 (4) 2 So lal2 -ad >0 & ae R — {0}
+Official Ans. by NTA (4)
+JEE Exam Solution www.esaral.com 3
+wSaral eB
+e a ra JEE | NEET | Class 8 - 10 Download eSaral APP» acd
+7
+12. For the four circles M, N, O and P, following 99x 100x199
+four equations are given : = 100 a
+Circle M: x? + y?=1
+Circle N : x? + y?- 2x =0 a= 3 B = 1650
+Circle O : x? + y?-— 2x —-2y+1=0 1650
+. slope =——— = 550
+Circle P : x? + y?-2y =0 3
+If the centre of circle M is joined with centre of
+the circle N, further centre of circle N is joined f (x) _ cos ec 'x
+with centre of the circle O, centre of circle O is 14. The real valued function {X —[x] » where
+joined with the centre of circle P and lastly, centre ;
+of circle P is joined with centre of circle M, then [x] denotes the greatest integer less than or equal
+these lines form the sides of a: to x, is defined for all x belonging
+(1) Rhombus to:
+(2) Square (1) all reals except integers
+(3) Rectangle (2) all non-integers except the interval [-1,1]
+(4) Parallelogram (3) all integers except 0,-1,1
+Official Ans. by NTA (2) i i. h * eeval [ld
+Sok M:x+y2=1 (0,0) (4) pre s except the Interval [—1,1]
+Official Ans. by NTA (2)
+N:x?+y?-2x=0 (1,0)
+O:x+y?-2x-2y+1=0 (1,1) cosec ‘x
+Sol. f (x)= *
+P:xX+y —-2y=0 (0,1) {x}
+MOO) | NG,0) Domain € (-2,-1]U 2)
+1 1 {x} #0 so x # integers
+P O 1 -—t — + +—1
+(0,1) 1 (1) IS. 32-40 52?@-y  P- (201) _1 1s equal
+to
+13. If a, B are natural numbers such that
+100*— 199B = (100)(100) + (99)(101) + (98)(102) 1 104 2 2 3 iol 4 aan
+1 199 then the sl f the li i - 404 ° 101 ” 408 “ 400
++.....+ (1)(199), then the slope of the line passing Official Ans. by NTA (2)
+through (a,8) and origin is :
+(1) 540 So T 1 1 1
+(2) 550 ol. "(on 41) —1(2n+2)2n 4(n)(n+1)
+1) -1(2n4+2)2n 4(n)(n+4+1
+(3) 530 (2n+1)-1(2n+2)2n 4(n)(n +1)
+(4) 510
+Official Ans. by NTA (2) - (n+1)-n -i{1- 1
+Sol. S = (100)(100) + (99)(101) + (98)(102)..... 4n(n+1) 4\n n+l
+...(2)(198)+(1)(199) s-3(1- 4 100) 25.
+4 101) 4\101 101
+99
+S = }°(100 —x)(100 + x) = }°100° — x”
+x=0
+JEE Exam Solution www.esaral.com 4
+WY -
+© Sa ra JEE | NEET | Class 8 - 10 Download eSaral APP Ss acd
+16. If the functions are defined as f(x) =x and
+_, |x| >1
+g(x) = /1—x , then what is the common domain | Sol. f(x) = iN
+. ax’ +b, |x|<1
+of the following functions :
+_ - h + =
+{+s f—s fis, sif, g— f where (f * g) (x) at x = | function must be continuous
+f(x) So, l=a+b . (1)
+FQ) = 800, F/e)e0 ~ a(x) differentiability at x = 1
+()O0<x<l +) =(2ax)
+(2)0<x<1l x2 - x=l
+(3)0<x<1
+(4)0<x<l 1
+Official Ans. by NTA (3) >-l=2a>ae= 5
+Sol. f(x) + g(x) = Jx +V1—- x. domain [0, 1]
+. 1 3
+f(x) — g(x) = Vx —Ji—x, domain [0, 1] ()>b=l+t >= 35
+a(x) — f(x) = Jf—x —Jx. domain [0, 1]
+1 2 0
+Fx) __ ve domain [0, 1) 18. Let A+2B=) 6 —3 3
+g(x) vi-x’ 5 3 1
+g(x) _ v1l-x
+f(x) Vx , domain (0, 1] 2 -1 5
+and 2A—B=|2 -1 6]. If Tr(A) denotes the
+So, common domain is (0, 1) 0 1 2
+I . x >1 sum of all diagonal elements of the matrix A, then
+17. If f(x) = \x| is differentiable at Tr(A) — Tr(B) has value equal to
+ax?+b ; |x|<I (1) 1 22 30 3
+Official Ans. by NTA (2)
+every point of the domain, then the values of a and 1 2 0
+b are respectively : So A+2B=|6 -3 3] ...()
+1 iil 5 3 1
+(O99
+; 13 2 -1 5
+2) 75 2A-B=|2 -l 6
+0 1 2
+@) 2-5
+2’ 2 4 2 10
+a -2,3 >4a-2=|/4 7 2) a
+22 0 2 4
+Official Ans. by NTA (4)
+JEE Exam Solution www.esaral.com 5
+wSaral 2
+e a ra JEE | NEET | Class 8 - 10 Download eSaral APP Ss acd
+5 0 10
+_ 1
+(1) +2) >5a=|! 5 15 Sol. Let x=3+——;—
+—5 5 5 44 —
+3 , i
+1 0 2 2 0 4 44, |
+_ _ +...00
+A= 2 -1 3 and 2A = 4 2 6
+-1 1 1 2 2 2
+2 0 4) (2 -1 5 So, K=34+—> =3+
+. B=|4 -—2 6|-)2 -l 6 4+— ——
+2 2 2) lo 1 2 * *
+0 1 -l x
+=> (x-3)=——~
++: -1 : 9) (4x +1)
+2 1 0 => (4x + 1) (x-3)=x
+tr(A)=1-1+1=1 => 4x2 12x +x-3=x
+tr(B)=-1 => 4x2 - 12x -3 =0
+tr(A) = | and tr(B) = -1 (iy 412«4
+12+,/(12) +12x4 12+,/12(16
+*. tr(A) — tr(B) = 2 po) ed ENS) vet)
+x
+19. Thesum ofall the 4-digit distinct numbers that can
+be formed with the digits 1, 2, 2 and 3 is: 1244x238 3423
+(1) 26664 (2) 122664 =e
+(3) 122234 (4) 22264
+Official Ans. by NTA (1) 3
+Sol. Digits are 1, 2, 2, 3 x=5tv3=154N3.
+4) But only positive value is accepted
+ws =12 yP Pp
+total distinct numbers ria
+So, x= 1.5 + V3
+total numbers when 1 at unit place is 3.
+. ; SECTION-B
+2 at unit place is 6
+3 at unit place is 3 1. The number of times the digit 3 will be written when
+So,sum = (3 + 12 +9) (103 + 102 + 10+ 1) listing the integers from 1 to 1000 is
+=(1111)x 24 Official Ans. by NTA (300)
+= 26664 Sol. 3__ =10x 10= 100
+1 _3_=10x 10 = 100
+20. The value of 3 + —_ is equal to
+a __3=10x10= 100
+3+ — 300
+4+——
+3+...
+(1) 1.5443 (2) 243
+(3) 342V3 (4) 443
+Official Ans. by NTA (1)
+JEE Exam Solution www.eSaral.com 6
+wSa fa | JEE | NEET | Class 8 - 10 Download eSaral APP» acd
+2. Let the plane ax + by + cz + d= 0 bisect the | Sok x =(2- 1)" =1
+line joining the points (4,—3,1) and (2, 3, —5) (AR)
+at the right angles. If a, b, c, d are integers, then w = (12 — 8)! = 44 |
+the minimum value of (a + b? + c? + d?) is z= (7-4) = 36 ere]
+Official Ans. by NTA (28) hence y = (5 — 3 = 2 Ks»
+P4,3,1) 5. Let z,, z, be the roots of the equation Z+azt
+12 = 0 and z,,z, form an equilateral triangle with
+Sol. ) origin. Then, the value of lal is
+(23.5) Official Ans. by NTA (6)
+Sol. If 0,z,z, are vertices of equilateral triangles
+Plane is 1(x — 3) — 3(y — 0) + 3@ + 2) = 0 >a+7z°4+77=0(, +2) +22,
+x — 3y + 3z+3=0 => (z, +z, = 32,2,
+(a +b’ +c? +d’) = 28 =>a’=3x 12
+3. Let f(x) and g(x) be two functions satisfying f(x’) => lal = 6
++ g(4— x) = 4x? and g(4—x) + g(x) =0, then the | 6, The equation of the planes parallel to the plane x
+4 — 2y + 2z —3 = 0 which are at unit distance
+value of } f(x) dx is from the point (1, 2, 3) is ax + by +cz +d =0. If
+(b — d) = K(c — a), then the positive value of K
+Official Ans. by NTA (512) is
+4 Official Ans. by NTA (4)
+Sol. 1=2[f(x’)dx [Even funtion} Sol. Let plane is x — 2y +22 +2 =0
+° distance from (1,2,3) = 1
+4
+=2{(4x° - g(4—x))dx =P 1 5-0,-6
+0
+>a=1,b=-2,c=2,d=-60r0
+2281 fats b-d=4o0r—2,c-a=1
+Flot >k=4or-2
+= 2(256 —0) = 512 7. The mean age of 25 teachers in a school is 40
+4. The missing value in the following figure is years. A teacher retire sat the ne of 60 years and
+anew teacher is appointed in his place. If the mean
+age of the teachers in this school now is 39 years,
+(AR then the age (in years) of the newly appointed
+TNX: \ teacher is_.
+ee] Official Ans. by NTA (35)
+Official Ans. by NTA (4)
+JEE Exam Solution www.esaral.com 7
+wSaral r
+e a ra JEE | NEET | Class 8 - 10 Download eSaral APP S acd
+x, x, -60+N
+so, DX 49 LAN _ 49 Ad
+25 25 t+t, t, t,
+“2° 2
+Let age of newly appointed teacher is N
+=> 1000 - 60 + N = 975 > t-t,? = 4tt
+=> N = 35 years
+ao{-a]}-1 30-1
+5x" +7
+8. If f(x) = [—*— > ax,(x 20), (0) =0 ' °
+(x? +1+2x’)
+> (t,t,)? = 1 > tt. = 1
+and f(1)=—, then the value of K is
+K =>4+=V4?4+4=2N5
+Official Ans. by NTA (4)
+1
+> t2=2+ f§ = a=v5-2
+r( j (5x° +7x° \dx ' v5 i
+x)= |——___—_
+Sol. x! (x° +x 74+ 2)
+2
+1 24 {2++
+Let x5 +x7+2=t AB* = (t — b)’ + t, ¢,
+(-5x-6 — 7x-8)dx = dt
+2 1
+= f(x)=[-G=-+e [+3 =4,/5 = Area? = 80
+4 10. The number of solutions of the equation
+x
+x) =———__
+F(x) x? +14 2x’ 1. ; ;
+|cot x| = cot x +——- in the interval [0, 27] is
+sin x
+f(1) =- Official Ans. by NTA (1)
+9. A square ABCD has all its vertices on the curve | Sol, If cotx >0 > tt = 0 (Not possible)
+x’y? = 1. The midpoints of its sides also lie on the six
+same curve. Then, the square of area of ABCD 1
+is If cotx < 0 => 2cotx + —— =0
+sin x
+Official Ans. by NTA (80)
+Sol. xy = 1,-1 => 2cosx = -1
+wa 0 x on An (reject)
+t= st =~ a
+— 1 5 ( 7) > 3 3 (rejec
+D : P
+R B(t,-2) st, > 0
+ip?
+Cc
+JEE Exam Solution www.esaral.com 8
+

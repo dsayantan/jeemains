@@ -1,0 +1,557 @@
+\
+wSa fra | JEE | NEET | Class 8 - 10 Download eSaral APP B
+FINAL JEE-MAIN EXAMINATION — JUNE, 2022
+Held On Tuesday 28th June, 2022
+TIME: 9:00 AM to 12:00 AM
+SECTION-A 4R  ; n=2R
+ff Sol f(x)=44R-2 ; n=4R-1
+ws ~ 60!) 2R-1 ; n=4R-3
+C0 \3Ie )- 9c )\(%C )= on ( , >
+DI JK k :) 2 JK k :) (30!)(31!)
+(R & N)
+Where ae€R, then the value of 16a is equal to
+(A) 1411 (B) 1320 Note that for any element, it will fall into exactly.
+(C) 1615 (D) 1855 one of these sets.
+Official Ans. by NTA (A) {y y= 4R; ye N}
+Ans. (A)
+. {y:y=4R-2;yeN}
+so. 0G, PG, {y:y=2R-lLyeN}
+R=l . »
+Corresponding to that y, we will get exactly one
+="C, AC, BO, MC, +. ay :C,, value ce . * a *
+=. IG, +6, C,, + eC, Thus, f is one — one & onto.
+= oth . 3. If the system of linear equations
+Similarly 2x+3y-z=-2
+30
+( a Os |= ly x+y+z=4
+R=l x —y+|A|z=4.-4
+62 60 _ O2l 60!
+Cro Cy = 30132! 29131! where 1 € R, has no solution, then
+_ 60! {esi} (A) 4=7 (B) 4=-7
+29! 31! [30-32 (C) 1=8 (D) .?=1
+__ 60! (7) Official Ans. by NTA (B)
+30!31!\ 32 Ans. (B)
+2822
+“. 16a =16x—— = 1411 as
+32 — 1
+2. Leta function f: NN be defined by So. |1 1 1/=0
+1 -1 {A
+2n, nh =2,4,6,8)..00. lt ea +7 CL)
+f(n)=|n-1, n=3,7,11,15...... System :
+BFL p= LS, 513 non cern woe
+2 xt+ty+z=4 wos(3)
+then, f is x-yt|Alz=42-4 (4)
+(A) one-one but not onto Eliminating y from equal (2) & (3) we get
+(B) onto but not one-one x+4z=14 (5)
+(C) neither one-one nor onto | A| +1
+(D) one-one and onto (3) +(4) i ae 2 z=2A -+-(6)
+Official Ans. by NTA (D
+melee OY ©) Clearly for 2 =—7, system is inconsistent.
+Ans. (D)
+JEE Exam Solution www.esaral.com 1
+NU
+~e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP B
+4. Let A be a matrix of order 3 x 3 and det (A) = 2. 1
+, Sol. A,-A,-A,-A, =——
+Then det (det (A) adj (5 adj (A”))) is equal to . , 1296
+(A) 512 x 10° (B) 256 x 10° (A,)'=——
+(C) 1024 x 10° (D) 256 x 10" 1 1296
+Official Ans. by NTA (A) A,= 3 (1)
+Ans. (A) 7
+A, +A,==
+Sol. |(det (A)) adj (5 adj (A))! 36
+= adj (Sadj(A’))| A, => 2)
+= 2’ ladj (5 adj (A’)II A = °°
+= 2°. Sadj(A’)P ‘
+2° (S.ladj(A’)I)’ A,=6
+= cla
+3 | 45 Avo = 36
+= 2°. 5°. ladjAT
+=2'.5° (APY Ag +A, + Aj. =43
+=2)5°27=2°x5s 7. Let [t] denote the greatest integer less than or
+=2’x 10° equal to t. Then, the value of the integral
+= 512 x 10°. ae
+a [I-8x? + 6x —I]dx is equal to
+5. The total number of 5-digit numbers, formed by ;
+using the digits 1, 2, 3, 5, 6, 7 without repetition, 5
+A)-1 B) -—
+which are multiple of 6, is (A) (8) 4
+(A) 36 (B) 48 © v17 -13 my V17 -16
+(C) 60 (D) 72 8 8
+, Official Ans. by NTA (C)
+Official Ans. by NTA (D) “Ans. (C)
+Ans. (D) 1
+2
+Sol. To make a no. divisible by 3 we can use the digits Bul IL aa 70k 1 pe
+1,2,5,6,7 or 1,2,3,5,7. 1/4 V2 3/4
+Using 1,2,5,6,7, number of even numbers is = J-lax ” Jodx TF [-ldx
+0 1/4 1/2
+=4x3x2x1x2 =48 —
+Using 1,2,3,5,7, number of even numbers is
+=4x3x2xI1x1 =24 CMD fe th
+Required answer is 72.
+6. Let A, A,, A, ...... be an increasing geometric oe re
+progression of positive real numbers. If
+1 7 (3.
+A,A,A,A, =—— and A,+A,=—., then, the
+° 1296 36 saafl7
+‘ 8 1
+value of A, + A, + A,, is equal to is | te. { 34x
+(A) 33 (B) 37 3/4 34V17
+(C) 43 (D) 47 ,
+, +VI7
+Official Ans. by NTA (C) _ qa 3/4 ay
+7 =-[x], +0-[x],, +-2[x],3 “3a ) wr
+Ans. (C) 8
+JEE Exam Solution www.esaral.com 2
+NU,
+~e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP B
+y = x?
+--(5-0)-(3-3)-2f 447-3) of)
+4 4 2 8 4 8 :
+1 1 -6-2
+ab 1, awl VI7_, 33, 9+3VI7 } i
+4 4 8 2 8 i
+_VI7=13 1 4
+8
+8. Let f: RR be defined as
+[e*], x <0 => 8x = 2x’
+x = <
+f(x) = ae*+[x-l], O<x<l sx =0&4
+b+[sin(mx)], 1<x<2
+4
+[e*“]-c, x22 Area: = [2V2Vx -V2xdx
+where a,b,ceR and [t] denotes greatest integer I
+less than or equal to t. Then, which of the 4 4
+following statements is true ? x2 x2 4
+(A)There exists a,b,ceIR such that f is = ‘aft arg -sa(%
+continuous of R. i
+(B) If f is discontinuous at exactly one point, then 42 V2
+at+b+ce=l. _—s (8-1)---(16-1)
+(C) If f is discontinuous at exactly one point, then
+28/2 15V2_11V2
+at+bt+c#l. — eee ee
+3 2 6
+(D)f is discontinuous at atleast two points, for any . . .
+10. Let the solution curve y = y(x) of the differential
+values of a, b and c. .
+equation,
+Official Ans. by NTA (C)
+y ¥
+Ans. (C) a pee ef
+ee d fd at
+Sol. f(x) is discontinuous at x = | xy * xy
+For continuous at x = 0; a= 1 pass through the points (1, 0) and (2a,a),a>0.
+For continuous at x = 2;b+c= 1 Then a is equal to
+a+b+c=2
+1 T 1 Tt
+A) = —+vVe-l1 B) = —+vVe-1
+9, The area of the region ( ) Fex0{ 2 ve ) ( ) texn(2 ve
+S={(x,y):y? $8x,y >V2x,x 21} is
+(Gy):y? $8xy2 V2x,x21) is (C) exp Ea ve+t) (D) 2exp{ E+ Ve -1]
+6 3
+ay 132 py Liv2
+(A) 6 (B) 6 Official Ans. by NTA (A)
+5/2 19V2 AA. LA)
+(C) —— (D) ——
+6 6 x * | dy xX x
+: Sok | =——— + e* [x — =x +] = + e* ly
+Official Ans. by NTA (B) bat -y? dx (xy?
+Ans. (B)
+¥
+Sol. y? =8x C1) > e& (x dy—y dx) + —*— (xdy ~ ydx) = xdx
+2 vO
+= 2 (2 ‘
+FEN GR 2) Dividing both side by x’
+JEE Exam Solution www.esaral.com 3
+\
+wSa ral JEE | NEET | Class 8 - 10 Download eSaral APP B
+a. = = d
+> e* (| ee) Ys py=Q
+x 2 x Xx dx
+ys)
+x 3x?-1
+IF ae agit
+y
+> 38 jo( +) +a 2] ot
+x y 2 4K & x X-x =t >IF =e’!
+Hy)
+x =e ao
+Integrate both side. t
+y 1
+xa( l y)\_ pdx .. [F=——
+feral ™)--j -4{2)- [2 =x
+1-(%) yxIF = [QxIF dx
+a 1 Ax? 1
+as e+sin'(2)-inx+e y[ hs ]= Jo
+X Xx—X X—X (x—x )
+It passes through (1, 0) sa
+1+0=0+c5 c=! = |— ex
+(x-x’)
+It passes through (2a,a)
+4x 2
+= |\——~ 1-x°=K
+= af 1 (I-x?)
+e? +sin” 5 =In2a +1
+=2[=> —2xdx = dK
+= In2a=Ve+=-1
+6 --2(-2]+¢
+(verZ-1) K
+>2a=e ° y 2
+—
+1 (Ee) K=X
+> aaa _— 2 A
+x-x° 1-x?
+11. Let y = y(x) be the solution of the differential Atx=2,y=-2
+3 2 dy 3). a
+equation x(I=x )aet Bx y-y-4x )=0,x>1, 2 _ 2 ug
+2-8 1-4
+with y(2) =—2. Then y(3) is equal to \ 5
+(A)-18 (B)-12 Goa tS
+(C)-6 (D)-3
+Official Ans. by NTA (A) m= L
+Ans. (A) ya 41
+dy x-xX —-x
+2 2 3\_
+Sol. x(1-x Jae * (3x y-y-4x )=0 —
+dy y 2
+—x" |}— *_1)y=4x? = =—_ F]
+x(I x ae t Bx \)y =4x 3-27 1-9
+dy (3x? -1) 4x3 Pete
+ata Y= 24 *
+dx (x—x’) (x-x )
+JEE Exam Solution www.esaral.com 4
+NW
+~e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP B
+y _3 5 b?
+ls —=|]4+—
+—24 4 2 a’
+y=5(-24)=-18 3_b pda
+3 2 a 2
+12. The number of real solutions of x’ + 5x’ + 3x + 1 = op?
+0 is equal to . “a = 6V2
+(A)0 (B) | ag?
+(C)3 (D)5 “x= 62
+a
+Official Ans. by NTA (B)
+Ans. (B) 3a= 6v2
+Sol. f(x)=x"’+5x*+3x+1
+f'(x)=7x° +15x* +3>0 b? a2 x8=12
+Z
+.“. £(X) is strictly increasing function
+(x) _s:
+0 =4x8-12
+oe = 29
+14. If the tangents drawn at the point O(0, 0) and
+P(1+V5,2) on the circle x’ + y’ — 2x - 4y =0
+X 00, y——00
+intersect at the point Q, then the area of the triangle
+X00, Yo
+OPQ is equal to
+.. no. of real solution = 1
+13. Let the eccentricity of the hyperbola (A) se (B) 442N5
+ey? E
+H:—--+>=lbe,/— and length of its latus
+rectum be 6V2, If y = 2x + c is a tangent to the Official Ans. by NTA (C)
+hyperbola H, then the value of c’ is equal to Ans. (C)
+ioe (3120 Sol. Tangent at O
+(C) 24 (D)32 (x + 0)-2 (y+ 0)=0
+Official Ans. by NTA (B)
+=
+Ans. (B)
+Tangent at P
+Sol. y=mx+Va'm’—b*
+x(1+ V5) +y.2-(x+1+ V5)-2(y+2=0)
+_ a
+m=2,¢ =a m —b Put x =—2y
+c? = 4a’ —b* ~2y(1+ V5) +2y +2y-1- V5 -2y-4=0
+b?
+Pelt 2NBy=5+ V5 2y -( 4)
+JEE Exam Solution www.esaral.com 5
+\
+wSa ral JEE | NEET | Class 8 - 10 Download eSaral APP B
+of 514) i jk
+2 n=|-l 2 -l
+3 -5 2
+Length of tangent OQ = Bish
+=i(-1)-j(1)+k(-1)
+RL
+Area = ——— Am #
+R?+L fi =-i-j—-k
+R=<5
+Equation of LOI is aes
+3
+J5x( 545
+2 DR: of PT > a-l,a+2,a-3
+— Fa
+(°°) DR:ofQR> 1, 1,1
+° = (a-1)x1+(a+2)x1+(a-3)x1=0
+Js 4x(125+75+75V5 +55) 4a =2
++» SS EE—E—EEE——E —
+2 (20+25+10V5 +5)
+_ 5+3V5 3
+2 ,_1 64 49
+15. If two distinct point Q, R lie on the line of tT wy 5 os
+intersection of the planes —x + 2y — z = O and
+PT? = 114
+3x—Sy+2z=0 and PQ=PR=VI8 where the ~ 9)
+point P is (1, —2, 3), then the area of the triangle Vila
+PQR is equal to PT"
+2 4
+ee Oe Vid 1 _ N57 _ Vid
+cos@ = 3 ah 4 = Sak
+8
+©) N38 ©) J
+_ i
+Official Ans. by NTA (B) ~ 33
+“© 60820 — at
+Sol. 7 7
+P(1-23)
+2
+Vi8 Viz sin 20 =, /l- i _N38V16
+27 27
+4
+Q = R = 57 ¥38
+(0.p.,0%) ; 4
+—x+2y—z=0 Area = x VI8V18 x—_V38
+3x —Sy+2z=0
+18 4 Bg 36 Bg = 4 ag
+2 27 27 3
+JEE Exam Solution www.esaral.com 6
+NW
+~e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP B
+16. The acute angle between the planes P, and P,, | 17. Let the plane P:r-a=d contain the line of
+when P, and P, are the planes passing through the intersection of two planes F-(i +3] - k) =6 and
+intemestion of the planes Se By + Tz — 28 = 0 r ‘(61 +5j- i) = 7. If the plane P passes through
+and 8x — 7y + z — 20 = 0 and the points (2, 1, 3)
+the point | 2,3 i then the value of a is
+and (0, 1, 2), respectively, is P mo LP? da
+1 t equal to
+(A) = (B) —
+z 4 (A) 90 (B) 93
+OZ oO (C) 95 (D)97
+6 12 Official Ans. by NTA (B)
+Official Ans. by NTA (A) Ans. (B)
+Sol. Equation of plane passing through line of
+Ans. (A)
+intersection of planes P, #((i+3 j-k) =6 and
+Sol. Equation of plane passing through the intersection
+of planes 5x + 8y + 13z -29 = 0 and 8x — 7y +z — P, :#-(-61+5j-k) = 7 is
+20 = 0is
+1S P,+AP, =0
++ +3z-29+A _ +z-20)=0 = fe mK - a ™ S
+Sat By+3z—29+4(8x—Ty+2—AGF- 0 aug (F (i+3}-k)-6)+a(F -(-6i+5}-k)-7} =0
+eis di : 1
+if it is passing through (2,1,3) then A = 5 and it passes through point | 2,3, a
+P}: Equation of plane through intersection of ie (2 ie -5- 6+ i{-12 415 -5- 7| -0
+5x+8y+13z—29=0 and 8x-—7y+z-20=0
+=> A=]
+and the point (2, 1, 3) is - .
+Equation of plane is F-(-Si +8] —2k) =13
+7
+5x +8y +3z—29+—(8x—7y +z—20) =0 .
+2 Ja] =25+644+4=93;d=13
+=> 2x-y+z=6 sat
+Value of —,— = 93
+Similarly P, : Equation of plane through d
+* starsoation of 18. The probability, that in a randomly selected 3-digit
+number at least two digits are odd, is
+5x + 8y + 13z — 29 = 0 and 8x —-7y + z-20=0
+19 15
+(A) —— (B) —
+and the point (0,1,2) is 36 36
+> x+y+2z=5 c 2 ae
+36 36
+3 Official Ans. by NTA (A
+Angle between planes = 6 = cos’! 2) == ee (A)
+V6V6 3 Ans, (A)
+Sol. Atleast two digits are odd
+JEE Exam Solution www.esaral.com 7
+NW
+eC Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP B
+= exactly two digits are odd + exactly there 3 digits 1 1
+tan@ =—tan| 2 |= —(v2-1)
+are odd 2 8 2
+For exactly three digits are odd 1
+tan’ 0 =—(3-2V2]
+4
+EE — 20. Let p, q, r be three logical statements. Consider the
+S$ x 5 x 5 =125 compound statements
+S.i(-~p)vq)V(~ p)vr) and
+For exactly two digits odd : S,:p>(qvn)
+If 0 is used then: 2x5 x5=50
+; Then, which of the following is NOT true ?
+If 0 is not used then : “C, x4x5x5 = 300 (A)IE S, is True, then S, is True
+475 19 i i
+Required Probubllige = 17 (B) If S, is False, then S, is False
+900 36 (C) If S, is False, then S, is True
+19. Let AB and PQ be two vertical poles, 160 m apart (D) If S, is False, then S, is False
+from each other. Let C be the middle point of B Official Ans. by NTA (C)
+and Q, which are feet of these two poles. Let 7 Ans. (C)
+Sol. s,:(~pvq)v(~pvr
+and @ be the angles of elevation from C to P and ( 4) ( ' )
+A, respectively. If the height of pole PQ is twice a py (qv r)
+the height of pole AB, then tan’ @ is equal to s,: p>(qvr)
+(A) a (B) a =~ pv (q Vv r) — By conditional law
+= 3-22 (D322 $1 = 82
+" 4 SECTION-B
+Ooiclal Sms. WY NTA () 1: Let R, and R, be relations on the set {1, 2, ..., 50}
+Ans. (C) such that
+Sol. R, ={(p, p"):p is a prime and n 20 is an integer}
+and R, ={(p, p"):p is a prime and n=0 or J}.
+® Then, the number of elements in R, — R, is ‘
+Official Ans. by NTA (8)
+a 2h Ans. (8)
+5 PN | Sol. Here, p,p" €{1,2,...50}
+NA Now p can take values
+7s 2 = © 2,3,5,7,11,13,17,23,29,31,37,41,43 and 47.
+Let BC=CQ=x & AB=handPQ=2h |“ Wecancalculate no; of elements in R, as
+h 2h ° 3
+tan@ =—,tan~ =~ (3,3°), ... B,3°)
+- % & (5,5°), ... (5,57)
+tan? dt (77%, GY
+tn{ = 2 (11,119), ... (11,11')
+And rest for all other two elements each
+JEE Exam Solution www.esaral.com 8
+NW =
+~e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP B
+“ n(R,)=6+4+4+3+3+(2x10)=36 Sol. We have
+15 15 2
+Similarly for R, Y < > x,
+(2, 2°), (2,2') Variance = ~*~ ‘a
+(47, 47°), (47, 47')
+- (R,) =2x14= 28 Now, as per information given in equation
+2
+-.  n(R,)-n(R,)=36-28 =8 LUX _ 923? 5 Sx? =log5
+15
+2: The number of real solutions of the equation Now, te new yx =log5—5? +20? =1470
+e** + 4e** —58e™% + 4e* +1=0 is ;
+Official Ans. by NTA (2) And. new } x, = (15x8)—5+(20)=135
+1470 (135)
+Ans, (2) “. Variance =———— (=) =98-81=17
+Sol. e” +4e™—58e™ + 4e'+ 1 =0 IS (IS
+Let f(x) = & [ess va(ers I }-58) 4. If a=2i+j+3k, b=3i4+3j+k and
+~ 2x. ee ‘x ‘« @
+* . €=c,itc,j+c,k are coplanar vectors and
+oe i a-€=5,b 16, then 122 (c, +c, + ¢,) is equal to
+€
+Let h(t) = t' + 4t— 58 =0 ——
+Official Ans. by NTA (150)
+—4+/16+4.58
+c= a Ans. (150)
+442/62 Sok a-c=5>2c,+c,+3c,=5 ..(1)
+2 b-€=0=> 3c, +3c, +c, =0 (2)
+t,=-2+2V62 C, Cc, C,
+t, =- 2-262 (not possible) And [a be ]=0> 2 1 3)=0
+t2>2 3 3 4]
+1
+e*+ — =-2+2V62 = 8c, —7c, —3c, = 0 +»)
+e
+(24 2/62 jeeind By solving (1), (2), (3) we get
+Je gol — ha 28
+Pe tee 18 "100°? aay? 128
+4 + 4.02 — G62 —4 “..122(¢+¢, +c, )=150
+248 — 8V62 >0 . . .
+b 5; A ray of light passing through the point P(2, 3)
+—s0 reflects on the x-axis at point A and the reflected
+4 .. ray passes through the point Q(5, 4). Let R be the
+oe pa point that divides the line segment AQ internally
+3 The amen amd. série devindion of 14 into the ratio 2 : 1. Let the co-ordinates of the foot
+observations are found to be 8 and 3 respectively. of the perpendicular M from R on the bisector of
+On rechecking it was found that, in the the angle PAQ be (a,). Then, the value of
+observations, 20 was misread as 5. Then, the 7a.+3P is equal to
+correct variance is equal to ‘ ——
+Official Ans. by NTA (17) Official Ans. by NTA (31)
+Ans. (17) Ans. (31)
+Sol.
+JEE Exam Solution www.esaral.com 9
+NW
+~e Sa fa JEE | NEET | Class 8 - 10 Download eSaral APP B
+x=0 Let P be (h, k), then normal at P is
+Me.,p) 3,4 1
+P23 gee y -k=-——_(x-h)
+i eesssosssnwnssal 4h+1
+2 This passes through Q (6,4)
+whe
+| A ° ;
+.4-k=-——_(6-h)
+Ps 4h+1
+“P' @-3)
+=> (4h+1)(4-k)+6-h=0
+By observation we see that A(a, 0) i
+And £ = y -cordinate of R Also k=2h? +h+2
+eee °.(4h+1)(4—2h? —h-2)+6+h=0
+2+1 3 ; ;
+Now P” is image of P in y = 0 which will be = 4h’ — 3h" +3h—-8=0
+>he=1,k=5
+P'(2,-3) i
+443 1 0 0
+“. Equation of P’Q is (y +3) =——(x-2
+quation of P’Qis (y+3) Tee ) Now area of AOPQ will be=5 1 en
+ie. 3y+9=7x—-14 1 6 4
+A= (= 0| by solving with y = 0 7. LetA={l,a, a,...... a,, 77} be a set of integers
+7 with 1 < a, <a, <..... <a, < 77. Let the set
+“a _ 23 ..(2) A+A={x+y:x,yeA} contain exactly 39
+elements. Then, the value of a, + a, + ..... + a, is
+By (1), (2) a. .
+Ja+3B =23+8=31 i
+. co, Official Ans. by NTA (702)
+6. Let ¢ be a line which is normal to the curve
+y =2x’+x+2 ata point P on the curve. If the Ans. (702)
+point Q(6, 4) lies on the line @ and O is origin, Sol. yy Ayy Ayyeoey Ags 77
+then the area of the triangle OPQ is equal to ‘ are in AP ice. 1, 5, 9, 13, ..., 77.
+Official Ans. by NTA (13)
+Hence a, + a, + a, +...+.a,, = 5+9+13+...18 terms
+Ans. (13)
+Sok y=2x? 4x42 =702
+8. The number of positive integers k such that the
+t constant term in the binomial expansion of
+3 12
+. [2° +5] ,x#0 is 2°-0, where @ is an odd
+Xx
+ates integer, is ;
+Official Ans. by NTA (2)
+2 ax
+Ans. (2)
+dy _ 12
+Fale Sol. [2~ +3)
+X
+JEE Exam Solution www.esaral.com 10
+NW
+~e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP B
+12-r
+tea ="C, (2x3) (=) Vi ly -3x = 4 is tangent to the circle C,
+Xx
+then the value of (5h — 8k) + 51’ is equal to ‘
+x29 _, constant
+Official Ans. by NTA (816)
+“3r-12k+1rk =0 Ans, (816)
+ake 3r Sol. | Normal are
+12-r
+y+2x= Vil + WT,
+.. possible values of r are 3,6,8,9,10 and
+corresponding values of k are 1,3,6,9,15 2y+x= 2Vi1 4s 67
+12
+Now "°C, =220,924,495,220,66 Center of the circle is point of intersection of
+. . . 3 normals i.e.
+.. possible values of k for which we will get 2° are
+3,6
+[s2 fll + st)
+9. The number of elements in the set 3 3
+{z=at+ibeC:a,beZ and 1<lz—3+2il<4} is
+Tangent is vily -3x 7 , 11
+Official Ans. by NTA (40) Radius will be | distance of tangent from center
+Ans. (40) eu e
+a
+Sol 1<|Z-3+2i|<4
+Now (5h—8k) +5r? =816
+1<(a—3) +(b+2) <16
+(0,22) .(#2,0).(21.2 ), (22.21)
+(8) Le), a)
+(3,0).(0,-#3),(+3 + 1),(41,43)
+Total 40 points
+10. Let the lines y+2x= fle Il7 and
+2y +x = 2V114 6/7 be normal to a circle
+C:(x—hy’ +(y-k) =r’, If the line
+JEE Exam Solution www.esaral.com 11
+

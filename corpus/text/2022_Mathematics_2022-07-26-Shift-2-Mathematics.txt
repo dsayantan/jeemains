@@ -1,0 +1,529 @@
+’Saral
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP_ B
+FINAL JEE-MAIN EXAMINATION - JULY, 2022
+Held On Tuesday 26 July, 2022
+TIME :3:00 PM TO 6:00 PM
+SECTION-A 5 5 5
+9 -10° It 4/1
+1. The minimum value of the sum of the squares of Sol. A’BA=[1 1 1]/12? 13° -14° || 1
+2 _ an
+the roots of x°+(3-a)x+1=2a is: 18° 16 172 |/1
+(A) 4 (B)5 \
+(6 (D)8 =[9°+12°-15° -10°+13°+16  11°-14°+17')] | 1
+Official Ans. by NTA (C) 1
+Ans.
+ns. (C) = [9°+12-15° -10°+ 13416 + 11-1417
+2 2_ 2
+Sol. a +B =(a+ PB) -2a8 = [539]
+let f(a) = (3 — a) — 2(1 - 2a) ,
+f(a) = a —2a+7 4. > "C, aC is equal to
+i,j60
+f(a) =(a-1) +6 ij
+f(a)) . 6 (A) 970 _2n C, (B) gent _ 2n-1 C.,
+C Dyan 1 2n D gr nlc
+2. If z=x + iy satisfies Izl - 2 = 0 and Iz-il-lz+5il<0, (C) 28-5 "G,, (D) 20 + °C,
+then
+Official Ans. by NTA (B)
+(A) x + 2y-4=0 (B)x +y-4=0 fee)
+(C)x+2y+4=0 (D) x°- y+3=0 ;
+Official Ans. by NTA (C) Sol. 2, *C, °C;
+Ans. (C) "I
+. sy n n n 1 n h 2
+Sol. |z-il-lz+5il=0 = a C, 2 C,- Xl C,)
+>Ix+(y-Dil=k+(y+5)il " " i
+_ n n __ 2
+Cay -Diex ey +5) = (2') (2)-*C,
+= 0 _ anc
+(y-1y-(y+5y =0 "
+(2y + 4) (6) =0 5. Let P and Q be any points on the curves (x-
+y=2 1)’+(y+1)=1 and y = x’, respectively. The distance
+eae between P and Q is minimum for some value of the
+abscissa of P in the interval
+x=0
+_ : 1 13
+Z = (0, —2) , check options (A) | 0,— (B) | —,—
+4 24
+1 9 -10° IL
+3. Let A=|1] and B=|12’ 13? —14? J, then the (C) (73) (D) (3.1)
+5 3 3 42 4
+1 -15° 16° 17
+Official Ans. by NTA (C)
+value of A’BA is:
+Ans. (C)
+(A) 1224 (B) 1042 (C) 540 (D) 539
+Official Ans. by NTA (D)
+, Ans. (D)
+JEE Exam Solution www.esaral.com 1
+“Saral
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss gs
+Sol. f,(x)= tan! 2x —3ax+7
+Sol. >
+A FO) =a 3a20
+1) a< —_? atx= +=
+3+ 4x") ) 6
+_ 6
+Ainax =a= yn. 2
+9+7
+Q=(v")
+Meg = Mormal T T 6 7 T On
+f.(—) = tan! ——3——~—+7=tan ' —-~———__+7
++l ob ) 4 9+n'8 4 4(n° +9)
+t-l 2t
+Let f(t)=2t? +3t-1
+(t) ax —(e** -1)
+1 1 11 7. Let 6 =lim——-+——— for some aeR. Then
+f}—|f/—-|<O0>te] —,— x30 ax(e** —1)
+4 3 43
+: the value of a+ is:
+P =(1+cos(90+0),—1+sin(90+0)) F
+14 3 5 7
+P = (1-sin0,—1+cos6) YS By, OF OFZ
+1 cose Official Ans. by NTA (C)
+m =M., > -— =——— > tan0 =2t
+normal CP 2 t —sin Q Ans. (C)
+. ax—(e*—1
+x =1-sin =1-—*!__ = g(t) (let) Sol. B= lim %—€_—-)
+Ast x>0 ax(e™* —1)
+' 2
+= g'(t)<0 beax-[19 3.0 8 |
+. = lim >
+t) \ function B x 3x
+g( ) ° (ax) & —) !) 3x
+il 3x
+“(ie .
+4 3 (ax —3x)-—— -.......
+= lim———2!
+= g(t) €(0.44,0.485) {4 es 30x"
+€(0.44,0. E€| —,— . .
+& 42 For existence of limit a — 3 = 0
+a=3
+6. If the maximum value of a, for which the function 3
+Limit B =—
+f(x) = tan’ 2x —3ax +7 is non-decreasing in 20
+p--2
+iF ,is a, then f a is equal to 2
+6 6 8 Now,
+9 4 a+B = >
+(A) 8-——* (B) 8-——" 2
+4(9+n°) 9(4+n°) d m
+8. The value of log, 2 ix (log .,,, cosecx) at x = 4 is
+x
+l+n
+(C) (ee) (D) 8-7 (A) -2V2 (B) V2. (©) -4 (D) 4
+T
+Official Ans. by NTA (D)
+fficial Ans. TA (A
+Official Ans. by NTA (A) Ans. (D)
+Ans. (Bonus)
+JEE Exam Solution www.esaral.com 2
+wSaral
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP_ B acd
+Official Ans. by NTA
+Sol. log, ot (log .,,, cosecx) mae awe OY (8)
+dx Ans. (B)
+Let, dy xy x'+2x
+Sok —+—— ===
+y =log,,,,, COSECX dx x -l Vj-x?
+y = _in(sinx) LF-= ele®
+In(cos x)
+LF= V1-x’
+dy [cot x-In(cos x) + tan x-In(sin x)|
+a Solution of D.E.
+dx (In(cos x))
+x’ 4+2x 2
+yvl-x? = |——=—-V1-x7dx
+*) _ 4 J V1-x?
+dx/)_= In2
+‘ yvl—-x? = | (x'+2x)dx
+Now,
+5
+4 yvl-x? =~ +x? +C
+=> log, 2—-=4 5
+In2
+son At x =0, y=0, get C=0
+9. } (|sin x| + lcosx|) dx is equal to :- x? x2
+/ a aw
+° 5Vl—x* V1—-x?
+(A) 10(x+4) (B) 10(x+2) Now,
+(C) 20(x-2) (D) 20(x+2) B B 8
+2 2 x° 2. x?
+Official Ans. by NTA (D) f(x)dx = | —=———dx+ | ————dx
+J Jane Ja
+Ans. (D) 27 = 2
+20 2 NB vB
+Sol. [= } (|sin x| + |cosx|) dx ; (Jack property) 2 2 x?
+0 [ f@)dx =0+2 [ dx
+2 “8 oex’
+1=40 | (sinx +cosx) dx °
+0 3
+2
+*e | fodx ==- v3
+1=40 | (1+sin2x)dx B 3 4
+0 2
+I = 20[x + 2] 11. The acute angle between the pair of tangents drawn
+10. Let the solution curve y = f(x) of the differential to the ellipse 2x" + 3y’ = 5 from the point (1,3) is
+. dy xy x? 4+2x { 16 if 24
+equation 9 —~+—2—~=——=— x e(-11 ass (A) tan™| —= (B) tan’ | —=
+4 dx <-1 Jj (11) Pp WS Ws
+4 (C) tan? (>) (D) tan” (+e5 |
+through the origin. Then } f (x)dx is equal to INS
+NB Official Ans. by NTA (B)
+2
+Ans. (B)
+mx 1 T V3 . . 2 2 .
+(A) 34 (B) 3 4 Sol. Equation of tangent to the ellipse 2x" + 3y = 5 is
+3 3 y=mxt 2 mn? + >
+nm 3 a) NG
+OEE Oey
+It pass through (1, 3)
+JEE Exam Solution www.esaral.com 3
+wSaral
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP_ B acd
+5 5 Official Ans. by NTA (A)
+3=mt,/—m? +=
+2 3 Ans. (A)
+3m + 12m — 44 =0 Q (x, Y;)
+3
+Let 0 be the angle between the tangents Sol P(x,.y)
+m,—-m, ; . .
+tan 0 = l+mm. Equation of circle diameter form
+2
+(x —x,)(X —x,) +(y ~y)Y —y,) = 0
+tan0= & a (where x, , xX, are the roots of x —4x-—6=0O and Y,>
+~35 y, are the roots of y+ 2y - 7 =0)
+{ | x +y -4x+2y-13=0
+0 = tan | ——
+WS Now,
+12. The equation of a common tangent to the parabolas Compare it with the given equation, we get
+y =x and y = -(x-2)’ is a=-2,b=1,c=-13
+(A) y = 4(x-2) (B) y=4(-1) Now
+(C)y =4 (x+1) (D) y =4 (x42) a+b-c=12
+Official Ans. by NTA (B) 14. Ifthe line x-1 = 0, is a directrix of the hyperbola
+Ans. (B) kx’ — y’=6, then the hyperbola passes through the point
+ns.
+(A) (-2V5,6) (B) (-V5,3)
+Sol. Equation of tangent of y = x” be
+txeytat (1) (C) (V5,-2) (D) (2V5,3V6)
+2
+y=tx-+ Official Ans. by NTA (C)
+4
+Ans. (C)
+Solve with y = -(x -2) ; ;
+2 . Sok 2% —-» =1 (1)
+tx — — =—-(x -2) 6/k 6
+‘ 6
+t’ e = 14+——
+X+x(t-4)— 7 +4=0 6/k
+D=0 e=V1+k
+: ty)
+(4) a[at =0 (8
+k
+t'—4t=0
+t=Oort=4 . . Eq. of directrix x =" >x= 6
+From eq. (1), required common tangent is e k(k +1)
+y= 4 (x-1) 6 1
+k(k +1)
+13. Let the abscissae of the two points P and Q ona k=2
+circle be the roots of x’ - 4x — 6 = 0 and the From eq. (1) we get 2x”- y’=6
+ordinates of P and Q be the roots of y’ + 2y - 7 = Check options
+O.If PQ is a diameter of the circle x’ + y’ + 2ax +
+2by + c= 0, then the value of (a+b-c) is
+(A) 12 (B) 13 (C) 14 (D) 16
+JEE Exam Solution www.esaral.com 4
+wSaral
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss gs
+15. A vector 4 is parallel to the line of intersection of the sin x =ka
+plane determined by the vectors i,i+j and the plane cos'x=kB
+determined by the vectors i- ii +k. The obtuse angle k= 2 (i)
+between 4 and the vector b=i-2]+2k is 2(a +B)
+3n 27 _ { 270 . 4
+A) — B) — sin} ——— | = sin (4sin x)
+(A) 4 (B) 5 (2 ; |
+An 5x = 2sin(2sin x) cos(2sin' x)
+O > 0) > = 4xV/1—x? (1-2x”)
+Official Ans. by NTA (A) 17. Negation of the Boolean expression p <> (q=>p) is
+Ans. (A) (A) (~p)Aq (B) pa(~q)
+Sol. fi) =ix(i+j)=k (C) (~p)v(~4q) (D) (~p)A(~q)
+ii, = (Gi+k)x(i- }) Official Ans. by NTA (D)
+A AA Ans. (D
+=i+j-k (D)
+Sok ~(po(qr7
+Line of intersection along n, xn, (P (4 P))
+~fx(h4}-B =-i4} ~(pa)=(Pr~a)v(an~P)
+D.R of 4=-i+] ~(po(q>p))=(pr~(ap))v((4>P)a~P)
+D.R of b=i-2j+2k (pA~(ap))=Pa(qn~p)=(pa~p)aqze
+= - > Pp)A~p=(~qvPp)A~ p= Pal(~qv
+ab =-3 and (anb)=0 (9 p)a~P=(~avp)a~p=~pa(~ avr)
+3 =(~pa~q)v(~pap)=~pa~q
+cos 8@= —=—
+V2x3 ~(pe(q>p))=cv(~ pa~q)= pa~q
+= 3n 18. Let X be a binomially distributed random variable
+4 with mean 4 and variance = . Then 54 P(X ¥ 2) is
+1 - il -1
+16. If 0<x<—= and *“ * = O08 * then a value equal to
+v2 0 B 73 146
+(A) — (B) ——
+Ona 27 27
+of sin ap is 146 16
+a+
+(C) er (D) Sr
+A _ v2 _ 2
+(A) 4yf(1-x°) (1-2x°) Official Ans. by NTA (B)
+(B) 4x, (1-x?) (1-2x") Ans. (B)
+Sol. np=4
+(C) 2x,|(1-x?) (1-4x") npq = 4/3
+n=6, p=2/3,q=1/3
+D) 4,/(1—x?)(1—4x?
+D) A(I-x°) (14x) 54(P(X = 2) +P (X= 1) + P(X =0))
+Official Ans. by NTA (B) sal °c (2) (2) ve (2) (4) ve (2 (1)
+Ans. (B) “\3) (3 3) \3 (3) (3
+1 -1
+Sol, SIB_X ~£08_* =, _ 146
+a B 27
+JEE Exam Solution www.esaral.com 5
+“Saral
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss acd
+[1 J ](cosx-sinx) 1 dx dx
+19. The integral [ax is equal to = |—— -J
+2. 2 . T Tt
+1+— sin 2x sin} x +— cos} xX ——
+[s+ any [ss] oles)
+x 1 x 7
+1 tn{ +7) 1 tnl 47)
+(A) —log, K+] + C = jn|—__ << +42
+2 x 7 2 xX
+—+— tan] —+—
+an Gs)
+t ( x "| 20. The area bounded by the curves y = Ix-1l and y = 1
+an} —+—
+(B) biog. _? 6). ¢ 1s
+2 s+) 2 4
+2°73 (A) 5 (v2 +1) (B) 3 (v2 -1)
+x
+ea OE) SE)
+(C) log, —>—~]+C 3
+tan { + 5] Official Ans. by NTA (D)
+Ans. (D)
+tan{* 7 Sok y=Ix'-1l
+1 2 12
+(D) 58 — 7 ay |S Ix’— 1] =
+tan = y
+2 6
+Official Ans. by NTA (A) A OD Pp
+rel PY 7 Gy E (2; 1)
+PK NS
+Ans PKA ENS
+| 1.0 G0)
+1B (cosx — sin x)
+Sol. I= [G84 x Area = ABCDEA
+2.
+[1+ sina] 1 v2
+v3 =2| {(1-d-x?))dx +f (1-(x? -1))dx
+0 1
+1
+1——= |(cosx —sinx
+V3 [ iB I ) 85
+“= [= ___ax = (v2-])
+2 3. 3
+—+sin2x
+2 SECTION-B
+V3 1 1. Let A = {1,2,3,4,5,6,7} and B = {3,6,7,9}. Then
+— -—— |(cosx —sin x) ;
+j 2 2 d the number of elements in_ the _ set
+ano a
+sin 60° + sin 2x {CcA:COBe 9} is
+Official Ans. by NTA (112 )
+v3 1 V3. 1.
+“y COSX =, COSK—— 5 SinX +, SiN X Ans. (112)
+AS
+J tt tt x Sol. A= {1,2,3,4,5,6,7} and
+2sin| x +— |cos} x ——
+6 6 B = {3,6,7,9}
+- - Total subset of A = 2’ = 128
+jestosonlers)), COAB=0 when set C contains the element
+XN SAN ay
+2sin(x-+ Joos{ x) 1, 2, 4,5
+6 6
+JEE Exam Solution www.esaral.com 6
+wSaral
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP [> acd
+“ S={CcA;COBz 9} Sol. Here 1" digit is 1 or 2 only
+= Total — (CAB =) Case-I
+4 If first digit is 1
+= 128-2°=112
+Then last two digits can be 24, 32, 36, 52, 56, 64
+2. The largest value of a, for which the perpendicular
+distance of the plane containing the lines if ff
+F=(i+j)+4(i+aj-k) and F=(i+))+u(-i+j—-ak) 1 x 3 x 6 = 18 ways
+from the point (2,1,4) is V3, is Case — I
+If first digit is 2 then last two digit be 1
+Official Ans. by NTA (20) irst digit is en last two digit can be 16, 36,
+56, 64
+Ans. (2)
+Sol. F=(i+j)+4(i+aj-k) 2 |
+#=(i+})+n(-i+j-ak) 1 x 3 x 4 = 12 ways
+Total =12+18=30
+D.R’s of plane containing these lines is ae ways
+a AA o k m
+i j k 4. If = ES where m and n are co-
+> 2 4 k=l k*+k° +1 n
+1 a -lj=idl-a‘)—j(-a-l)+k(1+a)
+-lo1-a prime, then m + n is equal to
+A AA Official Ans. by NTA (166)
+n=(1-a)i+j+k
+. Ans. (166)
+One point in plane : (1, 1, 0)
+10 k m
+.”. equation of plane is Sol 2, ke+kRe41 on
+(1-a)(x-1)+ (y-1) + (z-0)=0 , Ip +k+l—-(k’ —k+1)
+20 (k?+k+1(k? -k+1)
+(l-a)xt+ty+zt+a-—-2=0
+= sft
+pa Gea2tl+4+a—2l 2\ 40 -k+) Kk +k41
+J(i—-a)? +141
+55 om
+“Ton
+=> 15 -al= ¥3.-Va?-2a+3 "
+m+n=166
+2 —
+>a +2a—8=0 5. If the sum of solutions of the system of equations
+>a=2,44 2sin? 0—cos20=0 and 2cos’?6+3sin@=0 in the
+interval [0,27] is kz, then k is equal to .
+.. largest value of a = 2
+Official Ans. by NTA (3)
+3. Numbers are to be formed between 1000 and 3000,
+Ans. (3)
+which are divisible by 4, using the digits 1,2,3,4,5 ;
+Sol. 2sin° 8@—cos20=0
+and 6 without repetition of digits. Then the total ° eos
+A) +2 _
+number of such numbers is . 2sin 0 — (1 — 2sin' 6) = 0
+2
+Official Ans. by NTA (30) > sin? 6 = (3
+Ans. (30)
+JEE Exam Solution www.esaral.com 7
+wSaral
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP_ B acd
+ma Sn 7x I1n 136756
+0=—,—,—,§ — or 2 =
+6°66 6 New S.D, o, 38 (31% =o
+2cos’ 0 +3sin0 =0 36756 - (31) x 38 = 380°
+= 2sin? 0—3sin0—-2=0 => 380° = 238
+-sin@ = -5 7. The plane passing through the line L: @ x-y+3(1- @ )
+z= 1, x+2y - z= 2 and perpendicular to the plane
+0= a4 3x+2y+z = 6 is 3x-8y+7z=4. If 0 is the acute
+oo, angle between the line L and the y-axis, then 415
+So, the common solution is
+2 .
+5 "Tn Un cos’ 8 is equal to .
+6° 6 Official Ans. by NTA (125)
+Sum = in+lin = In _ 3n=kn Ans. (125)
+Sol. fi, = 4i-j+3(1-k
+oe j+30.—-4)
+i, -14+2}-é
+6. The mean and = standard deviation of 40 i j k
+observations are 30 and 5 respectively. It was Direction ratio of line =| -1 3(1-)
+noticed that two of these observations 12 and 10 1 2 vl
+were wrongly recorded. If o is the standard =(6l- 5)i +3 ~20j + (20+ Dk
+deviation of the data after omitting the two wrong . . .
+3x - 8y + 7z = 4 will contain the line
+observations from the data, then 380° is equal 2 A A
+(6£—5)i+3-24)j+Qé4+Dk
+to .
+Normal of 3x — 8y + 7z = 4 will be perpendicular
+Official Ans. by NTA (238) .
+to the line
+Ans. (238) =3(6/—-5)+ G-20)(-8)+7(22+1) =0
+Sol. Wrong mean = yp, = 30 >
+Wrong S.D=o, =5 elas
+DX Oo 57
+—— =30 .. direction ratio of line | —1,—,—
+40 3 3
+=> ys = 1200 Angle with y axis
+o; =25 cos6 = 3
+25 49
+Y x2 1+—+—
+=> S30? =25 9 9
+40
+9- 5
+=> 9) x? =925x 40 =37000 oon 183
+New sum = })x; =1200-10-12 =1178 « 415c08?6 = 2415 -195
+New mean = | 78 _ 3
+38
+New )° x; =37000- (10) — (12) = 36756
+JEE Exam Solution www.esaral.com 8
+“Saral
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP_ B acd
+8. Suppose y = y(x) be the solution curve to the | Sol 1" term=100=a
+Last t =199=/
+differential equation * -y=2-e™% such that ast term = 199
+x
+If 3 term
+lim y(x) is finite. If a and b are respectively the x-
+x0 a,a+d,a+2d
+and y- intercepts of the tangent to the curve at x=0, a,==a+(n—I1)d
+then the value of a-4b is equal to .
+b-a
+Official Ans. by NTA (3) di = nol
+Ans. (3) n — number of terms
+dy -
+Sol, —-y=2-e~* = _ 199-100
+dx » n=3, d,= >
+= l® oe
+ILF.=e’ =e _ = él
+.. solution of D.E
+99
+ye* = [(2e* -e** )dx n=4, wee >
+=> y =-24 4" n= 10, d= =1HMel
+2 9
+slimy is finite n= 12, d, =? =9e1
+11
+“in| 2+ +e" | te “id, = 33+11+9=53
+a . b
+This is possible only when C = 0 10. The number of matrices A= : t , Where
+c
+. _ _ 2 e*
+“YHOO =—2 + a,b,c,d € {-1,0,1,2,3,......,10}, such that A = A‘,
+dy _ las 1S .
+dx 2 Official Ans. by NTA (50)
+dy -tin, y(0)=-241-3 Ans. (50)
+dx|,o 2 2 2
+so. A-|° ?
+.. equation of tangent ° “le d
+3 1 . -1
+yt 5 =z &—-9) Given A=A
+AP =AATS=I
+>x+2y=-3
+3 a bila b] /1 0
+a=-3,b= — c diic d} [oO 1
+2
+a—4b=-346=3 Sane eee |
+9. Different A.P.'s are constructed with the first term acted be+d° 01
+100, the last term 199, And integral common -e4be=l (1)
+differences. The sum of the common differences of - 7
+all such, A.P's having at least 3 terms and at most ab + bd =0 ..ee(2)
+33 terms is. ac +cd =0 ..B)
+Official Ans. by NTA (53) 5
+be+d =1 veeeee(4)
+Ans. (53)
+JEE Exam Solution www.esaral.com 9
+’Saral vor |
+| NEET | Clas 8 - 10 Download eSaral APP >
+(1) — (4) gives Case — II
+a —d=0 a=d
+=>(a+d)=0ora-d=0 from (2) and (3)
+Case —I a#0 then b=c=0
+a+d=0 > (a, d)=(-1, 1), (0, 0), A, -1) a=1
+(a) (a, d) = (-l, 1) a=tl=d
+.. from equation (1) (a, d) = (1, 1), 1, -1) > 2 pairs
+1+be=1 > be=0 ”. Total = 23+23+2+42
+b=0 C= 12 possibilities = 50 pairs
+c =0 b= 12 possibilities
+but (0, 0) is repeated
+“2x*12=24
+24 — 1 (repeated) = 23 pairs
+(b) (a, d) =, -1) > be =0 > 23 pairs
+(c) (a, d) = (0, 0) > be=1
+=> (b,c) =(1, 1) & 1, -]), 2 pairs
+JEE Exam Solution www.esaral.com 10
+

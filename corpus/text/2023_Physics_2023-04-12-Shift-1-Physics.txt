@@ -1,0 +1,399 @@
+Aw a
+© Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP S acd
+FINAL JEE-MAIN EXAMINATION — APRIL, 2023
+Held On Wednesday 12th April, 2023
+TIME: 9:00 AM to 12:00 NOON
+SECTION-A TE=- GM,M,
+31. An ice cube has a bubble inside. When viewed , 2R
+from one side the apparent distance of the bubble GM
+is 12 cm. when viewed from the opposite side, the Speed = v = | Pp
+apparent distance of the bubble is observed as R
+4 cm. If the side of the ice cube is 24 cm, the Speed of satellite in Independent of mass of
+refractive index of the ice cube is satellite.
+(yg (23 33. The amplitude of 15 sin (1000 xt) is modulated by
+2 6 10 sin (4xt) signal. The amplitude modulated
+(3) 3 (4) 5 ; . .
+signal contains frequencies of
+Official Ans. by NTA (2) 1. 500 Hz. 2.2Hz
+Ans. (2) 3. 250 Hz 4. 498 Hz
+dac Ua.
+Sol. apparent = “thet 5. 502 Hz
+x Choose the correct answer from the options given
+12=— A
+u () below:
+4- _Q (1) (1) and (3) only
+; 2) 4) onl
+On solving we get up = 1.5 (2) (1) and (4) only
+32. Two satellites A and B move round the earth in the (3) (1) and (2) only
+same orbit. The mass of A is twice the mass of B.
+The quantity which is same for the two satellites (4) (1), (4) and (5) only
+will be: Official Ans. by NTA (4)
+(1) Potential energy (2) Total energy
+(3) Kinetic energy (4) Speed Ans. (4)
+Official Ans. by NTA (4) Sol. Equation of Carrier wave
+Ans. (4)
+Sol. c(t) = 15 sin (1000 zt)
+S wo, 1000
+8 f= —£ =" = 500 Hz
+My 2n 2x
+oP) Equation of modulated wave
+Sp S m(t) = 10 sin (4 zt)
+M,
+4
+p, 20-4" ony
+PE-- GM,M, 2n 20
+R Frequencies contained in resultant Amplitude
+KE=+ GM,M, modulated wave are (500—2)Hz, 500 Hz and
+2R (500+2) Hz.
+Correct ans is (4)
+JEE Exam Solution www.esaral.com |
+Aw ==
+© Sa ra JEE | NEET | Class 8 - 10 Download eSaral APP» es
+34. In an n-p-n common emitter (CE) transistor the | 37. Given below are two statements:
+collector current changes from 5 mA to 16 mA for Statement I : The diamagnetic property depends
+the change in base current from 100 uA and on temperature.
+. . . Statement II : The included magnetic dipole
+200 pA, respectively. The current gain of transistor . . . .
+J moment in a diamagnetic sample is always
+s_ opposite to the magnetizing field.
+(1) 110 (2) 0.9 In the light of given statement, choose the correct
+(3) 210 (4) 9 answer from the options given below:
+Official Ans. by NTA (1) (1) Statement I is incorrect but Statement II is true
+Ans. (1) (2) Both Statement I and Statement IJ are true.
+Sol. Current gain in common emitter transistor (3) Both Statement I and Statement II are false.
+Al A A A (4) Statement I is correct but Statement II is false.
+pa atc __lomA=smA__ mA _ 110 Official Ans. by NTA (1)
+AI, 200HA-100HA 100A Ans. (1)
+35. Ifthe r.m.s. speed of chlorine molecule is 490 m/s | Sol. Conceptual
+at 27° C, the r.m.s. speed of argon molecules at the 38. A wire of resistance 160 © is melted and drawn in
+. . wire of one-fourth of its length. The new resistance
+same temperature will be (Atomic mass of nae Ib
+argon = 39.9u, molecular mass of chlorine = 70.9u) (i) a _ wee (2) 640 2
+(1) 751.7 m/s (2) 451.7 m/s (3) 409 (4) 16Q
+(3) 651.7 m/s (4) 551.7 m/s Official Ans. by NTA (1)
+._ Ans. (1)
+Official Ans. by NTA (3) Sol. Volume = Constant
+Ans. (3) AL = Ae
+AyL = A; —_
+So. Vv, = [ort Var — [Mo .
+VM oo (My
+> v, =1.33x 490 =651.7m/s R =P R —Ple
+1 A, 2 A,
+36. A proton and an a-particle are accelerated from
+tb 2v lav, tential tively. Th Ba = cath Os
+res an .
+| ry | po entials, respec ively e R, AL, 44A,L
+ratio of their de-Broglie wavelength is: 1
+(1) 4:1 (2) 2:1 Ry = 7g Ri = Oe
+(3) 8:1 (4) 16:1 39. Match List I with List I
+|
+omen we ENO
+Ans. (1) | B. | Angular speed (MT ~)
+hhh (ML)
+Sok no JamK  amqav | Moment of Inertia | TV. | (ML'T) |
+mo JamK ‘amqAV | D. | Moment of Inertia | IV. | (ML*T ) .
+Choose the correct answer from the options given
+de. _ m,V, 4, below:
+he m.V.q,_ q, (1) A-II, B-I, C-IV, D-III
+(2) A-IV, B-I, C-III, D-II
+A. {1x2x1_ 1 (3) A-II, B-II, C-I, D-IV
+> dep “V4x4x%2 «4 (4) A-I, B-II, C-I, D-IV
+Official Ans. by NTA (1)
+AIA, =4:1
+— Mpa Ans. (1)
+JEE Exam Solution www.esaral.com 2
+Aw —
+© Sa fa JEE | NEET | Class 8 - 10 Download eSaral APP» acd
+Sol. Spring Constant 42. An engine operating between the boiling and
+-2 freezing points of water will have
+tk) = - — =MT*
+x] 1. efficiency more than 27%
+1
+[o] = = T =T! 2. efficiency less than the efficiency a Carnot
+t
+engine operating between the same two
+40. Three force F; = 10N, F,=8N, F; =6 N are acting
+temperatures.
+on a particle of mass 5 kg. The forces F, and F; are
+. . . . 3. efficiency equal to 27%
+applied perpendicular so that particle remains at
+rest. If the force F, is removed, then the 4. efficiency less than 27%
+acceleration of the particle is: (1) 2, 3 and 4 only (2) 2 and 3 only
+2 2
+(1) 2 ms (2) 0.5 ms (3) 2 and 4 only (4) 1 and 2 only
+(3) 4.8 ms * (4) 7 ms*
+Official Ans. by NTA (3)
+Official Ans. by NTA (1)
+Ans. (3)
+Ans. (1)
+a = | Sok n=(1-22)x100=26.8%
+Sol. Resultant of F, and F, should be opposite to F, on NS | I 373 * eee
+qa- 10 ~2m/s2 43. Given below are two statements:
+8 Statement I: A truck and a car moving with same
+41. A body cools from 80°C to 60°C in 5 minutes. The kinetic energy are brought to rest by applying
+temperature of the surrounding is 20°C. The time it brakes which provide equal retarding forces. Both
+takes to cool from 60°C to 40°C is: come to rest in equal distance.
+25 Statement II : A car moving towards east takes a
+(1) 500 s (2) 3S ;
+turn and moves towards north, the speed remains
+(3) 450 s (4) 420 s unchanged. The acceleration of the car is zero.
+Official Ans. by NTA (1) In the light of given statements, choose the most
+Ans. (1) appropriate answer from the options given below.
+Sol. Rate of cooling a Temperature difference (I) Statement I is correct but Statement II is
+incorrect
+80 — 60 . .
+5 k {70 — 20} --- (1) (2) Statement I is incorrect but Statement II is
+correct
+60 - 40 .
+——— =k [50 — 20] ---- (2) (3) Both Statement I is correct but Statement II are
+t
+incorrect
+At _ 50 (4) Both Statement I is correct but Statement II are
+20 30
+correct
+t= 25 in ~500sec Official Ans. by NTA (1)
+2 Ans. (1)
+= t=500seconds
+JEE Exam Solution www.esaral.com 3
+NU .
+ec Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP» ES
+Sol. Work done = AKE Sol. v=u-+at
+Work done =-FS =0-K V =150—10t
+K
+S== V(3) = 150 — 30 = 120
+Statement 1 — correct VO) = 150 ~ 50= 100
+Statement 2 —> incorrect 120 _ xt] _ 6 >x=5
+100 x 5
+I Ans. (2)
+46. Given below are two statement: one is labelled as
+——v ov Assertion A and the other is labelled as Reason R.
+V, Assertion A : If an electric dipole of dipole
+V moment 30x10° Cm is enclosed by a closed
+oar OW \ surface, the net flux coming out of the surface will
+AV=V,-V, be zero.
+Vv Reason R : Electric dipole consists of two equal
+Velocity is changing > az0 and opposite charges.
+Ans. 1 In the light of above, statements, choose the correct
+. . . . . . answer from the options given below:
+44. A particle is executing Simple Harmonic Motion (1) Both A and R are true and R is the correct
+(SHM). The ratio of potential energy and kinetic explanation of A
+energy of the particle when its displacement is half (2) A is true but R is false
+of its amplitude will be: (3) Both A e R true but R is NOT the correct
+explanation of A
+Q)yts1 Cre (4) A is false but R is true
+(3) 1:4 (4) 1:3 Official Ans. by NTA (1)
+Official Ans. by NTA (4) Ans. (1)
+Ans. (4) Sol. P=30x10°Cm
+A 1 Using Gauss law
+So. x=—,  P.E.=—kx’ Q.
+2 2 d=—" and Q, =0
+K.E l kA? ! kx? “
+.E. = 5 "3 x >o=0
+Statement 1 and Statement 2 are correct.
+PEO x — At Ans. (1)
+K.E 7 A? —x? — 3A2 — 3 47. Given below are two statement : one is labelled as
+Ce] Assertion A and the other is labelled as Reason R.
+Assertion A : EM waves used for optical
+45. A ball is thrown vertically upward with an initial communication have longer wavelengths than that
+velocity of 150 m/s. The ratio of velocity after 3 s of microwave, employed in Radar technology.
+x+] Reason R : Infrared EM waves are more energetic
+and 5s is x The value of x is . than microwaves, (used in Radar)
+In the light of given statements, choose the correct
+Take (g = 10 m/s’). answer from the options given below:
+(1) A is false but R is true
+(1) 6 (2) 5 (2) A is true but R is false
+(3) -5 (4) 10 (3) Both A and R true but R is NOT the correct
+explanation of A
+Official Ans. by NTA (2) (4) Both A and R true and r is the correct
+explanation of A
+Ans. (2) Official Ans. by NTA (1)
+Ans. (1)
+JEE Exam Solution www.esaral.com 4
+Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP» ES
+Sol. Optical communication is performed in the | 50. Given below are two statements :
+frequency range of 1THz to 1000 THz. Statement I : When the frequency of an a.c.
+(Microwave to UV) source in a series LCR circuit increases, the current
+So, EM waves used for optical communication in the circuit first increases, attains a maximum
+have shorter wavelength than that of microwaves value and then decreases.
+used in RADAR. Statement II : In a series LCR circuit, the value of
+AISO, UinrrareD > Umicrowave power factor at resonance is one.
+.. Infrared EM waves are more energetic than In the light of given statements, choose the most
+microwave appropriate answer from the options given below:
+48. A 12.5 eV electron beam is used to bombard (1) Statement I is incorrect but Statement II is true.
+gaseous hydrogen at room temperature. The (2) Both Statement I and Statement II are false.
+number of spectral lines emitiedigyall be: (3) Statement I is correct but Statement IT is false.
+(2 @)1 (4) Both Statement I and Statement IJ are true.
+(3) 3 (4) 4
+Official Ans. by NTA (3) Official Ans. by NTA (4)
+Ans. (3) Ans. (4)
+Sol. According to Bohr’s postulates, an electron makes Sol. Bothistatementgemgrorrect. Theory based.
+jump to higher energy orbital if it absorbs a photon SECTION-B
+of energy equal to difference between the energies | 51. For a certain organ pipe, the first three resonance
+of an excited state and the ground state. Assuming frequencies are in the ratio of 1:3:5 respectively. If
+that collided electron takes energy equal to 10.2 eV the frequency of fifth harmonic is 405 Hz and the
+or 12.09 eV from incoming electron beam (some speed of sound in air is 324 ms" the length of the
+part lost due to collision). The maximum excited organ pipe is m.
+state is n = 3. So, number of spectral lines is ;
+3(3 -1) 4 Official Ans. by NTA (1)
+2 Ans. (1)
+49. The ratio of escape velocity of a planet to the th _ ;
+; . Sol. For 5" harmonic in closed organ pipe,
+escape velocity of earth will be:
+Given : Mass of the planet is 16 times mass of f, _5V ggg 2% 324
+earth and radius of the planet is 4 times the radius Al Al
+of earth. —0=1m
+(1)4:1 (2)2:1
+(3) 1: 2 (4) 1:4 52. For a rolling spherical shell, the ratio of rotational
+Official Ans. by NTA (1) kinetic energy and total kinetic energy is e The
+Ans. (2)
+valueofxis
+Sol. Vescape = ea :
+R Official Ans. by NTA (2)
+_ [2G 6M.) _ [2GM, Ans. (2
+. Vescape for planet = “GR. =2 RR (2)
+= 2(Vescape for Earth)
+JEE Exam Solution www.esaral.com 5
+Aw —
+© Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP» acd
+x x
+@ = v/R
+\) Sol.
+Sol. x x
+Vv
+x x x
+d
+; a =10° m/s
+1/2
+Koo _ 2 3 R dA dr
+Kr 1 1(2 vy at at
+Total = mv. on mR? a
+2 2\3 R db] |BdA
+“ ce - Pr
+x 2 t t
+> -—=- >x=2 5 3
+5 5 =0.4x2xmx2x10~ x10°V
+53. A compass needle oscillates 20 times per minute at ~ L6nHV = 50.24 WV
+a place where the dip is 30° and 30 times per 55. To maintain a speed of 80 km/h by a bus of mass
+— 500 kg on a plane rough road for 4 km distance,
+minute where the dip is 60°. The ratio of total the work done by the engine of the bus will be
+magnetic field due to the earth at two place KJ. [The coefficient of friction between
+4 tyre of bus and road is 0.04].
+respectively is Vx . The value of x is Official Ans. by NTA (784)
+Ans. (784)
+Official Ans. by NTA (243) Sol. For constant speed, WD by engine + WD by
+Ans. (243) friction = 0 [by WET]
+1 WDangine = —WDeysiction = [-umgx]
+Sol. Period of oscillation “By = 0.04 x 500 x 9.8 x 4x 10°
+0 = 784 KJ
+T 1 T, B, cos 0, 56. Acommon example of alpha decay is
+O———— OH = |
+VBcos0 __ T, B, cos, ee U—> 2*Th+,He* +Q
+_, 60/20 _ |B, cos60” _3_ [| B, OMe
+60/30 B, cos30° 2 3B, *U = 238.05060u,
+234
+, fe) _ B, , B, _ 4 _ 4 90 Th = 234.04360u,
+4 3B, B, 93 243 ‘He = 4.00260u,and
+54. A conducting circular loop is placed in a uniform MeV
+magnetic field of 0.4 T with its plane perpendicular lu=931.5 Ce
+to the field. Somehow, the radius of the loop starts .
+expanding at a constant rate of 1 mm/s. The The emensy released (Q) during the alpha decay of
+magnitude of induced emf in the loop at an instant » Uis____— MeV
+when the _ of the loop is 2 cm will be Official Ans. by NTA (4)
+——__— }Y. Ans. (4)
+Official Ans. by NTA (50) Sol. Energy released = (Am ) amu X 931.5 MeV
+Ans. (50) = (my _— Mpp—“Mye)amu x 931.5 MeV
+= (2.0044 x 931.5 MeV = 4.0986 MeV
+JEE Exam Solution www.esaral.com 6
+MY =
+© Sa fa JEE | NEET | Class 8 - 10 Download eSaral APP S acd
+57. The current flowing through a conductor connected 2™ refraction in Ly
+across a source is 2A and 1.2 A at 0°C and 100°C I; > object
+respectively. The current flowing through the I, > image
+conductor at 50°C will be «10° mA.
+u=—40cm f=20cm
+Official Ans. by NTA (15)
+1 11
+Ans. (15) vou ef
+Sol. i,.Ro= i100 Rigo [For same source] ' '
+1
+=]. + __ > FE
+=> 2R,=12R, [1+ 1000] (1) v (40) 20
+_ 8 2
+= 1+ 1000= 3 = 100a= 7 1-1 16-3
+1 v 20 40 120
+=> 50a==
+3 1/3 1
+1 iso Rso _ inRo Vv 120 40
+. iR 2xR . v=40cm
+=> 150 = wre = Ss = 2A 5A
+50 o(1+ 50a) 1+ 3 Correct Answer is 100.
+=15x10?mA 59. Glycerine of density 1.25 x 10° kg m°® is flowing
+through th ical secti f pipe. Th f
+58. Two convex lenses of focal length 20 cm each are SV. PP © area ©
+-section of the pipe at its ends is 10 cm* and
+placed coaxially with a separation of 60 cm __—_ oem ee
+5 cm’ and dr its length i
+between them. The image of the distant object a_<—<_< oo een
+3 Nm”*. The rate of flow of glycerine through th
+formed by the combination is at cm from m yen OF tow of Brycering tmrougnme
+2: 5 3-1 .
+the first lens. pipe isx x 10° m’s . The value of x is .
+Official Ans. by NTA (4
+Official Ans. by NTA (100) icial Ans. by NTA (4)
+Ans. (4
+Ans. (100) ns. (4)
+Sol.
+Sol. f,=20em fy = 20 em °
+A, = 10 cm2
+Ly Lo
+5 cm? = A2
+I, I, V5
+Py
+< 5 <—>
+20cm 40 cm Pi
+<—————> AP = P; — P; =3 N/m’ (given)
+60 cm
+1“ refraction in L,(I;) By continuity eq
+1 1 1 Aw) = Adv
+vou f A, J a)
+“oVpS= eV, oo
+111 ‘A, ?
+v o f
+“ vef
+JEE Exam Solution www.esaral.com 7
+WW om
+e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP B
+By Bernoulli’s eq” 60. 64 identical drops each charged upto potential of
+l 1 10 mV are combined to form a bigger dorp. The
+P,+—pv, =P, +=pv,” . . ;
+2 2 potential of the bigger drop will be mV.
+lo, 3 Official Ans. by NTA (160)
+P, —P, ==p(v; —-v;)
+2 Ans. (160)
+Sol.
+1, AS,
+AP = —p(v, ——V>)
+2 A? q
+1 A,)
+AP = —p|1-| —- | |v;
+2 A,
+s=Saasuioi-( 5) Let q = charge on each drop
+2° 10) | ?
+K
+va-t_.. (1)
+r
+1 3 1 2 . .
+3= 5 x1.25x10°| 1— 4 V> Now for combination of 64 drop
+4 4
+1 3 64x mr = mR’
+3 =—x1.25x10° x—v;
+2 * R=4r
+“Vy, =8* 10° m/s And Q= 64 q
+Potential of bigger drop
+So discharge rate = A, Vv, _KQ_ K64q_ 16 Kq
+=5x 10x 8x 10? RO 4 r
+53 =16x 10mV= 160 mV.
+=4x 10° m’/s
+Correct ans is x= 4 Correct answer iS 160.
+JEE Exam Solution www.esaral.com 8
+

@@ -1,0 +1,431 @@
+’Saral
+_ 7
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP_ B
+FINAL JEE-MAIN EXAMINATION - SEPTEMBER, 2020
+Held On Thursday, 3 September 2020
+TIME : 9: 00 AM to 12 : 00 PM
+1. If the surface area of a cube is increasing at a | 3, Let R, and R, be two relations defined as
+rate of 3.6 cm2/sec, retaining its shape; then the follows. :
+rate of change of its volume (in cm3/sec), when
+the length of a side of the cube is 10 cm, is : R, = {(a, b) € R?: a? + b? © Q} and
+(1) 9 (2) 18 R, = {(a, b) € R?: a2 + b? ¢ Q},
+(3) 10 (4) 20 where Q is the set of all rational numbers. Then:
+Official Ans. by NTA {1) (1) R, is transitive but R, is not transitive
+Sol. < (622) =36=> 120 = 3.6 (2) R, is transitive but R, is not transitive
+t t
+(3) R, and R, are both transitive
+ac =(0.3 (4) Neither R, nor R, is transitive
+t
+Official Ans. by NTA (4)
+dv d_3 da Sol. Let &t+b>eQ&b2+ceeQ
+dt = ae ) =3a rn
+eg. a=2+ 3 &b=2- af
+=3x10x03=9
+aa#+b?=14e€Q
+V2 x?
+2. ‘If the value of the integral J, awe 1s Let c= (1+2,3)
+k b? + c2 = 20 € Q
+6° then k is equal to :
+2 2
+But a +o? = (94/3) +(142V3) ¢Q
+(1) 23-1 (2) 3/2 +1
+for R, Let a2 = 1, b? = 3 & c2 =2
+(3) 32-1 (4) 23 +0 ° N3
+Official Ans. by NTA (1) v+beQ&bt+oreQ
+fire DD a But ey 2
+mak Ny (l-x?)°” 4. Let the latus ractum of the parabola y? = 4x be
+the common chord to the circles C, and C, each
+1/2 dx v2 dx . . ‘
+J, acme View of them having radius 2/5 . Then, the distance
+between the centres of the circles C, and C, is:
+v2 x" «ol 1/2
+J, ape -(sin“! x)! (1) 8 (2) ays
+Let x2 -1=t? > x3 dx =— tdt (3) 12 (4) 8vs
+eo ape eek Official Ans. by NTA (1)
+» § 6 3? 6 V3 6 6
+k=2V3-n
+. 1
+JEE Exam Solution www.esaral.com
+’Saral
+~,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP_ B
+Sol. Length of latus rectum = 4 Sol. First Case: Choose two non-zero digits °C,
+D Now, number of 5-digit numbers containing
+‘\ both digits = 25-2
+/\ aN. Second Case: Choose one non-zero & one zero
+VL as digit 9C,.
+DB =2 Number of 5-digit numbers containg one
+non zero and one zero both = (24 — 1)
+C,B = ,/(C,D)’ —(DB)’ =4 Required prob.
+C\C, = 8 _ (Pa. x(25-2) 4 1c x(24 -1))
+9x104
+5. If jain | Jor aceran "(R)+B00)+C,
++ _ 36x (32-2) +9x(16 1)
+where C is a constant of integration, then the 9x104
+ordered pair (A(x), B(x)) can be :
+_4x30+15 135
+(1) (x=1, vx) (2) (x +1, Vx) 1o* 104
+7. If a AABC has vertices A(—1, 7), B(—7, 1) and
+(3) (x41, Vx) (4) (x-1, —Vx) C(5, —5), then its orthocentre has coordinates:
+Official Ans. by NTA (3) 33
+Sol. Put x = tan? 0 => dx = 2 tan 0 sec?0 dO (1) (3, -3) (2) [-2.2]
+J 9.(2 tan @- sec? 6) dO
+ne)
+2% 3) 3,3) a (3-3)
+I I (By parts)
+Official Ans. by NTA (3)
+_ 29_ 2
+all J ne sae Sol. Let orthocentre is H(x9, yo)
+A(-1, 7)
+=0.tan? 0 — [ (sec? 6-1) do
+= 0(1 + tan? 6) — tan 8+ C Os
+C
+6. The probability that a randomly chosen 5-digit Cr. 1) (5, -5)
+number is made from exactly two digits is : _
+May-Mpc = —1
+1 = 2 ms 7\( 1+5
+() 794 (2) 598 = Yo7 ( + Je
+Xj) tl )\-7-5
+135 134
+(3) 10° (4) 10" => 2x-yot9=0 1... CL)
+and Mpy-Mac = -1
+Official Ans. by NTA (3) a
+. 2
+JEE Exam Solution www.esaral.com
+’Saral
+~ =e
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss
+for y* = 4ax
+Youl\(7-@))__,
+> Xj +7J}\ -1-5 Let A(at,?, 2at,) & B(at,?, 2at,)
+=> xp— 2yy $9 =0 veers (2) fig =— ak
+. . ttt, yty. V3
+Solving equation (1) and (2) we get
+(Xo, Yo) = (3, 3) (Here a=1]
+8. If z,, z, are complex numbers such that
+Re(z,) = |z; — 1], Re(z,) = |z, — 1| and => yy t+yo= 4aV3 = 2v3
+9. The pl hich bisects the line joining th
+ste, a n «flees tee, +) te eu, ta ‘ plane which bisects the line jetting e
+6 points (4, —2, 3) and (2, 4, —1) at right angles
+also passes through the point :
+Wf 2
+1) = 2) -& (1) (4, 0, -1) (2) (4, 0, 1)
+3 2B
+@) @, TT) (4) @, -1, 1)
+1 Official Ans. by NTA (1)
+(3) B (4) 2V3
+Official Ans. by NTA (4)
+Sol. Re(z) = |z - 1| Sol. A B
+(4,-2,3) (2,4,-1)
+P
+=>  x=y¥-l+(y-0" = > 0) (a,B,y)
+PA = PB
+1 1
+=> y=2x-15= 44(x-4] => PA? = PB?
+=> (a-4)+(B+2)?+(~7-3-
+=> a parabola with focus (1, 0) & directrix as
+oo, , ole — 2) + (Bi — Ae Cy + IP
+imaginary axis.
+=> -4a + 12B - 8y =-8
+“Vertex = (5. 0) > x-byt4z=4
+y 1 1
+A(z.) Ix)3 — 3
+2 B(z,) 10. tim 2229) - CN) (40) is equal to :
+xa =, =
+(1,0) ¥ (3a +x)3 —(4x)3
+(0,0)} \(1/2,0)
+1 4
+2\(2\3 2 \3
+ae wy (2)(2) @ (2)
+A(z,) & B(z,) are two points on it such that 3/)/\9 3
+1 1
+slope of AB = tan 6 — B ; 4 1
+3 2\(2)3
+: © (5) (5G)
+(arg (2%) = ¢) 7 anne
+Official Ans. by NTA (1)
+; 3
+JEE Exam Solution www.esaral.com
+’Saral
+~ =e
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss
+Sol. Required limit Official Ans. by NTA (3)
+L = lim (a+2(at+h))'? —@G(a +h))'? 42 -1 1
+h30 (3ata+h)!? —(4(a+h))? Sol C=agjA-|7) 9 ?
+1 —2 -l
+oh? hy
+(3a)'? (+22) ~3ay'*(144) |C| = |adj Aj = +2(0 + 4) + LL — 2) + 1.2, 4)
+‘ a a
+= lim nV ny =48_142
+(4a)? (1 + 2) —(4a)” [1 + *)
+4a a ladj A| = |A2? =9 =9
+X= |A| = 43
+Gaur if
+1/3 14+— |-] 14+—
+= lim! 2 || \__9a2_\ 3a) B = adj C
+hol i (1+*)-(1+2} j 2
+a | [B| = Jadj C| = |CP = 81
+(BY = BH = =
+> 4 81
+-(3)" (2-2) -(3) (2)
+la) (1°1) \4J) \3-12 1 )
+2 F = | 3, 2m
+& 3] (MLW) [ 81
+12. Suppose f(x) is a polynomial of degree four,
+1 il having critical points at —l, 0, 1. If
+3 4) 43 ee
+=| = —|=—= aay T = {x € R| f(x) = f(0)}, then the sum of squares
+4 “3 33 3 of all the elements of T is :
+(1) 6 (2) 8
+_ (8x2)! -3(2)" (3) 4 (4) 2
+(27x9)'? —-3\9 Official Ans. by NTA (3)
+; Sol. f'(x) = x(x + 1) (k-1)=x3-x
+11. Let A be a3 x 3 matrix such that
+> 14 [d f(x) = fx? -x dx
+adj A = a : and xt x?
+1 —2 -l i=" a te
+B = adj (adj A). fx) = £(0)
+Se) =
+If |A] = A and |(B~!)1| = , then the ordered pair,
+(|A|, 4) is equal to : xox
+4 2
+(1) [» 4 (2) (9 x] x? (x2 2) =0
+“9 "81
+x= 0, 0, J/2 > -./2
+1
+(3) (3.4) (4) (3, 81) xy +x,2+x2=0+2+2=4
+. 4
+JEE Exam Solution www.esaral.com
+’Saral
+&,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP_ B
+13. Let a,b,c € R be such that a2 + b2 + c? = 1.
+n 100 2
+S, =—| 2x—+(n-])| -= } | =188
+2n 4n 2 5 5
+If a cos 6 = b cos n+ = ccos O+— .
+n(100 — n+ 1) = 488 x 5
+a n2 — 101In + 488 x 5=0
+where O55. then the angle between the n= 61, 40
+vectors aitbj+ck and bi+cj+ak is : T.=a+(n—1d= 100 2 60
+5 35
+™
+(D5 (2) 0 = 20 —- 24=-4
+™ 21 15. Letx; (1 <1 10) be ten observations of a random
+Qo >
+10 10
+Official Ans. by NTA (1) variable X. If DV, —p)=3 and DV; -py =9
+Sol. cosp=_P-4__ ab+be+ca _ Zab " "
+IpI|q| a? +b? +c? 1 where 0¥ p € R, then the standard deviation of
+these observations is :
+(4 1 |
+=abe| —+—+-—
+a be i f° 5 7
+() yz Qy
+= {cos0 +c0s{ 0+} e0s{ 0+“)
+x 3 3 9 4
+GB) t9 (4) 5
+oo cos+ 2cos(0+m)cos—
+—% 3 Official Ans. by NTA (3)
+abc D(x,-p)’ (=x; -p) F
+=—(cos0—cos@)=0 Sol. Variance= =@1—PY_( H0i-P))
+rn n n
+™
+a _9 ft ) _ 8h
+10 0 100
+14. Ifthe sum of the series
+3 1 4 S.D. = =
+204195 +19 +18 +... upto nh term is 488 “10
+a 3dy + = x2 dy+ : =
+and the n'8 term is negative, then : Lite Day rey dae Sar ay og ale Ha a ae x
+> 1, then y(4) is equal to :
+(1) n' term i 42 (2) 4] 3 3
+nth term is —4= n=
+S () S+Ve (2) Sve
+(3) n't term is —4 (4) n = 60
+°° 1
+Official Ans. by NTA (3) @ +4 da 4) as
+100 98 96 94
+Sol. S=—-+~4+ T4774... .
+5 5 5 5 Official Ans. by NTA (2)
+. 5
+JEE Exam Solution www.esaral.com
+’Saral
+~,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP_ B
+Sol. x3dy + xy dx = x? dy + 2y dx 5 3
+— xX YL
+=> — dy(x3 — x2) = dx (2y — xy) Sol. For ellipse 25 RP =1 (<5)
+-[ay = [A x Let e, is eccentricity of ellipse
+Pty Fx)
+an b2 = 25 (1 —e,”) ....... C1)
+-— —-fny= J A,B © lg, Again for hyperbola
+x x? (x-l
+2 2
+Where A= 1, B= +2, C =-1 a a
+16 pb
+2
+afi ee
+ae ons ae x ce ei Let e, is eccentricity of hyperbola.
+=> y(2)=e s b? = 16(e,2- 1)... (2)
+> -l=@2-1-0+A by (1) & (2)
+‘a X= én2 25(1 — e,2) = 16(e,2 — 1)
+Now e,.e, =1 (given)
+= tny =~ tox 4 la(x—1) + en2 a ;
+x
+2
+=4j : l-e
+Now put x in equation « 25(1 — ¢,2) = | 3 1
+1
+=> iny=—ln4 454 fn3 4002
+° 4 5
+3\ ] or 1-5 a
+ény =fn| — |+—fne
+= my=m(3}+4
+Now distance between foci is 2ae
+3
+=> y= sve 4
+. distance for ellipse = 2 x 5 x 5) 8=a
+17. Let e, and e, be the eccentricities of the ellipse,
+x? y’ a
+ga es and the hyperbola, distance for hyperbola = 2 x 4 x a” 10=8
+ey “. (@, B) = (8, 10)
+1% respectively satisfying ee, = 1. If | 1g, The set of all real values of 4 for which the
+quadratic equations,
+a and B are the distances between the foci of
+2 2 =
+the ellipse and the foci of the hyperbola eet Ux? tax 72-d always hrawel eamaiatly
+respectively, then the ordered pair (a, B) is Ong Tal in the taberval (0, 1) is |
+equal to : (1) (-3, -1) (2) C, 3]
+(1) (8, 10) (2) (8, 12) (3) (0, 2) (4) (2, 4]
+Official Ans. by NTA (2)
+(3) (2. 12 (4) (24, 10| Sol. If exactly one root in (0, 1) then
+3 5
+Official Ans. by NTA (1)
+; 6
+JEE Exam Solution www.esaral.com
+’Saral
+s —
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss
+20. Let p,q, r be three statements such that the truth
+value of (p A q) > (~q v 1) is F. Then the truth
+values of p, q, r are respectively :
+(1) T, 5, T (2) F, T, F
+(3) T, T, F (4) T, T, T
+=>  f(0).f(1) < 0 ,
+Official Ans. by NTA (3)
+> 2(A2 — 42. + 3) < 0 Sol. (p a q) > (-q v 1) = false
+=> 1<Aa<3 when (p A q)=T
+Now for 2X=1, 2x2-4x+2=0 and (~q v 1)=F
+(x-1P?=0,x=1,1 So (p a q)=T is possible when p = q = true
+So both roots doesn't lie between (0, 1) ~ ~q = False (q = true)
+Ae I So (~q v 1) = False is possible if r is false
+Again for 2’ =3 p=T,q=T,r=F
+10x? — 12x +2=0 21. If m arithmetic means (A.Ms) and three
+1 geometric means (G.Ms) are inserted between
+> x=], 5 3 and 243 such that 4 A.M. is equal to 2d
+G.M., then m is equal to 5
+so if one root is 1 then second root lie between (0, 1)
+; Official Ans. by NTA (39)
+so X = 3 is correct.
+r € (1, 3]. Sol. 3, Aj, Ay «ee Ams 243
+19. Ifthe term independent of x in the expansion of
+d= 243-3 240
+3 1Y m+l m+l
+(2x -+} is k, then 18 k is equal to :
+2 3x Now 3, G,, Gy, G3, 243
+(1) 9 (2) 11
+|
+(3) 5 7 943i
+Official Ans. by NTA (4) r= = =3
+9-r Tt
+90 (3.2 1
+Sol. T,,, = C, (2x — es Ay = Gy
+=> at4d=ar
+9-4 Tt
+4 1 ‘ :
+T=, (2) (-£) itr Dan
+a 2 3 344 (| =3()
+m+l1
+For independent of x
+18 -3r=0,r=6 m= 39
+3 6
+» Te, (2) (-) 2h
+2 3 54
+» 18h a 17
+54
+. 7
+JEE Exam Solution www.esaral.com
+’Saral
+~,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss
+22. Ifthe tangent of the curve, y = e* at a point | Sol. Dr's normal to plane
+(c, e°) and the normal to the parabola, y? = 4x
+at the point (1, 2) intersect at the same point on i j k
+the x-axis, then the value of c is ; =!1 1 0 nr,
+—_ =-i+tjt+k
+Official Ans. by NTA (4) 0 1 -l
+dy .
+Sol. y=e> x ex Equation of plane
+x
+-l(x — 1) + l(y — 0) + 1(@-0) =0
+(=) : x-y-z-1=0 vee(1)
+m=| — =€
+dx (c,c°)
+a-l B-0O y-1l  (-0-I1-1)
+Now —7>=— =F OED
+=> Tangent at (c, e°) 1 = il 3
+— ec = ec x-Cc
+y ‘ a-l Bp y-l_1
+it intersect x-axis 1 rf ~y 3
+Put y=0>x=c-l pavs(1)
+aa4pat a2
+Now y? = 4x =%.22(%) eal 7 *
+dx y dx Ga
+3(a+B+ a3{4-142)-s
+= Slope of normal = -1 Dl 37373)
+Equation of normal y — 2 = — I(x — 1)
+24. Let S be the set of all integer solutions,
+v= it 2
+Ar y= 3 Ub TIS VeIneaas (x, y, z), of the system of equations
+Put y=0>x=3 ee) ml ge 0
+Points are same yg 4p 2 = 0
+a BP Bates —~Tx + l4y + 9z =0
+el such that 15 < x? + y2 + z? < 150. Then, the
+23. Let a plane P contain two lines number of elements in the set S is equal to
+F=i+A(i+j), 2 © R and _—
+Official Ans. by NTA (8)
+#=-j+u(j-k), weR
+If Q(a, B, y) is the foot of the perpendicular
+drawn from the point M(1, 0, 1) to P, then
+3(a + B + y) equals i
+Official Ans. by NTA (5)
+; 8
+JEE Exam Solution www.esaral.com
+’Saral
+~ ==,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP_ B
+25. The total number of 3-digit numbers, whose sum
+1 2 5 of digits is 10, is .
+so. 4=|-2 4 1-0 Official Ans. by NTA (54)
+7 149 Sol. Let three digit number is xyz
+Let x=k xty+z=10; x2l,y20z20..... (1)
+=x- =T+ >
+=> Put in (1) & (2) Let T=x-—1—>x=T+1 where T>0
+k —2y +52=0 Put in (1)
+2k + 4y +2=0 T+y+z=9; O0<T<8,0<sy,z<9
+No. of non negative integral solution
+z=0, y=5 = 93-1C,_,— 1 (when T = 9)
+=55-1= 54
+2 X, y, Z are integer
+=> kis even integer
+k ; -
+Now x=k y= > , Z = 0 put in condition
+KY
+issie+(*) +0 < 150
+12 < k? < 120
+=> k=44, 46, +8, +10
+= Number of element in S = 8.
+; 9
+JEE Exam Solution www.esaral.com
+

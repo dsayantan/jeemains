@@ -1,0 +1,340 @@
+\ =
+wSa fa | JEE | NEET | Class 8 - 10 Download eSaral APP [B acd
+FINAL JEE-MAIN EXAMINATION — APRIL, 2019
+Held On Monday 08th APRIL, 2019
+TIME: 2:30 PM To 5:30 PM
+1. Calculate the standard cell potential in(V) of the 2. The major product in the following reaction is :
+cell in which following reaction takes place :
+Fe2+(aq) + Ag+(aq) > Fe3+(aq) + Ag(s) NH,
+Given that N SN
+Bo =x CU J +c
+Ag’ /Ag =x N A .
+H
+Ep pe IV
+5° y NH, N NH,
+3+ =Z
+Fe** /Fe js NCH, ¢v tS
+(1) x + 2y —3z (2)x-z og 2 2) \N 2
+3) x-y (4)x+y-z HN én,
+Official Ans. by NTA (1)
+Sol. Fet2(aq) + Agt(aq) > Fet3(aq) + Ag(s) NH, NHCH,
+Cell reaction N N
+SN SN
+anode : Fet2(aq) + Fe*3(aq) + &© ; 3 if t 4 if tw
+(3) J (4) 2
+Eo. /Fe? =mV t N H
+cathode : Agt (aq) + e8 — Ag(s) ; CH;
+E° Sigg =XW Official Ans. by NTA (2)
+_* Ans. (Bonus)
+= cell standard potential = (m + x)V Sol. because one double bond is missing in all given
+“. to find 'm’; option. So aromaticity is lost in both the ring.
+Fe*? + 2e9-> Fe ; 3. For the following reactions, equilibrium
+E°=yV = A°G=- (2Fy) constants are given :
+Fe+3 + 3e9-> Fe ; S(s) + On(g) = SO,(g); K, = 105?
+2S(s) + 30,(g) = 2S80,(g); K, = 10129
+E,=2zV => A3G=- (Fz) The equilibrium constant for the reaction,
+Fe*2(aq) > Fe*3(aq) + e®; 2S0,(g) + On(g) — 2S0;3(g) is :
+181 154 25 77
+E°=mV = A%G=-(IFm) (1) 10 (2) 10 (3) 10 (4) 10
+° ° Official Ans. by NTA (3)
+ASG=AG° —AG$ = (-2Fy + 3Fz) = -Fm Sol. S(s) + On(g) = SO(g) K, = 10°? ...(1)
+—" = 129
+=> m = (2y — 3z) 2S(s) + 30,(g)—=2S0;(g) K, = 10 ...(2)
+2S0,(g) + On(g)=2S03(g) K; = x
+=> Evy = & + 2y — 3z)V multiplying equation (1) by 2;
+2SO(s) + 202(g)2S0,(g) Kk’ =10'*...3)
+= Substracting (3) from (2); we get
+2SO, (g) +0, (g) ——=2S0,(g);
+Keg = 10029 - 104) = 1025
+JEE Exam Solution www.esaral.com 1
+N —_
+wSa fa JEE | NEET | Class 8 - 10 Download eSaral APP B acd
+4. The ion that has sp3d? hybridization for the | Sol.
+central atom, is :
+O O
+2
+(3) [ICI,} (4) [BrF,T 4
+Official Ans. by NTA (3) [rs
+Sol. Chemical species Hybridisation of 6_H
+central atom zy
+ICI, sp3d
+IF, sp3d3 |
+ICl, sp3d2 OH
+BrF, sp3d Ch
+5. The structure of Nylon-6 is : H
+i |
+(1) (CH,)< —C-N 1 a G I ~ Tautomer on
+tj
+(2) (CH,),-C-N 7. The major product of the following reaction is:
+n
+9 H CH,
+|
+(3) +-C —(CH,), —N
+(1) Cl, /hv
+9 " (2) H,0,A ?
+H
+| | Cl
+(4) fi —(CH,),—N
+n
+Official Ans. by NTA (3) ee CHCl,
+H
+Sol. i | 1 2
+0 LH aw, f (1) (2)
+n Cl Cl
+Nylon-6
+; ee CO,H CHO
+6. The major product of the following reaction is:
+O
+o (1) ‘BuOK (3) (4)
+Cl —@)Cone.H,S0,/4 ”
+Cl Cl
+0 0 Official Ans. by NTA (4)
+CH, CHCI, CHO
+0 Cl,/A H,O
+O Sol. A
+(3) (4) Cl Cl Cl
+Official Ans. by NTA (4)
+JEE Exam Solution www.esaral.com 2
+wSa fa | JEE | NEET | Class 8 - 10 Download eSaral APP-_ BP EG
+8. The percentage composition of carbon by mole H H
+in methane is : NCH, NCHCI,
+(1) 80% (2) 25% (3) 75% (4) 20%
+Official Ans. by NTA (4) (3) (4)
+Sol. CH, CN OH CN OH
+Official Ans. by NTA (1)
+_ 1molatom 100 Sol
+% by mole of carbon = SF otatom * ol. NH, NC
+CHCI, / KOH ( l
+= 20% —_—>
+. . Carbylamine
+9. The IUPAC symbol for the element with atomic OL reaction
+number 119 would be : CN O CN O
+(1) unh (2) uun (3) une (4) uue [rom
+Official Ans. by NTA (4)
+Sol. Symbol Atomic number i
+unh 106 N\
+uun 110 vis
+une 109
+uue 119 NH
+10. The compound that inhibits the growth of | 43, The statement that is INCORRECT about the
+tumors Is : interstitial compounds is :
+(1) cis-[Pd(Cl)2(NH3)o] (1) They have high melting points
+(2) cis-[Pt(Cl),(NH3)q] (2) They are chemically reactive
+(3) trans-[Pt(Cl),(NH3)] (3) They have metallic conductivity
+(4) trans-[Pd(Cl).(NH3),] (4) They are very hard
+Official Ans. by NTA (2) Official Ans. by NTA (2)
+Sol. cis—[PtCl,(NH;),] is used in chemotherapy to Sol. Generally interstitial compounds are chemicaly
+inhibits the growth of tumors. inert.
+11. The covalent alkaline earth metal halide 14. The maximum prescribed concentration of
+(X = Cl, Br, Dis: copper in drinking water is:
+(1)CaX, (2) SrX, (3) BeX, (4) Mex, Oy ° Ol 3 on
+Official Ans. by NTA (G3) Official Ans. by NTA (4)
+Sol. All halides of Be are predominantly Coyglga Sol. The maximum prescribed concentration of Cu
+in nature. in drinking water is 3 ppm.
+12. The major product obtained in the following | 45, The calculated spin-only magnetic moments
+reaction Is : (BM) of the anionic and cationic species of
+NH [Fe(H,O),], and [Fe(CN)¢], respectively, are :
+2 (1) 4.9 and 0 (2) 2.84 and 5.92
+OL (i) CHC1, /KOH (3) O and 4.9 (4) 0 and 5.92
+(ii) Pd/C/H, Official Ans. by NTA (3)
+CN O Sol. Complex is [Fe (H,O),], [Fe(CN)g]
+Complex Configuration No. of | Magnetic
+H H ion unpaired | moment
+HN oH a
+JEE Exam Solution www.esaral.com 3
+\ =
+wSa fa JEE | NEET | Class 8 - 10 Download eSaral APP. BP EG
+16. 0.27 g of a long chain fatty acid was dissolved | 18. 5 moles of an ideal gas at 100 K are allowed
+in 100 cm3 of hexane. 10 mL of this solution to undergo reversible compression till its
+was added dropwise to the surface of water in temperature becomes 200 K.
+a round watch glass. Hexane evaporates and a If Cy = 28 JK-!mol-, calculate AU and ApV for
+monolayer is formed. The distance from edge this process. (R = 8.0 JK-! mol-!]
+to centre of the watch glass is 10 cm. What is (1) AU = 14 kJ; A(pV) = 4. KJ
+the height of the monolayer?
+(2) AU = 14 kJ; A(pV) = 18 kJ
+[Density of fatty acid = 0.9 g cm, m = 3]
+(3) 104 m (4) 10-2 m (4) AU = 14 kJ; A@V) = 0.8 kJ
+Official Ans. by NTA (2) Official Ans. by NTA (1)
+Sol. Radius of watchglass= 10 cm Sol. n= 5; T, = 100 K; T; = 200 K;
+= surface area = mr 3 x (10 cm) Cy = 28 Jmol K; Ideal gas
+= 300 cm?
+mass of fatty acid in 10 ml solution AU = nCyAT
+100.27 mh. = 5 mol x 28 J/mol K x (200 — 100) K
+- “0 = 14,000 J = 14 kJ
+>C,=C, +R = (28 + 8) J/mol K
+0.027 g P
+volume of fatty acid = 0.9¢g/ml = 0.03 cm3 = 36 J/mol K
+=> AH= nC, AT = 5 mol x 36 J/mol K x 100 K
+volume of fatty acid
+‘oht = esse = 18000 J = 18 kJ
+=> Height = surface area of watch glass
+AH = AU + A(PV)
+; ; = A(PV) = AH — AU = (18 - 14) kJ = 4 kJ
+_ 203 em” = 0,001 cm =10° m -™ (
+300 cm 19. Which one of the following alkenes when
+17. Among the following molecules / ions, treated with HCl yields majorly an anti
+i ?
+C2-.N2-,02-,0, Markovnikov product?
+which one is diamagnetic and has the shortest (1) F3C — CH = CH,
+bond length? (2) Cl —- CH = CH,
+(1) CP (2) NZ (3) O, (4) OF (3) CH,0 — CH = CH,
+Official Ans. by NTA (1) (4) H,N — CH = CH,
+a Official Ans. by NTA (1)
+° ° |
+Sp ecies Order behaviour Sol. CF,-CH=CH,—#¢., CF,—-CH- CH,
+|
+4 e¢
+CF; -CH-CH,
+Due to higher e~ withdrawing nature of CF,
+1 group.
+B.O. “Fond length It follow anti markovnikoff product
+JEE Exam Solution www.esaral.com 4
+\ a
+wSa fa | JEE | NEET | Class 8 - 10 Download eSaral APP-_ BP EG
+‘ k k .. | Sol.
+20. For a reaction scheme A—>B—~5C, if
+hemi Hybridisati h
+the rate of formation of B is set to be zero then ybridisation
+the concentration of B is given by : ICI spd Square
+k pyramidal
+1 = 342
+5 planar
+(3) kk,[A] (4) (k, - ky) [A] Ici, Ici;
+Official Ans. by NTA (1) CO
+Cl Cl Cl Cl
+So. A—>5p—©%5¢ \ Lf \ Wa
+I I
+d[B]
+Ta OT KALAI- KIB JS \ Jf \
+Cl Cl Cl Cl
+K, Cl
+> [B] = , JAI . er ;
+K, 23. The major product obtained in the following
+21. Which of the following compounds will show reacioges
+the maximum enol content? CH, O
+(1) CH,COCH,COCH, AAXK Noon,
+(2) CH;COCH, OHC
+(3) CH;COCH,CONH,
+(4) CH,COCH,COOC,H; CH,
+Official Ans. by NTA (1) HC
+Sol. Solution H
+a 1) (2)
+0 0 ai. (
+O O
+CH I! CH I CH, == | ! O ots
+BN METS E38 CH, -C — CH,
+Keto So
+Enol
+Due to intramolecular H-bonding and CH,
+resonance stabilisation enol content is H,C
+maximum H
+— (3) (4)
+22. The correct statement about ICI; and ICI, is O CH,
+O
+(1) ICI; is trigonal bipyramidal and ICI; is
+tetrahedral. Official Ans. by NTA (4)
+1.
+(2) ICl; is square pyramidal and ICI, is So
+CH,
+tetrahedral. CH, O
+(3) ICI; is square pyramidal and ICI, is square OH ADRUDKRDC MeOH
+planar.
+. Intramolecular
+(4) Both are isostructural. aldol condensation
+Official Ans. by NTA (3) 0
+JEE Exam Solution www.esaral.com 5
+N = »
+wSa fra | JEE | NEET | Class 8 - 10 Download eSaral APP BP EY
+24. Fructose and glucose can be distinguished by : | 26. Consider the bcc unit cells of the solids 1 and
+(1) Fehling's test 2 with the position of atoms as shown below.
+2) Barfoed' The radius of atom B is twice that of atom A.
+(2) Barfoed's test The unit cell edge length is 50% more in solid
+(3) Benedict's test 2 than in 1. What is the approximate packing
+(4) Seliwanoff's test efficiency in solid 2?
+Official Ans. by NTA (4)
+Sol. Seliwanoff's test is used to distinguished aldose A 4( 7 A S|) 7
+and ketose group.
+25. If p is the momentum of the fastest electron x
+ejected from a metal surface after the irradiation A A
+of light having wavelength A, then for 1.5 p 4 | 4 |
+A ‘A A ‘A
+momentum of the photoelectron, the
+wavelength of the light should be: Solid 1 Solid 2
+ssume ines nee . of eject (1) 45% (2) 65% (3) 90% (4) 75%
+photoe ectron to e very high 1n comparison Official Ans. by NTA (3)
+to work function)
+[serge +(ee2)
+1 3 Zope XQ Ma | | Zope XQ Mp
+(1) 54 (2) 7 Sol. pf.=\ 3 ya 3
+2 4 3
+a
+(3) 2 (4) 4, 2(r, + tp) = V3a
+3 9
+=> 2(r, + 2r,) = 3a
+Official Ans. by NTA (4) at ta) = V3
+Sol. hv-d=KE = 2/31, =a
+he KE 4, 4 3 4
+=> = KE+o Lx mr, + (81a } 9x—t
+incident => p.f.= 3 3 = 3 = Te
+he 8x33 r3 8x3V3 23
+(S|
+r incident
+T
+2 ‘oi = — =x100 = 90%
+p he he p. efficiency =
+KE=35_ 7) 07> (1) 23
+2m M incident r : : : : :
+27. Polysubstitution is a major drawback in:
+, p’ x(1.5)° _ he (2) (1) Reimer Tiemann reaction
+2m nu (2) Friedel Craft's acylation
+divide (1) and (2) (3) Friedel Craft's alkylation
+x (4) Acetylation of aniline
+(1.5)? = a Official Ans. by NTA (3)
+Sol. In Friedal crafts alkylation product obtained
+, 4d is more activated and hence polysubtitution
+>NN=—
+9 will take place.
+JEE Exam Solution www.esaral.com 6
+\ a
+wSa fa | JEE | NEET | Class 8 - 10 Download eSaral APP [B acd
+28. The Mond process is used for the Z
+(1) extraction of Mo
+(2) Purification of Ni partial y
+pressure
+(3) Purification of Zr and Ti
+(4) Extraction of Zn (2) x
+Official Ans. by NTA (2) WwW
+Sol. Mond's process is used for the purification of (0,0) mole fraction
+Nickel. of water
+29. The strength of 11.2 volume solution of H,O,
+is : [Given that molar mass of H = 1 g mol-! partial
+and O = 16 g mol] pressure
+(1) 13.6% (2) 3.4% Zz
+(3) 34% (4) 1.7% (3) y
+Official Ans. by NTA (2 ~
+feral ADS. OY (2) (0,0) mole fraction
+Sol. Volume strength = 11.2 x molarity = 11.2 of water
+=> molarity = 1M
+=> strength = 34 g/L . Z
+partial
+ob wi 34 100 =3.4% pressure y
+=> = —x =3,
+2 ww * "1000 °
+30. For the solution of the gases w, x, y and z in (4) x
+water at 298K, the Henrys law constants (Kj) w
+are 0.5, 2, 35 and 40 kbar, respectively. The (0,0) mole fraction
+correct plot for the given data is :- .. of water
+Z Official Ans. by NTA (3)
+y
+k D gas
+Sol, P= ky x) 1 —
+partial ° Ni.0 + D sas
+pressure XS w
+n
+(1) =ky 1 ~ = |
+Ni.0 +Naas
+(0,0) mole fraction —-k._
+of water > P= Ka ku X Xn,0
+p = ky) x Xn0 + ky
+JEE Exam Solution www.esaral.com 7
+

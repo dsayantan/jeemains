@@ -1,0 +1,501 @@
+’Saral
+~ —"
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP_ B
+FINAL JEE-MAIN EXAMINATION - SEPTEMBER, 2020
+Held On Sunday, 6 September 2020
+TIME : 9: 00 AM to 12 : 00 PM
+1. A Satellite is in an elliptical orbit around a planet
+P. It is observed that the velocity of the satellite V(t)
+when it is farthest from the planet is 6 times
+less than that when it is closest to the planet. 3V eee ee
+The ratio of distances between the satellite and (1) 2V :
+the planet at closest and farthest points is : ‘
+(1) 1:6 (2)3:4 Ss 10ps 15us
+(3) 1:3 (4) 1:2
+Official Ans. by NTA (1)
+V(t)
+Vena
+Vow <5 (2)
+t
+By angular momentum conservation ae we
+TninVmax = Tmax min oe (i)
+Given Vinin = mx V(t)
+6
+from equation (i) : i
+Tain Vnin l (3) aM
+Tax - V max - 6 i t
+Sus 10us 15us
+Ans. (1)
+2. For the given input voltage waveform V;,,(t),
+the output voltage waveform Vp(t), across the V,(t)
+0
+capacitor is correctly depicted by:
+a AIA
+NTs : t
+ps
+10nF | V,(t) Sus 10ps ISus
+seneees OV nineinia Renee! ienanane |
+0 Sus Official Ans. by NTA (1)
+JEE Exam Solution www.esaral.com 1
+’Saral
+~,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss
+| Q,
+V,, lor | Vad) x, >
+* | iY
+al Ql 00-8 YN 6,
+a A x, BY
+0
+at Eve E,
+w(=va[I-e =
+E, = electric field due to Q,
+at t = 5us _ kQ,
+5x10 x;
+V, (t) =5 J—e 1’xtox10 KO,
+Ei ="
+xX,
+=5 (1 -e°)=2V From diagram
+Now V;, = 0 means discharging
+E, xX,
+ot tan0@ =— =—
+V, (t)=2e 8° =2e BE
+=121V ED *
+Now for next 5 ps x2 « KQ. Ky
+ate *
+Vp (t)=5-3.79e ®¢
+xr _%
+after 5 us again Qx x,
+Vo(t) = 2.79 Volt » 3V
+Most approperiate Ans. (1) Q_®&
+3. Charges Q, and Q, are at points A and B of a Q x,
+right angle triangle OAB (see figure). The QO x
+resultant electric field at point O is 0x,
+perpendicular to the hypotenuse, then Q,/Q, is :
+proportional to : ans: (3) oo. ,
+4. A screw gauge has 50 divisions on its circular
+A scale. The circular scale is 4 units ahead of the
+Q, pitch scale marking, prior to use. Upon one
+complete rotation of the circular scale, a
+x displacement of 0.5 mm is noticed on the pitch
+scale. The nature of zero error involved, and
+Q the least count of the screw gauge, are
+O ax B 2 . .
+2 respectively :
+(1) Negative, 2 um
+4 4 (2) Positive, 10 um
+x x o
+Xx Xo Bs a (4) Positive, 0.1 mm
+JEE Exam Solution www.esaral.com 2
+’Saral
+~,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss
+Sol. Least count of screw gauge
+_ Pitch ‘
+no. of division on circular scale N
+05 0 “3
+= 7 em x m Sol. d
+= 10 um
+Zero error in positive
+Ans. (2)
+
+5. An object of mass m is suspended at the end In uniform magnetic field particle moves in a
+of a massless wire of length L and area of cross- circular path, if the radius of the circular path
+section, A. Young modulus of the material of is 'd', particle will not hit the screen.
+the wire is Y. If the mass is pulled down slightly _—
+its frequency of oscillation along the vertical d ~ qB,
+direction is: ,
+
+1 /YA 1 {YL _ qBod
+(ly f= (2) f=——|-— ="
+2n ¥ mL 2n VmA m
+“. correct option is (2)
+(3) po {mA (4) pot jmL 7. An insect is at the bottom of a hemispherical
+2n\V YL 2nV YA ditch of radius 1 m. It crawls up the ditch but
+Official Ans. by NTA (1) starts slipping after it is at height h from the
+Sol. An elastic wire can be treated as a spring with bottom. If the coefficient of friction between
+YA the ground and the insect is 0.75, then h is :
+ke (g = 10ms~2)
+(1) 0.80 m (2) 0.60 m
+m (3) 0.45 m (4) 0.20 m
+TS2t Official Ans. by NTA (4)
+*.. :
+et Je _1 [YA ee de
+2nVm 2nV mé PO fe
+Ans. (1) Sol. J,
+
+6. A particle of charge q and mass m is moving | AY
+with a velocity —vi(v #0) towards a large
+screen placed in the Y-Z plane at a distance d. f
+If there is a magnetic field B=B,k. the we
+minimum value of v for which the particle will ¥ 0
+not hit the screen is:
+
+qdB, qdB, For balancing mgsinO = f
+() 2m (2) 7 mgsin@ = umgcos0
+tanO =p
+2qdB qdB
+(3) —— (4) 3
+m 3m tan = 4
+Official Ans. by NTA (2)
+JEE Exam Solution www.esaral.com 3
+’Saral
+~,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss
+‘ Sol. For (A)
+RcosO rok 4 Xp
+bs 3
+nh A —
+! 4 r Q *e >A
+d
+h=R-—R cos0
+ik Xp — Xg = (d + 2.5) — (d - 2.5)
+=R-=R| —|=— = 5m
+5) 5
+2n 21
+Ad due to path difference = —(Ax)=—(5)
+h= e =0.2m x 20
+5
+“. correct option is (4) _
+8. A clock has a continuously moving second's 2
+hand of 0.1 m length. The average acceleration At A, Q is ahead of P by path, as wave emitted
+of the tip of the hand (in units of ms~?) is of the by Q reaches before wave emitted by P.
+order of: Total phase difference at A
+(1) 10-3 (2) 10-2
+(3) 104 (4) 10-1 ee ‘ °
+= >—7z (due to P being ahead of Q by 90
+Official Ans. by NTA (1) 2 2 | 8 a by AN)
+Sol. R=0.lm =0
+2n 2
+oT a = 0.105 rad/sec I,=], +1, +2yI, JI, cosAd
+a=@R =1+1+2VIVIcos(0)
+= (0.105)? (0.1) - 4]
+= 0.0011 For C
+=1.1 x 10°
+Lo, - Xg—-Xp=5m
+Average acceleration is of the order of 10-3
+“. correct option is (1) Ad d h diff =" (Ax)
+9. In the figure below, P and Q are two equally ee bale diitierence: = x
+intense coherent sources emitting radiation of
+wavelength 20 m. The separation between P a
+and Q is 5 m and the phase of P is ahead of 20 2,
+that of Q by 90°. A, B and C are three distinct
+points of observation, each equidistant from Total phase difference at C = SB
+the midpoint of PQ. The intensities of radiation 2 2
+at A, B, C will be in the ratio:
+Le =Ut+1+ 2/1, JI, cos(Ad)
+eB
+=1+1+2VIVIcos(x) =0
+For B
+Xp = XQ = 0,
+e-ccssraranenni habs Reaeeeemnaesem fh
+C m
+Ao = 2 (Due to P being ahead of Q by 90°)
+(1)0:1:2 (2)4:1:0
+(3)0:1:4 (4)2:1:0 1
+Official Ans. by NTA (4) I, =141+2VIVi cos 3 2
+JEE Exam Solution www.esaral.com 4
+’Saral
+~,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss
+Iy: Ip: Ie =41: 21:0 E=VB
+=2:1:0
+E_3x10*
+.. correct option is (4) B= 7 = 08 108 =5x10°T
+x
+10. An electron, a doubly ionized helium ion ;
+(He* +) and a proton are having the same kinetic 12. Shown in the figure is a hollow icecream cone
+energy. The relation between their respective (it is open at the top). If its mass is M, radius of
+. x ; its top, R and height, H, then its moment of
+de-Broglie wavelengths i,, 4,,,- and Ap is: Znetia alscur dun wuie daz
+(1) A, <Ap <Ay ion (2) Ag <Aggger = Ap
+DR
+(3) re > Mager > Ap (4) Ap > Ap > Aegon =
+Official Ans. by NTA (4) aD
+h h
+Sol Me ea a
+o" P ,/2m(KE)
+1 cS
+oc LE
+vm vm
+MR? MH?
+mo >Mp>m, (1) ———- (2) —
+2 3
+Matt <Ap <A,
+: 2 M(R? +H’)
+“. correct option is (4) (3) oe (4) ———_ +
+11. Anelectron is moving along + x direction with 3 4
+a velocity of 6 x 10® ms-!. It enters a region of Official Ans. by NTA (1)
+uniform electric field of 300 V/cm pointing
+along + y direction. The magnitude and
+direction of the magnetic field set up in this
+region such that the electron keeps moving
+along the x direction will be: h
+(1) 5 x 10° T, along +z direction H
+(2) 3 x 10+ T, along —z direction dr
+(3) 3 x 10+ T, along +z direction Spl,
+(4) 5 x 10-3 T, along —z direction
+Official Ans. by NTA (1)
+—_—
+R i
+E y
+Sol. | ”
+ey & Ave = mR¢=mR(VH" +R’ |
+B must be in +z axis. dh
+Area of element dA = 2nrdé = = 2ar——
+= 62 cos 0
+V=6x10°i
+E =300j V/cm = 3 x 104 V/m mass of element dm ~_ _,, antl
+ee mRVH? +R? cos0
+gE a qv xB=0
+JEE Exam Solution www.esaral.com 5
+wSaral
+~,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss
+dm = 2Mh tan Odh —-A B
+= RVH? +R? cosd (here r = h tan@) Sol. U =e +
+rez htan 0
+J= dm rr ED Tee dh _ dU _wet _ 13
+flame =| eae F=-“—=-(A(-6r’))+B(-12r")
+2M tan’0
+=> 6A 12B
+cosOR JR? +H? 0-7
+H 274
+[rn’ah = __MEH 1/6
+; 2RH? VR? + H’cos0 6A _1_. (2B
+12B 1° A
+_ MR’HVR’ +H”
+2VR° +H? xH 1/6
+(2) A B
+U r =| — = —-——_ + “0, y al
+MR? A 2B/A 4B°/A°
+a
+13. An AC circuit has R = 100 Q, C = 2 uF and _A2 A? _A?
+- ‘ ; =— + — = —
+L = 80 mH, eonnected in series. The quality 2B 4B. 4B
+factor of the circuit is :
+(1) 0.5 (2) 2 15. Four point masses, each of mass m, are fixed
+(3) 20 (4) 400 at the corners of a square of side ¢. The square
+Official Ans. by NTA (2) . . ?
+is rotating with angular frequency , about an
+Sol. 1 fe 1 [80x 10" axis passing through oneof the corners of the
+Ol. =—,/— >= TD oe
+RVC 100V 2x10 square and parallel to its diagonal, as shown in
+the figure. The angular momentum of the
+= Janae Ce
+100 square about this axis is:
+2
+a
+100
+14. If the potential energy between two molecules
+“2
+— AB a e,
+is given by U=5 ta , then at equilibrium, “
+separation between molecules, and the potential a
+energy are : fe
+BYé Bye 2 -
+1)|—] .0 Nila | eZ
+w (5) © (35) dn
+3 (28)" a? 1 (28)" A? (1) me (2) 3m
+GB) A)” 4B @ A) ” 2B GB) m2ea (4) 4m
+Official Ans. by NTA (3) Official Ans. by NTA (2)
+JEE Exam Solution www.esaral.com 6
+wSaral
+~,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP_ B
+=> 0.05 x 10+!4 J
+oo => 1.4 x 10* kwh
+e o [1 J => 2.778 x 10-7 kwh]
+- £ in Ans. (2)
+ee ew 17. Identify the correct output signal Y in the given
+* oo oe combination of gates (as shown) for the given
+eo e “ inputs A and B.
+Sok aE Ain B
+tN2\ A
+L 2 2 i i i i
+“ ; i ! ! i
+1=m(0) +n] x2+m(V2¢) A : | ! - :
+eo, Pte | EE
+— +2m/ =3m?
+5 i
+Angular momentum L = Io PE | :
+= : t
+Sani 5 10. 15 20
+16. You are given that Mass of {Li = 7.0160 u,
+Mass of }He = 4.0026 u . .
+and Mass of |H = 1.0079 u.
+1
+When 20 g of {Li is converted into }He by () st
+proton capture, the energy liberated, (in kWh), 5 10 15 20
+is: [Mass of nudeon = 1 GeV/c?]
+(1) 8 x 106 (2) 1.33 x 106 .
+(3) 6.82 x 105 (4) 4.5 x 105
+Official Ans. by NTA (2) (2) |
+Sol. iLi+; H2(3He) tt
+5 10 15 20
+Am => [m,, +m, ]-2[Mu. |
+Energy released in | reaction > Amc. ; ; ; ;
+In use of 7.016 u Li energy is Amc?
+Amc’ (3)
+In use of 1gm Li energy is —___ ! i—> {
+. ey My; 5 10 15 20
+. Amc?
+In use of 20 gm energy is ee . .
+Li ' ' ' '
+[ (7.016 + 1.0079) -2x 4.0026 Ju xc? (4) ! |
+=> A a t '
+7.016 x1.6x10™™ em oa 5 10 15 20 t
+0.0187 1.6 x 107"? «10° Official Ans. by NTA (3)
+= 24 x202M | Joule
+7.016x1.6x 10“ gm
+JEE Exam Solution www.esaral.com 7
+wSaral
+~,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss
+Sol. Total degree of freedom = 3 + 2 =5
+B a nfRT | 5RT
+U=—_ >
+2 2
+Sol. A x
+C 2
+yoools+-= 31425
+Cy f 55
+y=AB=A+B=A+B Ans. (4)
+19. A point like object is placed at a distance of
+1m in front of a convex lens of focal length
+1 I 1 0.5 m. A plane mirror is placed at a distance of
+A 0 0 0 0 0 0 2 m behind the lens. The position and nature
+B ee of the final image formed by the system is :
+Po 0 ra 0 | 0 iH (1) 1 m from the mirror, virtual
+y tote (2) 1 m from the mirror, real
+y=A+B | | (3) 2.6 m from the mirror, real
+| | | | | | | | (4) 2.6 m from the mirror, virtual
+Po Official Ans. by NTA (1,4)
+Im Im lm Im
+18. Molecules of an ideal gas are known to have Sal. <
+three translational degrees of freedom and two f= 0.5m Mirror
+tational d f freedom. Th i
+Di Object is at 2f. So image will also be at '2f.
+maintained at a temperature of T. The total (l,)
+internal energy, U of a mole of this gas, and v . . .
+Image of I, will be 1m behind mirror.
+on ie. >I,
+the value of Y ol given, respectively, by: Now I, will be object for lens.
+.u>-—3m
+5 6 f> +0.5 m
+(1) U==RT and 15
+2 1 1.1
+7 v f ou
+(2) U = 5RT and y=7
+5
+1 1
+>— +—
+6 10.5 -3
+(3) U = 5RT and Y=7
+2 3
+— 3 => 0.6m
+U= Rt =
+ry = 3 ane. y= 5 So total distance from mirror > 2 + 0.6
+Official Ans. by NTA (4) => 2.6 m and real image
+Ans. (3)
+JEE Exam Solution www.esaral.com 8
+wSaral
+~,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss
+20. A sound source S is moving along a straight
+track with speed v, and is emitting sound of Fo iccrvea =( =)
+frequency vo (see figure). An observer is Young ~ VCOS O
+standing at a finite distance, at the point O, from initially 6 will be less => cos® more
+the track. The time variation of frequency heard ”. fopserved More, then it will decrease.
+by the observer is best represented by : ”. Ans. (4)
+(to represents the instant when the distance | 21, A part of a complete circuit is shown in the
+between the source and observer is minimum) figure. At some instant, the value of current I
+is 1 A and it is decreasing at a rate of 102A s-.
+. ; The value of the potential difference Vp — Vo
+V, iE erncscenl xeun (in volts) at that instant, is.
+L=50mH _
+(1) } I R=20
+7 P 30V Q
+Official Ans. by NTA (33.00)
+, | Q
+Sol. P
+Vo aa es eee te eee
+(2) iat
+: dt
+t, t Vp-52>30+2x1=VOQ
+Vp = Vo = 33 volt
+y Ans. 33.00
+22. Two bodies of the same mass are moving with
+Vo copeneernie pereeerenn the same speed, but in different directions in a
+plane. They have a completely inelastic
+(3) collision and move together thereafter with a
+: final speed which is half of their initial speed.
+° : The angle between the initial velocities of the
+two bodies (in degree) is.
+Vv Official Ans. by NTA (120.00)
+Vy fevneneeeeneneens Meee
+Vo
+(4)
+0 2m
+t
+" ‘ Sol. 8 v2
+Official Ans. by NTA (4) Vo
+“a
+af . Momentum conservation along x
+ool, “Ne 2mv, cos0 = 2m
+Vv
+JEE Exam Solution www.esaral.com 9
+’Saral
+~,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss
+1 6 2
+cos§ =— p=—M D°
+2 ™
+8 = 60 taking log
+Angle is 20 = 120 6
+Ans. 120.00 tnp= eo( ©) + ena simp
+23. Suppose that intensity of a laser is a
+Differentiates
+315 W/m “. p « ‘
+1 . The rms electric field, in units dp dM d(D)
+— =0+— -3——
+of V/m associated with this source is close to p M D
+the nearest integer is for maximum error
+(Ey = 8.86 x 10-12 C2 Nm; c = 3 x 108 ms~!)
+; dp dM 3dD
+Official Ans. by NTA (275.00) 100 x — =— x 100 +—— x 100
+p M D
+Sol. I= <)E?,,C “8+ a
+= 10.5 %
+2 __I 1050
+Evns ~ E, Cc rr so x = 1050.00
+315 1 25. Initially a gas of diatomic molecules is
+~ me x6 contained in a cylinder of volume V, at a
+. pressure P, and temperature 250 K. Assuming
+4x 315 1 that 25% of the molecules get dissociated
+= Ane «310° causing a change in number of moles. The
+0
+pressure of the resulting gas at temperature
+4x315x9x10° 2000 K, when contained in a volume 2V, is
+~ 3x108 given by P,. The ratio P,/P, is.
+; Official Ans. by NTA (5.00)
+Eis = 4% 315 x 30 Sol. PV =nRT
+Enns = 9 /315x30 PV, =nR 250
+= 194.42 5n
+Ans. 194.00 P, (2V,) =~ Rx 2000
+24. The density of a solid metal sphere is Divide
+determined by measuring its mass and its
+diameter. The maximum error in the density PB _ 4x250
+Y 2P, 5x2000
+of the sphere is _*_ |g. If the relative errors
+100 P 1
+ai
+in measuring the mass and the diameter are P, 5
+6.0% and 1.5% respectively, the value of x is .
+Official Ans. by NTA (1050.00) Pi 5
+P,
+a _ —
+So PT py Ans. 5.00
+ae| =
+3 [ 2
+JEE Exam Solution www.esaral.com 10
+

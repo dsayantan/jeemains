@@ -1,0 +1,389 @@
+wSaral
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP [> acd
+FINAL JEE-MAIN EXAMINATION - JULY, 2022
+Held On Monday 25 July,2022
+TIME :3:00 PM to 6:00 PM
+SECTION-A 3. A drop of liquid of density p is floating half
+1. In AM modulation, a signal is modulated ona ; ; . ;
+carrier wave such that maximum and immersed in a liquid of density o and surface
+minimum amplitude are found to be 6V and tension 7.5 x 10+ Nem !. The radius of drop
+2V respectively. The modulation index is in cm will be : (Take : g = 10 m/s?)
+(A) 100% (B) 80%
+(C) 60% (D) 50% 1s 1s
+Official Ans. by NTA (D) A) >= B) >=
+Ans. (D) “) p-o ) Ip-s
+Sol. modulation index = Vax = Vin. 100%
+Vinax + Vinin, 3 3
+6-2 (©) 2 p—-o (D) 20./2p—o
+= ——x100% = 50%
+6+2 -
+2. Theelectric current in a circular coil of 2 turns Official Ans. by NTA (A)
+produces a magnetic induction B, at its centre. Ans. (A)
+The coil is unwound and is rewound into a
+circular coil of 5 turns and the same current
+produces a magnetic induction B, at its centre. E+E
+b T
+B,
+The ratio of Ris: ax
+1 _.. ——_, .....
+5 25 Sol. ae 7
+(A) 5 (B) >
+mg
+5 25
+(C3 (D) 5
+Official Ans. by NTA (B) Boyant force + surace tension = mg
+Ans. (B)
+_ Nbol Vv _
+Sol. B= OR O58 + 2mRT =pVg
+BK N,Mol
+1~ 2R _
+anRT = CP—9).4 oR sg. [v—Sa*]
+For N, =5 2 3 3
+. . N, xR,
+Radius of coil = R, = “NK ; :
+2 = _ -
+Ro= 3T + RE 3x7.5xl0~N-m
+_ Nib (2p—o)g \  (2p-o)x10
+B,= R,
+B,_N, Ri Na No B, 25 R= ee ne =
+B, N,R, N, N,? B, 4 ~ 20/(2p-0) ™> J2p-o &™
+JEE Exam Solution www.esaral.com 1
+wSaral
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP [> ES
+4. Two billiard balls of mass 0.05 kg each moving | So]. Let addition force required is = f
+in opposite directions with 10 ms“! collide and
+rebound with the same speed. If the time F+5i-6i1+ 7j - 8] =0
+duration of contact is t= 0.005 s, then what is - on ae
+the force exerted on the ball due to each other? F=i+j,|F|=v2
+(A) 100 N (B) 200 N '
+component
+(C) 300 N (D) 400 N Angle with x-axis: tan 0 = — “7
+Official Ans. by NTA (B) P
+Ans. (B) @=45°
+m= 0.05 kg m= 0.05 kg 6. | Capacitance of an isolated conducting sphere
+10 m/s of radius R, becomes n times when it is
+10 m/s enclosed by a concentric conducting sphere
+Sol. of radius R, connected to earth. The ratio of
+10 <€ ) C Frau R,
+their radii R. iS:
+1
+Change in momentum of any one ball
+[Ab] = 2x 0.05 x10 n 2n
+. (A) n-l (B) 2n+l1
+| AP | = 1
+5 n+l 2n+1
+le, _ | AP | (C) a (D) a
+At
+F = 200N Official Ans. by NTA (A)
+5. Fora free body diagram shown in the figure, Ans. (A)
+the four forces are applied in (ieend y' Sol. Capacitance of isolated Conducting sphere
+directions. What additional force must be Ane R
+applied and at what angle with positive x-axis ~ TEN —
+so that the net acceleration of body is zero? By enclosing inside another sphere of radius
+y ton R ; 4ne,R,R,
+t =p py
+» hew capacitance = (RR )
+6N 5N 4ne,R,R
+x Given: (R,-R) =nx4re,R,
+8N R,
+- —&_.,4_*% -n
+(A) J2 N, 45° (B) 2 N, 135° (R, -R,) Rena)
+2 R,
+——N ° °
+(C) Bo? 30 (D) 2.N, 45
+Official Ans. by NTA (A) R,_ nee a R, on
+Ans. (A) >R, R, ~R, (n-l
+JEE Exam Solution www.esaral.com 2
+wSaral
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP [> ES
+7. The ratio of wavelengths of proton and Applying lens formula
+deuteron accelerated by potential V, and V , is 1 11 1 210
+1:/2 . Then, the ratio of V, to V, will be 01D 24 f ~ fF
+(A) 1:1 (B) J2:1 Upon putting the glass slab, shift of image 1s
+(C) 2:1 (D) 4:1 1) 1
+. Ax =t} 1-— |=~—cm
+Official Ans. by NTA (D) u} 3
+Ans. (D)
+Sol. Kinetic energy gained by a charged particle Now v = 12 _1 >> om
+accelerated by a potential V is qV 3 3
+KE=qV Again apply lens formula
+2 1 1 1 210
+Po _ re ed
+= om WV = p=v2mqVv 0.12 u f 24
+h Solving u=-—5.6m
+h ; .
+_— = Thus shift of object is
+p=-, thus J
+i v2mav 5.6- 2.4 =3.2m
+4 7,V 9. Light wave traveling in air along x-direction
+now 5. = vy is given by E, = 540 sin x x 10*(x —ct) Vm".
+° _ Then, the peak value of magnetic field of wave
+' ay Vv will be (Given c = 3 x 108 ms")
+> 57 KA = yin (A) 18 x 107 T (B) 54x 107T
+, ‘ (C) 54x 10° T (D) 18 x 10° T
+8. For an object placed at a distance 2.4m from a Official Ans. by NTA (A)
+lens, a sharp focused image is observed on a Ans. (A)
+screen placed at a distance 12 cm from the lens. | Sol. E, = 540 sin x x 10*(x — ct) Vm!
+A glass plate of refractive index 1.5 and E, = 540 Vm"!
+thickness 1 cm is introduced between lens and E 540
+0 _ -7
+screen such that the glass plate plane faces B,= © = 3xl08 =18x10°T
+parallel to the screen. By what distance should 10. Wh Ik th h Id
+the object be shifted so that a sharp focused ° “n you wa t nous a meta ctector
+. . . carrying a metal object in your pocket, it raises
+image is observed again on the screen?
+(A) 0.8m (B) 3.2m an alarm. This phenomenon works on
+(C) 1.2m (D) 5.6m (A) Electromagnetic induction
+Official Ans. by NTA (B) (B) Resonance in ac circuits
+Ans. (B) (C) Mutual induction in ac circuits
+(D) interference of electromagnetic waves
+8
+Official Ans. by NTA (B)
+Ans. (B)
+Sol. Sol. Metal detector works on the principle of
+O; transmitting an electromagnetic signal and
+analyses a return signal from the target. So it
+i - Screen works on the principle of resonance in AC
+2.4m 12 cm oni
+circuit.
+JEE Exam Solution www.esaral.com 3
+‘Saral
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP [> ES
+11. An electron with energy 0.1 keV moves at | 13. The length of a seconds pendulum at a height
+right angle to the earth's magnetic field of h = 2R from earth surface will be:
+1 x 10¢ Wbm”. The frequency of revolution (Given: R=Radius of earth and acceleration due
+of the electron will be to gravity at the surface of earth g = 1’m/s”)
+(Take mass of electron = 9.0 x 10-7! kg) 2 4
+(A) 1.6 x 10° Hz (B) 5.6 x 10° Hz (A) 9" (B) 9”
+(C) 2.8 x 10° Hz (D) 1.8 x 10° Hz
+Official Ans. by NTA (C) (c) 3m (D) +m
+Ans. (C) 9 9
+1B Official Ans. by NTA (D)
+Sol. f= T = onm Ans. (D)
+2
+16x10 x10 . Sol. tan fe gi- OM 8 _@
+~ onx9x107! — 2.8x10 Hz g£ 9R 9 9
+12. A current of 15 mA flows in the circuit as L
+shown in figure. The value of potential 2= 2n —
+difference between the points A and B will be
+10 kQ > l= mLx3 > L=5m
+1
+14. Sound travels in a mixture of two moles of
+5k helium and n moles of hydrogen. If rms speed
+of gas molecules in the mixture is ./2 times
+the speed of sound, then the value of n will be
+io (A) 1 (B) 2
+(C)3 (D) 4
+IsmA | Official Ans. by NTA (B)
+5k<Q «6A OB Ans. (B)
+(A) 50V (B) 75V Sol _ [yRT
+(C) 150V (D) 275V ONS Vg
+Official Ans. by NTA (D)
+Ans. (D) a
+Sol. = M
+i, 10kQ wen ft et yl _ 3
+Vm V3 V2 73 27°79
+5 kQ Y= 1+
+i=15mA ™
+f = 2x3+nx5S  6+nx5
+10 kQ mix. n+2 ~ (n+2)
+Flom | _ 4 2+2) _ 6+5n+2n+4
+5 kQ A B 6 4nxds 6+5n
+5 _ in+10 _ 3
+Tp y5 <LomA = 5mA y= 6+5n ~ 2
+V, —5i-10i, - 10i= V, 14n + 20= 18+ 15n
+V,-V, =75 +50 + 150= 275 V n=2
+JEE Exam Solution www.esaral.com 4
+wSaral
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP [> ES
+15. Let n, is the efficiency of an engine at
+T, = 447°C and T, = 147°C while n, is the - 16)
+efficiency at T, = 947°C and T, = 47°C. The change = 2% —8x100= 22 100
+&
+ratio a. will be : _9
+No = —x100 =~— 36%
+(A) 0.41 (B) 0.56 25
+(C) 0.73 (D) 0.70 Hence % decrease in the weight = 36%
+Official Ans. by NTA (B) 17. A bag of sand of mass 9.8 kg is suspended by
+Ans. (B) arope. A bullet of 200 g travelling with speed
+T 4 . . .
+Sol. Efficiency n = !- 7 10 ms gets embedded in it, then loss of kinetic
+H energy will be
+n _,_147+273 _ ,_ 420 (A) 4.9 J (B) 9.8 J
+447+273 ~—- 720 (C) 14.7 (D) 19.6 J
+_ 300 Official Ans. by NTA (B)
+"720 Ans. (B)
+“4 47+273 1 320 Sol. P.=P, (no any external force)
+"94742731220 0.2x 10=10xv
+_ 900 v =0.2 m/sec
+"1220 ; '
+7 2 2
+ny, _ 300, 1220122 Loss in K.E. = 5x (0.2)x10 ~ 5 %10(0.2)
+nH, +720 900 72x3
+1
+= —x10x(0.2)|10—0.2
+*h 0.56 710% 0.2)|
+* 9.83
+16. An object is taken to a height above the surface a
+5 18. A ball is projected from the ground with a
+of earth at a distance 4 R from the centre of speed 15 ms“ at an angle 0 with horizontal so
+the earth. Where radius of earth. R = 6400 km. that its range and maximum height are equal,
+The percentage decrease in the weight of the then'tan 0' will be equal to
+object will be ' '
+(A) 36% (B) 50% (A) — (B) =
+(C) 64% (D) 25% 4 2
+Official Ans. by NTA (A) (C) 2 (D) 4
+Ans. (A) Official Ans. by NTA (D)
+a rs Ans. (D)
+RA Sol. R=H
+SR/4 oN
+Sol.
+2
+¥ 2v, XV, _Yy
+g 2g
+sg g___ 16g Vy usin@
+/ ey iy 35 V,= qs ucos @= 4
+1+— 1+—
+R 4 tan 0=4
+JEE Exam Solution www.esaral.com 5
+wSaral
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP [> ES
+19. The maximum error in the measurement of SECTION-B
+resistance, current and time for which current
+flows in an electrical circuit are 1%, 2% and3% | 1. | A particle is moving in a straight line such that
+respectively. The maximum percentage error in its velocity is increasing at 5 ms"! per meter.
+the detection of the dissipated heat will be: The acceleration of the particle is ms
+(A) 2 (B)4 ; . os
+(C)6 (D) 8 at a point where its velocity is 20 ms".
+Official Ans. by NTA (D) Official Ans. by NTA (100)
+Ans. (D)
+Sol. E, = PRxt Ans. (100)
+BE 8100 =e 100+ AR x 10048 x10 dv
+E I R T Sol, — =5
+=2x2+14+3=8 ds
+20. Hydrogen atom from excited state comes to
+the ground by emitting a photon of wavelength a=v dv = 20 x 5 = 100 m/sec?
+i. The value of principal quantum number 'n' ds
+of the excited state will be :
+(R : Rydberg constant) 2. Three identical spheres each of mass M are
+YR XR placed at the corners of a right angled triangle
+(A) V r-1 (B) VAR-1 with mutually perpendicular sides equal to 3 m
+x AR? each. Taking point of intersection of mutually
+(C) VOR -1 (D) VaR-1 perpendicular sides as origin, the magnitude
+Official Ans. by NTA (B) of position vector of centre of mass of the
+Ans. (B) system will be x m. The value of x is
+p= Rh a) Official Ans. by NTA (2)
+n 2
+n
+n=n Ans. (2)
+Sol. be —E,
+E, = =Reh (1) 3 313
+(1) Sol.
+(0, 0° 3 — ¥ G0)
+-Rch Rch _ he
+———_ 4+ —— = —
+(ny 1 oA
+_R 1 _ M(0i+0j)+M@Gi) + MQG))
+> + R =—_ Toom = a vo
+n A 3M
+1 R
+Re Tog =H J
+AR-1 R =
+a = ae Tom | = V2 =Vx
+> AR PAR x=?
+m= aR-1 7 77 Var=1
+JEE Exam Solution www.esaral.com 6
+wSaral
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP [> ES
+3. A block of ice of mass 120 g at temperature | 5. _—- Ina potentiometer arrangement, a cell of emf
+0°C is put in 300 gm of water at 25°C. The xg 1.20 V gives a balance point at 36 cm length
+Fi it the t t f th t of wire. This cell is now replaced by another
+or Tee mens as the kempera ue on tie Water cell of emf 1.80 V. The difference in balancing
+reaches 0°C. The value of x is length of potentiometer wire in above
+[Use: Specific heat capacity of water = 4200 conditions will be cm.
+Jkg"K"', Latent heat of ice = 3.5 x 10° Jkg™] Official Ans. by NTA (18)
+Official Ans. by NTA (90) Ans. (18)
+Ans. (90) Sol. 1.2 = (Potential Gradient) x 36
+ns. 1.8 = (Potential Gradient) x x
+Sol. Energy released by water On dividing, we get
+= 0.3 x 25 x 4200 = 31500 J 2 36
+let m kg ice melts 30x
+m x 3.5 x 10° = 31500 x=18x3=54cm
+5 Hence difference = 54 —- 36 = 18 cm
+m= 31500x107 = 9000 x 10> 6. | Twoideal diodes are connected in the network
+3.5 as shown in figure. The equivalent resistance
+m = 0.09 kg = 90 gm between AandBis ss Q)..
+x = 90
+4. 3 is the ratio of energies of photons N \R
+A B
+produced due to transition of an electron of 0
+hydrogen atom from its
+a: . 202 15Q
+(i) third permitted energy level to the second
+level and
+(ii) the highest permitted energy level to the Official Ans. by NTA (25)
+second permitted level. Ans. (25)
+The value of x will be cae
+Official Ans. by NTA (5) A
+Ans. (5)
+1365-3) iil 6 202 B
+So. —\2 3 7_-* . 4 9_ Xx + -
+I. x+4 lo x+4
+13.6{ 0| 1 - og
+5X The forward biased diode will conduct while
+9 x+4 the reverse biased will not
+5x + 20 = 9x eo Www
+A 10Q 15Q B
+4x = 20 “. Equivalent resistance = 10 + 15 = 250
+x=5
+JEE Exam Solution www.esaral.com 7
+wSaral
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP [> ES
+7. Two waves executing simple harmonic motion | 9. | A convex lens of focal length 20 cm is placed
+travelling in the same direction with same in front of convex mirror with principal axis
+amplitude and frequency are superimposed. coinciding each other. The distance between
+. . the lens and mirror is 10 cm. A point object is
+The resultant amplitude is equal to the , . .
+placed on principal axis at a distance of 60 cm
+3 times of amplitude of individual motions. from the convex lens. The image formed by
+The phase difference between the two motions combination coincides the object itself. The
+is (degree) focal length of the convex mirror is cm.
+Official Ans. by NTA (60) Official Ans. by NTA (10)
+Ans. (10)
+Ans. (60) Sol
+Sol. A esuttant = V AY + A} + 2A,A, cos
+=> V3A=/A?+A?+2A’cosd C
+<——_— <—_— EE
+=> 3A° =2A’ +2A’ cosd 60cm 10cm 20cm
+1 f=20cm
+=> coso= 2 For lens
+“. 0 = 60° 1o1it
+.. Phase difference = 60 degree vou f
+8. Two parallel plate capacitors of capacity C and 1 1 1 1 11
+3C are connected in parallel combination and = I (-60) 20 e020
+charged to a potential difference 18V. The v=30cm
+battery is then disconnected and the space For final image to be formed on the object itself,
+between the plates of the capacitor of capacity after refraction from lens the ray should meet
+C is completely filled with a material of the mirror perpendicularly and the image by
+dielectric constant 9. The final potential lens should be on the centre of curvature of
+difference across the combination of capacitors mirror
+will be V R=30-10=20cm
+Official Ans. by NTA (6 Focal length of mirror = R/2 = 10 cm
+feral Ans. DY (6) 10. Magnetic flux (in weber) in a closed circuit of
+Ans. (6) resistance 20 Q varies with time t(s)
+as = 8t? - 9t +5. The magnitude of the
+C inducedcurrent at t= 0.25 s will be
+mA Official Ans. by NTA (250)
+Ans. (250)
+Sol. $= 8t?-9t+5
+Sol. 3C 4
+emf = 4? =—(16t—9)
+18V
+At t=0.25s
+Initial charge on C = 18 CV Emf = —[(16 x 0.25)-9] =5V
+initial charge on 3C = 54. CV Current = —p™t_ - 2V
+Let final common potential difference = V' Resistance 200
+9CV' + 3CV' = 18CV + 54CV _1, 1000 —950mA
+=> 12CV'=72CV => V'=6V 4 4
+JEE Exam Solution www.esaral.com 8
+

@@ -1,0 +1,387 @@
+wSaral
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP > gs
+FINAL JEE-MAIN EXAMINATION - JULY, 2022
+Held On Monday 25 July,2022
+TIME :9:00 AM to 12:00 NOON
+SECTION-A 3. A person moved from A to B on a circular path as
+; shown in figure. If the distance travelled by him is
+1. If momentum [P], area [A] and time [T] are taken 60 m, then the magnitude of displacement would
+as fundamental quantities, then the dimensional be : (Given cos135° = - 0.7)
+formula for coefficient of viscosity is : B
+(A) [P Av T’] (B) [PAT"] \)
+- A
+(C) [P A‘ T] (D) [P A’ T"]
+Official Ans. by NTA (A)
+(C) 19m (D) 40 m
+Sol. Viscosity = pascal.second Official Ans. by NTA (B)
+P* AY T?=[M' L1 T"] Ans. (B)
+ML rp pry = M'L Te! Sol. d=R0
+M*L***?Y TT _ M! L! T! 60 _ (=|
+4
+= +2y=-1 -x+z=-
+X=1 xt+2y=-l -x+z=-l 60x40
+y=-l 3m T
+z=0 Displacement = ./R* + R* —2R’ cos135
+Viscosity = P'A'T° = hr OR? (-0.7)
+2. Which of the following physical quantities have 5
+lz aw? 80
+the same dimensions ? = V3.4R? = s4{ |
+(A) Electric displacement (D) and surface charge ~47m
+density 4. A body of mass 0.5 kg travels on straight line path
+with velocity v = (3x* + 4)m/s. The net workdone
+(B) Displacement current and electric field by the force during its displacement from x = 0 to
+(C) Current density and surface charge density x=2mis:
+(D) Electric potential and energy (A) 64] (B) 60 J
+. (C) 120J (D) 128 J
+Official Ans. by NTA (A) Official Ans. by NTA (B)
+Ans. (A) Ans. (B)
+= 2302 = ~ ya
+Sol. Electric displacement Sol vi=3(0)+4=4 = x=0
+. . vp = 3(2) +4 ~ x=2
+D =€0 E = 16
+1 2 2
+o W =AK =—m(16° —4
+lle. #)-«.2| sm(ie 4)
+€o
+1 dL o56~16)
+[D] =[o] 22
+— Surface change density = o. = “ = 60J
+JEE Exam Solution www.esaral.com 1
+wSaral ,
+JEE | NEET | Clas 8 - 10 Download eSaral APP |B es
+5. A solid cylinder and a solid sphere, having same | 7. A certain amount of gas of volume V at 27°C
+mass M and radius R, roll down the same inclined temperature and pressure 2 x 10’ Nm” expands
+plane from top without slipping. They start from isothermally until its volume gets doubled. Later it
+rest. The ratio of velocity of the solid cylinder to expands adiabatically until its volume gets
+that of the solid sphere, with which they reach the redoubled. The final pressure of the gas will be
+ground, will be : (Use y = 1.5)
+(A) 3.536 x 10° Pa (B) 3.536 x 10° Pa
+5 4 6 ;
+z z 25 x a 25 x a
+(A) 3 (B) 5 (C) 1.25 x 10° P (D) 1.25 x 10° P
+Official Ans. by NTA (B)
+1
+(C) i (D) fe Ans. (B)
+5 15 Sol 7
+ol. =P, =2x10 Pa
+Official Ans. by NTA (D)
+PLV; = PoV>
+Ans. (D) : .
+Since V, = 2V, Hence P; = P,/2 (isothermal
+Sol V= _ 2gH expansion)
+\ 1+k?/R? 7
+P, =1x10'Pa
+Vevi 1+k?/R?
+cylinder _ ( . . sphere P, (V, y’ = P, (2V, yy
+Vephere (l+k /R Jeytinder 1x] 0”
+x
+P, = =3.536x 10°
+_ fie2/5_ [702 _ fia 3515 *
+1+1/2 5 3 15 8. Following statements are given :
+6. Three identical particle A, B and C of mass 100 kg (1) The average kinetic energy of a gas molecule
+each are placed in a straight line with decreases when the temperature is reduced.
+AB = BC = 13 m. The gravitational force on a (2) The average kinetic energy of a gas molecule
+fourth particle P of the same mass is F, when increases with increase in pressure at constant
+placed at a distance 13 m from the particle B on the temperature.
+perpendicular bisector of the line AC. The value of (3) The average kinetic energy of a gas molecule
+F will be approximately : decreases with increases in volume.
+(A) 21G (B) 100 G (4) Pressure of a gas increases with increase in
+(C) 59G (D) 42 G temperature at constant pressure. a .
+Official Ans. by NTA (B) (5) The volume of gas decreases with increase in
+Ans. (B) temperature. .
+100 Choose the correct answer from the options given
+JIN below :
+(A) (1) and (4) only (B) (1), (2) and (4) only
+(C) (2) and (4) only (D) (1), (2) and (5) only
+——_{———1"1
+Sol. 100 100 100 Official Ans. by NTA (A)
+Ans. (A
+Re GMM +2 ee ( J
+r (V2r) Sol. KE ve =;sT
+GMM 1
+=—3—|1+-= Ln
+r V2 P= 3 PVs
+_ Gx10* i a Note : Statement (4) is correct only if we
+13° 2 consider it at constant volume and not constant
+F=100G pressure. Ideally, this question must be bonus
+but most appropriate answer is option (A)
+JEE Exam Solution www.esaral.com 2
+wSaral
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP > gs
+9. In figure (A), mass ‘2 m’ is fixed on mass ‘m’ |} Sol. Q=CV
+which is attached to two springs of spring constant ve 1
+k. In figure (B), mass ‘m’ is attached to two spring - ce
+of spring constant ‘k’ and ‘2k’. If mass ‘m’ in (A) 1
+and (B) are displaced by distance ‘x’ horizontally Straight line with slope = Cc
+and then released, then time period T, and T, ' '
+corresponding to (A) and (B) respectively follow Slope = C 2x10 5x10°
+x
+the relation.
+11. Two charged particles, having same kinetic energy,
+are allowed to pass through a uniform magnetic
+k k k 2k field perpendicular to the direction of motion. If
+(A) (B) the ratio of radii of their circular paths is 6 : 5 and
+T 3 T 3 their respective masses ratio is 9 : 4. Then, the ratio
+1 _ 1 _
+(A) TO V2 (B) Ty fi of their charges will be :
+2 2
+A) 8:5 B)5:4
+1 OB 1 2 (A) (B)
+Oa 3 OE (C)5:3 (D) 8:7
+Official Ans. by NTA (A) Official Ans. by NTA (B)
+Ans. (A) Ans. (B)
+; ; V2mk
+Sol. T =2n 3m Sol. Radius of circular path R = =a
+2k qB
+\ 3k RB
+3m
+5 me, a MB P3525
+14k = q> m, R, 4 6 4
+T, 2 m 2
+1 3k 12. To increase the resonant frequency in series LCR
+10. A condenser of 2 uF capacitance is charged circuit,
+steadily from 0 to 5C. Which of the following (A) Source frequency should be increased
+graph represents correctly the variation of potential (B) Another resistance should be added in series
+difference (V) across it’s plates with respect to the with the first resistance.
+charge (Q) on the condenser ? (C) Another capacitor should be added in series
+> = with the first capacitor
+Py ? &, pom (D) The source frequency should be decreased
+(A) Sash (B) 52st —//
+t ; t Official Ans. by NTA (C)
+0 5— QO) : 5— QC) Ans. (C)
+S S 1
+& 2 Sol. f=——==
+Bp Ss Ire
+x : x > 27 LC
+ft t To increase the resonating frequency product of L
+° a oer . 9 A) and C should decrease.
+Official Ans. by NTA (A) By joining capacitor in series, capacitor will
+Ans. (A)
+decrease
+JEE Exam Solution www.esaral.com 3
+wSaral
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP |B acd
+13. A small square loop of wire of side / is placed | 15. Which of the following statement is correct ?
+inside a large square loop of wire L (L >> /). Both (A) In primary rainbow, observer sees red colour
+loops are coplanar and their centres coincide at ;
+. . . on the top and violet on the bottom
+point O as shown in figure. The mutual inductance
+of the system is : (B) In primary rainbow, observer sees violet colour
+L on the top and red on the bottom
+] (C) In primary rainbow, light wave suffers total
+internal reflection twice before coming out of
+L l l L water drops
+<—- 1 (D) Primary rainbow is less bright than secondary
+rainbow.
+Official Ans. by NTA (A)
+2V2p)L’ e
+(A) 2V 2491? (B) 2 Ans. (A)
+nf 2V2nL
+5 5 Sol. In primary rainbow, red colour is at top and violet
+(©) 22Hal* (p) Bolt eat
+aL Jan is at bottom.
+Official Ans. by NTA (C) Intensity of secondary rainbow is less in
+Ans. (C) comparison to primary rainbow.
+Sol. Assuming current I in outer loop magnetic field at 16. Time taken by light to travel in two different
+2V2 Ui . og.
+centre = 4x—Fo x (2.sin 45°) =e materials A and B of refractive indices La and Lp
+TT
+4nx-, of same thickness is t, and t, respectively. If
+. to —t; =5 x 10°'° s and the ratio of Ua to Up is 1: 2.
+L Then the thickness of material, in meter is : (Given
+va and vg are velocities of light in A and B
+M= Flux through inner loop materials respectively).
+5 ' (A)5 x 107° v,m (B) 5 10° m
+2V 2p, 07
+M= (C) 1.5 x10” m (D) 5 x 107! vm
+™
+14. The rms value of conduction current in a parallel Official Ans. by NTA (A)
+plate capacitor is 6.9 uA. The capacity of this Ans. (A)
+capacitor, if it is connected to 230 V ac supply with u, c/V, Va 1
+an angular frequency of 600 rad/s, will be : Sol, —* = Ts
+Mp c/V, Vy 2
+(A) 5 pF (B) 50 pF
+(C) 100 pF (D) 200 pF Let the thickness is d
+Official Ans. by NTA (B) d d “40
+A —-——=5x10
+ns. (B) Vp Va
+Sol. Current in capacitor I= — F 5x10? xV,Vp
+C TT
+Va-V
+1=(V)x(C) “*
+AS Va = 2vg > d=5 x 10° x 2v
+cu 1 69x10 5 oN .
+“Vo 230x600. > Or d=5* 10 x va
+JEE Exam Solution www.esaral.com 4
+wSaral
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP_ B acd
+17. A metal exposed to light of wavelength 800 nm | 20. In the circuit, the logical value of A = 1 or B = 1
+and emits photoelectrons with a certain kinetic ; ;
+energy. The maximum kinetic energy of when potential at A or B is 5V and the logical value
+photo-electron doubles when light of wavelength of A=0 or B=0 when potential at A or Bis 0 V.
+500 nm is used. The work function of the metal is
+(Take he = 1230 eV-nm). Dy
+(A) 1.537 eV (B) 2.46 eV A
+(C) 0.615 eV (D) 1.23 eV 7
+Official Ans. by NTA (C) Dy
+Ans. (C) B R
+1230 5V
+Sol. k, =——-6 ..(1) L
+800 =Vv=0
+1230
+=2k, =——- wee ; ow,
+ky =2k, 500 u (2) The truth table of the given circuit will be :
+Eliminating k, from (1) and (2) we get
+1230 1230 Ame A BY
+°= S00 400°? Omar ° 0 0 0
+$=0.615eV (A)1 0 0 (B)1 0 1
+18. The momentum of an electron revolving in n™ orbit 0 1 0 Oo 11
+is given by : (Symbols have their usual meanings) 111 111
+nh nh
+(A) Oa A BY A BY
+nh Dat 0 0 O 0 0 1
+(c= (Dp) = c
+2n nh (C)1 0 0 (D)1 0 1
+Official Ans. by NTA (A) 0 1 =O 0 1 1
+Ans. (A) 1 1 O 1 1 0
+. . h
+Sol. Angular momentum is integral multiple of om Official Ans. by NTA (A)
+h
+mvr = — Ans. (A)
+20
+S _ oh Sol. When both A and B have logical value ‘1’ both
+o momentum mv = —
+2nr . . . .
+19. The magnetic moment of an electron (e) revolving diode are reverse bias and current will flow in
+in an orbit around nucleus with an orbital angular resistor hence output will be 5 volt i.e. logical
+momentum is given by :
+~  eL . eL value ‘1’.
+(A) by om (B) Hy = om
+_ m In all other case conduction will take place, hence
+. eL . 2eL
+(©) Hy = om (D) A, = im output will be zero volt i.e. logical value ‘0’.
+Official Ans. by NTA (B) So truth table;
+Ans. (B) o truth table is
+Sol. Ratio of magnetic moment and angular momentum ABY
+B =5 0 0 0
+v 2m 0 1 0 (AND gate)
+Fore
+e - 1 0 0
+j--°-5
+uu om 1 1 1
+JEE Exam Solution www.esaral.com 5
+wSaral
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP |B acd
+SECTION-B 3. A wire of length L and radius r is clamped rigidly
+. . . at one end. When the other end of the wire is
+1. A car is moving with speed of 150 km/h and after pulled by a force F, its length increases by 5 cm.
+applying the brake it will move 27 m before it Another wire of the same material of length 4L and
+t If th ; th d of radius 4r is pulled by a force 4F under same
+StOps. & same car Is MOvINg WIth a speed o conditions. The increase in length of this wire is
+one third the reported speed then it will stop after cm.
+travelling m distance. Official Ans. by NTA (5)
+Ans. (5)
+Official Ans. by NTA (3)
+Fé Fé
+Sol. Al, =——~=—>— =S5cm
+Ans. (3) AY mY
+; Vv Al, = = sem
+Sol. Stopping distance aa =d ml6r°-Y arY
+a
+4. A unit scale is to be prepared whose length does
+If speed is made 1. d not change with temperature and remains 20 cm,
+3 using a bimetallic strip made of brass and iron each
+1 ) of different length. The length of both components
+d'=-d. d= 27 = 3. would change in such a way that difference
+9 9 between their lengths remains constant. If length of
+Braking acceleration remains same brass is 40 cm and length of iron will be
+cm.
+2. Four forces are acting at a point P in equilibrium as (Giron = 1.2 X 10° K7 and otprass = 1.8 x 10° K"),
+shown in figure. The ratio of force F; to F, is 1 : x Official Ans. by NTA (60)
+where x = . Ans. (60)
+. Sol. ,(1+0,AT)—@;(1+0,AT)= 2%, -4,
+2N 1N Onl, = 6,0;
+45°:45° 1.8x107 x40 = 0, x1.2x10°
+we » 18x10 x40 _ 3x40 _ 5
+~~ 1.210% 2
+F, ¢, =60cm
+5. An observer is riding on a bicycle and moving
+. towards a hill at 18 kmh”. He hears a sound from a
+Official Ans. by NTA (3) source at some distance behind him directly as well
+Ans. (3) as after its reflection from the hill. If the original
+2D y frequency of the sound as emitted by source is
+ID 640 Hz and velocity of the sound in air is 320 m/s,
+0:9 I the beat frequency between the two sounds heard
+9 Ai x v2 a by observer will be Hz.
+iI Official Ans. by NTA (20)
+2 F, v2 Allen Ans. (20)
+Sol. B B Vs =0 18km/h__ reflected /\ hill
+_ ° 7 €
+o=* so. (JCI (s)
+Taking components along x & y
+1 2-1 V,; =0, V,, =5m/s
+F, =V2-—==-— = as s »
+V2 V2 V2 320-5
+f,. 4 =| ——— |640 = 630Hz
+] 2+] 3 direct 320
+F, = 2 + —= = ———_ = —
+v2 v2) V2
+320+5
+F,:F, =1:3 f erected = Aa) 640 = 650Hz
+x=3
+freat = 050 — 630 = 20Hz
+JEE Exam Solution www.esaral.com 6
+wSaral
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP_ B acd
+6. The volume charge density of a sphere of radius | 8. Eight copper wire of length / and diameter d are
+6 mis 2 uC cm. The number of lines of force per joined in parallel to form a single composite
+; conductor of resistance R. If a single copper wire
+unit surface area coming out from the surface of of length 2/ have the same resistance (R) then its
+the sphere is x 10'° NC. diameter will be d.
+[Given : Permittivity of vacuum Official Ans. by NTA (4)
+Ans. (4
+€9=8.85x10"C’N'-m*] 4) 4
+Sol. Each wire hi ist: =p—— =
+Official Ans. by NTA (45) ach wire has resistance =p ae r
+Ans. (45) Eight wire in parallel, then equivalent resistance is
+. . . | r__ pt
+Sol. No. of electric field lines per unit area = electric 8 ~ ond?
+field. Single copper wire of length 2/ has resistance
+20x4 L
+pr _ _ Pp
+E=——, forr=R R=p—— =—~
+36," ort P nd; 2nd?
+> dy =4d
+poPR -__2*6 ____9.4510"NC"
+3€, 3x8.85x10 9. The energy band gap of semiconducting material to
+produce violet (wavelength = 4000 A) LED is
+=45x10'°N/C ;
+eV. (Round off to the nearest integer).
+7. In the given figure, the value of Vo will be V. Official Ans. by NTA (3)
+ny aa Ans. (3)
+h 1242 1242
+Sol. E, =~ =——~ =~ =3.105
+4V  1ko * 2 AMmm) 400
+Answer rounded to 3 eV
+6V 1ko , ;
+‘ 10. The required height of a TV tower which can cover
+_L ° the population of 6.03 lakh is h. If the average
+= population density is 100 per square km and the
+Official Ans. by NTA (4) radius of earth is 6400 km, then the value of h will
+be m.
+Ans. (4) .
+Official Ans. by NTA (150)
+x Ans. (150)
+Sol. AN 1kQ Sol. d= V2Rh
+AN d= 2x6400xhx10~ (hinm)
+6\ 1k Vp Area = nd?
+\
+° =(n x 2 x 6400 x h x 10°) km?
+o% 6.03 x 100000 = 100 x x x 2 x 6400 x 10° h
+V,-2 V,-4 V,-6 5
+By nodal analysis —~— +—*— +—2*— = 0 h= 6.03 x10
+1k) 1k 1k? 10x 0x 128
+3V, —12=0 h=150m
+Vy =4
+JEE Exam Solution www.esaral.com 7
+

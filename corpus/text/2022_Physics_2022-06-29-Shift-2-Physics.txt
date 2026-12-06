@@ -1,0 +1,395 @@
+NW
+~e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP B
+FINAL JEE—-MAIN EXAMINATION — JUNE, 2022
+Held On Wednesday 29th June, 2022
+TIME: 3:00 PM to 06:00 PM
+SECTION-A 3. Two point charges Q each are placed at a distance
+1. A small toy starts moving from the position of rest d apart. A third point charge q is placed at a
+; ; distance x from mid-point on the perpendicular
+under a constant acceleration. If it travels a bisector, The value of x at which charge q will
+distance of 10m int s,. the distance travelled by the experience the maximum Coulomb's force is :
+toy in the next ts will be : (A)x=d (B) xa
+2
+(A) 10m (B) 20m
+13.22 iy 22
+(C) 30m (D) 40m hh rn)
+Official Ans. by NTA (C) Official Ans. by NTA (D)
+Ans. (D)
+Ans. (C
+ns. (C) Fe fea
+Sol. u=0, Say acceleration is a
+7 hs
+ls / N
+Forts 10 = —at Sol i \
+2 . , \
+/ \
+For 2ts 10+x= ty Q d d Q
+a 2 a
+10+x 4 p-—KQa
+10 1 : “|
+x" +—
+x=30m a
+2. At what temperature a gold ring of diameter 6.230 Net force on g = 2 F cos0
+cm be heated so that it can be fitted on a wooden fia —2KQax
+an
+bangle of diameter 6.241 cm? Both the diameters [ 4]
+have been measured at room temperature (27°C). .
+For maximum F
+(Given: coefficient of linear thermal expansion of dF
+net = 0
+gold a, = 1.4x 10° K') dx
+d
+(A) 125.7°C (B) 91.7°C we get x = —=
+; , é 22
+ites HE? ea Bae 4. The speed of light in media 'A' and 'B' are 2.0 x
+Official Ans. by NTA (D) 10'° cm/s and 1.5 x 10"° chm/s respectively. A ray
+Ans. (D) of light enters from the medium B to A at an
+incident angle '0'. If the ray suffers total internal
+Sol. A/=6.241 -6.230= 0.011 cm reflection, then
+At=faA0 (A) 0=sin™ (2) (B) 0>sin™ (2)
+0.011 = 6.230 x 1.4 x 10°(0 - 27)
+«1 3 $l 3
+a 0.011x10° (C) 0<sin (2) (D) 0>sin (3)
+6.230x 1.4 Official Ans. by NTA (D)
+0 ~ 153.11 nearest is 152.7°C. Ans. (D)
+JEE Exam Solution www.esaral.com 1
+NW =
+~e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP B
+nC, 15x10!° 7. A capacitor is discharging through a resistor R.
+Sol. sin i= tot =
+ny C, 2x10 Consider in time t,, the energy stored in the
+capacitor reduces to half of its initial value and in
+1 time t,, the charge stored reduces to one eighth of
+its initial value. The ratio t,/t, will be :
+(A) 1/2 (B) 1/3
+3 (C) 1/4 (D) 1/6
+sm 7 Official Ans. by NTA (D)
+‘sein! ( 2 Ans. (D)
+Sol. In t, time energy becomes half so charge will
+forTIR 0 >i, i
+become —= time
+@ >sin' (=) J2
+4
+5. In the following nuclear rection, q=Q, oR = Qo
+D—*>D, “>D, —*>D, 5D, v2
+Mass number of D is 182 and atomic number is 74. lly Q Q °
+, and q=Q, e ®€ = ~2= | 2
+Mass number and atomic number of D, 8 2
+respectively will be__.
+(A) 174 and 71 (B) 174 and 69 t, = 6t,
+(C) 172 and 69 (D) 172 and 71 t, 1
+Official Ans. by NTA (A) t, 6
+Ans. (A) ee et - ,
+Sol. Say for D, Atomic No = Z 8. Starting with the same initial conditions, an ideal
+Mass Number = A gas expands from volume V, to V, in three
+A= 182-4—4= 174 different ways. The work done by the gas is W, if
+Se ae at th is purely isothermal. W,. if th
+6. The electric field at the point associated with a ey eee re le Prowse
+light wave is given by is purely adiabatic and W, if the process is purely
+E = 200 [sin(6 x 10”) t + sin x 10°) t] Van" isobaric. Then, choose the coned option
+Given :h=4.14 x 10° eVs
+et ; (A) W,< W,<W, (B) W,< W,<W,
+If this light falls on a metal surface having a work . , ,
+function of 2.50 eV, the maximum kinetic energy (©) W, < W, <W, (D) W, < W, < W,
+of the photoelectrons will be : Official Ans. by NTA (D)
+(A) 1.90 eV (B) 3.27 eV Ans. (D)
+(C) 3.60 eV (D) 3.42 eV
+Official Ans. by NTA (D)
+ee WO) Plann (3) Isobaric
+Sol. For maximum KE we will take i i
+. Sol. (1) Isothermal
+higher frequency [« A | ! (2) Adiabatic
+K,, =hf - .
+™ V, V,
+15 -15
+= 9x10" x4.14x107" —2.50 Area under curve is work
+20
+3.43 eV nearest is 3.42 eV Wes Wis W,
+JEE Exam Solution www.esaral.com 2
+NW =
+~e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP B
+9. Two long current carrying conductors are placed | 11. The TV transmission tower at a particular station
+parallel to each other at a distance of 8 cm between has a height of 125 m. For dubling the coverage of
+them. The magnitude of magnetic field produced at its range, the height of the tower should be
+mid-point between the two conductors due to increased by :
+current flowing in them is 300 uT. The equal (A)125 m (B) 250m
+current flowing in the two conductors is : (©) 375 (D) 500 m
+Official Ans. by NTA (C)
+(A) 30A in the same direction.
+. Lo, Ans. (C)
+(B) 30A in the opposite direction.
+(C) 60A in the opposite direction. Sol. Range d= y2Rh
+(D) 300A in the opposite direction. d, = 2d,
+Official Ans. by NTA (B) 2 Rh, =22 Rh,
+Ans. (B) h, = 4h, = 500m
+Ah = 500 m— 125 m = 375 m
+I O 12. The motion of a simple pendulum excuting S.H.M.
+Sole yaa is represented by following equation.
+Y = A sin (at + ), where time is measured in
+second.
+The length of pendulum is :
+Bat O=2 Hol (A) 97.23 cm (B) 25.3 cm
+ant (C) 99.4 cm (D) 406.1 em
+2x4nx107'I .
+x 4x a” =3x10°T Official Ans. by NTA (C)
+27 4x10 Ans. (C)
+I = 30A in opp. direction ere fe —
+10. The time period of a satellite revolving around £
+earth in a given orbit is 7 hours. If the radius of Ba oe- 8
+at Bus B : : : iL T
+orbit is increased to three times its previous value,
+: 5 5 ; 980
+then approximate new time period of the satellite (=—~ ~99.4cm
+Tl
+a ee 13. A vessel contains 16g of hydrogen and 128 g of
+(A) 40 hours (B) 36 hours oxygen at standard temperature and pressure. The
+(C) 30 hours (D) 25 hours volume of the vessel in cm’ is :
+Official Ans. by NTA (B) (A) 72 x 10° (B) 32 x 10°
+4 4
+Ans. (B) (C) 27 x 10 (D) 54 x 10
+Official Ans. by NTA (C)
+2m 4
+Sol. T= ——r- Ans. (C)
+vVGM
+Sol. No of moles of H, = 8 moles
+T, (1, ae gyal No of moles of O, = 4 moles
+TT ~ ry ~ (3 Total moles = 12 moles
+ean of At STP 1 mole occupy = 22.4¢ = 22.4 x 10° cm’
+TR Sg See! ys GUE 12 moles will occupy = 12 x 22.4 x 10° cm’
+~ 36 hours ~ 26.8 x 10° cm’
+JEE Exam Solution www.esaral.com 3
+wSa fra | JEE | NEET | Class 8 - 10 Download eSaral APP B
+14. Given below are two statements : Sol. For 4 kg block
+Statement I: The electric force changes the speed 4g-T=4a
+of the charged particle and hence changes its For 40 kg block
+kinetic energy: whereas the magnetic force does T —40g x 0.02 =40a
+not change the kinetic energy of the charged Adding both eq.
+particle. 40-8 =44a
+Statement II: The electric force accelerates the a= 32_8 Is?
+positively charged particle perpendicular to the 44 11
+direction of electric field. The magnetic force | 16. In the given figure, the block of mass m is dropped
+accelerates the moving charged particle along the from the point 'A'. The expression for kinetic
+direction of magnetic field. In the light of the energy of block when it reaches point 'B' is :
+above statements, choose the most appropriate >A
+answer from the options given below: Yo
+(A) Both Statement I and Statement II are correct. Yt ¥-..>p
+(B) Both Statement I and Statement IJ are |
+incorrect. Ground
+(C) Statement I is correct but Statement II is 1 : 1 ,
+incorrect. 4 3 MB Yo (B) 3 msy
+(D) Statement I is incorrect but Statement II is (C) mg(y — y,) (D) mgy,
+correct. Official Ans. by NTA (D)
+Official Ans. by NTA (C) Ans. (2)
+Ans. (C) Sol. Work done by gravity = K, — K,
+Sol. Electric field can change speed and kinetic energy me “i
+p — Mgy,
+but magnetic field can not change speed A KE. | 17, A block of mass M placed inside a box descends
+Because magnetic force is always L to velocity. vertically with acceleration 'a'. The block exerts a
+15. A block of mass 40 kg slides over a surface, when force equal to one-fourth of its weight on the floor
+a mass of 4 ke is suspended an of the box. The value of 'a' will be :
+inextensible massless string passing over (A) ; (B) S (C) oy (D) g
+frictionless pulley as shown below. The Official Ans. by NTA (C)
+coefficient of kinetic friction between the surface Ans. (C)
+and block is 0.02. The acceleration of block is. Noms
+(Given g = 10 ms”.) Sol. 4
+|
+O 4kg
+, , mg—-N=ma
+(A) 1 ms~ (B) 1/5 ms~
+(C) 4/5 ms* (D) 8/11 ms” ae" 7
+Official Ans. by NTA (D) _ 3g
+Ans. (D) a"
+JEE Exam Solution www.esaral.com 4
+NU =
+~e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP B
+18. If the electric potential at any point (x, y, zm in | 20. A person can throw a ball upto a maximum range
+space is given by V = 3x’ volt. The electric field at of 106 mm, How Heh above the gmund he om
+the point (1, 0, 3) m will be:
+ao. . . throw the same ball?
+(A)3 Vm_, directed along positive x-axis.
+(B) 3 Vm‘, directed along negative x-axis. (A) 25 m (B) 50m
+(C) 6 Vm", directed along positive x-axis. (C) 100 m (D) 200 m
+(D) 6 Vm’, directed along negative x-axis.
+Official Ans. by NTA (B)
+Official Ans. by NTA (D)
+. Ans. (D) Ans. (B)
+OV 20: 2
+Sol. E = Fe =— 6x Sol. R= u’ sin20 R,. _" _109
+g g
+At (1, 0, 3)
+2
+" a 100
+E=-6V/mi Hage == = 50m
+2g 2
+19. The combination of two identical cells, whether
+connected in series or parallel combination SECTION-B
+provides the sammie: cuttent throupggaygextesial 1. The vernier constant of Vernier callipers is 0.1 mm
+resistance of 2Q. The value of internal resistance
+and it has zero error of (—0.05) cm. While
+of each cell is :
+(A) 20 (B) 40 (C) 6Q (D) 8Q measuring diameter of a sphere, the main scale
+Official Ans. by NTA (A) reading is 1.7 cm and coinciding vernier division is
+Ans. (A) 5. The corrected diameter will be x 10° cm.
+E E
+Sol. bhw— A , = Official Ans. by NTA (180)
+2r+2
+Ans. (180)
+2Q ;
+Sol. Measured diameter = MSR + VSR x VC
+E ‘
+E
+x, = 1.7+0.01 x5
+E r —
+= 1.75
+20
+Corrected = Measured — Error
+L= E  2E
+a = — fy
+Eag r+4 = 1.75 - (-0.05)
+2
+= 1.80 cm
+T=]
+v+2=r+4 = 180 x 10° cm
+27220 Sr] 20 180
+JEE Exam Solution www.esaral.com 5
+NW =
+~e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP B
+2. A small spherical ball of radius 0.1 mm and | 4. Two resistors are connected in series across a
+« 4 a a
+density 10° kg m’ falls freely under gravity battery as shown in figure. If a voltmeter of
+through a a distance h before entering a tank of
+water. If after entering the water the velocity of resistance 2000 © is used to measure the potential
+ball does net change and it eontinns to fall swith difference across 500 Q resister, the reading of the
+same constant velocity inside water, then the value
+of h-wil be nnn voltmeter will be V.
+(Given g = 10 ms”, viscosity of water = 1.0 x 10° 5000 600 Q
+N-sm’).
+Official Ans. by NTA (20)
+Ans. (20) 20V
+Sol. Speed after falling through height h
+Should be equal to terminal velocity Official Ans. by NTA (8)
+2
+/2gh _2rd-pig Ans. (8)
+9 7
+2000 Q
+f2gh =2 10°00 —1000) x10 <4
+9 10° 4002 6000
+Sol. 500Q 600Q =
+4
+== 1082217 <9
+9 10> ‘
+‘| 20V
+2x 10xh=400
+h=20m I a A
+: ; : 1000
+3. In an experiment to determine the velocity of sound
+in air at room temperature using a resonance is V,=1x400= 20 x 400
+observed when the air column has a length of 20.0 1000
+cm for a tuning fork of frequency 400 Hz is used. =8V
+The velocity of the sound at room temperature is
+336 ms’. The third resonance is observed when the | > A potential barrier of 0.4 V exists across a p-n
+air column has a length of ___cm. junction. An electron enters the junction from the
+Seema Sere Reels ER n-side with a speed of 6.0 x 10° ms‘. The speed
+. Ans, (104)
+. with which electron enters the p side will be
+Sol. For first resonance
+L Bee * ~10°ms”! the value of x is :
+1 4 3
+336 ny 5 31
+nr =a x100 cm = 84cm > 4 =21cm (Given mass of electron = 9 x 10” kg, charge on
+a= 31 -90—'1 om electron = 1.6 x 10°C.)
+For third resonance Official Ans. by NTA (14)
+bg Ries = 105 cm => ¢, = 104 cm
+: 4 : . Ans. (14)
+JEE Exam Solution www.esaral.com 6
+NW
+~e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP B
+P N 7. The moment of inertia of a uniform thin rod about
+ty a perpendicular axis passing through one end is I.
+Sol. p= | The same rod is bent into a ring and its moment of
+| 4 u 2
+vViI- ty] as ; . I, . xn
+ten 2 i inertia about a diameter is L. If + is ——, then
+ryt 1 3
+the value of x will be ‘
+Work done by Electric field = K,— K,
+Official Ans. by NTA (8)
+1 5, 1 2 _ 19
+zo ae =-16-10° x 0.4 Ans. (8)
+1 “31732 2) 19 2
+59x10 (v' — u!) = — 0.64 x10 Sol. L-
+ye yew 2%0.64 x10"
+9 U
+£=2nt => —=2n
+r
+v= [36 -8), 10'°
+9 |
+v= i 10°m/s
+a
+x=14
+6. The displacement current of 4.425 WA is developed | De mr
+,=—
+in the space between the plates of parallel plate u
+2
+capacitor when voltage is changing at a rate of 10° qo = (4)
+I, 3\r
+Vs '. The area of each plate of the capacitor is 40 .
+2
+cm’. The distance between each plate of the == 4n? =
+capacitor is x x 10°m. The value of x is, _
+«pe. = 12 r2 1 2:
+(Pennittiviiy atte spaces, Eh 8.65 Eee i} 8. The half life of a radioactive substance is 5 years.
+Official Ans. by NTA (8) After x years a given sample of the radioactive
+Ans. (8) substance gest reduced to 6.25% of its initial value
+of x is '
+Sol. Displacement Current = Conduction Current
+4 Official Ans. by NTA (20)
+es a
+~ dt Ans. (20)
+e, A dV Sol. T1/2 =5 year
+i= di “dt. 1 No of half lives
+N = No (=)
+gq — 8:85x10 ¥ x4 x 107 x10°
+4.425x10°° No 1 (+)
+= 8mm N, 16 \2
+X=8 Time = 4 half lives = 20 years
+JEE Exam Solution www.esaral.com 7
+wS alfa | JEE | NEET | Class 8 - 10 Download eSaral APP B
+
+9. In a double slit experiment with monochromatic
+light, fringes are obtained on a screen placed at
+some distance from the plane of slits. If the screen
+is moved by 5 x 10° m towards the slits, the
+change in fringe width is 3 x 10° cm. If the
+distance between the slits is 1 mm, then the
+wavelength of the light will be__—sanm.
+
+Official Ans. by NTA (600 )
+Ans. (600)
+XD
+Sol. B= a
+ny
+AB = a AD
+, = Abd
+AD
+_ 3x10" x1x107
+5x107
+= 60x10* = 600 x 10’m
+= 600nm
+
+10. An inductor of 0.5 mH, a capacitor of 200 WF and a
+resistor of 2 Q are connected in series with a 220 V
+ac source. If the current is in phase with the emf,
+the frequency of ac source will be___x 10° Hz.
+Official Ans. by NTA (5)
+
+Ans. (5 )
+
+Sol. If Current is in phase with emf then the frequency
+of source = NE (Resonant frequency)
+—__
+2n, F “10° x2%10"
+~ 5 *V10 «1000 =500 Hz
+
+JEE Exam Solution www.esaral.com 8
+

@@ -1,0 +1,447 @@
+’Saral
+~ ==,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP_ B
+FINAL JEE-MAIN EXAMINATION - SEPTEMBER, 2020
+Held On Wednesday, 2 September 2020
+TIME : 9: 00 AM to 12 : 00 PM
+¥ Opicct 2. A particle of mass m with an initial velocity yj
+/ A
+i i collides perfectly elastically with a mass 3m at
+(oe) " 128 4 rest. It moves with a velocity vj after collision,
+"ce ut then, v is given by :
+A spherical mirror is obtained as shown in the I
+figure from a hollow glass sphere. If an object () v= [20 (2) v =a"
+is positioned in front of the mirror, what will - 6
+be the nature and magnification of the image
+of the object ? (Figure drawn as schematic and 3) Vv = 4) Vv a5
+not to scale) @) V3 (4) V2
+(1) Inverted, real and magnified Official Ans. by NTA (4)
+(2) Erect, virtual and magnified Before collision After collision
+(3) Erect, virtual and unmagnified i Vv;
+(4) I d 1 and ified a I
+nverted, real and unmagnifie U; i
+‘ci Sol. QO Gm) m
+Official Ans. by NTA (1) m :
+i Or.
+Sol. f=—2=—4em “px
+2 i
+u=-10 cm
+v=? From momentum conservation
+11.1 B=
+at |
+1 i 1 m(ui) + 3m(0) = mvj + 3mv,
+—+/— |= —
+Vv (<5) —-4 mui — mvj = 3mv,
+1 1 1 a
+-= 10 “4 F= ul—Vj
+Vv =
+1_ 4-10
+v 40 vu +v?
+or w= —
+40
+v=—
+6 ve w+v w
+20) or V; go
+v=—_
+3 As collision is perfectely elastic hence
+-V
+m ~T k = k,
+_{_20 ere? papa? "ny ++ amv?
+3 my) 2 2 2 2
+m=—~—~ > m=—
+—10 3 => wv = v2 + 3v)?
+or image will be real, inverted and unmagnified.
+JEE Exam Solution www.esaral.com 1
+ws
+‘eodala |
+JEE | NEET | Clas 8 - 10 Download eSaral APP Ss kad
+(u? +v’) Sol. As for permanent magnet large retentivity and
+w =v? +34+—_+ large coercivity required
+9
+6. The least count of the main scale of a vernier
+=> 3u? = 3v2 + u2 + v2 5 4 5 sgt
+callipers is 1 mm. Its vernier scale is divided
+=> 2u2 = 4y2 : eS ss : —
+into 10 divisions and coincide with 9 divisions
+ye of the main scale. When jaws are touching each
+V2 other, the 7‘” division of vernier scale coincides
+3. A beam of protons with speed 4 6 168 met with a division of main scale and the zero of
+. . vernicr scale is lying right side of the zcro of
+enters a uniform magnetic field of 0.3 T at an wiaia seale. When this. erier is asked to
+angle of 60° to the magnetic field. The pitch of measure length of a cylinder the zero of the
+the resulting helical path of protons is close to: vernier scale between 3.1 cm and 3.2 cm and
+(Mass of the proton = 1.67 x 10-27 kg, charge 4th VSD coincides with a main scale division.
+of the proton = 1.69 x 10-19.C The a the cylinder is : (VSD is vernier
+(1) 12 em (2) 4 om scale division)
+3) 5 (4) 2 (1) 3.21 cm (2) 2.99 cm
+on alA ov oN io (3) 3.2 em (4) 3.07 cm
+TEU ASS DY Official Ans. by NTA (4)
+Sol. Pitch = 2mm ween) Sol. Least count = 1 mm or 0.01 cm
+qB Zero error = 0 + 0.01 x 7 = 0.07 cm
+9(4.14V1.67x107)x 4x1 0° 60 Reading = 3.1 + (0.01 x 4) — 0.07
+Pitch = AS LANL OT 10) Fact E08 00 = 3.1 + 0.04 — 0.07
+Pitch = 0.04m = 4 cm = 3.07 cm
+4, Consider four conducting materials copper, | 7. The mass density of a spherical galaxy varies
+tungsten, mercury and aluminium with K
+resistivity pe >p;>pyand p, respectively. as a over a large distance 'r' from its centre.
+Then: In that region, a small star is in a circular orbit
+(1) Px > Py > Pe (2) Pe >Py > Py of radius R. Then the period of revolution, T
+depends on R as :
+(3) Px > Pm > Pc (4) Pu > Pa > Pc
+1
+Official Ans. by NTA (4) (1) ToxR (2) T° oa
+Sol. >p,>
+Pm > Pa 7 Pc (3) T2 oc R (4) T2 cc R3
+5. Magnetic materials used for making permanent Official Ans. by NTA (3)
+magnets (P) and magnets in a transformer (T)
+have different properties of the following, - R
+which property best matches for the type of B. dr \
+magnet required ? Sol. i os
+(1) T : Large retentivity, small coercivity
+(2) P : Small retentivity, large coercivity
+, a dm = pdv
+(3) T : Large retentivity, large coercivity
+a eat k 2
+(4) P : Large retentivity, large coercivity dm = : (4ar“dr)
+Official Ans. by NTA (4)
+JEE Exam Solution www.esaral.com 2
+’Saral
+~,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss
+dm = 4nkrdr 3d _ 1.2710" «107 _
+R R nn UTC LARD OLIN
+M= fam = {akrar Tih 1x 632.810
+‘ Path difference Ax = nA
+= 2 x 632.8 nm
+2 =
+M=4nk2- = 1265.6 nm
+2\, = 1.27 um
+LLL LLL
+M = 27k(R2 - 0)
+M = 2rkR? 9. 0 25 50 75 100
+for circular motion gravitational force will x B
+provide required centripital force or
+GMm_ mv’ Shown in the figure is rigid and uniform one
+“RR meter long rod AB held in horizontal position
+by two strings tied to its ends and attached to
+G(2nkR?)m mv? the ceiling. The rod is of mass 'm' and has
+R? = R = v=vV2nGkR another weight of mass 2 m hung at a distance
+of 75 cm from A. The tension in the string at
+. . 27mR Als:
+Time period T=——
+Vv (1) 2 mg (2) 0.5 mg
+T= eR a JR orci a by NTA hy m
+OmGER icial Ans. by (4)
+or T2 « R Sol Ty T,
+ol.
+8. Interference fringes are observed on a screen 50cm 50cm
+by illuminating two thin slits 1 mm apart with A B
+a light source (A = 632.8 nm). The distance aa 230m.
+between the screen and the slits is 100 cm. If § mes
+a bright fringe is observed on a screen at a Tp = 0 (torque about point B is zero)
+distance of 1.27 mm from the central bright (T,) x 100 — (mg) x 50 — (2mg) x 25 = 0
+fringe, then the path difference between the 100 T, = 100 mg
+WAVES, which are reaching this point from the T, = 1 mg
+slits is close to : 10. A bead of : t point P(a, b)
+, ead of mass m stays at point P(a, b) on a
+uh] Leet po Lee = amg wire bent in the shape of a parabola y = 4Cx?
+(3) 2.87 nm (4) 2.05 pm and rotating with angular speed w (see figure).
+Official Ans. by NTA (1) The value of is (neglect friction) :
+y
+y
+Sol. d eataepene em
+srreee-==-=-@) P(a, b)
+S;
+| ps.
+D=100 cm | 3
+= il m 1
+Screen 2gC 2g
+1) ,J—— (2) 22 3) J— (4) 2
+afi DG, (2) eC 3) J (4) 2ygC
+ed Official Ans. by NTA (2)
+JEE Exam Solution www.esaral.com 3
+’Saral
+~,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss
+y Sol. Number of uranium atoms in 2kg
+26
+0 noeo'eos 0 _ 2x 6.02310
+N A 235
+[if 0 energy from one atom is 200 x 10° e.v. hence
+mel aaudenwaawed mx total energy from 2 kg uranium
+ol. 2:
+O\,mxo'sin @ 26
+‘9 Vg mgcos 0 — 2% 6.02310" 900 «10° x1.6x10-9J
+In rotating x 235
+frame 0 2 kg uranium is used in 30 days hence this
+mx@cos 8 = mg sin@ energy is recieved in 30 days hence energy
+x@? = g tan0 recived per second or power is
+2 x 6.023 10° x 200 x 10° x 1.6 x10"
+: dy Power = A
+xX® =g.— 235 x 30x 24 x 3600
+dx Power = 63.2 x 10° watt or 63.2 Mega Watt
+xo? = g.(8cx) 13. A cylindrical vessel containing a liquid is
+@ = 8 gc rotated about its axis so that the liquid rises at
+its sides as shown in the figure. The radius of
+= 22g vessel is 5 cm and the angular speed of rotation
+11. A plane electromagnetic wave, has frequency tS rad st. The difference in the height,
+. i. hin cm) of liquid at the centre of vessel and
+of 2.0 x 10!° Hz and its energy density is ’ :
+; . at the side will be:
+1.02 x 10-8 J/ m3 in vacuum. The amplitude of
+the magnetic field of the wave is close to =D -
+1 , Nm? a
+Cie, ae and speed of light
+= 3 x 108 ms-!) : eage
+(1) 180 nT (2) 160 nT NE {
+(3) 150 nT (4) 190 nT A i Afb
+Official Ans. by NTA (2) =a) dealt
+_ dU _ By SEESEIE
+Sol. Energy density gy ~ 2h, Sueceens
+s_ Bi =10cm—>
+1.02x10* =" ___
+2x4nx10 250° 20° Sa” 20°
+dQ) (2) BZ, 4 555
+B, =(1.02x10%)x(82x107") 2g 5g 2g 25g
+By = 16 x 10° T = 160 nT Official Ans. by NTA (1)
+12. Ina reactor, 2 kg of 9,0? fuel is fully used up i
+HO
+in 30 days. The energy released per fission is > B
+200 MeV. Given that the Avogadro number,
+N = 6.023 x 1026 per kilo mole and h
+1 eV = 1.6 x 10-!9 J. The power output of the
+reactor is close to : Sol. pee ccnesnenene 2
+A t«———__ >| > Roy
+(1) 125 MW (2) 60 MW : R Ser ~ 2
+(3) 35 MW (4) 54 MW
+Official Ans. by NTA (2) g
+JEE Exam Solution www.esaral.com 4
+’Saral
+~,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss
+Applying pressure equation from A to B ”
+Ro’ Femse
+@
+P, +p, Bp =P,
+4 R-a)
+Rw F=m [i- “ue
+PAS =pgh . ( R
+2
+R20” © 8 e@ = minimum value of force to pull
+— — 2 =
+ic 2g =6) Ig 22 15. A gas mixture consists of 3 moles of oxygen
+14. A uniform cylinder of mass M and radius R is and 5 moles of angat & temperature T.
+to be pulled over a step of height a (a < R) by Assuming the gases to be io and the oxygen
+applying a force F at its centre 'O' perpendicular bond es Be Eig, Ge arta! intemal nee
+to the plane through the axes of the cylinder (i. Diiite er RT) Gr Tie Savenne As |
+on the edge of the step (see figure). The (1) 11 (2) 15
+minimum value of F required is : (3) 20 (4) 13
+F Official Ans. by NTA (2)
+Sol. u= fn,RT :. f£n,RT
+/ Ol. 2 2
+i fe f= eet EE eer
+2 m
+16. If speed V, area A and force F are chosen as
+ae R \ fundamental units, then the dimension of
+(1) Mg,/l1-—> (2) Mgj|>— | -1 ;
+R R-a Young's modulus will be :
+i -1Vy0 2y-1
+ao M a a) Me (2) (1) FA-!V (2) FA2V
+MER R (3) FA2V>3 (4) FA2V?
+Official Ans. by NTA (4) Official Ans. by NTA (1)
+F Sol. Y = FxAyVz
+M!L!T? = [MLT}([L2)[LT-!]
+Ra <4------ Og M!L!T2 = [M]*[L]x+29+2[T]} 2x
+Sol. t\ vy 6p. JP ;
+mg fee a comparing power of ML and T
+<< x= 1...(1)
+(T)p = 0 x+2y+z=-l ....(2)
+F.R. — mgx = 0
+—2x —z=-2 ...(3)
+O
+after solving
+R-a x=1
+FO y=-l
+<<
+X z=0
+x= /R?-(R-ay’ Y = FA“!vo
+JEE Exam Solution www.esaral.com 5
+’Saral
+~,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss
+17. A charged particle (mass m and charge q) Vx = Vo
+moves along X axis with velocity Vo. When it v=u+tat (along -ve 'y')
+passes through the origin it enters a region E
+: ‘ sa - n : speed Vyp =m ty
+having uniform electric field E=—Ej which ° m
+extends upto x = d. Equation of path of electron v, Et d
+tan =— =——* ,(t, =—)
+in the region x > dis: v, mv, 9 Vo
+Y iE Ed
+H tan 8 = _
+m.V,
+O . x
+0
+d— slope —_
+mv,
+Now we have to find eq" of straight line
+qEd ( d a
+(1) Y= yal -* is and j
+mV, \2 whose slope is 2 and it pass through
+mV,
+point — (d, —yo)
+(2) Y= dhe (x-d) Because after x > d
+v2
+myo No electric field > F,,, = 0, ¥ = const.
+Ed Ed
+(3) Y =x m= 2
+mV, y=mxtc, MVo
+(d,—y,)
+ay yy
+~ mV? —qEd .
+mV -~y, =! .d+e => c= ap, 9 HE
+mv, mv,
+Official Ans. by NTA (1)
+y Put the value
+Vo
+t=0 x —qEd qEd?
+Sol. Y= XY te
+mv, mv5
+“ 2
+1 qE/ d 1 qEd
+Yor | | Re
+(d, -y,) 2 m\ vy 2 mv
+: —gEdx 1qEd* qEd’
+"y Vacs yo mw? my
+mv, 2mv, mv,
+Let particle have charge q and mass 'm' ;
+Solve for (q,m) mathematically y oi, Aa
+mvo 2 mv
+F, = 0, a, = 0, (v), = constant
+| ae, _ Ed _,)
+time taken to reach at 'P' = vs o (let) ...(1) y mv2 (2
+1 gE,
+Al = =0+-.—.to ....(2
+( ong y), Yo 2° m 0 ( )
+JEE Exam Solution www.esaral.com 6
+’Saral
+~,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss
+18. An amplitude modulated wave is represented | 20. Two identical strings X and Z made of same
+by the expression v,, = 5(1+ 0.6 cos 6280t) material have tension T, and Tz in them. It their
+sin(211 x 104t) volts. The minimum and fundamental frequencies are 450 Hz and
+maximum amplitudes of the amplitude 300 Hz, respectively, then the ratio Ty/Tz is :
+modulated wave are, respectively : (1) 0.44 (2) 1.5
+3 3) 2.25 4) 1.25
+(1) 5V, 8V (2) <V. SV Sa
+: Official Ans. by NTA (3)
+5
+(3) =V,8V (4) 3V, 5V gq. face j=
+2 . 2¢\u
+Oticial Aus. Hy NE& @) For identical string 7 and u will be same
+foVT
+Sol. V,, = 5(1+0.6 cos 6280t) sin (27 x 104t)
+Vm = [5+3cos 6820t] sin 2a x 104t) a
+300 | T,
+Vmax. =I+3=8
+Vinin, = 9 — 3 = 2 T9495
+19. Train A and train B are running on parallel T, 4
+tracks in the opposite directions with speeds of A
+36 km/hour and 72 km/hour, respectively. A | 21. A 5 MF capacitor is charged fully by a 220 V
+person is walking in train A in the direction supply. It is then disconnected from the supply
+opposite to its motion with a speed of 1.8 km/hr. and is connected in series to another uncharged
+Speed (in ms~!) of this person as observed from . :
+train B will be close to : (take the distance 2.5 UF capacitor. If the energy change during
+between the tracks as negligible) x
+(1) 30.5 ms“! (2) 29.5 ms-1 the charge redistribution is 100° then value of
+(3) 31.5 ms"! (4) 28.5 ms-! X to the nearest integer is.
+Official Ans. by NTA (2) Official Ans. by NTA (36)
+. uu, =—x5x10°(220)"
+a Sol i= (220)
+Final common potential
+2
+nfo ae :
+v= = 220 x =
+B 5+2.5 3
+Velocity of man with respect to ground I 2°
+_ _ _ u, -40542.5)x10°(220%2]
+Vove = Vaan + Vy = 1.8 + 36 v 3
+Velocity of man w.r.t. B Au = Up — Uj
+. oo Au = —403.33 x 10-4
+Vive = Vin ~ Va
+xX
+= — 4 =—
+= -1.8 + 36 — (-72) => -—403.33 x 10 100
+= 106.2 km/hr X = -4.03
+= 29.5 m/s or magnitude or value of X is approximate 4
+JEE Exam Solution www.esaral.com 7
+’Saral
+~,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss
+22. An engine takes in 5 moles of air at 20°C and ad
+reer mes B
+1 atm, and compresses it adiabaticaly to 1/10‘ 0)
+of the original volume. Assuming air to be a Sol. mee C
+diatomic ideal gas made up of rigid molecules, A Q
+the change in its internal energy during this Apply work energy theorem
+process comes out to be X kJ. The value of X mgsin® (AC + 2AC) — umg cos@AC = 0
+to the nearest integeris___—s ts u = 3tand
+Official Ans. by NTA (46) 24. A circular coil of radius 10 cm is placed in a
+; uniform magnetic field of 3.0 x 10-5 T with its
+Sol. Diatomic : plane perpendicular to the field initially. It is
+f=5 rotated at constant angular speed about an axis
+y= 7/5 along the diameter of coil and perpendicular to
+Tj = T = 273 + 20 = 293 K magnetic field so that it undergoes half of
+V,=V rotation in 0.2s. The maximum value of EMF
+V; = V/10 induced (in pV) in the coil will be close to the
+Adiabatic TV! = constant integer
+TV =T, vit Official Ans. by NTA (15)
+T
+wy Sol. r=0..m TZ =0.2 sec
+T.V54 = T, (7 a
+m B=3x 105m T= 0.4 sec
+=> T, = T. 10% At any time
+95 flux @ = BA cos ot
+5x5x > x(T.10°° -T
+au = BARCT=T) _ OX 4g EN $9'_IBAw sina
+2 2 lem] = Fay
+25x25x 2/5 on
+_— T do" -1) (emf) max = BA@ = BA T
+2/5
+= Been 210" 1) _ 3x10 x ax (0.1)? x2m
+6 - 0.4
+= 3 >
+4.033x10° = 4kJ _ 62 0% m2 ~10
+B = 4 take
+C
+23. = 15 x 10-6
+A 8 =15 nV
+A small block starts slipping down from a point | 25. When radiation of wavelength A is used to
+B on an inclined plane AB, which is making illuminate a metallic surface, the stopping
+an angle 6 with the horizontal section BC is potential is V. When the same surface is
+smooth and the remaining section CA is rough illuminated with radiation of wavelength 3A, the
+with a coefficient of friction py. It is found that Vv
+the block comes to rest as it reaches the bottom stopping potential is 4° If the threshold
+(pein A) of te inclined plane. it EG = Pinan wavelength for the metallic surface is nA then
+the coefficient of friction is given by 1 =k tan0).
+The value of k is value of n willbe
+Official Ans. by NTA (3) Official Ans. by NTA (9)
+JEE Exam Solution www.esaral.com 8
+wSaral
+_ —
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP_ B
+he he
+Sol. a ai)
+he _he eV .
+30 Ay 4 wees (Hl)
+(multiply by 4)
+4he 4he ©
+Bho viii)
+From (i) & (iti)
+he he _4he _4he
+A Ay BA AG
+_he __3he
+3. hy
+n=9
+JEE Exam Solution www.esaral.com 9
+

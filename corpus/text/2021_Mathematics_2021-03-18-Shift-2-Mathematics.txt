@@ -1,0 +1,512 @@
+WW =o
+“Sara JEE | NEET | Class 8 - 10 Download eSaral APP B
+FINAL JEE-MAIN EXAMINATION — MARCH, 2021
+Held On Thrusday 18th March, 2021
+TIME: 3:00 PM to 06:00 PM
+SECTION-A ; —— _.
+. . . 2. In a triangle ABC, if |BC| =8, Ica =7,
+1. Let y = y(x) be the solution of the differential
+equation 2 _ (y +((y +1)e"” -x),0<x<21 |AB| =10, then the projection of the vector AB
+on AC is equal to :
+d
+with y(2) = 0. Then the value of x at pF wm ww wld
+Xx fs? 2? et ai?
+() 4 14 20 @ 16
+x = | is equal to: Official Ans. by NTA (2)
+(1) —— (2) —~—
+(ec +1) (1+e")
+B
+er? 5c!”
+3) —~> (4) ——> a
+(I1+e ) (e +1) z a
+Official Ans. by NTA (1)
+Sol. Lety+1=Y 1)
+. a b Cc
+oe dx = e —xX
+1 |al =8, |b] =7, fe] =10
+Put -— =k
+Y vl2 p22
+)>| +|¢| —|al 17
+dk x cos0 = lela Alle 58
+=> —+k(-x)=e? | Ie
+dx
+, Projection of ¢onb
+LF. = >
+e * =|é|cos@
+ok=(x+c)e*”
+( ) =10~x i7
+28
+k= 1 85
+Put yt =—
+14
+1 3. Let the system of linear equations
+YT reer? (i) 4x + Ay + 2z=0
+2x-y+z=0
+1 ux + 2y + 3z=0,A,HeER.
+when x = 2, y = 0, then ¢ = —2 — ee has a non-trivial solution. Then which of the
+diffentiate equation (i) & put x = 1 following is true ?
+()yp=6,AeER (2)A=2,ueER
+dy} ee” 3)A=3,ueER (4)u=-6,X% ER
+we get ay J (1+e?)’ Official Ans. by NTA (1)
+JEE Exam Solution www.esaral.com 1
+wSaral
+e a ra JEE | NEET | Class 8 - 10 Download eSaral APP S acd
+Sol. For non-trivial solution 5. Let the centroid of an equilateral triangle ABC
+be at the origin. Let one of the sides of the
+4h 2 equilateral triangle be along the straight line
+2 -1 11-0 x+y =3. IfR andr be the radius of circumcircle
+and incircle respectively of AABC, then (R + r)
+Ho 2 3 is equal to :
+_ = 9
+= 2H 6A + Ap = 12 () = = 2) W2~—) 2 (4) V2
+when p=6, 12-6 +64 = 12 V2
+which is satisfied by all A Official Ans. by NTA (1)
+4. Let f : R — {3} ~ R — {1} be defined by
+Sol. A
+x-2 .
+f(x)=——. Let g: R > R be given as
+g(x) = 2x — 3. Then, the sum of all the values R 0
+Sede
+13. $30"
+of x for which f-!(x) + g1(x) = > is equal to B M Cc
+(1) 7 (2) 2 (3) 5 (4) 3 3.
+Official Ans. by NTA (3) r=OM= V2
+x-2 1 I 6
+Sol. Sy =a : . = — _—
+ol. fy TG &sin30°= 7 =D R=
+. , 3yn2 ar+Ra—
+“X= yo V2
+6. Consider a hyperbola H : x? — 2y? = 4. Let the
+of 1(x) == tangent at a point P(4,V6} meet the x-axis at
+x—
+8 Q and latus rectum at R(x,, y,), x; > 0. If Fis a
+& g(x) = y = 2x —3 focus of H which is nearer to the point P, then
+y+3 the area of AQFR is equal to
+“X=
+2 (1) 4v6 (2) Jo-1
+g(x) - 23 (3) 4-2 (4) 4/6 -1
+ogi (x)= 5 w7
+Official Ans. by NTA (3)
+13
+LP otet(xye2 Sol.
+-* y P(4, V6)
+“ x? — 5x + 6 = OS
+x, R
+. f root
+: “un ° - S O .
+pean Q F(V6, 0)
+x= V6
+JEE Exam Solution www.esaral.com 2
+wSaral E
+codalra JEE | NEET | Class 8 - 10 Download eSaral APP-_ BP EY
+x? y? = (P v Q) v P # Tautology
+aa (D) (~P A ~Q) > P AQ)
+=(Pv Q)v (PA Q) & Tautology
+= vt = Aliter :
+a P[O[PvO|PvO]=-P [PvOv-P
+* Foss Rae, = FLEA)
+equation of tangent at P to the hyperbola is
+2x - yv6 =2
+tangent meet x-axis at Q(1, 0) x
+8. Let g(x)=]. f(t)dt, where f is continuous
+2
+& latus rectum x = ./6 at R (66 -1)|
+1
+function in [0, 3] such that 3 <f(t)<1 for all
+1 2
+“. Area of Agrr = 36-1). s-(vo-1) '
+t e [0, 1] and 0 < f(t) < 3 for all t € C1, 3].
+7
+=—-2
+V6 The largest possible interval in which g(3) lies
+7. If P and Q are two statements, then which of is :
+the following compound statement is a 7 1 3 1
+tautology ? () | ~ 9 (2) 20
+(PP >QA~Q>Q 7
+2 (P2Qr~Q>-P .2|
+3 , 4) [1, 3]
+B)(PSQA~Q>P © [3 “
+4 (P>QaA~Q>S>CPAQ) Official Ans. by NTA (3)
+Official Ans. by NTA (2)
+Sol. LHS of all the options are some i.e. Sol 1 < f(t)<1Vv t <[0 1
+(P > Qa -Q) 3
+= (~P v Q) A ~Q '
+=(-PA-Qv Qr-~Q O<f(t)<—Vte(1,3]
+=~P a ~Q 2
+(A) -P A ~Q) > Q
+=~(~P A ~Q)v Q - _
+g(3)=|f(t)dt=| f(t) dt+ | f(t) dt
+=(P v Q) v Q & tautology Now, (3) i) JA) JA(9)
+(B) (~P A ~Q) > ~P
+= ~(~P a ~Q) v ~P 14 L 1
+=(PvQ)v-P “: Jars [F(aes fiat A)
+0 0 0
+J
+fT 3 3 34
+aH => Tautology and fo dt < rq) dt < iF dt ...(2)
+pred hiaal
+(C) (~P A ~Q) > P
+JEE Exam Solution www.esaral.com 3
+wSaral 7
+codalra JEE | NEET | Class 8 - 10 Download eSaral APP-_ BP EY
+Adding, we get Sol. w=1- 37 => Iw] = 2
+1 1
+—+0<g(3)<1+—(3-1) 1 1
+3 2 Now, |z|}= — > |z)=—
+I 2
+1
+35 g(3)<2 :
+and amp(z) = 3 + amp(w)
+9. Let S, be the sum of first 2n terms of an
+arithmetic progression. Let S, be the sum of first
+4n terms of the same arithmetic progression. If Q(w)
+(S, — S,) is 1000, then the sum of the first 6n
+terms of the arithmetic progression is equal to: 0
+(1) 1000 =(2) 7000 =(3) 5000_—=—_ (4) 3000 P(w)
+Official Ans. by NTA (4)
+Sol. S 2n 2 2n — 1)d], S ss 2 4 1
+Ol Son = Pa + Qn Dd}, San = “> [2a + Gn = Area of triangle = 5 .OP.0Q
+1)d]
+1,1 1
+4n 2n =7 2.555
+= S)—S, =~ [a+ Gn - Id] - Ba + Gn - 2 2 2
+11. Let in a series of 2n observations, half of them
+Dd] are equal to a and remaining half are equal to
+= 4an + (4n — 12nd — 2na — (2n — Ldn —a. Also by adding a constant b in each of these
+= 2na + nd[8n - 2 — 2n + 1] observations, the mean and standard deviation
+= 2na + nd[6n — 1] = 1000 of new set become 5 and 20, respectively. Then
+1000 the value of a? + b? is equal to :
+2a + (6n— I)d= — (1) 425. (2) 650—s (3) 250~—s (4) 925
+Official Ans. by NTA (1)
+LoL ions ,for1 <i
+Now, S,. = 6n [ Dat ( 6n— 1) d] So et observations are denoted by x; for i<
+2 2n
+X, (atat..ta)—-(ata+...4+a
+100 z-DA (tat ata)(ararta)
+= 3n.— =3000 2n 2n
+n
+=>x=0
+10. Let a complex number be w = 1 — J3i. Let yx? > a tazt...ta2
+and o@ = Si -(xyp 2 8 F-F9 _9_y
+another complex number z be such that |zw| = 1 2n 2n
+>o,=a
+™
+and arg(z) — arg(w) = 3° Then the area of the Now, adding a constant b then y=x+b=5
+. . . a . >b=5
+triangle with vertices origin, z and w is equal ;
+to: and oy = 6, (No change in S.D.) > a = 20
+=> a2 + b2 = 425
+1 1
+1) 4 2) > 3) — 4) 2
+(1) Q> BZ ©
+Official Ans. by NTA (2)
+JEE Exam Solution www.esaral.com 4
+wSaral 2
+e a ra JEE | NEET | Class 8 - 10 Download eSaral APP Ss acd
+-x24y2= /(x-M+y= -
+12, Let S): x’ + y' = 9 and Sy : (x2)? + yi = 1. 13. Let a and b be two non-zero vectors
+Then the locus of center of a variable circle S
+which touches S, internally and S, externally perpendicular to each other and || =(b] If
+always passes through the points :
+Jax p| = [aj , then the angle between the vectors
+1 v5
+a) (0,£¥3) 2) (2°72
+(a+b+(axb)) and 4 is equal to:
+3
+(3) (243) (4) (1,42)
+2 1 anol i 2 aI i
+Official Ans. by NTA (3) (sin G5 (2) cos | 5
+r= 3 -1 1 sl 1
+Sol. S,: x2 2- om (3) cos (<5) (4) sin (=.
+0 1: x+y Nao, 0) V2 J6
+Official Ans. by NTA (2)
+= r= 1
+S,:&-22 + y?=1 -|_I7] Je zlole! -,¢
+2: (*-2P +y 8:2, 0) Sol. lal =|6]. |axb| =a]. atlb
+GC, =H 1 Jax =|a) = lallblsin90°=lal => [6] =1 =Ial
+CA\ a and § are mutually perpendicular unit
+@ vectors.
+Let g=], b=j > axb=k
+S (i4+j+k)i 1 af 1
+: . a, cos 9 === = = _~, 0=cos”| —=
+“. given circle are touching internally V3 V1 V3 V3
+Let a veriable circle with centre P and radius . . -_
+14. Let in a Binomial distribution, consisting of 5
+r
+= PA =1,-rand PR=1 +1 independent trials, probabilities of exactly 1 and
+2 successes be 0.4096 and 0.2048 respectively.
+=> PA+PB=1r,+1% “4: :
+Then the probability of getting exactly 3
+=> PA+PB=4 (> AB) . ;
+= Locus of P is an ellipse with foci at A(O, 0) successes is equal to :
+and B(2, 0) and length of major axis is 2a = 4, 39) 80 40 128
+1) —: 2) — 3) -> 4) ——~
+et (D G05 ) 33 O 343 ) 605
+2 Official Ans. by NTA (1)
+= centre is at (1, 0) and b? = a*(1 —e?)=3 | Sok P(K=1)= 5C,.p.q¢ = 0.4096
+if x-ellipse P(X = 2) = 5C,.p?.q3 = 0.2048
+q
+Mn. = an 2
+A(0,0) (1,0) B20) x Pp
+>q=4pandp+q=l1
+pr) y I 4
+cE = P= and a=5
+3
+which is satisfied by (223) Now
+px=3)='¢,(4) (4) - ee 2
+oe SUS) US) 125x25 625
+JEE Exam Solution www.esaral.com 5
+wSaral .
+e a ra JEE | NEET | Class 8 - 10 Download eSaral APP» ES
+x? ; Sol. A and B are matrices of n x n order & ARB iff
+15. Leta tangent be drawn to the ellipse 27 ty =1 there exists a non singular matrix P(det(P) # 0)
+such that PAP-! = B
+. T For reflexive
+3V3cos0,sin 0 — |.
+at ( /3 cos 0, sin ) where d¢( 0.5] Then the ARA = PAP-l= A (1) must be true
+for P = I, Eq.(1) is true so 'R' is reflexive
+value of 8 such that the sum of intercepts on For symmetric
+axes made by this tangent is minimum is equal ARB © PAP-! =B ...(1) is true
+to: for BRA iff PBP-! = A ...(2) must be true
+nt nr n nt .* PAP! =B
+(1) 8 2) q (3) 6 (4) 3 P-!PAP-! = P-IB
+Official Ans. by NTA (3) IAP“'P = P-1BP
+— pl
+Sol. Equation of tangent be anti! -G)
+from (2) & (3) PBP-! = P-!BP
+xcos@_ y.sin@ =] o<loZ can be true some P = P-! = P? =I (det(P) # 0)
+3/3 ye <5 So 'R' is symmetric
+For trnasitive
+intercept on x-axis ARB < PAP-! = B... is true
+OA = 3V3sec0 BRC © PBP-! = C... is true
+; ; now PPAP-!P-!=C
+intercept on y-axis P2A(P2)-1 = C => ARC
+OB = cosec So 'R' is transitive relation
+Now, sum of intercept = Hence R is equivalence
+= 3/3 secO + cosecO = f(0) let 17. A pole stands vertically inside a triangular park
+ABC. Let the angle of elevation of the top of
+f@® = 33 secOtan8 — cosecOcotO
+1
+3.3 sin _ cos the pole from each corner of the park be 3°
+cos’ 8 sin’ 8
+If the radius of the circumcircle ot AABC is 2,
+cos@ 3 1 T . .
+=—~— _3V3| tan? 9 -—~ |=0 > 0=— then the height of the pole is equal to :
+sin? 0 33 6
+® 2 ale 1
+OF Ow3 OVI WE
+ot @ t 3 3
+————_—— Official Ans. by NTA (2)
+O=¢ Sol. Let PD =h, R = 2 P
+T As angle of elevation
+t - — . . . A
+= at 6 6’ f() 1s minimum of top of pole from 4
+16. Define a relation R over a class of n x n real A, B, C are equal So \)
+matrices A and B as "ARB iff there exists a D must be circumcentre DN R
+non-singular matrix P such that PAP-! = B". of AABC B C
+Then which of the following is true ? n\) PD h
+(1) R is symmetric, transitive but not reflexive, tan 3 ~R “R
+(2) R is reflexive, symmetric but not transitive
+(3) R is an equivalence relation x
+(4) R is reflexive, transitive but not symmetric h=Rtan (=) = 23
+Official Ans. by NTA (3)
+JEE Exam Solution www.esaral.com 6
+wSaral 2
+e a ra JEE | NEET | Class 8 - 10 Download eSaral APP Ss acd
+18. If 15sin4o +10cos4a = 6, for some a € R, then | 20. Let f : R > R be a function defined as
+the value of 27seca + 8cosec®a is equal to :
+(1) 350 (2) 500 (3) 400 (4) 250 . .
+Official Ans. by NTA (4) anaes if x <0
+x
+in4 4g =
+Sol. ena + eect = e _ sey f(x) = b if x=0
+sinta + 10costa = 6(sin2a + cos2a
+(3sin2a — 2cos2a)2 = 0 vx + bx’ - vx if x>0
+bx*”” °
+22 23
+tan a=s. cot a=s
+If f is continuous at x = 0, then the value of
+=> 27secoa + 8cosec’a, bi Mo:
+= 27(sec®a)? + 8(cosec®a)3 a + D 1s equigalo :
+= 27(1 + tan2a)3 + 8(1 + cot?a)3 5 3
+1) -> 2) -2 3) -3 4) ->
+~ 550 a->  @ 3) (4) 5
+19. The area bounded by the curve Official Ans. by NTA (4)
+Ay? = x2 (4 — x)(x — 2) is equal to: Sol. f(x) is continuous at x = 0
+T 3n 37 T lim f(x) = f(O) = lim f(x) (1)
+OF OF OF @Z m0 v0
+8 8 2 16
+; f(0) = b (2)
+Official Ans. by NTA (3)
+2 = x4 _ _ i i
+Sol. 4y2 = x2(4 — x)(x — 2) lim f(x) = lim [ SED . sn2s)
+Ix| a x0" 2x 2x
+ly] =—J(4—x)(x-2)
+2
+at+l
+x =— +1 (3)
+=> ys =ZV 4-0-2) 2
+_— 3 _—
+and y, =—V(4—x(x—2) lim f(x) = lim Vxtbx! vx
+2 x>0° x>0° bx?/?
+D: xe [2, 4]
+Required Area — lim (x + bx* —x)
+4 4 X90" x5? (Vx + bx? +x)
+= Jo, —y,)dx= [xV4 =~ —2)dx (1)
+lim vx |
+b b eo el ot) (4)
+Applying J f(x)dx =f fla +b—x)dx *va(Viebx? +1)?
+: : Use (2), (3) & (4) in (1)
+4
+Area = J6-x)V(4-~(x=2)dx (2) 1_yatly
+2 2 2
+(1) + (2) 1
+4 b=— = —2
+2A =6| (4—x)(x—2) dx 7 en 3
+2
+a)
+‘ 5 MUD a+tb=—
+A =3[J1-(x-3) dx BD G0) JED 2
+2
+A327 =3%
+2 2
+JEE Exam Solution www.esaral.com 7
+Aw =
+© Sa ra JEE | NEET | Class 8 - 10 Download eSaral APP» acd
+SECTION-B 1
+1. If f(x) and g(x) are two polynomials such that | 3- ‘If Yirl(r? +6r°+2r+5)=a(11!), then the
+r=l
+the polynomial P(x) = f(x3) + xg(x3) is divisible
+by x2 +x +1, then P(I) is equal to. value of a is equal to _______.
+Official Ans. by NTA (0) Official Ans. by NTA (160)
+Sol. P(x) = f(x?) + xg(x?) 10
+P(1) = f() + g(1) (A) Sol. Diri{(r+ Dirt 2)r+3)-9(r +1) +8}
+Now P(x) is divisible by x2 + x + 1 =
+=> P(x) = Q(x)(X? + x + 1) 10
+P(w) = 0 = P(w2) where w, w2 are non-real cube = Ye +3)I-(r+ DI} -8{(r+ DH r!} |
+roots of units =
+P(x) = f(x3) + xg(x3) = (13! + 12! - 2! — 3!) - 8011! - 1)
+P(w) = f(w3) + wg(w3) = 0 = (12.13 + 12 - 8).11!-84+8
+f(1) + wg(1) = 2 ...(2) = (160)(11)!
+P(w2) = f(w) + w2g(ws) = 0 Hence a = 160
+f(1) + wg(1) = 0 ..(3)
+(2) + GB) 4. The term independent of x in the expansion of
+=> 2f(1) + (w + w2)g(1) = 0
+10
+2fC) = g() (4) xt1 0 Xl | ge Lis equal to
+(2) — (3) xP xB ad x—x'?
+=> (w — w2)g(1) = 0
+g(1) = 0 = f() from (4) a
+from (1) P(1) = f(1) + g(1) =0 Official Ans. by NTA (210)
+2. Let I be an identity matrix of order 2 x 2 and 10
+> 1 Sol. (x +1)- i
+Pals |: Then the value of n € N for x
+7 (x3 — x-1/2)10
+which P2 = 51 — 8P is equal to___—sit. Tray = L9C (x Y3)104 (—x- 1/2)
+Official Ans. by NTA (6) 10-r r
+aaa “ay => 20 —-2r- 3r=0
+pe 2 -l
+Sol. ~~ 5 3 >r= 4
+T= "C, _10x9x8x7 —210
+5 0 16 -8 -ll1 8 4x3x2xl1
+51-8P= - =
+05 40-24 40 29 5. Let P(x) be a real polynomial of degree 3 which
+i4 vanishes at x = —3. Let P(x) have local minima
+P| 5 ‘ at x = 1, local maxima at x = -1 and
+1
+3 2 -11 8 [Poo dx =18, then the sum of all the
+Pp? = > p® = = pn -1
+10 -7 -40 29
+sne=6 coefficients of the polynomial P(x) is equal to
+Official Ans. by NTA (8)
+JEE Exam Solution www.esaral.com 8
+wSaral :
+e a ra JEE | NEET | Class 8 - 10 Download eSaral APP Ss acd
+Sol. Let p'(x) = a(x — 1) (x + 1) = a(x? - 1) >a+2=2b+125a=2b+10...@
+<PQ> = <4, -2, a- 2>
+p(x) = a[(x?-1)dx +c R
+_ 2 ott
+x? “4 -2 a-2
+=a|—-—x|+c
+3 >a-2=2>a=4,b=-3
+“fat bl =1
+Now p(-3) = 0
+7. Let f : R > R Satisfy the equation
+=a -243}+0=0 f(x + y) = f(x).f(y) for all x, y e R and
+3 f(x) 4 0 for any x € R. If The function f is
+=>-6atc=0_ ...(1) differentiable at x = 0 and f'(0) = 3, then
+f x° 1
+Now i(e{S-*}+<] dx =18 lim—(f(h)-1) is equal to.
+=2c=18 >c=9 ...(2) Official Ans. by NTA (3)
+3 Sol. If f(x + y) = f(*).f(y) & f'O) = 3 then
+=> from (1) & 2) > -6a+9=0>a= 3 f(x) = a®¥ => f'(x) = aX.fna
+=> f'(0) = @ma=3 D> a=e23
+3(x° = f(x) = (e3)* =e
+=> p(x) = =} —-x |+9
+2 3 f(x) -] e* —]
+lim ——— = lim} —— x3 |=1x3 =3
+sum of coefficient x90 Xx x0\ 3x
+_1 3 49 8. Let "C, denote the binomial coefficient of x" in
+2 2 the expansion of (1 + x)".
+=8
+10
+6. Let the mirror image of the point (1, 3, a) with if >,(2? +3k)"C, =a.3" +B.2" g, BeR,
+k=0
+respect to the plane 7.(2i-j+k)—b=0 be
+P P F 4 ) thena+fB is equalto_
+(-3, 5, 2). Then the value of |a + b| is equal to Official Ans. by NTA (19)
+TT Allen Answer (Bonus)
+Official Ans. by NTA (1) Sol. BONUS
+P(1,3,a) Instead of "C, it must be !°C, i.e.
+Sol. Hn '
+i 10
+>) (2? +3k) °C, = 0.3" +B.2"°
+k=0
+10 10 10 10 9
+LHS =4)°"C, +3)°k.—?C,,
+i k=0 ko)
+é
+QC3,5,2) = 4.210 + 3.10.29
+plane = 2x-y+z=b = 19.210 = a.310 + B.210
+>a=0,8 =19>a0a+f8=19
+a+2
+R={-1.4,242) — on plane
+~ -2-448t? 4
+2
+JEE Exam Solution www.esaral.com 9
+wSaral
+e a ra JEE | NEET | Class 8 - 10 Download eSaral APP S gs
+9, Let P be a plane containing the line
+P . Sol. xdy—ydx =,/x* —y’ dx
+aT _Y+6 2+) and parallel to the li
+—— =-—— =—— and parallel to the line - 2
+3 4 2 _, xdy ax 1 Sax
+x x x
+X73 _ yr? _ 245 Jee point (1. 1. a) I
+4 3 7 e point (1, —1, a) lies a)
+XK _ dx
+on the plane P, then the value of |Dq| 1s equa 2 yO
+he plane P, then the value of [Sal is equal = J =|F
+to. 1-(2)
+x
+Official Ans. by NTA (38)
+sin” (2) =¢nixl+c
+x-l y+6 z+5 ~ x
+Sol. Equation of plane is | 3 4 2 |=0 atx=l,y=O>c=0
+4 3 7 y = xsin(énx)
+Now (1, —1, a) lies on it so A = | xsin(¢nx)dx
+1
+0 5 a+5 :
+3 4 2 |=0 > 5a+ 38=0>= [5a] = 38 x= et, dx = eldt = fe*sin(t) dt=A
+4-3 7 °
+on et. " 14e"
+10. Let y = y(x) be the solution of the differential ae" +B = —z (2sint — cost) a
+0
+equation xdy — ydx = (x? -y’) dx ,x 21, with 1 1
+0 = ee so 10(a + B) = 4
+y(1) = 0. If the area bounded by the line
+x= 1, x =e", y =0 and y = y(x) is ae27 + B,
+then the value of 10(a + B) is equal to .
+Official Ans. by NTA (4)
+JEE Exam Solution www.esaral.com 10
+

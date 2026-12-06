@@ -1,0 +1,425 @@
+N =
+wSa ral JEE | NEET | Class 8 - 10 Download eSaral APP B gs
+FINAL JEE-MAIN EXAMINATION — JANUARY, 2019
+Held On Wednesday 09th JANUARY, 2019
+TIME: 9:30 AM To 12 : 30 PM
+1. The area (in sq. units) bounded by the dv 2
+parabola y = x? — 1, the tangent at the vs we => sind= 3
+point (2, 3) to it and the y-axis is : 2
+Al adv = ti
+14 56 g 32 SO, qo? | f = negative
+Or OF OF @&> sno
+3 3 3 3 ; ;
+= Volume is maximum,
+Ans. (3)
+. . 2
+Sol. Y-axis when sin 8 = 2
+(0,3) 2
+A(2,3) = Vix | Sin 8 = 3] = 2/3n (in cu. m)
+0 X —axis 3. For x2 # na +1, n € N (the set of natural
+(0,1) y = (4x — 5) numbers), the integral
+2sin(x’ -1) — sin 2(x? -1)
+[x ooo vx
+B(0,—5) 2sin(x —1)+sin2(x -1)
+is equal to :
+h i tant of int ti
+Equation of tangent at (2,3) on (where c is a constant of integration)
+y = x*- 1, is y = (4x — 5) w (A) x2-1
+.. Required shaded area (1) log. |sec > |7°
+= ar (AABC) -{Jy+1 dy ;
+7 log, |—sec”(x? -1)/+¢
+=+ (8).2)-2((y+1)") ° a5 (
+2 3 “1
+16 8 . 1 s(x’ -1
+“8-5 (square units) (3) Hoe +
+2. The maximum volume (in cu. m) of the right
+circular cone having slant height 3m is : 1, | (x »|
+4) —log.|sec(x” —1))+c
+(1) 33 1 (2) 6m () ye
+4 Ans. (1)
+3 >
+(3) 23 « 37 Sol. Put (x2-1)=1
+Ans. (3) => 2xdx = dt
+Sol. _
+0 \\ . 1=2] 1—cost dt
+= 3(given) 2 1+cost
+-—_A NN =+ fan = lat
+ar 20 \2
+-. h=3 cos 0 t
++=3sin 0 = Injsec +c
+Now, 2
+1 I= In|sec x-l +c
+V = sah = (9sin’ 0).(3cos6) 7 2
+JEE Exam Solution www.esaral.com 1
+\ =a
+wSa fa JEE | NEET | Class 8 - 10 Download eSaral APP. BP EG
+4. Let a and £ be two roots of the equation 4 1
+x2 + 2x + 2 = 0, then a5 + B15 is equal to : mB
+(1) 512 (2) -512 (3) -256 (4) 256 => tangent are x +\3y +3=0
+Ans. (3)
+Sol. We have and x-v3y+3=0
+(x + 1)?+1=0 7. Consider a class of 5 girls and 7 boys. The
+=> (x + 1)-()?=0 number of different teams consisting of 2 girls
+> (xt+1l+i«x+1-i=0 and 3 boys that can be formed from this class,
+if there are two specific boys A and B, who
+x= = (1+) 5 (ai) ic.
+” ONOOL oNoo refuse to be the members of the same team, is:
+“eyes (1) 200 (2)300 (3) 500_— (4) 350
+So, al + BS = (a?)7 a + (B)7 B Ans. (2)
+__ - 4]
+_ Ose 1¢lei+d Sol. Required number of ways
+5. If y = y(x) is the solution of the differential = Total eum ber of wayamy When A and B are
+. always included.
+equation,
+d =*C,.’C.-*C°C, = 300
+xa t2y=x° satisfying ©, UGG,
+x 1 8. Three circles of radii a, b, c(a < b < c) touch
+y(1) = 1, then (3) is equal to : each other externally. If they have x-axis as a
+common tangent, then :
+OG OO @—e @] Wty
+Ans. (3) OR te ve
+Sol dy. 2 y=x (2) a, b, c are in A. P.
+“dx (x
+> LF =x (3) Ja,vb,Ve are in A. P.
+4
+3
+yx? = 717 (As, y(1) = 1) 4 Jott
+© Ye Ja Ve
+. yfx-t\)_ %
+“UY ~5 = 6 Ans. (1)
+6. Equation of a common tangent to the circle,
+x2 + y2 — 6x = 0 and the parabola, y” = 4x, is:
+1) 2 =12x+1
+N39 Sol. @! X — axis
+_ LA NF _
+(2) W3y= -x-12 A cB
+3) VBy=x +3 AB = AC +CB
+(4) ¥3y = 3x +1
+Vy (b +c)’ -(b-c)
+Ans. (3)
+Sol. Let equation of tangent to the parabola y? = 4x is
+4 Pao y = ,|(b+a) -(b-a) +,(a+c)° -(a-c)
+y=mx+—,
+m
+=> m?’x—ym+1 = 0 is tangent to x? + y* — 6x = 0 Vbe = Vab + vac
+3m’ +] _, told
+=> ———_—____———_ =
+Vint tin va Ve vb
+JEE Exam Solution www.esaral.com 2
+\ om
+wSa fa | JEE | NEET | Class 8 - 10 Download eSaral APP-_ BP EG
+. 23 12. Ifa, b andc be three distinct real numbers in
+9. If the fractional part of the number 75 45° G. P. and a+b +c = xb, then x cannot be :
+nen is equal to : 06 (1) 4 (2) -3 (3) -2 (4) 2
+(1) (2) Ans. (4)
+(3) 4 (4) 8
+Ans. (4 b
+(4) . Sol. ~ bs br > GP. ({r| # 1)
+403 -2?.(2*
+Sol. 8 7OY 8 assy"
+15 15 15 givena+b+cz= xb
+= 8 (15.41) =8.4% => b/r +b + br = xb
+15 15 => b=0 (not possible)
+*" 8A is integer
+1 1
+2493 8 — —-|]= —
+> fractional part of is pa K=8 or 1+ Tis x => x-l r+
+10. Axis of a parabola lies along x-axis. If its vertex >x-1>2o0rx—-l<-—2
+and focus are at distances 2 and 4 respectively >+x>3 orxe-1
+from the origin, on the positive x-axis then which 5 tbe 12"
+of the following points does not lie on it ? °* a
+(1) (4, -4) (2) (5, 26) 13. Consider the set of all lines px + qy + r= 0 such
+, , that 3p + 2q + 4r = 0. Which one of the
+(3) @, 6) (4) 6, 4y/2 following statements is true ?
+Ans. (3) ; (1) The lines are all parallel.
+-ax1S
+z (2) Each line passes through the origin.
+Sol. at alan (3) The lines are not concurrent
+; X-axis
+S(4,0) The lines are concurrent at the point
+equation of parabola is 31
+y* = 8(x — 2) (4) (35)
+(8, 6) does not lie on parabola.
+11. The plane through the intersection of the planes ans. 4)
+x+y +z=1 and 2x+3y—z+4=0and parallel | S0l Given set of lines px + qy + r= 0
+to y-axis also passes through the point : given condition 3p + 2q + 4r = 0
+(3) (3, 2, 1) (4) 3, 1, 1) => Ptsatr=0
+Ans. (3)
+Sol. Equation of plane 31
+(x+y +z—-1)+2Qx + 3y—-z4+4)=0 = All lines pass through a fixed point 4a}:
+=> (14+2A)x+(1 4+ 30y + (1 -A)z—-1+44 =0 . .
+14. The system of linear equations.
+dr's of normal of the plane are 5
+1+ 2A, 1+ 30,14 tee sD ;
+Since plane is parallel to y - axis, 1+ 3A =0 XP OY 4 a2 =
+_, .=-173 ax + 3y + (#@-lz=at+1l
+So the equation of plane is (1) has infinitely many solutions for a = 4
+x+47-7-0 (2) is inconsistent when |a| = /3
+Point (3, 2, 1) satisfies this equation (3) is inconsistent when a = 4
+Hence Answer is (3) (4) has a unique solution for |a| = /3
+JEE Exam Solution www.esaral.com 3
+\ a
+wSa ral JEE | NEET | Class 8 - 10 Download eSaral APP. BP EG
+Ans. (2) 30
+16. Let aj, ay,.........,a39 be an A. P., S = a and
+11 1 . ia
+Sol, D=2 3 2 |=a'—-3 T = >)8pi . If as = 27 and S — 2T = 75, then
+23 a-l1 ial
+ajo is equal to :
+(1) 57 (2) 47 (3) 42 (4) 52
+21 I Ans. (4)
+— — a2 _ °
+D, ~ 5 3 2 a atl Sol. S = ay + ay + oo + 430
+a+1 3 a -l .
+30
+S=—[a, +a,, |
+2
+poz Fe S = 15(a, + ay) = 15 (a, + a, + 294)
+D, =|2 5 2 =a —3 T= a, + a +... + ago
+2 at+la-—l = (a;) + (a, + 2d) ..... + (a, + 28d)
+= 15a, + 2d +2+..... + 14)
+11 2 T = 15a, + 210d
+D,=|2 3 5 |=a-4 Now use S — 2T = 75
+2 3 atl => 15 (2a, + 29d) — 2 (15a, + 210 d) = 75
+>de=5
+D = Oat jal = /3 but D; = +/3-440 Given a; = 27 = a, + 4d > a, =7
+So the system is Inconsistant for [al =A3 17. 5 students of a class have an average height
+150 cm and variance 18 cm2. A new student,
+15. Let a=i-j,b=i+j+k and ¢ be a vector whose height is 156 cm, joined them. The
+variance (in cm?) of the height of these six
+such that 4x¢+b=0 and 4.¢ =4, then je" is students is:
+(1) 22 (2) 20 (3) 16 (4) 18
+equal to :- Ans. (2)
+19 17 . =X,
+qd) = (2) 8 (33) = (4) 9 Sol. Given X =—~=150
+2 2 5
+Ans. (1 2
+ye => ))x, =750 ni)
+Sol. axc=—b i=l
+(axé)xa=—bxa EX (x) =18
+=> (ax@)xa=axb 7
+> 2
+> (aa)é-(@a)a =axb = -(150)' =18
+> 2@-44=axb -
+2¢—4a=axb Dx? =112590 fii)
+~ fo j Ko Given height of new student
+Now axb=/l1 -1 0)=-i-j+2k X, = 156
+111 6
+rer yx,
+So, 26 =41-4j-i-j+2k Now, x =/a_ /50+156 _,.,
+a ~ ~ new 6 6
+= 3j-5j+2k
+6
+A A A 2
+= 6-372 54k 2X: _
+2 2 Also, New variance = Se — (Kaew)
+\c| _— 9,250, = 38 = 19
+“V4 4. #V4 Y2 _ 112590+ (156) (151)
+er =
+a) = 22821-22801 = 20
+JEE Exam Solution www.esaral.com 4
+\ a
+wSa ral JEE | NEET | Class 8 - 10 Download eSaral APP-_ BP EG
+18. Two cards are drawn successively with | 20. Let
+replacement from a well-shuffled deck of 52 7
+cards. Let X denote the random variable of A = {oe{ En} S280 is purely imaginary |
+number of aces obtained in the two drawn 2 1—2isin®
+cards. Then P(X = 1) + P(X = 2) equals : Then the sum of the elements in A is :
+(1) 52/169 (2) 25/169 5 5
+(3) 49/169 (4) 24/169 (1) — 2) =
+Ans. (2) 6 3
+. . 3n
+Sol. Two cards are drawn successively with 3) = (4) x
+replacement 4
+4 Aces 48 Non Aces Ans. (2)
+4 3+2isin 9
+P(x=1)= x BO, BO, AC, 24 Sol. Given z = ———— is purely img
+°C 52C, 52C, 52C, 169 1-2isin®
+so real part becomes zero.
+‘Cc, *C 1 . a
+P(x =2)=— x4 =—— 3+2isinO\) (1+2isin®
+“C, C, 169 Z=|7 >... 9 |*1 70 >: an
+1-2isin®@ 1+ 2isin 0
+25 dein? . a
+P(x = 1) + P(x =2)=— za (3-—4sin“ 0) +1i(8sin 8)
+169 ; i+4sin’ 6
+19. For x € R — {0, 1}, let f,(x) = —, Now Re(z) = 0
+x
+1 3—4sin* 0 _ 7
+f,(x) = 1 -— x and f(x) = Tx be three 144sin20 _
+given functions. If a function, J(x) satisfies 5 3
+(f,°J°f, (x) = f3(x) then J(x) is equal to :- sin’ 0 = 7
+(1) f(x) (2) f(x) 3 nm nm 20
+1 sinOd=+— => 0=-->,7,—
+(3) f(x) (4) — f3(x) 2 3-3 3
+xX
+Ans. (1) — [-4.]
+1 1
+Sol. Given f,(x) = —, f,(x)=1—xand f, (x) a then sum of the elements in A is
+x —xX
+m,n dn _ 20
+(feJof, )(x)=£,(x) 3°33 °° 3
+21. If 0 denotes the acute angle between the curves,
+fre(I(F,(x))) =f; @) y = 10 — x2 and y = 2 + x? at a point of their
+i i intersection, then |tan 6] is equal to :
+t-[a(2)}- l-x (1) 4/9 (2) 7/17
+1 1 (3) 8/17 (4) 8/15
+1-J) — |=——
+(=| 1-x Ans. (4)
+J 1 _|- 1  -x x Sol. Point of intersection is P(2,6).
+x) I-x 1-x x-l d
+Also, m, = [) =—2x=-4
+Now xot AX p00.6)
+x d
+1 1 dX Jp.2,6)
+—~ xX _ =
+J(x)=5 =7-5 = £0) m,-m,|_ 8
+—-1 .. [tan 8] =|-—~——] =
+x 1+m,m,| 15
+JEE Exam Solution www.esaral.com 5
+\ a
+wSa ral JEE | NEET | Class 8 - 10 Download eSaral APP BP EY
+Ans. (2)
+cos@ —sin®@
+= ix A-50 —./ 29
+22. IfA= oe cos 0 | then the matrix A Sol. e=vV1+tan’ 0 =secO
+1
+n As, sec 0 > 2 = cos 8 <>
+when o=5 > is equal to: SOc (60°, 90°)
+2 1—cos’ 0
+Bo 1 Now, £(L:R) = 2b _ {teos'8}
+a cos
+a) > 2 =2(sec 0 — cos 0)
+(1) 1 B 2)| V3 4 Which is strictly increasing, so
+-_. 4 ——— = £ (L.R) €(3,0).
+2 2 2 2 24. The equation of the line passing through
+(-4, 3, 1), parallel to the plane x + 2y -z—5=0
+dintersecting the line wt <2 —> =2- ig.
+1 v3 V3 1 and intersecting the line —3- =", =, is:
+2 2 2 2
+x+4 -3 z-l
+G) v3 1 A) 1 v3 Oa
+2 2 2 2
+(2) x+4 y-3 z-l
+Ans. (1) 3 -1 1
+Sol. Here, AAT = I x+4_y-3_z-1
+nr er
+1 ar | cos8 sind 5
+=> ATSATS eon cos 8 (4) 2
+Ans. (2)
+cos(n@) — sin(n8)
+Also, AM = . 9 9
+—sin(n ) cos(n ) Se
+2)
+ASO e or meat Sol.
+—sin(50)0 cos(50)6 7
+PCN
+V3 1 Normal vector of plane containing two
+a 2 intersecting lines is parallel to vector.
+- _ ji jk
+1 3 (V,)=|}3 0 1
+2 2 —3 2 -1
+Tt ° 1,
+23. Let 0 <0 < —. If the eccentricity of the =—2i+6k
+2 . Required line is parallel to vector
+2 2 A A A
+hyperbola =~ -—=1 is greater than 2, . i j k
+cos’ 98 sin’ 0 (V,)=| 1 2 -] A AA
+2 = 3i-j+k
+then the length of its latus rectum lies in the 2 0 6
+interval : = Required equation of line is
+(1) @, 3] (2) (3, &) x+4_y-3_z-1
+(3) (3/2, 2] (4) C1, 3/2] 3 -1 1
+JEE Exam Solution www.esaral.com 6
+N a=
+wSa fa | JEE | NEET | Class 8 - 10 Download eSaral APP BP EY
+T 1 27. The value of Jl cosx [' dx
+25. For any @ € |7>,], the expression 0
+42 (1) 2/3 (2) 0
+(sind — cos0)4 + 6(sin® + cos)? + 4sin°@ (3) -4/3 (4) 4/3
+equals :
+(1) 13 - 4 cos®0 Ans. (4)
+(2) 13 — 4 cos40 + 2 sin2@cos20 1: n/2 tn
+(3) 13 — 4 cos?0 + 6 cos*0 Sol. [ |cosx? dx = J cos’ x dx — J cos’ x dx
+(4) 13 — 4 cos20 + 6 sin20cos20 0 0 n/2
+
+Ans. (1)
+
+Sol. We have, ™ ( cos3x + 3c0sx t ( cos3x +3cosx
+3(sin 8 — cos0)4 + 6(sinO + cos@)2 + 4 sin@ = } a dx - | ry dx
+= 3(1 — sin20)? + 6(1 + sin20) + 4sin°O ° ne
+= 3(1 — 2sin20 + sin220) + 6 + 6 sin20 + 4sin®°O
+= 9 + 12 sin20 - cos20 + 4(1 — cos20)3 _ 1) (sin3x + 3sinx nt _(sin3x 3 oy .
+= 13 - 4 cos®O 4 3 0 3 eI
+
+cos | 2 +cos | 3 =) ro
+26. If 3x 4x 2 4 i/(-1 -]
+then x is equal to : =4 [$+3)-0+0-{(o+0)-(+3}}
+Vv145 v145
+qd) — (2) —_
+12 10 4
+12 11 28. If the Boolean expression
+Ans. (1) (p © q) * (~p © q) is equivalent to p * q, where
+Sol. cos”! 2 + cos! 3 _=(§ 3 ®, © © {a,v}, then the ordered pair (®, “) is:
+° 3x 4x 2 4
+(1) (a,v
+(2) = f-<'(2) -
+OS" 4x) 7 2 3x (2) (vv)
+3 2
+_j| — — oin-l| — (3) N,N
+cos (3 = sin] (1.0)
+4) (VA
+( 3 4 2 4 (vr)
+cos| COS 4x |} = cos| S10 3x Ans. (1)
+Sol. (p®q) ~ (~pU q)=p a q (given)
+3 NV 9x*-4
+4x 3x p|a|~p|praq|pva|~pva|~paa|(pag)a(~pva)
+T T
+B81 go? T F
+16 F F
+F F
+5 145 v145
+x= D> X=
+16x9 12 from truth table (6, 0 )=(a, v)
+JEE Exam Solution www.esaral.com 7
+\ a
+wSa ral JEE | NEET | Class 8 - 10 Download eSaral APP DP EQ
+30. Let f:R—R be a function defined as :
+— fl+ ity? -V2
+29. lim-—~—_,
+y> y 5, if x<l
+a+bx, if 1l<x<3
+(1) exists and equals — f(x) = b+5x, if 3<x<5
+4/2
+30, if x25
+(2) does not exist
+1 oe
+(3) exists and equals Jd Then, f is :
+(1) continuous if a = 5 and b = 5
+1 (2) continuous if a = —5 and b = 10
+(4) exists and equals 9/7 (V2 +1) (3) continuous if a = 0 and b = 5
+Ans. (1) (4) not continuous for any values of a and b
+Ans. (4)
+_ ltal+y* —V2
+Sol. lim —————__ .
+y>0 y 5 if x<l
+a+bx if 1<x<3
+Sol. 10) = yp45x if 3<x<5
+i l+Jl+y* -2 30 if x25
+= LN Ooo,
+yo0 4 4
+y | vl+VJlt+y v2]
+( f)=5, fd) =5, fd*)=a+b
+f{3-) =a+ 3b, f3)=b+ 15, f3*)=b+ 15
+(i+ y* -1)(yi+y" +1] f{(5-)=b+25; f(5)=30  f(5*) = 30
+= lim from ab ncluded that f is not
+y> ‘| ha hay* v2 ( fiey* +1) a above we conclu
+continuous for any values of a and b.
+4 _—
+lim ty =)
+= >" 4 [Vie ivy! 2 |(\iry +1)
+. 1 1
+= tn = ee
+” [Vivviey" wy |(Vivy! +1) 4N2
+JEE Exam Solution www.esaral.com 8
+

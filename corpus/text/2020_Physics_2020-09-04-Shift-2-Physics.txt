@@ -1,0 +1,397 @@
+’Saral
+~, .
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP_ B
+FINAL JEE-MAIN EXAMINATION - SEPTEMBER, 2020
+Held On Friday, 4 September 2020
+TIME : 3: 00 PM to 6: 00 PM
+1. Identify the operation performed by the circuit | 3. | A capacitor C is fully charged with voltage Vo.
+given below : After disconnecting the voltage source, it is
+connected in parallel with another uncharged
+A
+. ; Cc
+capacitor of capacitance gy" The energy loss
+B
+in the process after the charge is distributed
+between the two capacitors is :
+e 1 1
+=CVy =CV5
+(1) AND (2) NAND wee ea"
+(3) OR (4) NOT i i
+Official Ans. by NTA (1) (3) 3ove (4) 4cvo
+O
+a Official Ans. by NTA (4)
+B Q +CVa | (-CVe
+Sol. ! |
+° Sol 7
+Pp ol.
+. (oe |
+fAlBic| |
+0;0;0)0 +CViq , -CV +
+1}o]oJo
+0/;1/0)]0 C
+0/;0/1)0
+C/2
+1];1)01]0 +q) |
+1;0);1 40
+rfifile CM=4__4__24
+Cc C/2 C
+2. Consider two uniform discs of the same 3q CVy
+thickness and different radii R, = R and Vo= eG 453
+R, = aR made of the same material. If the ratio 15
+of their moments of inertia I, and L, Us 5
+respectively, about their axes is I, : I, = 1: 16 2 2
+then the value of o is : (75%) (S)
+3 3
+tT 4+
+Ov @2 @4 @aw2 Us 26 * fé
+Official Ans. by NTA (2) 2
+MR? p(nR7)t.R?
+Sol. I, = 7 5 _ sevg[442|-Levg(2)
+la R4 2 9 9} 2 3
+4 1 2\f1
+qd _Rr i Heat loss = 50% -(5 Ge")
+I, Rj 16
+, Bit = 2cv2
+“RR, 2 6
+JEE Exam Solution www.esaral.com 1
+’Saral
+~,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss kad
+4. A person pushes a box on a rough horizontal Sol. E= Eo (X +9) sin(kz— ot)
+platform surface. He applies a force of 200 N
+over a distance of 15 m. Thereafter, he gets direction of propagation = +k
+progressively tired and his applied force nk
+reduces linearly with distance of 100 N. The pai
+total distance through which the box has been V2
+moved is 30 m. What is the work done by the a
+person during the total movement of the k=ExB
+box ? a ar
+p_l|itj | A ~ —1+]j
+1) 5690 J 2) 5250 J k=|—= |xB B=——
+(1) (2) ) > ie
+(3) 3280 J (4) 2780 J
+Official Ans. by NTA (2) - ak
+: “ B= 24+ Pyeintee—o)
+Sol. F = 200 N forO<xs 15 Cc
+100 6. Find the bindng energy per nucleon for 2°Sn.
+= 200 - —=(x-5) for 15<x <30 eg hee en om
+15 Mass of proton mp = 1.00783 U, mass of
+neutron m, = 1.00867 U and mass of
+We fF dx tin nucleus ms, = 119.902199 U. (take
+1U = 931 MeV)
+15 30 100 (1) 8.5 MeV (2) 7.5 MeV
+= J au0dat J [300-200 Ja (3) 8.0 MeV (4) 9.0 MeV
+0 15
+Official Ans. by NTA (1)
+= 2
+100 (302-152) Sol. B.E. = [Am].c
+AUR 1S Moped = ZMy + (A - Z)M,
+= 3000 + 4500 — 2250 = 50 [1.00783] + 70 [1.00867]
+= 5250 J Mactuat = 119.902199
+5. The electric field of a plane electromagnetic BE. = [ 50[1.00783] + 70[1.00867]-1 19.902199 |
+wave is given by x 931
+E=E,(%+9)sin(kz— at) = 1020.56
+Its magnetic field will be given by : BE 1020.56
+—__ =~ =8.5 MeV
+nucleon 120
+Ey 2 «
+(1) ee OnE 7. A small ball of mass is thrown upward with
+velocity u from the ground. The ball
+Gen & ta experiences a resistive force mkv? where v is
+(2) ep sin(kz — at) its speed. The maximum height attained by the
+ball is :
+(3) F549 _ on inten a 1 ku? 1 inl 1 ku?
+tag he — In} 1+—
+c (1) 2k tan - (2) Ik g
+Ey.» , a: a
+(4) —°(& +9)sin(kz — ot) G3) J ant kU (4) dint 1+ eee
+s k 2¢ k 2g
+Official Ans. by NTA (2) Official Ans. by NTA (2)
+JEE Exam Solution www.esaral.com 2
+’Saral
+~,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP_ B
+av=0 9. Match the thermodynamic processes taking
+4 i (g+kv’) = a(acceleration) place in a system with the correct conditions.
+Sol. Au In the table : AQ is the heat supplied, AW is the
+work done and AU is change in internal energy
+F=mkv-- mg of the system :
+= Process Condition
+~ F_f,2 ar
+aa [ kv +g (I) Adiabatic (A) AW = 0
+dv ; (ID Isothermal (B) AQ = 0
+= Was tel (III) Isochoric (C) AU #0, AW # 0,
+0 H AQ #0
+v.dv : _
+} a8 i} dh (IV) Isobaric (D) AU = 0
+, Kv +8 0 (1) I-B, II-D, III-A, IV-C
+1 7 0 (2) I-B, I-A, TI-D, ITV-C
+—In|k =—-H
+IK a 7 +8] (3) I-A, H-A, ILL-B, IV-C
+1 ku? +g (4) I-A, II-B, II-D, IV-D
+=x", | Official Ans. by NTA (1)
+y Sol. (1) Adiabatic process > AQ = 0
+O' No exchange of heat takes place with
+| surroundings
+(I) Isothermal proess => Temperature remains
+‘ 80 cm constant (AT = 0)
+| F
+- ea eet — A=
+<— 60 cm —>
+For a uniform rectangular sheet shown in the No change in internal energy [Au = 0]
+figure, the ratio of moments of inertia about (IID) Isochoric process Volume remains constant
+the axes perpendicular to the sheet and AV =0
+passing through O (the centre of mass) and
+a w= [Pav=0
+O' (corner point) is :
+(1) 1/2 (2) 2/3 (3) 1/8 (4) 1/4 Hence work done is zero.
+Official Ans. by NTA (4) (IV) Isobaric process => Pressure remains constant
+* W=P. AV #0
+&
+ys 40c E FE
+Lovee. ¥ 80m Au =—nRAT =—[PAV]#0
+O 2 2
+Sol. 30cm
+| AQ =nC,AT#0
+<— 60 cm = 10. A paramagnetic sample shows a net
+Recrangular abet magnetisation of 6 A/m when it is placed in an
+M72, p2y_M yon2 >. external magnetic field of 0.4 T at a temperature
+Io = it +B I-55 BO" +60") of 4 K. When the sample is placed in an
+Te othe Syed fic autorits external magnetic field of 0.3 T at a temperature
+Oo” s {para ee Eley eorem } of 24 K, then the magnetisation will be :
+= 180° +60? |+M [50P (1) 4 Alm (2) 0.75 Alm
+i M/12[802 +602} i (3) 2.25 A/m (4) 1 A/m
+a "Mea ome A Official Ans. by NTA (2)
+To ™ (80? +607 ]+ MIS0/°
+12
+JEE Exam Solution www.esaral.com 3
+’Saral
+~,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss
+Sol. For paramagnetic material 12. The driver of a bus approaching a big wall
+According to curies law notices that the frequency of his bus's horn
+I changes from 420 Hz to 490 Hz, when he hears
+x aa it after it gets reflected from the wall. Find the
+speed of the bus if speed of the sound is
+1 - -: 330 ms-!.
+Ke kr = Kah (1) 91 kmh-! (2) 71 kmh-!
+(3) 81 kmh"! (4) 61 kmh"!
+~ 2 y4—- tyr Official Ans. by NTA (1)
+0.4 0.3
+|= 03 9.75 A/m = > Vi
+0.4 Sol.
+11. A series L-R circuit is connected to a battery
+of emf V. If the circuit is switched on at t = 0,
+then the time at which the energy stored in the
+330
+f, = |= _ [420
+1 1 330-Vz
+inductor reaches al times of its maximum
+value, is: - _ (330+¥0)(_ 33049
+2 330 330—Vp
+Lup vn=l an vn
+ORL Vo QR Wael 330-+V_
+490 = |>5.— |420
+330—Vp
+L_{ vn L, ({vn+1
+vn ~1 vn-1 6 330—V,
+Official Ans. by NTA (3) 330
+Va=— m/s
+lio 13
+~ Unx = —U
+a = 330,18 of km/hr
+13. 5
+ial (1 _ eR) 13. Two identical cylindrical vessels are kept on the
+me ground and each contain the same liquid of
+U I density d. The area of the base of both vessels
+For U to be a ; i has to be Jn is S but the height of liquid in one vessel is x,
+and in the other, x,. When both cylinders are
+Tinax =I (-e BE) connected through a pipe of negligible volume
+vn ™* very close to the bottom, the liquid flows from
+one vessel to the other until it comes to
+_Rt/L 1 vn-1 equilibrium at a new height. The change in
+e =[—= = : :
+an WH energy of the system in the process is :
+3
+Rt_,{vn-1 (1) gdS (X +x)? (2) FBdSOq —x))°
+a Ta] OS
+L vn
+1
+(3) Bde —x1° (4) gdS(x3 +x?)
+t Ll, vn
+“RB | wn Official Ans. by NTA (3)
+JEE Exam Solution www.esaral.com 4
+’Saral
+~,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss
+Sol. I4,, = 0.8 kg/m?
+| M = 20 Am?
+— Kx semanel
+B
+sol : Y-O-}f
+U, + K, = U; + K;
+ay ay
+i —+(pS ~—e 1
+Us = @Sxvg «> +PSk)8--> 0 + 0 = -MB c0s30° + lo"
+X.
+U,= (pSx-)g. x2 3 1
+p= ee 0x4 x S108) 0?
+By volume conservation
+Sx, + Sx, = S(2x,) w =+100V3 = 10(3)'4
+_ XytXy 15. A particle of charge q and mass m is subjected
+an) to an electric field E = Ep (1 — ax?) in the
+x-direction, where a and Eg are constants.
+g x; x5 . Initially the particle was at rest at x = 0. Other
+AU = PPB 2 ty ae than the initial position the kinetic energy of the
+particle becomes zero when the distance of the
+> particle from the origin is :
+sol Xt X2_(Xt%2.),
+= PPE 2 2 2 2 1 3
+(1) 4/— (2) J- (3) a (4) J-
+a a a
+pSg x; x3 Official Ans. by NTA (4)
+= | tS YX
+2/2 2 Sol. E = E, (1 - ax?)
+s xo
+= PE (x - x2)” w= [aE dx=qE, | ax”) dx
+0
+14. A circular coil has moment of inertia 0.8 kg m?
+around any diameter and is carrying current to axy
+produce a magnetic moment of 20 Am?. The = qE, | *o 37
+coil is kept initially in a vertical position and
+it can rotate freely around a horizontal For AKER = 0, W=0
+diameter. When a uniform magnetic field of 4T
+is applied along the vertical, it starts rotating Hence Xp -|°
+around its horizontal diameter. The angular "
+speed the coil acquires after rotating by 60° will | 16. A cube of metal is subjected to a hydrostatic
+be : pressure of 4 GPa. The percentage change in
+(1) 10 rad s-! (2) 20 a rad s-! the length of the side of the cube is close to :
+(3) 10 x rad s-! (4) 20 rad s-! (Given bulk modulus of metal, B = 8 x 101° Pa)
+Official Ans. by NTA (1) (1) 0.6 (2) 1.67. (3) 5 (4) 20
+Official Ans. by NTA (2)
+JEE Exam Solution www.esaral.com 5
+’Saral
+~,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss
+_AP GM
+Sol B= AV Sok Vwi = YR
+Vv
+2GM
+AV|_ AP Vescape =f R
+Vv B
+Vorbit _t
+_ 4x10" _t Veesesrma J2
+~ 10
+oi a 19. <A quantity x is given by (IFv2/WL‘) in terms
+Ae 1 AV 1 of moment of inertia I, force F, velocity v, work
+? 3" Vv 60 W and Length L. The dimensional formula for
+X is same as that of :
+Ag 1) Planck’ §
+Percentage change = —x100% 2) Ehaniee ecnietait
+£ (2) Force constant
+100 (3) Energy density
+= —%=1.67% (4) Coefficient of viscosity
+60 Official Ans. by NTA (3)
+17. The value of current i, flowing from A to C in ;
+Sate Ai es IFV
+the circuit diagram is : Sol. x= -
+WL
+[ML?] [MLT~] [LT]
+8V [x] =a a
+B [ML’-T 7] [L}*
+iy F a | [x] = [ML“'T2]
+4 E
+zn N c [Energy density] = F
+26 20 pa]
+D
+= [ML!T2]
+(1) 5A (2) 2A (3) 4A (4) 1A Same as x
+Official Ans. by NTA (4) 20. Ina photoelectric effect experiment, the graph
+Sol. Voltage across AC = 8V of stopping potential V versus reciprocal of
+Rac =4+4= 80 wavelength obtained is shown in the figure. As
+Vv 8 the intensity of incident radiation is
+i, = ——=—-=l1A increased :
+Rac 8 ‘
+18. A body is moving in a low circular orbit about
+a planet of mass M and radius R. The radius of
+the orbit can be taken to be R itself. Then the 0 WA
+ratio of the speed of this body in the orbit to ; .
+the escape velocity from the planet is : cy] elope at the sand ght Ling get more sicep
+(2) Straight line shifts to left
+I (3) Graph does not change
+1) 1 2) 2 3) 7 4
+() (2) (3) V2 (4) V2 (4) Straight line shifts to right
+Official Ans. by NTA (3) Official Ans. by NTA (3)
+JEE Exam Solution www.esaral.com 6
+’Saral
+~,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss
+u
+he
+Sol. eV = 5 Se
+he \ (1 Sol.
+v-(S)0 L
+5
+Slope of the line in above equation and all other Distance = J att
+terms are independent of intensity.
+The graph does not change. Area under graph = 5xsxs = 20
+21. Orange light of wavelength 6000 x 10-19 m in B
+illuminates a single slit of width 0.6 x 10+ m.
+The maximum possible number of diffraction 400 60Q
+minima produced on both sides of the central A Cc
+maximum is.
+Official Ans. by NTA (200) 23, 90Q 110Q
+Sol. Condition for minimum, ye
+dsinO = na 40V
+Four resistances 40Q, 60Q, 90Q and 110Q
+~ sinO= na <1 make the arms of a quadrilateral ABCD. Across
+d AC is a battery of emf 40V and internal
+i éaiod resistance negligible. The potential difference
+n< e = 07 =100 across BDis Vis tn.
+* Official Ans. by NTA (2)
+Zh Total number of minima on one side =
+99 B
+Total number of minima = 198 i, 602
+Correct Answer is 198 400
+22. The speed verses time graph for a particle is
+shown in the figure. The distance travelled 900 1102
+(in m) by the particle during the time interval Sol. i,
+t= 0 tot =5s will be a D
+"0 40
+i, = ——— = 04
+uv 3 "40 +60
+a, 6
+mg _- #0 Ld
+5 2* 904110 5
+i234 45s Vp + i, (40) — 1p (90) = Vp
+time (8) — j-hhe 5 (00) ~~ x40
+Official Ans. by NTA (20) Ya Was Lis les
+JEE Exam Solution www.esaral.com 7
+’Saral
+~,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss
+24. The distance between an object and a screen | 25. The change in the magnitude of the volume of
+is 100 cm. A lens can produce real image of an ideal gas when a small additional pressure
+the object on the screen for two different AP is applied at a constant temperature, is the
+positions between the screen and the object. same as the change when the temperature is
+The distance between these two positions is reduced by a small quantity AT at constant
+40 cm. If the power of the lens is close to pressure. The initial temperature and pressure
+N of the gas were 300 K and 2 atm respectively.
+(Jp where N is an integer, the value of N If |AT| = C|AP| then value of C in (K/atm) is
+is, Official Ans. by NTA (150)
+Official Ans. by NTA (5) Sol. PV = nRT
+PAV + VAP = 0 (for constant temp.)
+Sol. Using displacement method PAV = nRAT (for constant pressure)
+2_ 42 PAV
+feo —
+4D nR
+Here, D = 100 cm PAV
+d=40cm AP Te (AV is same in both cases)
+2 2
+fq a oe AT PAV V_-V_T
+aD AP nR —-PAV mR. P
+pt! = N_100 _
+f 21 100 21 Vit AT|_|-300 150
+nR P AP 2
+JEE Exam Solution www.esaral.com 8
+

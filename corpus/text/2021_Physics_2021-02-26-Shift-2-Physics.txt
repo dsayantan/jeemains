@@ -1,0 +1,461 @@
+Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP» acd
+FINAL JEE-MAIN EXAMINATION — FEBRUARY, 2021
+Held On Friday 26th February, 2021
+TIME: 3:00 PM to 06:00 PM
+SECTION-A 3. An aeroplane, with its wings spread 10 m, is
+1. If 'C' and 'V' represent capacity and voltage flying at a speed of 180 km/h in a horizontal
+respectively then what are the dimensions of direction. The total intensity of earth's field at
+Cc that part is 2.5 x 10-* Wb/m? and the angle of
+i, where vy rn? dip is 60°. The emf induced between the tips
+(1) [M2L3275] (2) [M3LBT7] of the plane wings will be :-
+(3) [MAL3127-7] (4) [M2L4B17] (1) 108.25 mV (2) 54.125 mV
+Official Ans. by NTA (4) (3) 88.37 (4) 62.50 mV
+Official Ans. by NTA (1)
+Sol. p= - SS Sol. ¢ = [BVi]= BVL sind
+5
+y — Work = (2.5 x 104T) [180% 5 m/s] (10m)sin60°
+Q
+= 108.25 x 10°3V
+Q° (It)’ 4. A tuning fork A of unknown frequency
+Mar produces 5 beats/s with a fork of known
+(work) (Fs) —
+frequency 340 Hz. When fork A is filed, the
+a3 beat frequency decreases to 2 beats/s. What is
+I qT ] ay ase the frequency of fork A ?
+[Mere y =e (1) 342 Hz (2) 345 Hz
+— (3) 335 Hz (4) 338 Hz
+2. The length OF metallic wire is ¢ 1 ae tension Official Ans. by NTA (3)
+in it is T,. It is ¢, when the tensicg is T,. The Sol. Initially beat frequency = 5 Hz
+original length of the wire will be - 50, Pa = 340 + 5 = 345 Hy, or 335 Hz
+£,+8, Té,+TZ, after filing frequency increases slightly
+(1) 2 (2) T+ so, new value of frequency of A > pa
+Now, beat frequency = 2Hz
+3) Tf, -Té, (4) T4,-Thé, => new p, = 340 + 2 = 342 Hz, or 338 Hz
+T, -T, T, —T, hence, original frequency of A is p, = 335 Hz
+Official Ans. by NTA (3) 5. <A particle executes S.H.M., the graph of
+Sol. Assuming Hooke's law to be valid. velocity as a function of displacement is :-
+T «x (Af) (1) A circle (2) A parabola
+T=k(A2) (3) An ellipse (4) A helix
+Let, /) = natural length (original length) Official Ans. by NTA (3)
+> T=k(é- &) Sol. v2 = w*(A? — x?)
+so, T, = k(4, — £9) & Ty = k(4, — £9) 2
+Vv 2 2
+T 0-4 ot =A
++ =
+T, ‘, — £5 y2 e
+—, +7 =1
+0 = T,4, -T (@A) A’
+> “0 T, -T,
+This is an equation of an ellipse.
+JEE Exam Solution www.esaral.com {
+wy _
+© Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP» Ga
+6. The trajectory of a projectile in a vertical plane
+. 1,, 1,
+is y = ax — Bx2, where ao and f are constants | Sol. mgh = 71° +>mv
+and x & y are respectively the horizontal and Je
+Vv = or
+vertical distances of the projectile from the point
+of projection. The angle of projection @ and the mgh = Lie? as ne’?
+maximum height attained H are respectively given 2 2
+by :- 2mgh
+y mg _ a Iv
+3 5 (I +mr )
+tan, tan7'B a“
+(1) "AB (2) "26 8. The internal energy (U), pressure (P) and
+volume (V) of an ideal gas are related as U =
+4 402 4(B) 2 3PV + 4. The gas is :-
+(3) tan™ a,—— (4) tan™ | — |,—- (1) Diatomic only
+p a) B (2) Polyatomic only
+Official Ans. by NTA (1) (3) Either monoatomic or diatomic
+Sol. y = ax — Bx? (4) Monoatomic only
+comparing with trajectory equation Official Ans. by NTA (2)
+Sol. U=3PV +4
+1 gx?
+= _ os nf
+y= x tan 0 2 u’cos” 0 at = 3PV+4
+tan8=a> 0 =tanrla ?
+—PV =
+~ 2u’cos’@ ,
+f=6+——
+, g * py
+"= 28 cos? 0 Since degree of freedom is more than 6
+. La. therefore gas is polyatomic
+Maximum height : H 9. Given below are two statements : one is labelled
+u’ sin? 0 g sin? Q as Assertion A and the other is labelled as
+H= 2¢ ~ 2Bcos?@ 2g Reason R.
+Assertion A : For a simple microscope, the
+tan?0 02 angular size of the object equals the angular
+H= 4p ~ 4B size of the image.
+Reason R : Magnification is achieved as the
+7. A cord is wound round the circumference of wheel small object can be kept much closer to the eye
+of radius r. The axis of the wheel is horizontal than 25 cm and hence it subtends a large angle.
+and the moment of inertia about it is I. A weight In the light of the above statements, choose
+mg is attached to the cord at the end. The weight wiven be ypprepnas answer from the options
+falls from rest. After falling through a distance ‘h’, (1) A is true but R is false
+the square of angular velocity of wheel will be :- (2) Both A and R are true but R is NOT the
+moh moh correct explanation of A.
+(1) ae (2) ae (3) Both A and R are true and R is the correct
+1+ 2mr I+ mr explanation of A
+och (4) A is false but R is true
+T+ mr Allen Ans. (2)
+Official Ans. by NTA (2)
+JEE Exam Solution www.esaral.com 2
+Aw a
+© Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP» acd
+He
+Sol. = Ne, Gaussian
+D od
+9 = h/D Surface
+Sol.
+ee Uy
+Oe ———
+| F oh F
+Bids — din ~g —
+; x pds =" =0=6
+D
+Flux of £ through sphere is zero.
+h But Eds =0 = {E.ds #0} for small section ds
+0" un? 6' is same for both object and image
+° only
+Statement-2
+6' D
+m =— =—
+0 LU,
+uy <D Q
+Hence m > 1 Solid
+mettalic
+10. Given below are two statements : sphere
+Statement I: An electric dipole is placed at the
+centre of a hollow sphere. The flux of electric field Gaussian
+through the sphere is zero but the electric field is Surface
+not zero anywhere in the sphere.
+Statement II : If R is the radius of a solid metallic
+sphere and Q be the total charge on it. The electric As change encloses within gaussian surface is
+field at any point on the spherical surface of radius equal to zero.
+r(<R) is zero but the electric flux passing through _—
+Pas ene o=pEds=0
+this closed spherical surface of radius r is not zero.
+In the light of the above statements, choose the Option(2) statement-1 correct statement-2 false.
+correct answer from the options given below : 11. The recoil speed of a hydrogen atom after it
+(1) Both Statement I and Statement II are true . . .
+emits a photon in going from n = 5 state to
+(2) Statement I is true but Statement II is false
+n = 1 state will be :-
+(3) Both Statement I and Statement II are false
+(4) Statement I is false but Statement II is true. (1) 4.17 m/s (2) 2.19 m/s
+Official Ans. by NTA (2) (3) 3.25 m/s (4) 4.34 m/s
+Official Ans. by NTA (1)
+JEE Exam Solution www.esaral.com 3
+Aw a
+© Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP» acd
+: _ | _ 2 2
+n=5  0.54eV as given Z=v(x, —Xc) +R
+n=4 0.85eV Xy = @, = 100 x 100 x 10-3 = 100
+Sol n=3 1.51eV 1 1
+ol. X. =— = = 102
+Emit ned ES 34ev ~  @. 100x100 10%
+Photon ——_*—_________ n=1_ E=3.6eV
+z= (10-100)? +R? =V90" +1207
+(AE) Releases when photon going from n = 5 to = 30 x 5= 1500
+n = AE = (13.6 — 0.54) eV = 13.06 eV.
+i — AY 70 -t am =0.2am
+mi 150 5
+Photon P = h/A & For resonant frequency
+ol = 30-1 50-2
+> — aa =— = ——
+Mass of atom oC LC VLC
+. ; 1 1
+P; = P; (By linear momentum conservation) & f= = PS -sOavOXS Oo
+2mVLC —- 2nV100x10* x 100 x10°
+h h
+0=—— MV= Vac coit AT wi)
+a 4M _ 10010 _ 1007 _ so
+27 27
+he he
+& AB == => MCV Recoil as J10 x2
+Answer (1)
+AE 13.06x1.6x107" 13. An inclined plane making an angle of 30° with
+Vaceoit = Mc 1.67x107" x3x10° _ pom / sec the horizontal is placed in a uniform horizontal
+i N
+12. Find the peak current and resonant frequency of electric field 200— as shown in the figure. A body
+the following circuit (as shown in figure). C
+of mass lkg and charge 5 mC is allowed to slide
+down from rest at a height of 1m. If the coefficient
+100 mH 100 pF of friction is 0.2, find the time taken by the body
+= in 1 1
+V= 30 sin 100t to reach the bottom.[g = 9.8 m/s2, sin 30° = >?
+120Q
+3
+cos 30° = 3
+(1) 0.2 A and 50 Hz = (2) 0.2 A and 100 Hz
+(3) 2 A and 100 Hz = (4) 2A and 50 Hz D J
+‘ ——>
+Official Ans. by NTA (1) E =200N/C Ken Lm
+mee
+100 mH 100 pF
+V = 30 sin 100t (1) 0.92 s (2) 0.46 s
+Sol. (3) 2.3 s (4) 1.3 s
+1200 Official Ans. by NTA (4)
+JEE Exam Solution www.esaral.com A
+wy =~
+© Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP Ss acd
+Sol. FBD 15. Draw the output signal Y in the given
+combination of gates :-
+N
+uN
+A
+F,=1N O} 1°62 3 4 = «5 8)
+B
+9.8N 0 1 2 3 4 5 (ts)
+here N = 9.8 cos 30 + 1 sin 30
+= ON A
+_ 9.8sin30 —1cos30—pN Y
+80 a= B
+a = 2.233 m/s?
+lo
+By S=ut+ 5H
+(1)
+0 t
+_ 4 (9.233) 1 2 3 4 5 (s)
+2
+sin30°
+t = 1.3 sec
+14. Two masses A and B, each of mass M are fixed
+together by a massless spring. A force acts on the (2) 0 i(s)
+mass B as shown in figure. If the mass A starts l a 3 4 >
+moving away from mass B with acceleration ‘a’,
+then the acceleration of mass B wil be :-
+<> ro" —_e
+F B A (3)
+) Ma-F >) ME 0 1 2 3 4 5 ts)
+() M 2) F+Ma
+3 F+Ma 4 F-Ma
+3) (4)
+Official Ans. by NTA (4) (4)
+0 1 2 3 4 5. &)
+m,a, +m,a,
+Sol. acm = mm, +m, Official Ans. by NTA (4)
+Sol. According to gates
+_F _ Ma+Ma, by Demorgan's law
+2M 2M =— _
+A+B=A.B
+ay = F-Ma By observation.
+M
+JEE Exam Solution www.esaral.com 5
+wSa fa | JEE | NEET | Class 8 - 10 Download eSaral APP» ES
+16. <A radioactive sample is undergoing a decay. y
+At any time t,, its activity is A and another time tan®, =a, = t
+_. 2 A ; ;
+t,, the activity is 5° What is the average life g tan0, =a, = nes
+time for the sample ? ‘
++ above
+ns tat ta,
+inp Q) a
+tt, in(t, +t,) 18. Given below are two statements :
+(3) “ns (4) a Statement I: A second's pendulum has a time
+period of 1 second.
+Official Ans. by NTA (3) .
+Sol. Let initial activity be Ay Statement II : It takes precisely one second to
+move between the two extreme positions.
+A= Ao et wees (1) In the light of the above statements, choose the
+A 5s - correct answer from the options given below :
+5 =A,e voit) (1) Both Statement I and Statement II are false.
+(i) = (ii) (2) Statement I is false but Statement II is true
+5 = gil) (3) Statement I is true but Statement II is false
+(4) Both Statement I and Statement II are true.
+a= _fn5_ _i Official Ans. by NTA (2)
+t,-t, 7 Sol. Second pendulum has a time period of 2 sec
+so statement 1 is false but from one extreme to
+t _ijc7t other it takes only half the time period so
+én5 statement 2 is true.
+17. A scooter accelerates from rest for time t, at | 19. A wire of 1Q has a length of 1m. It is stetched
+constant rate a, and then retards at constant rate till its length increases by 25%. The percentage
+a, for time t, and comes to rest. The correct change in resistance to the neartest integer is :-
+t (1) 56% (2)25% (3) 12.5% (4) 76%
+value of {~ will be :- Official Ans. by NTA (1)
+; Sol. Ry = 10 R, =?
+fy = 1m é, = 1.25m
+a, +a, a, a, a, ta,
+(1) ay (2) a, (3) a, (4) a Aj =A
+As volume of wire remains constant so
+Official Ans. by NTA (2)
+Sol. Draw vt curve Agly= Aili > A, =“
+“1
+Now
+ves OY ; pe
+! Resistance (R) = A
+foi, Ry _ fl Ay
+D i—=(\ R, pé,/A,
+JEE Exam Solution www.esaral.com 6
+Aw a
+© Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP (PES
+Loy ( l Ao e ay ese l3
+— = 0) “00 | pt => from (4) : dv=—KT "dT
+R, A, ; A 1 e = 1.56250 3
+So % change in resistance 2 nRT 2 1 ar
+R_R =W= | a on3 73
+_ —-—? x 100% qT
+R,
+1.5625-1 = W=2nR «(1 —%) ... (6)
+= ——— x 100%
+1 > T,-T,=90K (7)
+= 56.25% 5
+20. The incident ray, reflected ray and the outward =>W oS x90
+drawn normal are denoted by the unit vectors
+= <¢ and < ‘vely. Th h h => W = 60 nR
+a, b and € respectively. Then choose the Assuming 1 mole of gas
+correct relation for these vectors. n=1
+(1) b=a426 (2) b=2a+¢ So W = 60R
+. 2. ‘If the highest frequency modulating a carrier
+(3) b =4-2(ac)é (4) b=a-é is 5 kHz, then the number of AM broadcast
+Official Ans. by NTA (3) stations accommodated in a 90 kHz bandwidth
+Sol. i=sin0; 63 are we
+aS sine 68K : s Official Ans. by NTA (9)
+b =sin@i +cos 0j /. i Sol. B. W. (Bandwidth) = 2 x maximum frequency
+. a\ol6 b | >i at modulating signal
+c= j = 2 x SkHz
+. oye A = 10 kHz
+aT 2(a.c)é = sin Bi + cos} “. No of stations accommodate
+SECTION-B 90
+1. The volume V of a given mass of monoatomic = 07 9
+gas changes with temperature T according to ; ;
+the relation V = KT23. The workdone when 3. Two eer of photons, possessing energies
+temperature changes by 90 K will be xR. The equal to twice and ten times the work function
+. . of metal are incident on the metal surface
+value of x is [R = universal gas constant] vely. Th ' F ratio of .
+Official Ans. by NTA (60) sees y . ve Ne of ratio o nmin
+Sol. We know that work done js velocities of the p otoe ectrons emitted in the
+two respective cases is x : y. The value of x
+W = [Pav . (1) 1S veeceseeeeeeees
+Official Ans. by NTA (1)
+5mv" =hv-6
+nRT
+=> W =|——dv . B
+ry (3)
+2(hv—
+and V = KT2/3 4) y=, 2ov=4)
+m
+>We (a av (5) Given hv, = 20
+KT2?3 eee
+JEE Exam Solution www.esaral.com 7
+Aw —
+© Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP» ES
+5. A particle executes S.H.M. with amplitude ‘a'
+ai jbv. =o and time period V. The displacement of the
+Vo hv, —$ particle when its speed is half of maximum
+v, {20-9 1 speed is ea The value of X is ........
+v, \10d-o 3 -
+Official Ans. by NTA (3)
+4. A point source of light S, placed at a distance Sol. yoo Jaro? Venax = AO
+60 cm infront of the centre of a plane mirror
+of width 50 cm, hangs vertically on a wall. A AO _ oVvA2_-x2
+man walks infront of the mirror along a line 2
+parallel to the mirror at a distance 1.2 m from a
+it (see in the figure). The distance between the a. = A*—x?
+extreme points where he can see the image of
+the light source in the mirror is .......... cm. eu 3A?
+4
+X= v3 A
+S 2
+60 cm 6. 27 similar drops of mercury are maintained at 10
+V each. All these spherical drops combine into
+a single big drop. The potential energy of the
+>
+1.2m bigger drop is ............ times that of a smaller drop.
+Official Ans. by NTA (243)
+Official Ans. by NTA (150) 4, 4
+— 71r = _ R?
+Sol. (27) ( 3 3 T
+R = 3r
+Potential energy of smaller drop :
+3 kq*
+ae <Q 1 5 4
+fhe ; Geseesssenef ee eceee Potential energy of bigger drop :
+oe 3 kQ’
+Sol. we, U = -—
+° BID sce 5 R
+k(27
+y = 3274)
+5 R
+27)(27)q°
+y= 32a!
+tan 02 2 = "
+an 8 = —~ =~
+60 180 (27)(27) 3kq?
+x = 75 cm Us= 3 5 46
+so distance between extreme point = 2x = 2 x
+U = 243 U,
+75 = 150 cm
+JEE Exam Solution www.esaral.com 8
+Aw Ps
+e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP» acd
+7. Time period of a simple pendulum is T. The GM ) Cc
+time taken to complete 5/8 oscillations | Sol, g, _OM(*) 3200 km = R/2
+R: =
+B
+or
+starting from mean position is > T . The value
+p ___GM
+of O is ....... Ec = RY t
+Official Ans. by NTA (7) [ReF]
+5 1 1)" R = 6400 k
+Sol. gu of oscillation = c 4) of oscillation 2a = Bec ‘
+t_itly
+Ro 9p sr -=
+: 4 °
+i OA = ae AB=R _ 2R
+ore MOA occ sO Sg EEE 9
+os OA: AB=4:5
+A i] A/2 . ae :
+9. 1 mole of rigid diatomic gas performs a work
+” OB eeeeeed of Q/5 when heat Q is supplied to it. The molar
+heat capacity of the gas during this
+_, XR .
+m+ 0 = ot transformation 1s eB” The value of x is ...........
+um (20
+Tre = (=) [K = universal gas constant]
+Official Ans. by NTA (25)
+in _({20), Sol Q=AU+W
+6 T 0
+_ 1T Q=AU + 5
+~ 12
+8. In the reported figure of earth, the value of AU _4Q
+acceleration due to gravity is same at point A 5
+and C but it is smaller than that of its value at
+point B (surface of the earth). The value of OA nC. AT = 4oc AT
+: AB will be x : y. The value of x is .......... . 5
+C 5
+3200 km gov’
+B
+A c-5(£)p -5(5\p
+4\2 4\2
+O
+R=6400k C= 25R
+q 8
+x = 25
+Official Ans. by NTA (4)
+JEE Exam Solution www.esaral.com 9
+A / =
+e Sa ra | JEE | NEET | Class 8 - 10 Download eSaral APP >
+10. The zener diode has a V, = 30 V. The current
+passing through the diode for the following 60V
+—uq>
+circuit is ......... mA. 4kQ ; i
+90V i 30V i, 30V
+Ak i-i,
+30V
+Sol. 90V ZX 5 kQ
+90 V Sk
+OV OV OV
+Official Ans. by NTA (9) ,_- 0 4
+4000
+i,= a A
+5000
+9
+i-if 60 30 _ A
+4000 5000 1000
+current from zener diode
+i,=i-i, =9mA
+JEE Exam Solution www.esaral.com 10
+

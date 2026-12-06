@@ -1,0 +1,524 @@
+WW =o
+© Sa fa JEE | NEET | Class 8 - 10 Download eSaral APP B
+FINAL JEE-MAIN EXAMINATION — MARCH, 2021
+Held On Tuesday 16th March, 2021
+TIME: 9:00 AM to 12:00 NOON
+SECTION-A 3. If for a > 0, the feet of perpendiculars from the
+1. The number of elements in the set points A(a, —2a, 3) and B(O, 4, 5) on the plane
+{x € R: (xl — 3) Ix + 4l = 6} is equal to ix +my + nz = 0 are points C(O, —a, -1) and D
+(1) 3 (2) 2 (3) 4 (4) 1 respectively, then the length of line segment
+Official Ans. by NTA (2) CD is equal to :
+Sol x#-4
+1 2
+(Ixl — 3)(Ix + 4l) = 6 (1) 31 (2) V41
+6 (3) 55 (4) J66
+=> Ixl-3 =1x44] .
+xt Official Ans. by NTA (4)
+ry 6 HY Sol. A(a,—2a,3) B(0,4,5)
+! Y 1x44] W &
+y=b3 y
+3 ra
+ce n Ix+my+nz=0
+4; 3 x (0,-a,-1)
+C lies on plane > —ma —- n = 0 =m. i (1)
+No. of solutions = 2 n a
+2. Let a vector «i +] be obtained by rotating the CA Il i+mj+nk
+vector /3i+j by an angle 45° about the origin a-0 -a 4 m a
+in counterclockwise direction in the first 1 “in nn 4 (2)
+quadrant. Then the area of triangle having From (1) & (2)
+vertices (a, B), (0, B) and (0, 0) is equal to
+1 1 >) 1 1 4) 22 -i=Foa'=45a=2 (since a > 0)
+= — a
+5 (2) (3) 2 (4)
+: ; 4
+Official Ans. by NTA (1) From (2) m_ =
+Sol. "
+B(O,B A‘(a,B) Letm=-t > n=2t
+2 —2
+A _-=S=S-__— =
+/ 5 (13,1) Tot >/=t
+45°
+O Xs So plane : t(x — y + 2z) = 0
+(0,0) 6
+= E> V6 ~ 7 —
+; BD V6 C = (0,-2,-1)
+Area of A(OA'B) = —OA'cos15° x OA'sin15°
+2 CD = VBC? -BD*
+1 2 sin30°
+=—_— OA' ——_ 2
+2 ) 2 = (0° +6° +6°) -(V6)
+1 1
+JEE Exam Solution www.esaral.com 1
+wSaral r
+e a ra JEE | NEET | Class 8 - 10 Download eSaral APP» acd
+4. Consider three observations a, b and c such that i -i
+b=a+c. If the standard deviation of a+ 2, | 6 Let A= v ‘ | i= J-1 .Then, the system of
+b + 2, c + 2 is d, then which of the following
+i ? x 8
+is true linear equations A* = has :
+(1) b? = 3(a2 + c?) + 9d2 y 64
+(2) b? = a? + 7 + 3d? (1) A unique solution
+(3) b? = 3(a? + c? + d?) (2) Infinitely many solutions
+(4) b? = 3(a? + c?) — 9d? (3) No solution
+Official Ans. by NTA (4) (4) Exactly two solutions
+Sol. For a, b, Official Ans. by NTA (3)
+a+tb+c, _
+mean = ——~3—— (=x) i -i
+Sol. a-| a
+b=atec -i 1
+x 2 (1) 2 2 1 1
+= 3 see rR . 27 |
+S.D. (a+2,b+2,c+2)=S.D. (a,b,c)=d 2 -2 1 -l
+2 2 2
+2 a+b'+c _, 2 2 1 -l
+> d = &) At =? _2
+—2 2 -1 1
+> a tb +c? 4b°
+> d=——-—
+; ? a=64| 7 Joie) ¢
+=> 9d2 = 3(a2 + b? + c?) — 4b2 —2 2 -1 1
+=> b= 3(a? + c2) — 9d?
+x 8
+Tt : A’ =
+5. If for X€| 0, oar log, 9sinx + log;,cosx = —1 y 64
+d log, o(si ‘4 1), n>0 rs} | * =| 8
+— - => =
+and log;,(sinx + cosx) 5 (logon ), n> 0, 4 ally 64
+then the value of n is equal to :
+(1)20 (2) 12, (3) 9 (4) 16 128 x-y -l 4
+= =
+Official Ans. by NTA (2) “x+y 64
+T 1
+Sol. 0, — x-y=— ee
+xe( *) > y 16 (1)
+log, sinx + log, cosx = —1 1
+= log, sinx.cosx = —1 & XTyY=5 vvoee(2)
+i sinx.cosx = ceaa(1) => From (1) & (2) : No solution.
+10 7. If the three normals drawn to the parabola,
+. 1 2=2 hrough the poi ; , th
+log,» (sinx + cos x) =—-(log,, n—1) y X pass through the point (a, 0) a # 0, then
+2 ‘a’ must be greater than :
+ioe). [a 1) + )-+ BI «i
+= sinx+cosx =10 =Vi0 (D5 (2) -5 (3) - (4)
+by squaring Official Ans. by NTA (4)
+n Sol. For standard parabola
+1 + 2sinx.cosx = 10 For more than 3 normals (on axis)
+1 oo L .
+=> 14+-=— => n=l2 X>— (where L is length of L.R.)
+5 10 2
+JEE Exam Solution www.esaral.com 2
+wSaral 2
+e a ra JEE | NEET | Class 8 - 10 Download eSaral APP Ss acd
+For y? = 2x T: (44 + 3, -A-1, 2A + 2)
+L.R. = 2 =(2u+1,u+2,—2u-4)
+for (a, 0) 44+3=-2u+1 > 2A+p=-l
+a>— a> & p=—5 A+H=-3 > AH=2
+8. Let the position vectors of two points P and Q So point T : (11, —3, 6)
+be 3i—-j+2k and i+2j—-4k, respectively. Let OR = (114-3) 68) 2( EE V5
+R and S be two points such that the direction V5
+ratios of lines PR and QS are (4, —-1, 2) and OA =(113_-3} 26k) 4 (234k
+(—2, 1, -2), respectively. Let lines PR and 0 =( 1 ojt )+( Jt )
+QS intersect at T. If the vector TA is OA= 11i-j+7k
+perpendicular to both PR and QS and the or
+length of vector TA is V5 units, then the 91 Sie
+modulus of a position vector of A is : OA I= ¥1214+14+49 = y171
+(1) 482 (2) V171 or
+5 V81+254+25 = 131
+(3) v5 (4) 227 9. Let the functions f : R— Randg: RR be
+Official Ans. by NTA (2) defined as :
+Sol. ou 7 4 rn 5 x +2, x <0 d ( ' x’, x<l
+» 4 = x)= an x)=
+ei. x, x20 . 3x-2,x21
+PRI 4i—j+2k Then, the number of points in R where (fog)(x)
+QSIl-2i + j-2k is NOT differentiable is equal to :
+dr's of normal to the plane containing (1) 3 (2) 1
+P, T & Q will be proportional to : (3) 0 (4) 2
+j 5 k Official Ans. by NTA (2)
+4 -1 2
+g(x)+2, g(x)<0
+_ _ Sol. f(g(x)) -|
+at 2 (gy, g(x)20
+x? +2, x<0
+P Q =<x° x €[0,1)
+\/ (3x—2)’, xe[1,~)
+T
+3x?, x <0
+(fog(x))'= 4 6x°, x € (0,1)
+; é mon 2(3x —2)x3, x € (1,0)
+“0 4 2
+At 'O'
+pr X73 _ytl_ z-2 L.H.L. # R.H.L. (Discontinuous)
+or point, 4 | 2 At '1'
+4 4 44 L.H.D. = 6 = R.HLD.
+QT = = = —— = = =u — fog(x) is differentiable for x ¢ R —{0}
+JEE Exam Solution www.esaral.com i}
+wSaral n
+e a ra JEE | NEET | Class 8 - 10 Download eSaral APP» acd
+10. Which of the following Boolean expression is k = 0, 1, 2, 3, 4,5, 6,7
+a tautology ? 60 —8k
+(1) (pag) v (vq) a is always divisible by 4 for all value
+(2) (p Aq) v (Pp > q) won onal :
+(3) (p Aq) A (p > q) otal rational terms =
+(4) ( )> (>) Total terms = 61
+PAdq pP>d irrational terms = 53
+Official Ans. by NTA (4) n-1=53-1=52
+Sol. pl a]paq|pa| (pAq) > (p> q) 3 - . wee ° 26. 0 7
+TIT| T T T . et e a plane /x + my + nz = O containing
+. 1-x yt4 2z+2
+T|F) F F T the line, TDF If plane P
+F\/T| F T T divides the line segment AB joining points
+F|F/ F T T A(-3, —6, 1) and B(2, 4, —3) in ratio k : 1 then
+(p A q) > (p > q) is tautology the value of k is equal to :
+11. Let a complex number z, Izl # 1, (1) 1.5 (2) 3 (3) 2 (4) 4
+Official Ans. by NTA (3)
+: Izl+11 Sol
+satisfy log , | ——— |<2. Then, the largest .
+yw \dzl-D B(2,4,-3)
+value of Izl is equal to__ sit. A(-3,-6,1)
+(1) 8 (2) 7 (3) 6 (4) 5
+Official Ans. by NTA (2) k: 1
+Sol. log, es 2
+a \dzl-)
+Point C is
+jzivit 51 2k-3 4k-6 -3k+1
+(IzI-ly 2 eames * T*
+k+l k+l k+l
+2lzl + 22 = (zl — 1)?
+Qizl + 22 > Iz? + 1 — 2lzl Een} z+ 2
+Iz2 — 4izl- 21 < 0 “lo 2 3
+Ss W<7 Plane /x + my + nz =0
+.. Largest value of Izl is 7 (Cl) + m@) + n@) = 0
+. Lo, . —_/+2m+3n=0 veveee(1)
+12. If nis the number of irrational terms in the : :
+It also satisfy point (1, —4, —2)
+expansion of (31/4 + 51/8), then(n — 1) is 1—4m-—2n=0 veeee(2)
+divisible by : Solving (1) and (2)
+(1) 26 (2) 30 (3) 8 (4) 7 2m + 3n = 4m + 2n
+Official Ans. by NTA (1) n= 2m
+Sol. (31/4 + 51/860 1— 4m — 4m = 0
+60 (31/4)60-1, (51/8) / = 8m
+oor f_m_n
+“C,(3) + 58 8 1 2
+For rational terms. I:m:n=8:1:2
+r Plane is 8x + y + 2z2=0
+3. k; O<r<60 It will satisfy point C
+<8k< _ _ _
+0 < 8k < 60 (= 2) .(4 ©) + st) -0
+60 k+1 k+l k+1
+Osks 16k — 244 4k-6 -6k +2=0
+0<k<7.5 14k = 28 . k=2
+JEE Exam Solution www.esaral.com 4
+wSaral Fn
+e a ra JEE | NEET | Class 8 - 10 Download eSaral APP Ss acd
+14. The range of a € R for which the function Sol. E, : Event denotes spade is missing
+1 — 3
+f(x) = (4a—3)(x +log, 5) +2(a—7) cot [sin (5). P(E) = 75 P(E,)= 7
+x #2nn,néN, has critical points, is : A : Event drawn two cards are spade
+4 1 PC 3 Bo, 3 BE
+(1) 3,1) @ [377 raed es 4 eae,
+(3) [1, ©) (4) », -1] (22) 3,(2E)
+Official Ans. by NTA (2) 4 ("c,) 4 (Cc,
+Sol. f(x) = a — 3)(x + log.5) + (a — 7)sinx
+f(x) = (4a — 3)(1) + (a — 7)cosx = 0 _ 39
+_ 3-4a 50
+> COSK™ a—7 16. Let [x] denote greatest integer less than or
+1< 3-4a 1 3n .
+a7 < equal to x. If forn € N, (l-x+x°*)" =) a,x’,
+j=0
+3-4a +1>0 3-4a <1 an rr.
+aml an FF) OPE]
+3-da+ta—7 3-4a then dy a,,+4 >) a,,+1 is equal to :
+———— 20 — —-1<0 j=0 j=0
+a-7 a-—7
+=
+“a4 5 3-4a-a+7 0 (1) 2 (2) 2"
+aT ——. Q) 1 (4) n
+Official Ans. by NTA (3)
+3a+4 —5a+10
+—— <0 —— <0 in
+a-7 ant Sol. (1-x+x’)"=)a;x!
+5a—10 50 jo
+a—7 (1 — x + x3)9 = ay + ajX + aX? 0. + ag,x5M
+3n
+5(a-2) 50 |
+a—7 Ya, = Sum of ag + a) + a4 oe.
+j=0
+3n-1
+0 2 7 [==]
+a,, +1 = Sum of a, + a3 + as .......
+ae +. 2| 2 2j 1 + a3 + a5
+4 putx =1
+Check end point 4. 2| 1 = ap + a, + a) + a3 ee + Aan weve (A)
+15. A pack of cards has one card missing. Two Put x = —I 3
+cards are drawn randomly and are found to be I= ad i a i
+spades. The probability that the missing card Solving (A) and (B)
+is not a spade, is : a + a t+ ay... = 1
+3 52 a, taz t+ a5... =0
+1) — 2)
+(1) 4 (2) 867 3n 3n-1
+39 22 Bl
+ate a a,,+4 a= 1
+3) (4) Se 2 24 2 ajet
+Official Ans. by NTA (3)
+JEE Exam Solution www.esaral.com 5
+wSaral 3
+ass 8 - ownload eSara 4
+eC ara JEE | NEET | Class 8 - 10 Download eSaral APP Ss acd
+17. If y = y(x) is the solution of the differential ky — k? = —-hx + bh?
+hx + ky = h? + k?2
+ion, oY. ~ sj = \_o, th
+equation, + 2y tanx =sinx, y =0, then bx be +k?
+dx 3 y=-— + ——___
+the maximum value of the function y(x) over R k x ;
+is equal to : tangent to xX _Y _y
+9 16
+1 15 1 c2 = a2m2 — b2
+(1) 8 2) 5 Q-7 Os
+2,42 2
+Official Ans. by NTA (4) a - 9{-F] 16
+k k
+dy .
+l —+2ytanx=sinx 2 2)2 = Ox2 _ 2
+Sol 3 +2y (x? + y?)? = 9x? — loy
+19. The number of roots of the equation,
+f2tenxax 2énsecx
+LF. =e =e sin? x cos? x
+LF. = sec?x (81)" °+(81)" * =30
+y(sec? x)= [sin x.sec? xdx in the interval [0, z] is equal to:
+(1) 3 (2) 4 (3) 8 (4) 2
+2
+y.(sec” x) = | secx tan xdx Official Ans. by NTA (2)
+y.(sec” @) =secx+C Sol. (s1)"* 4 (s1)""* _ 30
+x=; y=0 1
+3” - sin? x 81
+te (si) +24 _ 39
+> — (18)" x
+— 5° cos? x in?
+S00? x (81)" *=t
+dy 1
+y t tu > dt 4 te
+«max at _ta2ctil t? — 30t + 81 =0
+4 8 8 8 (t — 3)(t - 27) = 0
+18. The locus of the midpoints of the chord of the (gy <3) or (gis = 3
+circle, x2 + y2 = 25 which is tangent to the
+x? y Asin? x = 3} or asin’ x _ 33
+hyperbola, —-—-—=1 is: 1 3
+9 16 sin? x =— or sin? x =—
+(1) (x? + y?)? — 16x? + 9y? = 0 4 4
+(2) (x2 + y?)2 — 9x2 + 144y2 = 0
+(3) (x2 + y?)2 — 9x2 — l6oy2 = 0
+(4) (x? + y?)? — 9x? + l6y? = 0 5 x Total sol. = 4
+Official Ans. by NTA (4)
+k r
+24a 25 _ 6 . :
+Sol. x y 20. Let S, = 2,tan 5 43201 - Then lim S, is
+equal to :
+] tan! (3) 2 x
+Naw 7 () 2 (2) 2
+i {3
+Equation of chord (3) cot (3) (4) tan-1(3)
+k= —"(x-n)
+yORS "k Official Ans. by NTA (3)
+JEE Exam Solution www.esaral.com 6
+wSaral 2
+e a ra JEE | NEET | Class 8 - 10 Download eSaral APP Ss acd
+k r SECTION-B
+Sol S =) -1 6 . . . . .
+7 Sy = 7, tan peel aT 1. Consider an arithmetic series and a geometric
+r=]
+. ; series having four initial terms from the set
+Divide by 3” (11, 8, 21, 16, 26, 32, 4}. If the last terms of
+>) these series are the maximum possible four
+k Gg digit numbers, then the number of common
+>> tan" 3) terms in these two series is equal to_____s«.
+rl (3 243 Official Ans. by NTA (3)
+Sol. GP: 4, 8, 16, 32, 64, 128, 256, 512, 1024, 2048,
+4096, 8192
+>) AP: 11, 16, 21, 26, 31, 36
+k 4 Gg Common terms : 16, 256, 4096 only
+Dotan Tray) 2. Let f : (0, 2) > R be defined as
+3 (3) +1
+f(x) = log, i +tan (=) .
+2) 2( (1 2 ;
+Let 3) = t Then, lim — #{>)+4(2 +...4+f(1) | is equal
+nop n n
+to. g
+k ; 5 Official Ans. by NTA (1)
+tan =| —~——
+% 142e Sol. E =2tim +4 =)
+3 ° noe Tn \n
+1
+k 12 B= 2 fant tan™ Jar veeee(i)
+> tan” 3 én2 a 4
+= 2t .
+r +t replacing x > 1 —x
+2 | T
+k ot B= 2 fan{ 1 +tan2—x Jar
+[tao tan" (2) Dé
+" ° 2 | tT 7
+. vl p= fen{1+tan{ 2x) ax
+> tan 2) tan” (= ne + 4
+r=1 3 3
+T
+2! I+tan7x
+k+l
+s, =tan?{ 2 |—tan“{ 2 EB=75)m '+ x |
+ko 3 3 0 1+tan—x
+4
+_. | 2 4 2 k+l 1
+S,= lim [in (3 —tan (5) E= = fen 2 dx
+fn2 5 1+tan =
+5 4
+=tan! (=| —tan™' (0) '
+3 2 TX
+E= ZIloe - on{ tan) Jt (ii)
+; , én2? 4 bases
+. §,=tan'} = ]=cot!} = . . +
+3 2 equation (i) + (il)
+E=1
+JEE Exam Solution www.esaral.com 7
+wSaral 2
+e a ra JEE | NEET | Class 8 - 10 Download eSaral APP Ss acd
+3. Let ABCD be a square of side of unit length. Taking greater slope of CE as
+Let a circle C, centered at A with unit radius 24 J3
+is drawn. Another circle C, which touches C, y-1=(Q+ V3) (x — 1)
+and the lines AD and AB are tangent to it, is Put y = 0
+also drawn. Let a tangent line from the
+| : -1= (2+ V3) («-1)
+point C to the circle C, meet the side AB at E.
+| 2
+If the length of EB is a+ 38, where a, B are ——= x 2-v3 =x-l
+24+v3 | 2-V3
+integers, then a + 8 is equal to__.
+x-le= V3 — 1
+Official Ans. by NTA (1)
+EB = 1-—x=1-(3 —1)
+Sol. -axi
+0 y-axis EB =2_ 3
+D(0,1) ~ J Cc1,1)
+. ae*—bcosx+ce * .
+4. If lim ———————— == 2, then a +b + cis
+\ 20 xXsin X
+y J f equalto
+(0,0)A / X-ax1S
+E B(,0) Official Ans. by NTA (4)
+. ae’ —bcosx+ce™*
+Sol. lim ——————_= 2
+Here AO + OD = 1 or (J2 +1)r = 1 x0 xsin x
+> r= 2-1 atex+%..J-v(1-% +. }reft-xe}
+. 2! 2! 2!
+: : 2 2 2 > a J
+equation of circle (x —r)° + (y-r) =r . [s2*)s
+xX
+Equation of CE
+a-b+c=0 (1)
+y-l=m(x-1) a-c=0O wee (2)
+mx—-y+1—-M=0 g atbte_,
+It is tangent to circle 2
+=
+; mr-r+1-m -t 5. The total number of 3 x 3 matrices A having
+- {m?* +1 enteries from the set (0, 1, 2, 3) such that the
+sum of all the diagonal entries of AAT is 9, is
+- —1)r+1 = equalto_.
+a_i,
+2
+ym +1 Official Ans. by NTA (766)
+> 2 a be
+(m=) Co ap Sol. LetA=|d ec f
+m* +1 gh i
+diagonal elements of
+Put r=V2-1 AAT, &t+bee’, PHP+h P+b4+ec?
+Sum=aa@+b+C+Pt+e+fh+et+h+i?=9
+On solving m = 2 - V3, 2+ V3 a, b,c, d,e, f, g, h, i € {0, 1, 2, 3}
+JEE Exam Solution www.esaral.com 8
+wSaral r
+codalra JEE | NEET | Class 8 - 10 Download eSaral APP-_ BP EY
+| | Case | No. of Matrices | fo,2
+(| All—is 91 Sol. y(x)= [ (2 -15t+10)dt
+a
+(2) | One > 3 4 y'(x)]_, =[2x°-15x+10] =2a”-15a +10
+remaining-O | qIxg! _ °
+(3) | One-2 9! Slope of iat
+; _ pe of normal =
+five-1s ikea! 3
+. three-t 7 > 2a’-15a+10=3>a=7
+oe arin 3x4 1
+one- 2!x6! & a= — (rejected)
+six-0's 2
+Total no. of ways =1+9+8x 63+ 63x4 ae
+b = y(7) =f (2t —~15t+10)dt
+= 0
+6. Let
+20? 15t? ’
+; =| -——+10t
+-30 20 56 2 7 @ 3 2 0
+_ A=|-1 — 1
+P=| 90 140 112}and ° =>  6b=4x7)—45x49+60x7
+120 60 14 —_— ot la + 6bl = 406
+“14iN3 8. Let the curve y = y(x) be the solution of the
+where ®=————., and I, be the identity d
+2 differential equation, =2(x+1). If the
+matrix of order 3. If the determinant of the dx
+matrix (P-!AP — I,)? is aw?, then the value of numerical value of area bounded by the curve
+i lt .
+@ 18 equa’ to y = y(x) and x-axis is 4v8 then the value of
+Official Ans. by NTA (36) 3
+Sol. Let M = (PAP - I) yD
+= (PAP)? — 2P-1AP + I Official Ans. by NTA (2)
+= P-1A2P — 2P-!AP + I d
+y
+PM = A2P — 2AP + P Sol. go
+= (A2—2A1+ 2)P
+=> Det(PM) = Det((A — I)? x P) > fay = [20x + Ddx
+=> DetP.DetM = Det(A — I)? x Det(P) ;
+=> Det M = (Det(A — Dy? = Yume 2x + C x=-1
+48
+1 7 w. Area = Avs
+Now A-I=]-1 1] ° INES
+—jJ=]— —w-
+0 wo oew -1+v1-C
+-l+vI-c
+4v8
+Det(A — I) = (w2 + w + w) + 7(-w) + w3 = -6w => 2 i} (x + —C+I)dx =~ —
+Det((A — 1)? = 36w2 “1
+> a= 36 9[ D8 egy) 8
+7. If the normal to the curve > 3 4 ~ 3
+* / 3 /
+y(x) = [ (2t? -15t+10)dt at a point (a,b) is = -WI1-C)' +3c—3CVI-C
+° ~3+3V1-C -3C +3 = 28
+parallel to the line x + 3y =-5, a> 1, then the > C=-]
+value of la+ 6bl is equal to_— = f(x)=x24+2x—1, f(l)=2
+Official Ans. by NTA (406)
+JEE Exam Solution www.esaral.com 9
+wSaral
+e a ra JEE | NEET | Class 8 - 10 Download eSaral APP S gs
+9. Let f : R > R be a continuous function such | Sol. m=zz—2z+2 ;
+that f(x) + f(x + 1) = 2, for all x e R. If 31
+z+iy_, Zz
+8 3 zZ—3i y=1
+= I = d 3
+I, J Foodx and I, | Foo X, then the value le silelz—il ,
+. > z=x+i, xeER
+f I 2] 1 t . ,
+On ALF &lg 1S equal to —_____ = (x + ix -i) -%x+i42
+Official Ans. by NTA (16) =x24+1_2x_2i+2
+Sol. f(x) + f(x + 1) =2 Re(@) = x? — 2x + 3
+=> _f(X) is periodic with period = 2 For min (Re(@)), x = 1
+8 2 n
+1, = | fO)dx = 4] foddx => o=2-2 =%1-i)=2We®
+0 0
+1 @ _ (2V2)"e +
+= 4] (f(x) +f +x))dx = 8 For real & minimum value of n,
+0
+n=4
+Similarly I, =2 x 2=4
+I, +21, =16
+10. Let z and w be two complex numbers such that
+_ Z+i1
+w=2zzZ-22+2, ee =1 and Re(w) has
+z—3i
+minimum value. Then, the minimum value of
+n € N for which w® is real, is equal to__—i«y.
+Official Ans. by NTA (4)
+JEE Exam Solution www.esaral.com 10
+

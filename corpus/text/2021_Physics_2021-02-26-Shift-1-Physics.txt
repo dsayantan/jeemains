@@ -1,0 +1,450 @@
+Aw a
+© Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP S acd
+FINAL JEE-MAIN EXAMINATION — FEBRUARY, 2021
+Held On Friday 26th February, 2021
+TIME: 9:00 AM to 12:00 NOON
+SECTION-A 2. Consider the combination of 2 capacitors C,
+1. Find the gravitational force of attraction and C5, with C,> C,, when connected in
+between the ring and sphere as shown in the
+; . . 15
+diagram, where the plane of the ring is parallel, the equivalent capacitance is — time
+perpendicular to the line joining the centres. If 4
+J8R is the distance between the centres of a the equivalent capacitance of the same
+connected in series. Calculate the ratio of
+ring (of mass 'm') and a sphere (mass 'M') where
+both have equal radius 'R'. C,
+capacitors, Cc:
+1
+m M
+yi 4 Ig By IS
+OF @— OR OF
+VBR Official Ans. by NTA (2)
+Sol. When connected in parallel
+Cig = Cy + Cy
+When in series
+a) V8 GmM 0) 2V2 GMm
+9 R 3. RR? c= O1G2
+“TC, + Cy
+» 2. .GMm 4 V8 GmM
+3/8 R? 97 R? 15( CiC,
+C, +C, =—| ——*
+Official Ans. by NTA (4) 4A\C, +Cy
+Sol. Gravitational field of ring 4(C, +C)2= 15 CC,
+_ Gmx 4C,2 + 4C,2-7 C,C, = 0
+_ 3/2 dividing by C,?
+(R’ +x?) wens OY ™
+2
+Force between sphere & ring 4 GC TCs 49
+Ci Ci
+GmM(V8R)
+~ 3/2 C
+2 2 2 =,
+(R? +8R?] Let
+4x2? -7x+4=0
+GmM_ v8
+_GmM , v8 b2 — 4ac = 49 - 64 < O
+R* 27 . ;
+No solution exits
+Ans. (4) Ans. (Bonus)
+JEE Exam Solution www.esaral.com {
+Aw a
+© Sa ra | JEE | NEET | Class 8 - 10 Download eSaral APP (PES
+3. In a typical combustion engine the work done | 5. —_A short straight object of height 100 cm lies
+ax? before the central axis of a spherical mirror
+—px
+by a gas molecule is given W=a2Pe KT , whose focal length has absolute value
+|f| = 40cm. The image of object produced by
+where x is the displacement, k is the Boltzmann the mirror is of height 25 cm and has the same
+constant and T is the temperature. If a and B orientation of the object. One may conclude
+are constants, dimensions of a will be : from the information :
+(1) [MLT?] (2) [M°LT°] (1) Image is real, same side of concave mirror.
+(3) IM?LT*] (4) [MLT*] (2) Image is virtual, opposite side of concave
+Official Ans. by NTA (2) mirror.
+Sol. kT has dimension of energy (3) Image is real, same side of convex mirror.
+B 2 (4) Image is virtual, opposite side of convex
+X
+kr is dimensionless mirror.
+Official Ans. by NTA (4)
+[B] (L*] = [ML°T~*] Sol. Since orientation is same image is virtual. Since
+[B] = [MT] image is smaller the mirror has to be convex
+o2B has dimensions of work Ans. (4)
+[07] [MT~] = [ML* T*] 6. Assume that a tunnel is dug along a chord of
+[a] = [M°LT°] the earth, at a perpendicular distance (R/2) from
+Ans. 2 the earth's centre, where 'R' is the radius of the
+4. If A, and A, are the wavelengths of the third Earth. The wall of the tunnel is frictionless. If
+member of Lyman and first member of the a particle is released in this tunnel, it will
+Paschen series respectively, then the value of execute a simple harmonic motion with a time
+Ay i Ag is: period :
+d)1:9 (2) 7: 108
+(3) 7: 135 (4) 1:3 a) 2nR (2) =
+Official Ans. by NTA (3) g 2nR
+1 1 1
+—=R)]——-— 1 g R
+Sol. My ls 2 (3) ile (4) anf
+1 _R 1 ol Official Ans. by NTA (4)
+dou
+My 19 16} 7
+hy |, 1] 9x15 q
+16
+Sol.
+M7
+Ay 135
+Ans. (3)
+JEE Exam Solution www.esaral.com 2
+Aw Ps
+e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP» acd
+Force along the tunnel
+dp __ dv
+M: Vv
+F= {S) cos8 p
+R:
+cP
+p--3 x [So =e.r00s0=x] dv
+R R Vv
+a=—Sx _av_P
+R Vk
+2_8 _ R
+oO == T=2n fe dp P pP
+R g ok a
+Ans. (4) , . 9. A particle is moving with uniform speed along
+7. An alternating current is given by the equation . . .
+oo, . . the circumference of a circle of radius R under
+i =i, sin@t + i, cos@t. The rms current will be } . ;
+the action of a central fictitious force F which
+lo 2 i 1... 2 is inversely proportional to R3. Its time period
+(1) lit +43)? (2) yin tia) f luti : : .
+2 2 of revolution will be given by :
+(1) T « R2
+(3) Lia yaa)p (4) (is +i) 3
+gir? V2 (2) TocR?
+Official Ans. by NTA (1) 5
+Sol. i = i,sinwt + i,sin(@t + 90) (3) TocR2
+i= i; +i; sin(ot + 6) 4
+(4) To R?
+: -2 4 22
+ig =e = Official Ans. by NTA (1)
+“ J2 v2
+1
+8. The normal density of a material is p and its | Sol. Fao
+bulk modulus of elasticity is K. The magnitude
+of increase in density of material, when a K
+pressure P is applied uniformly on all sides, will R? =mo'R
+be:
+k 1
+pk pP o =—-x—
+() Se (2) m R!
+K PK 2n) K_ 1
+(3) (4) |) etx
+p p T m R
+Official Ans. by NTA (2) T?2 oc R4
+Sol _M T oc R?
+ol. Pp V
+JEE Exam Solution www.esaral.com 3
+Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP» ES
+10. A planet revolving in elliptical orbit has : 12. Four identical solid spheres each of mass 'm'
+(A) a constant velocity of revolution. and radius ‘a' are placed with their centres on
+(B) has the least velocity when it is nearest to the four corners of a square of side 'b'. The
+the sun. moment of inertia of the system about one side
+(C) its areal velocity is directly proportional to of square where the axis of rotation is parallel
+its velocity. to the plane of the square is :
+(D) areal velocity is inversely proportional to 4, ; g 5 ;
+its velocity. (1) 5a +2mb (2) ma + mb
+(E) to follow a trajectory such that the areal
+velocity is constant. 8 4
+Choose the correct answer from the options (3) sma +2mb* (4) sma’
+given below : Official Ans. by NTA (3)
+(1) A only (2) D only
+(3) C only (4) E only
+Official Ans. by NTA (4) axis
+Sol. As per Keppler's 2™ law, Areal velocity is (\™ (in
+constant. LV
+11. Given below are two statements : one is labelled
+as Assertion A and the other is labelled as 7
+Reason R. Sol.
+Assertion A : Body 'P' having mass M moving e =
+with speed 'u' has head-on collision elastically
+with another body 'Q' having mass 'm' initially
+at rest. If m << M, body 'Q' will have a maximum
+speed equal to '2u' after collision.
+Reason R : During elastic collision, the 1=2x{ Zia’ }+2{ Za +b?
+momentum and kinetic energy are both 5 5
+conserved.
+In the light of the above statements, choose the om +2mb*
+most appropriate answer from the options given >
+below : 13. Ina Young's double slit experiment two slits
+(1) A is not correct but R is correct. are separated by 2 mm and the screen is placed
+(2) Both A and R are correct but R is NOT the one meter away. When a light of wavelength
+correct explanation of A. 500 nm is used, the fringe separation will be:
+(3) Both A and R are correct and R is the correct (1) 0.25 mm (2) 0.50 mm
+explanation of A. (3) 0.75 mm (4) 1 mm
+(4) A is correct but R is not correct. Official Ans. by NTA (1)
+Official Ans. by NTA (3) xD 500x107 x1
+Sol. For e = 1 & second body at rest Sol. B ad Oxd10?
+2m,u 2u(M)
+vo on +m, M+m oe B= «10m =2.5 10mm
+Since M >> m b = 0.25 mm
+JEE Exam Solution www.esaral.com A
+Aw a
+© Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP» acd
+14. Find the electric field at point P (as shown in | 15. If two similar springs each of spring constant
+figure) on the perpendicular bisector of a K, are joined in series, the new spring constant
+uniformly charged thin wire of length L and time period would be changed by a factor:
+carrying a charge Q. The distance of the point 1 1
+i (1) 32 (2) a2
+P from the centre of the rod is a SL,
+1 1
+(3) —.2v2 (4) =,2V2
+4 2
+Official Ans. by NTA (1)
+a E co, ee bet
+L -l....--------------------------@ , k., k, k,
+O P
+1 1 1 k
+— =—+— =
+0 k,, ko k = kea= 5
+k' k
+2
+(1) 30 (2) °
+Ane, 12 3ne 12
+TEG) 0 T=2n M T'=2n M
+k k'
+(3) (4) °
+2 2
+2\/3ne9L. Ameo _, =n iM a
+Official Ans. by NTA (3)
+Ki x sind T= V2T
+Sol. B=" (sin , +sin@,) 16. The temperature 0 at the junction of two
+insulating sheets, having thermal resistances R,
+pe ,2,_ ! x(2sin®) and R, as well as top and bottom temperatures
+4ne, L (V3L 0, and 8, (as shown in figure) is given by :
+2
+9,
+TIE TT
+won eh LAE
+V3L V3 HP
+2
+9,Ry —8;Ry O)Ry —9,Ry
+sin 0 = — (1) R,-R (2) R,-R
+~ 4 27™1 27%
+EE 1 “ 2Q . ax1 3 0,Ry + 9R, (4) 0,R; +95R,
+Ans, V3? 2 (3) R, +R, R, +R,
+Official Ans. by NTA (3)
+5-2
+2W3ne,L?
+JEE Exam Solution www.esaral.com 5
+Aw a
+© Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP (PES
+18. LED is constructed from Ga-As-P
+—7 0, semiconducting material. The energy gap of
+Sol. LTS 0 this LED is 1.9 eV. Calculate the wavelength
+of light emitted and its colour.
+0, [h = 6.63 x 10-34 Js and c = 3 x 108 ms~]
+(1) 1046 nm and red colour
+Heat flow rate will be same through both (2) 654 nm and orange colour
+3) 1046 nm and blue colour
+0,-98 0-8, @)
+. RR, (4) 654 nm and red colour
+1 2
+Official Ans. by NTA (4)
+6x x3x
+Sol 4 = = "= 654x107
+9 — R291 + R192 E 1.9x1.6x10
+Ry +R, = 654 nm
+Ans. (3) Red color
+17. Given below are two statements : one is labelled 19,Adlarge number of water drops, each of radius
+as Assertion A and the other is labelled as ee, Omnave a drop of radius R. If the
+surface tension is T and mechanical equivalent
+Reason R.
+f heat i the rise in heat it
+Assertion A : An electron microscope can of heat 1s J, the rise in heat energy per unt
+. . . volume will be:
+achieve better resolving power than an optical
+microscope. 2T (- 1 2T
+Reason R : The de Broglie's wavelength of the (1) J\r R (2) dw
+electrons emitted from an electron gun is much
+less than wavelength of visible light. 3) 3T (4) ots
+In the light of the above statements, choose the rJ J\r R
+correct answer from the options given below: Official Ans. by NTA (4)
+(1) A is true but R is false.
+(2) Both A and R are true and R is the correct | Sol, n xSnr =F aR
+explanation of A.
+(3) Both A and R are true but R is NOT the em?r=R
+correct explanation of A. .. Total change in surface energy
+(4) A is false but R is true. = (n(4nr?) — 4nR?)T
+Official Ans. by NTA (2) = 4nT (nr? — R?)
+.. Heat energy
+1
+Sol. Resolving power « x
+4nT (nr? —R’) 3T(nr 1
+Since wavelength of electron is much less than 7 Ix 4 rR? JR OR
+visible light, its resolving power will be much 3
+more.
+JEE Exam Solution www.esaral.com 6
+Aw Ps
+e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP» acd
+Put nr3 = R3 SECTION-B
+aT /1 1 1. A person standing on a spring balance inside
+. a(t a stationary lift measures 60 kg. The weight of
+that person if the lift descends with uniform
+20. Five equal resistances are connected in a downward acceleration of 1.8 m/s2 will be N.
+network as shown in figure. The net resistance [g = 10 m/s?
+between the points A and B is : Official Ans. by NTA (492)
+N
+\
+Sol. I |
+R R a
+When lift is at rest
+N = mg
+E C => 60 x 10 = 600 N
+R When lift moves with downward acceleration.
+In frame of lift pseudo force will be in upward
+direction.
+R
+(1) 2R (2) 5 pees
+3R
+> (4)R |
+Mg
+Official Ans. by NTA (4)
+Sol. This diagram can be drawn like N'=M (g-a)
+=> 60 (10 — 1.8)
+D N' > 492 N
+R 2. In an electrical circuit, a battery is connected
+c B to pass 20 C of charge through it in a certain
+A given time. The potential difference between
+R R two plates of the battery is maintained at 15 V.
+E The work done by the battery is___—sSdZ:z-.
+Official Ans. by NTA (300)
+It is a wheat stone bridge Sol. Work done by battery = Q (AV)
+=> 20 x 15 = 300 J
+2Rx2R
+. --2ee" “. Ans. 300
+“Reg OR+IR =>R
+JEE Exam Solution www.esaral.com 7
+Aw —
+© Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP» ES
+3. The circuit contains two diodes each with a | 4. A radiation is emitted by 1000 W bulb and it
+forward resistance of 50 Q and with infinite generates an electric field and magnetic field
+reverse resistance. If the battery voltage is 6 V, at P, placed at a distance of 2 m. The efficiency
+; ; of the bulb is 1.25%. The value of peak electric
+the current through the 120 © resistance is_ . . .
+field at P is x x 10-! V/m. Value of x is_.
+mA. (Rounded-off to the nearest integer)
+[Take €) = 8.85 x 10-12 C2N-! m-, c = 3 x 108
+ms-!]
+D, 1302 Official Ans. by NTA (137)
+>
+a)
+Sol. lave =7 FoHot
+D, 100Q
+<q
+1.25 . 1000. 1
+100 a) x 8.85 x 10-12 x 3
+120Q 4n(2)
+6V x 108 x BF
+2
+Ep =187.4
+Official Ans. by NTA (20) “. Ey = 13.689 V/m
+= 136.89 x 10-! V/m
+xX = 136.89
++p, R Rounding off to nearest integer
+1 > ! x = 137
+5. A boy pushes a box of mass 2 kg with a force
+1
+Sol. R, F- (201 +10 i) N on africtionless surface. If the
+box was initially at rest, then ___ sam is
+displacement along the x-axis after 10 s.
+i Official Ans. by NTA (500)
+Sol. F=201+10j
+In this circuit D, will be forward bias and D, wu F 201 +10) > 101 +5}
+. . m 2
+will be revers bias.
+.. There will be no current through D, and R, li» lps 2 4
+oo “.8=>at” =—(10i+5})x(10)
+Apply KVL in circuit we get 2 2
++ 6 — 50i — 130i — 120i = 0 na
+=> 50(10i+5j)m
+5-9 y=? 1000mA i i
+300 300 .. Displacement along x-axis
+=> 50 x 10 => 500 m
+=> 20 mA “. Ans. 500
+JEE Exam Solution www.esaral.com 8
+Aw coy
+© Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP» es
+6. As shown in the figure, a block of mass /3 kg 7. A container is divided into two chambers by a
+; partition. The volume of first chamber is 4.5
+is kept on a horizontal rough surface of litre and second chamber is 5.5 litre. The first
+1 chamber contain 3.0 moles of gas at pressure
+coefficient of friction 33° The critical force 2.0 atm and second chamber contain 4.0 moles
+. ; of gas at pressure 3.0 atm. After the partition
+to be applied on the vertical surface as shown . . . ae
+is removed and the mixture attains equilibrium,
+at an angle 60° with horizontal such that it does wey Las
+then, the common equilibrium pressure existing
+not move, will be 3x. The value of x will be . . . 7 .
+in the mixture is x x 10-! atm. Value of x is_.
+3 1 Official Ans. by NTA (25)
+[g = 10 m/s?; sin 60° = 7 cos 60° = 31
+Sol. Let common equilibrium pressure of mixture
+is P atmp. then
+U; + U, = Unixutre
+1
+be m= V3 kg f f f
+3V3 5 —BYV, +—P,V, =—P(V, + V2)
+J, 60 2 2 2
+f f f
+Official Ans. by NTA (10) 5 (2)(4:5) + 5(3)(5:5) =5 P(45 +5.5)
+=> P=2.55 =x x 10°! atmp
+So x = 25.5 = 26 (Nearest integer)
+Fsin60° 8. The mass per unit length of a uniform wire is
+0.135 g/cm. A transverse wave of the form
+B Fcos60° y = -0.21 sin (x + 30t) is produced in it, where
+& x is in meter and t is in second. Then, the
+Sol. : uN expected value of tension in the wire is
+N x x 102 N. Value of x is . (Round-off to the
+nearest integer)
+Official Ans. by NTA (12)
+F 1
+F cos 60° = UN or 2343 .. CL) Sol. p = 0.135 gm/cm = 0.0135 kg/m
+y = -0.21 sin (x + 30t)
+&N = sin60° + V3¢ .. (2) (x in meter & t in sec)
+From equation (1) & (2) y _® _ 30 ~30m/s
+k 1
+F 1 /F
+F_1(N3, pg,
+2 3/31 2 T
+v= nm => T = v2u = (30)? (0.0135)
+=> F = g = 10 Newton = 3x
+= 12.15
+10 _ 2
+So X= = 3.33 =x x 10" N
+3 =>x= 1215
+JEE Exam Solution www.esaral.com 9
+Aw —
+© Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP S acd
+9. In a series LCR resonant circuit, the quality | 10. The maximum and minimum amplitude of an
+
+factor is measured as 100. If the inductance is amplitude modulated wave is 16V and 8V
+
+increased by two fold and resistance is respectively. The modulation index for this
+
+decreased by two fold, then the quality factor amplitude modulated wave is x x 10-2. The
+
+after this change will be_____. value of x is__
+
+Official Ans. by NTA (400) Official Ans. by NTA (33)
+
+A. -AL.
+Sol. Modulation index = A + A.
+Sol g- XE Ok _ 1 LL JL max min
+R R VJECR RVC
+_ 16-8 8 1 0.33
+16+8 24 3°
+Q'= 22 <2,/2Q = 22 (100
+“¢(R ~ ~ ) x x 102 = 0.33
+R\ ye
+2 x = 33
+
+= 282.84
+
+JEE Exam Solution www.esaral.com 10
+

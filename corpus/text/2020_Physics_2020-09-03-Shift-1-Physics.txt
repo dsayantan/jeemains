@@ -1,0 +1,379 @@
+’Saral
+s as
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss
+FINAL JEE-MAIN EXAMINATION - SEPTEMBER, 2020
+Held On Thursday, 3 September 2020
+TIME : 9: 00 AM to 12: 00 PM
+1. Using screw gauge of pitch 0.1 cm and | Sol. Maximum power in external resistance is
+50 divisions on its circular scale, the thickness generated when it is equal to internal resistance
+of an object is measured. It should correctly be of battery.
+recorded as :
+R
+(1) 2.123 cm (2) 2.125 cm
+(3) 2.121 cm (4) 2.124 cm ‘i -( c JR
+=|
+Official Ans. by NTA (4) T+R
+r
+Say, Loe BUR _ Oe att _ ono om
+CSD 50 Pp is max. whenr=R
+So any measurement will be integral
+Multiple of LC.
+So ans. will be 2.124 cm Ae
+2. Model a torch battery of length / to be made up | Ue
+of a thin cylindrical bar of radius 'a' and a ] ie
+concentric thin cylindrical shell of radius 'b' filled os r}}d
+in between with an electrolyte of resistivity p oo
+(see figure). If the battery is connected to a ce
+resistance of value R, the maximum Joule ry
+heating in R will take place for:-
+b
+pdr p,_b
+jenn, dr = |——— -—In—
+A> J J mt = > 9q!G
+| 2 3. When the wavelength of radiation falling on a
+oe p metal is changed from 500 nm to 200 nm, the
+| oe maximum kinetic energy of the photoelectrons
+Z becomes three times larger. The work function
++ of the metal is close to :
+—
+b (1) 0.61 eV (2) 0.52 eV
+(3) 0.81 eV (4) 1.02 eV
+ficial A 1
+n=2in(2) n=2i9(2) Official Ans. by NTA (1)
+() al a (2) al a
+_te 4
+; : Sol. =. mn, he = 1240 eV-nm
+-?(*) _ Pp (*) _he
+R= R= In
+Oona ont Ma 500nm*
+Official Ans. by NTA (4) On solving } = 0.61 eV
+JEE Exam Solution www.esaral.com 1
+’Saral
+~,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss
+4. Moment of inertia of a cylinder of mass M, | 5. The magnetic field of a plane electromagnetic
+length L and radius R about an axis passing wave is
+through its centre and perpendicular to the axis B=3x10° sin[200x(y + ct)]i T
+2 2 erec=3xX ms~ 1s the speed of light.
+(R2 TL) Wh 3 x 108 lis th d of ligh
+of the cylinder is I=M\ 7 p/ . If such a The corresponding electric field is :
+= 6s A
+cylinder is to be made for a given mass of (1) E=—10™ sin[200x(y + ct)]k V/m
+ae ee ratio L/R for it to have minimum (2) E- _9sin[200n(y +ct)]k Vim
+possi is :-
+5 3 5 9 (3) E=9sin[200z(y +ct)]k V/m
+(1) 2 Q> ®@ (4) 5 _. .
+(4) E=3x10*sin[200x(y +ct)]k V/m
+Official Ans. by NTA (3) Official Ans. by NTA (2)
+" Sol. B=3x10*sin[200x(y +ct)]i T
+Sol. Ld =9 V/m
+and direction of wave propagation is given as
+(Ex B)||C
+Re Lv —. a £4
+-w(2+5) (1) B=i & C=-j
+so B=-k
+as mass is constant > m = pV = constant _ .
+a = Saaeee “. E=E, sin[200m(y + ct)]-—k) V/m
+m2RI = constant > R2L = constant 6. A charged particle carrying charge 1 uC is
+Aa moving with velocity (21+ 3j+ 4k) ms~!. If an
+aL +R =0 ve(2) external magnetic field of (si +3} - 6k) x 103 T
+From equation (1) exists in the region where the particle is moving
+then the force on the particle is Fx 19° N. The
+(7B 2A) og vector F is :
+Ir
+(1) -0.30i +0.32j—0.09k
+R LdL a x x
+3 *6arn (2) -300i +320] -—90k
+dL (3) -301+32j-9k
+Substituting value of —— from eqution (2) . . .
+ae (4) 3.01 +3.2}-0.9k
+RL ) Official Ans. by NTA (3)
+—+—|—]=0
+a iikeles Sol. F= 9(V x B) (Force on charge particle moving
+R Vv L p in magnetic field)
+—=S—— SS SS Ef
+2 3k R Y2 VxB=(2i+3}4 4k) x (5i+3]-6k) x 107
+JEE Exam Solution www.esaral.com 2
+’Saral
+&,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss
+a oR 8. In a radioactive material, fraction of active
+ij k material remaining after time t is 9/16. The
+=|2 3 4 |x 10° . .. .
+fraction that was remaining after t/2 is :
+5 3 -6
+(1) 5 (2) t (3) 4 (4) :
+=| i[-18- 12]- jf-12 - 20] + k{6 -15]] 10° # 3 a 3
+Official Ans. by NTA (1)
+=| il-30]+ 1321+ k-9]]x107 Sol. First order decay
+Z, ‘ % of 43 N(t) = Noe!
+Force = 10™[-30i + 32j-9k]x10 Given N(t) / Ny = 9/16 = e*!
+=10°[-301 +32j—9k] Now, N(t/2) = Ny en"?
+7. A 750 Hz, 20 V (rms) source is connected to N(t/2) -
+a resistance of 100 © , an inductance of 0.1803 H N =Ve“ =V9/16
+and a capacitance of 10, F all in series. The time 4
+in which the resistance (heat capacity 2J/°C) will N(t/2) = 3/4 Np
+get heated by 10°C. (assume no loss of heat to | g_ A balloon filled with helium (32°C and
+he Ee eee) 19 See 1 1.7 atm.) bursts. Immediately afterwards the
+(1) 418s (2) 245s (3) 348s (4) 365s expansion of helium can be considered as :
+Official Ans. by NTA (3) (1) Irreversible isothermal
+Sol. f = 750 Hz, Vins = 20V, F ;
+R = 100 0.1. = 0.1803 H, (2) Irreversible adiabatic
+C=10.F,S=2I°C (3) Reversible adiabatic
+5 = 5 5 (4) Reversible isothermal
+Z- JR?» (X, -X,)? - JR?- (oe L-1/0 ©)
+Official Ans. by NTA (2)
+1 ¥ Sol. Bursting of helium balloon is irreversible &
+=,{R* +] 2nfL -—— adiabatic.
+2nfC -
+10. Pressure inside two soap bubbles are 1.01 and
+Putting values 1.02 atmosphere, respectively. The ratio of their
+|Z| = 8342 volumes is :
+In AC power P = Vims ims COS (1) 8:1 (2) 0.8:1
+R Vv (3)2:1 (4)4:1
+Coso= rr] Lies “121 Official Ans. by NTA (1)
+Sol. 1 P, = 0.01 = 4T/R, we(1)
+V2R sP,=0.02 =4T/R, _.....(2)
+(IZ) Equation (1) - (2)
+; 1_R,
+20 \ aD
+=|— | x100=0.0575 J/s 2 Rk
+834
+R, = 2R
+H = Pt = Sao ! 2
+210) _ a4g V, Ri _8R _¢
+{=—*—_= sec 3 3
+0.0575 % %
+JEE Exam Solution www.esaral.com 3
+’Saral
+&,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss kad
+11. A satellite is moving in a low nearly circular orbit
+around the earth. Its radius is roughly equal to q C,(20 V)
+that of the earth's radius R,. By firing rockets 15 uF
+attached to it, its speed is instantaneously
+increased in the direction of its motion so that C, fs
+3 Sol. 750 nC 8 WF
+is become i times larger. Due to this the ©, 20)
+farthest distance from the centre of the earth that eS
+the satellite reaches is R, value of R is: Vv
+1) 4R 2) 3R 3) 2R 4) 2.5R
+(DAR, @)3R, GIR, (A) 2R, a, = 20x 8 = 160 pC
+Official Ans. by NTA (2) *. gp = 750-160 = 590 pC
+13. An elliptical loop having resistance R, of semi
+V= E Ve major axis a, and semi minor axis b is placed
+2 in a magnetic field as shown in the figure. If
+vis fl the loop is rotated about the x-axis with angular
+~ , frequency w, the average power loss in the loop
+Sol. .V due to Joule heating is :
+Rox :
+f Z B
+xX
+= it
+GM
+Vv, =,/——
+0 R, y y
+2, -b?B’ 2
+-GMm 12 -GMm (1) ——— (2) Zero
+R, 2 R,. 2 wf)
+2 Dp Dye 2
+VR, = VRinox (ii) 3) ZabBo (4) TabBo
+Solving (i) & (i) R B
+Official Ans. by NTA (1)
+= - Sol. ¢€ = NABwcosot
+12. In the circuit shown in the figure, the total
+charge in 750 pC and the voltage across Pp _ 2 € 5 __ (ABocosat)’ '
+capacitor C, is 20 V. Then the charge on we R R
+capacitor C, is :
+_ A’B’@’ 1 ’a"b’B’o”
+C, R 2 2R
+C.-15 WF 14. When a diode is forward biased, it has a voltage
+drop of 0.5 V. The safe limit of current through
+I the diode is 10 mA. If a battery of emf 1.5 V
+C,=8 uF : : Seed -_
+is used in the circuit, the value of minimum
+resistance to be connected in series with the
+Ta diode so that the current does not exceed the
+Vv safe limit is :
+1) 590 pC 2) 450 pC oe ee me ene
+= aa e a ian a (3) 300 2 (4) 200
+WW HW * as
+Official Ans. by NTA (1
+Official Ans. by NTA (1) RIA ena OY w
+JEE Exam Solution www.esaral.com 4
+’Saral
+&,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss
+Sol. Angular momentum conservation
+0.5 V R
+MI?’ 5
+Sol. 10 mA acon eat ma
+15 V 1x6xl 18
+>0=—— ==
+2 5
+1.5-05-Rx 10x 103 =0 att
+“ R= 1000
+15. A uniform thin rope of length 12 m and mass Now using energy consevation
+6 kg hangs vertically from a rigid support and ;
+a block of mass 2 kg is attached to its free end. 1 Me oo + Lia!
+A transverse short wavetrain of wavelength 2\ 3 2
+6 cm is produced at the lower end of the rope.
+What is the wavelength of the wavetrain (in cm) = (m+Mp)r,, (1—cos@)
+when it reaches the top of the rope ?
+(1) 9 (2) 12 (3) 6 (4) 3
+Official Ans. by NTA (2) teil + “
+= m+M)| ——— |g(I-cos®@
+Sol. Vad T, = 8g r _( ) aM aC )
+T, = 2g
+(12m, 6kg)
+Ma, Aa,
+% As neem 1 kg 5,.(18) = 20(1 — cos8)
+6 \5
+Ay = May = Tt xh,
+v qT 18 3
+=> 1-cos®=— x—
+5 20
+= seh, =2x6=12cm
+g
+cos8 = | -
+16. A block of mass m = | kg slides with velocity 50
+v = 6 m/s on a frictionless horizontal surface
+and collides with a uniform vertical rod and _ 23
+: : ne cos@=—- => 9=63°
+sticks to it as shown. The rod is pivoted about 50
+O and swings as a result of the collision making . . .
+. . 17. Ina Young's double slit experiment, light of
+angle 8 before momentarily coming to rest.
+If the rod has mass M = 2 kg, and length 500 nm is used to produce an interference pattern.
+1 = 1 m, the value of 0 is approximately : When the distance between the slits is 0.05 mm,
+(Take g = 10 m/s?) the angular width (in degree) of the fringes
+formed on the distance screen is close to :
+e MI (1) 0.07° (2) 0.17° (3) 1.7° (4) 0.57°
+ig Official Ans. by NTA (4)
+> ¥ | a 180)"
+im dt Sol. 9, -(32)
+d
+(1) 69° (2) 63° (3) 55° (4) 49° 3
+Official Ans. by NTA (2) = OY
+JEE Exam Solution www.esaral.com 5
+’Saral
+&,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss
+18. Magnitude of magnetic field (in SI units) at the | Sol. DOF = 3 + 3 =6
+centre of a hexagonal shape coil of side 10 cm,
+f
+50 turns and carrying current I (Ampere) in Us, aT =JRT
+units of Hol is: 20. Two isolated conducting spheres S, and S, of
+T
+_ 2 1
+(1) 250V3 (2) 5/3 radius 3k and 3k have 12 uC and —3 pC
+(3) s00V3 (4) 50/3 charges, respectively, and are at a large distance
+Official Ans. by NTA (3) from each other. They are now connected by
+a conducting wire. A long time after this is done
+the charges on S, and S, are respectively :
+ea, (1) 6 uC and 3 pC
+pA eh
+Sol. ae r = acos30° (2) +4.5 pC and —4.5 uC
+(3) 3 wC and 6 nC
+(4) 4.5 uC on both
+po— hol __ 9 5in 30° 50 Official Ans. by NTA (1)
+4macos30°
+Sol. Now
+_ ol 150 _ 50V3 pol Q, +Q,=0,4+Q05= 12 nC- 3 pC=9nC
+x J3a Ol n
+Lol Sai *
+=500V3 oa 3 3
+19. Q', =2Q', > 2Q',+ Q', = IC
+> Q',=3 uC
+& Q' =6nuC
+21. A bakelite beaker has volume capacity of 500 cc
+Consider a gas of triatomic molecules. The at 30°C. When it is partially filled with V,, volume
+molecules are assumed to the triangular and (at 30°) of mercury, it is found that the unfilled
+made of massless rigid rods whose vertices are volume of the beaker remains constant as
+occupied by atoms. The internal energy of a temperature is varied. If Y(yeaker) =6 X 10 °C“ and
+mole of the gas at temperature T is : Ymercuryy = 1.5 x 104 °C-!, where y is the
+coefficient of volume expansion, then
+9 3 Vn (in cc) is close to____ _.
+(1) zo (2) gal
+Official Ans. by NTA (20)
+5 wo
+(3) SRT (4) 3RT ay
+Sol.
+Official Ans. by NTA (4)
+JEE Exam Solution www.esaral.com 6
+’Saral
+~,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss kad
+AV =(V, - V,) S = 1012.5 x 10-4
+After increasing temperature S = 101.25 x 10° = 101.25 mN/m
+AV' = (V'y- V'q) In question closest integer is asked
+m.
+AV' = AV so closest integer = 101.00 Ans.
+Vo- Vm = Vo(1+7,AT) — Vin (tyyAT) 24. A person of 80 kg mass is standing on the rim
+of a circular platform of mass 200 kg rotatin
+Voy = Vin Pp. g 8
+or “en about its axis as 5 revolutions per minute (rpm).
+we Vos _ (SU0)(6 x 10°) The person now starts moving towards the
+my (1.5x107) centre of the platform. What will be the
+rotational speed (in rpm) of the platform when
+= 20 CC .
+the person reaches its centre___
+22. A cricket ball of 0.15 kg is th
+ome a Official Ans. by NTA (9)
+vertically up by a bowling machine so that it Sol. L i
+o. L, =
+rises to a maximum height of 20 m after leaving ' :
+the machine. If the part pushing the ball applies ee. 200R2 _l iy 200R2
+a constant force F on the ball and moves D ae 2 =
+horizontally a distance of 0.2 m while
+launching the ball, the value of F(in N) is 1800) = 100e,
+(g=10ms2)_ @, = 1.8) = 1.8 x 5
+Official Ans. by NTA (150) = 9 rpm
+25. An observer can see through a small hole on
+Sol. W; = tw? =mgh the side of a jar (radius 15 cm) at a point at
+2 height of 15 cm from the bottom (see figure).
+F(S) = mgh The hole is at a height of 45 cm. When the jar
+F(0.2) = (0.15) (10) (20) is filled with a liquid up to a height of 30 cm
+the same observer can see the edge at the
+F=150N bottom of the jar. If the refractive index of the
+23. When a long glass capillary tube of radius 0.015 cm liquid N/100, where N is an integer, the value
+is dipped in a liquid, the liquid rises to a height of Nis__
+of 15 cm within it. If the contact angle between
+the liquid and glass to close to 0°, the surface
+tension of the liquid, in milliNewton m-~!, is | |
+<a
+[Paiquiay = 900 kgm-, g = 10 ms~] (Give answer cone eeneennenenenanenene
+in closest integer) tt. |
+Official Ans. by NTA (101) a9 om
+Sol. Capillary rise A
+he 2Scos0
+per A
+—_— >
+5_ pgrh 15 cm
+2cos0
+_ (900)(10)05 x10 )05 x10~) Official Ans. by NTA (158)
+2
+JEE Exam Solution www.esaral.com 7
+eS |
+~,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP_ B
+tanr- td — 1
+25. nO S_ Initialy 1
+! 15
+1 = aw 13
+sint =—= :
+I St
+ir
+1sin45° = usin r 30: 30
+{ Finall |
+5=(J5)
+V2 5
+5
+=,/— =1.581
+N_
+100"
+N= 100u
+N = 158.11
+So integer value of N = 15800
+JEE Exam Solution www.esaral.com 8
+

@@ -1,0 +1,399 @@
+NW
+~e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP B
+FINAL JEE—-MAIN EXAMINATION — JUNE, 2022
+Held On Saturday 25th June, 2022
+TIME: 9:00 AM to 12:00 PM
+SECTION-A 3. Which of the following relations is true for two
+A2B3 unit vectors A and f making an angle @ to
+1. If Z=——-, then the relative error in Z will
+C each other?
+be :
+a AA 0
+(A) —-+——+——
+A BC
+2AA 3AB_ 4AC (B) |A-BE|A+B|tan®
+(B) => + 2
+A B Cc
+2AA 3AB_ 4AC ~ RA 0
+SS ip A+B|=|A-B|cos—
+Oy spre (©) | | ears
+p) DA, AB_ AC aw. . A
+Oa Bc (D) |A-B=|A+B| cos
+Official Ans. by NTA (C) .
+ders, 1) Official Ans. by NTA (B)
+nal ~ Ans. (B)
+So. z= 2 PR
+Cc Sol. |A+Bl-y/AP+/B/? +2|A||B|cos@
+In case of error
+=V1+1+2cos0
+dZ_2dA , 3dB 4dC
+Z A B C =,/2(1+cos0)
+AZ 2AA 3AB_ 4AC
+— = — +— +— 0
+ZA B C = [2x2cos*—
+2. A is a vector quantity such that |Al= non-
+zero constant. Which of the following 2 0
+=2cos—
+expressions is true for A ? 2
+A) AA= me - - —
+(4) AA=0 |A-Bl=V/AP+/BP -2/A||B|cosé
+(B) AxA<0
+- = =V2-2cos0
+(© AxA=0 me
+(D) AxA>0 ~ sin ®
+Official Ans. by NTA (C) 2
+Ans. (C) A sk
+. |A+B] _ 2
+Sol. |A\#0 |A-B| 2
+AxA=|A||A|sin0°A =0
+JEE Exam Solution 1
+www.esaral.com
+NU =
+~e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP B
+ae. . . 6. The terminal velocity (v,) of the spherical rain
+4. iff = = ts ticle h t
+one FSi] — ak ASA Pace wine drop depends on the radius (r) of the spherical
+position vector 2)+j+2k then, the torque rain drop as:-
+about the origin will be :- (A) ri? (B)r
+So (C) r? (D) 2
+(A) 31+4j-2k Official Ans. by NTA (C)
+(B) -109+10}+5k Ans. (C)
+2
+Ru és r -
+(C) 10i+5j-10k Sol. y= Oe PY, v,er
+n
+(D) 10i + j-5k 7. The relation between root mean square speed
+Official Ans. by NTA (B) (V,,;) and most probable speed (v,) for the
+Ans. (B) molar mass M of oxygen gas molecule at the
+° temperature of 300 K will be :-
+Sol. 7=7xF
+_ 2 _ {3
+A % n (A) Yims = 3 YP (B) Yims = 3 YP
+ij k
+=|2 1 2 =|
+a 4 4 (C) ae = ve (D) Vims = 3°?
+Official Ans. by NTA (B)
+= i(-2-8)- (4-6) + k(8-3) Ans. (B)
+Sie A [3RT [2RT
+=-10i1+10j+5k Sol. Vins Vv and Vinp = wv
+5. The height of any point P above the surface of
+earth is equal to diameter of earth. The value is
+‘ : , Thus Vims = > Ymp
+of acceleration due to gravity at point P will be 2
+: (Given g = acceleration due to gravity at the 8. In the figure, a very large plane sheet of
+surface of earth) positive charge is shown. P, and P, are two
+(A) g/2 points at distance / and 2/ from the charge
+(B) 9/4 distribution. If o is the surface charge density,
+then the magnitude of electric fields E, and E,
+(C) g/3 2
+at P, and P, respectively are :
+(D) 9/9
+Official Ans. by NTA (D)
+21
+Ans. (D) P, Ey
+Gm Ey
+Sol. g as or Py
+, Gm
+g “ent (A) E, =0/&), E, =o/ 2e,
+(B) E, =20/€, E, =o/&)
+,_ Gm
+BOP (C) E, =E, =o0/2e,5
+¢ (D) E, =E, =0/8,
+4 =a Official Ans. by NTA (C)
+Ans. (C)
+JEE Exam Solution 2
+www.esaral.com
+Wy ;
+~e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP [B
+Sol. As the sheet is very large — is independent of Official Ans. by NTA (B)
+distance from it. Ans. (B)
+Sol. Use Ampere’s law
+o
+Thus —, =F Fe
+&
+9. Match List-I with List-II i] 1)
+List-I List-II Yj
+(A) AC generator (I) Detects the presence
+of current in the
+circuit B.2ar = Ue — eee
+. mR?
+(B) Galvanometer (II) Converts mechanical
+energy into electrical Thus Bor
+energy 11. If wattless current flows in the AC circuit, then
+(C) Transformer (III) Works on the principle the circuit is
+of resonance in AC (A) Purely Resistive circuit
+scoiciios (B) Purely Inductive circuit
+(D) Metal detector (IV) “ee a seas (C) LCR series circuit
+t s
+veer a ae a (D) RC series circuit only
+t
+a Official Ans. by NTA (B)
+Choose the correct answer from the options
+, Ans. (B)
+given below :- ; .
+(A) (A)-(I), B-(), (C)-(IV), (D)-CI) Sol. Purely Inductive circuit
+(B) (A)-(D, B-(), (C)-dID, (D)-(V) pee
+(C) (A)-CID, B-(IV), (C)-UD, (DJ) 2
+(D) (A)-(I), B=), (C)-(I), (D)-CV) 1
+Official Ans. by NTA (A) mF
+munis, (A) ; Average power = 0
+a a mechanical energy into | 45° The electric field in an electromagnetic wave
+electrical energy. Galvanometer shows
+deflection when current passes through it so it is given by E=56.5sin@(t—x/c)NC™'. Find
+is used to show presence of current in any wire. the intensity of the wave if it is propagating
+Transformer is used to step up or step down along x-axis in the free space. (Given
+the voltage. Metals detectors contain inductor &) = 8.85x10°2C?2N-"'m?)
+coils and use principle of induction and 5 5
+resonance in AC circuit. (A) 5.65 Wm (B) 4.24 Wm
+(C) 1.9 x 107 Wm? (D) 56.5 Wm”?
+10. A long straight wire with a circular cross- Official Ans. by NTA (B)
+section having radius R, is carrying a steady Ans. (B)
+current I. The current I is uniformly distributed 1
+across this cross-section. Then the variation of | Sol. l=—e,E(c
+magnetic field due to current I with distance r =
+(r <R) from its centre will be :- 1
+1=—x(8.85x107”)(56.5)° x (3x 10°
+(A) Bor? (B) Bar 2% ea)
+| \ = 4.24 Wm”.
+(C) Be (D) Ba
+r r
+JEE Exam Solution 3
+www.esaral.com
+wSa fa JEE | NEET | Class 8 - 10 Download eSaral APP [B
+
+13. The two light beams having intensities I and | 15. Given below are two statements :-
+
+91 interfere to produce a fringe pattern on a Statement I : Davisson-Germer experiment
+screen. The phase difference between the establishes the wave nature of electrons.
+beams is Tw at point P and 7 at point Q. Then Statement II: If electrons have wave nature,
+2 they can interfere and show diffraction.
+the difference between the resultant intensities In the light of the above statements choose the
+at P and Q will be : correct answer from the options given below:-
+(A) 21 (B) 61 (A) Both Statement I and Statement IT are true
+(C) 51 (D) 7 I (B) Both Statement I and Statement IT are false
+
+Official Ans. by NTA (B) (C) Statement I is true but Statement II is false
+Ans. (B) (D) Statement I is false but Statement II is
+
+true
+
+Sol. I, =1+91+2VIx9I cos= Official Ans. by NTA (A)
+
+a Ans. (A)
+oie Sol. In Davisson-Germer experiment the electrons
+Ig =1+91+2VIx91 cosa exhibit diffraction there by proving that
+electrons have wave nature. Hence both
+= 101-61=41 statement are correct.
+“Tp -Ig =101-41=61 Sol. Both the options are correct by concept.
+
+14. A light wave travelling linearly in a medium 16. The ratio for the speed of the electron in the 3"
+of dielectric constant 4, incident on the orbit of He* to the speed of the electron in the
+horizontal interface separating medium with air. 3" orbit of hydrogen atom will be :-
+
+The angle of incidence for which the total (A) 1:1 (B) 1:2
+intensity of incident wave will be reflected back (C)4:1 (D) 2:1
+into the same medium will be (Given : relative | Official Ans. by NTA (D)
+permeability of medium uw. = 1) Ans. (D)
+
+(A) 10° (B) 20°
+
+(C) 30° (D) 60° Sol. va i o Z (n = constant)
+
+Official Ans. by NTA (D) a
+Ans. (D) —, Vue _ Ze _ 2
+
+Sol. For total internal reflection, i> 0, Vy Zy 1
+=> sini > sin®, 17. The photodiode is used to detect the optiocal
+
+signals. These diodes are preferably operated
+w+. De in reverse biased mode because.
+Ss? sesteeeeeee(L) i , _— ;
+Lp (A) fractional change in majority carriers
+produce higher forward bias current
+Also pau, €, (B) fractional change in majority carriers
+produce higher reverse bias current
+Ha _Vixd 1 (C) fractional change in minority carriers
+Hp V4x1 2 produce higher forward bias current
+1 (D) fractional change in minority carriers
+From (1), sini ~~ — ji >30°, i = 60° produce higher reverse bias current
+Official Ans. by NTA (D)
+Ans. (D)
+JEE Exam Solution 4
+www.esaral.com
+Wy ;
+~e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP [B
+Sol. Very small change in minority charge carriers | 20. A teacher in his physics laboratory allotted an
+produces high value of reverse bias current. experiment to determine the resistance (G) of
+18. A signal of 100 THz frequency can be a galvanometer. Students took the observations
+transmitted with maximum efficiency by : 1
+(A) Coaxial vabla for 3 deflection in the galvanometer. Which
+(B) Optical fibre of the below is true for measuring value of G?
+(C) Twisted pair of copper wires
+1
+(D) Water (A) 3 deflection method cannot be used for
+Official Ans. by NTA (B) . .
+determining the resistance of the
+Ans. (B) galvanometer.
+Sol. Optical fibre frequency range is 1 THz to 1000
+1
+THz. (B) 3 deflection method can be used and in
+19. The difference of speed of light in the two
+media A and B (v, — v,) is 2.6 x 107 m/s. If the this case the G equals to twice the value of
+refractive index of medium B is 1.47, then the shunt resistance(s).
+ratio of refractive index of medium B to 1
+medium A is : (Given : speed of light in vacuum (C) 3 deflection method can be used and in
+c=3 x 10° ms")
+this case, the G equals to three times the
+(A) 1.303 :
+value of shunt resistance(s)
+(B) 1.318
+|
+(C) 1.13 (D) 3 deflection method can be used and in
+(D) 0.12
+Official Ans. by NTA (C) this case the G value equals to the shunt
+resistance(s).
+Ans. (C)
+Official Ans. by NTA (B)
+c
+Sok V=~— Ans. (B)
+_ Sol. In galvanometer
+8 => (I-I,)S=I1,G
+= yy = = 904x108 = 20.4x10"m/s  “
+1.47 I Ig G
+. 7 7 S
+“V,q = (20.4+2.6)x10' =23x10'm/s
+RS
+He Va _ 23x10 =1.13 I S+G
+“Hy Vg 20.4x107
+ey >S8+G=38S>G=28
+3 S+G
+JEE Exam Solution 5
+www.esaral.com
+Wy ;
+~e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP [B
+SECTION-B 3. The velocity of upper layer of water in a river
+1. A uniform chain of 6 m length is placed on a is 36 kmhr'. Shearing stress between horizontal
+table such that a part of its length is hanging layers of water is 10~ Nm”. Depth of the river
+over the edge of the table. The system is at 1s __________m. (Co-efficiency of viscosity
+rest. The co-efficient of static friction between of water is 10™ Pa.s)
+the chain and the surface of the table is 0.5, | Official Ans. by NTA 100
+the maximum length of the chain hanging from Ans. 100
+the table is _m.
+Official Ans. by NTA 2 Sol, F=n Act
+Ans, 2 y
+Sol. Mass per unit length = F Av
+—_ = n—
+N=mg=A(L—x)g A Ay
+£8 max = HN = 107 =107 x 36x1000
+N hx 3600
+L-x
+>h= 1G OY _ me
+10° x 3600
+4. —_A steam engine intakes 50g of steam at 100°C
+mg Xx per minute and cools it down to 20°C. If latent
+heat of vaporization of steam is 540 cal g',
+then the heat rejected by the steam engine per
+minute is x 10° cal.
+nox = OmHANL—x)g Official Ans. by NTA 31
+And also fs,,4. = M,Z Ans. 31
+0.5.(L—x)g = Axg Sol. Heat rejected = mL, + mSAT
+= (50 x 540) + 50 (1) (100 — 20)
+L-x _, = 31000 Cal
+a = 31 x 10° Cal
+L 3x L 6 5. The first overtone frequency of an open organ
+> 2 *> 3°37 2m pipe is equal to the fundamental frequency of
+; 4 a closed organ pipe. If the length of the closed
+as A. 05 keg blodk iia “iM speed oe ins organ pipe is 20 cm. The length of the open
+oo a bias ae distance 30 cm organ pipe is biti
+tsi § s 5 s tant
+when its speed is halve e spring Bons an Official Ans. by NTA 80
+of the spring will be ___ Nm".
+Official Ans. by NTA 600 ans, ol)
+Ans. 600 2v
+Sol. fi ~
+Sol. U,+K,=U,;+K, 1
+= 0+4+ma2) =1 Ko 3)? +4. m(6)? f,=——
+2 20 "2 ‘te,
+2 «2 2 Ay
+=> 0.5(12° — 6°) = K(0.3)
+. BYP
+K = 600 N/m = 31, al,
+1, = 41, = 80 cm
+JEE Exam Solution 6
+www.esaral.com
+NW =
+~e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP B
+6. The equivalent capacitance between points A
+and B in below shown figure will be HF. Sang
+8puF 8uF so, SV 5a
+FL fy ty ol.
+A 8uF|8uF 8uF 8uF B 250
+Official Ans. by NTA 6
+Ans. 6 a
+, A c.
+Sol. Two capacitors are short circuited
+5Q
+8uF =5Q2 S5V 2.502
+8uF P
+A t-B B
+8uF 8uF |
+A
+Ae—_ 1 —_ B
+24uF
+; ; : ‘ Ee 5 2.50) = 5V 5Q 5Q
+Finally equivalent capacitance =
+_ 24x8 _ 24x8 _ oor B
+“9448 32 H Current supplied by 5V battery
+7. Aresistor develops 300 J of thermal energy in _ 5V
+15s, when a current of 2A is passed through it. 250 — ae
+If the current increases to 3A, the energy j ; ; §
+develoved in 10s 4 ] 9. The current in a coil of self inductance 2.0 H is
+; “vee ae increasing according to I = 2sin(t?)A. The
+Official Ans. by NTA 450 amount of energy spent during the period when
+Ans. 450 current changes from 0 to 2A is __sCSd:S-
+Sol. H=i?Rt Official Ans. by NTA 4
+300 = 27x Rx 15 Ans. 4
+300 Sol. 1=2sin(t?) > dI = 4tsin(t?) dt
+=>R=— =5Q
+60 If l=0>t=0
+Now, for i = 3A, t = 10s, R = 5Q. and [=232=2sint?
+H=3?x5x 10=450J a
+8. The total current supplied to the circuit as ot=/E
+shown in figure by the 5V battery is
+A E= fu dl
+Sang = [2x 2sin(t) x 4t cos(t”) dt
+Vn/2
+sv ee =8 [ tsin(2r?yat
+2.50 0
+a Wale
+Official Ans. by NTA 2 = 2[ -cos(2t }
+Ans. 2
+=2[-cosx +cos0] =4
+JEE Exam Solution 7
+www.esaral.com
+NU ‘
+‘eC Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP 5
+10. A force on an object of mass 100g is
+(101 +5}) N. The position of that object at t =
+2s is (ai +bj) m after starting from rest. The
+a
+value of b will be —
+Official Ans. by NTA 2
+Ans, 2
+Sol. F=10i+5}
+m = 100 g = 0.1 kg
+a= 1001 +503
+m
+as, tee lea @
+S=ut+—at° =—at*(as u=0)
+2 2
+1 2 A 2
+=3 eee
+= 200i +100}
+=ait bj
+a = 200, b=100
+222
+b
+JEE Exam Solution 8
+www.esaral.com
+

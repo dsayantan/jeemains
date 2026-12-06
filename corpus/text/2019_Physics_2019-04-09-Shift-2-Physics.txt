@@ -1,0 +1,410 @@
+\ ne
+wSa fa JEE | NEET | Class 8 - 10 Download eSaral APP-_ BP EY
+FINAL JEE-MAIN EXAMINATION — APRIL, 2019
+Held On Tuesday 09th APRIL, 2019
+TIME: 02 : 30 PM To 05 : 30 PM
+1. Two coils 'P' and 'Q' are separated by some R « £2
+distance. When a current of 3 A flows through R = 12Q (new resistance of wire)
+coil 'P', a magnetic flux of 10-3 Wb passes R, = 2Q R, = 10Q
+through 'Q'. No current is passed through 'Q'. 10x25
+When no current passes through 'P’ and a Reg = j0n2 3°
+current of 2 A passes through 'Q', the flux
+through 'P' is :- 3. The resistance of a galvanometer is 50 ohm and
+(1) 6.67 x 10-3 Wb (2) 6.67 x 10-4 Wb the maximum current which can be passed
+(3) 3.67 x 10-4 Wb (4) 3.67 x 10-3 Wb through it is 0.002 A. What resistance must be
+Official Ans. by NTA (2 connected to it in order to convert it into an
+med 2) ammeter of range 0 - 0.5 A ?
+. 2
+Sol. bg _ M,i,R xm =107 (1) 0.2 ohm (2) 0.002 ohm
+re (3) 0.02 ohm (4) 0.5 ohm
+2(R° +x")?
+Official Ans. by NTA (1)
+12
+b5 — —Hobt . x AR? G=50
+Wr? +x? yp Sol. @
+1,= 0.002 A
+3
+o> i, (R°+X’P? op
+i 3103 S
+fo Geax?) S(0.5 — 0.002) = 50 x 0.002
+2% | 50x0.002 _ 0.1
+3 =>. nnn =
+3 10 S= @5-0.002) 0.498 = 9?
+bp = 6.67 x 10+. 7
+2. A metal wire of resistance 3 Q is elongated to 4. The position of a particle as a function of time
+make a uniform wire of double its previous t, is given by
+length. This new wire is now bent and the ends x(t) = at + bt? — ct?
+joined to make a circle. If two points on this where a, b and c are constants. When the
+circle make an angle 60° at the centre, the particle attains zero acceleration, then its
+equivalent resistance between these two points velocity will be :
+will be :- b? b?
+(1)a+— (2)a+ —
+12 5 5 7 4c c
+(1) FQ 2) FQ B) FQ 4) Fe
+5 3 2 2 b? b?
+Official Ans. by NTA (2) G)a+ oF ats
+Sol. R, = 10Q Official Ans. by NTA (4)
+Sol. x = at + bt? — ct3
+iS
+dx
+V=— =a+ 2bt — 3ct?
+dt
+R, =20
+e dl? -* _» 6ct=0>t=2
+R= P—a=P Oa ~ 3¢
+A£D m
+JEE Exam Solution www.esaral.com 1
+\ on,
+wSa fa JEE | NEET | Class 8 - 10 Download eSaral APP. BP EG
+b b 6. A moving coil galvanometer has a coil with
+Vv =a+2b| — |-3c] — 175 turns and area | cm2. It uses a torsion band
+[«*-2] 3c 3c
+3c of torsion constant 10-6 N-m/rad. The coil is
+b? placed in a maganetic field B parallel to its
+=at 30° plane. The coil deflects by 1° for a current of
+1 mA. The value of B (in Tesla) is
+5. A thin convex lens L (refractive index = 1.5) approximately :-
+is placed on a plane mirror M. When a pin is
+placed at A, such that OA = 18 cm, its real (1) 10% (2) 1071
+inverted image is formed at A itself, as shown (3) 10-4 (4) 10-2
+in figure. When a liquid of refractive index p, .
+is put between the lens and the mirror, The pin Official Ans. by NTA (1)
+has to be moved to A’, such that OA' = 27 cm, ._ wi
+to get its inverted real image at A’ itself. The Sol. 1=MxB
+value of u, will be :- CO=iNAB
+A' i
+A 10° x= = 103 x 104 x 175 x B
+Ley B = 10° Tesla.
+MTT TIT 7. A very long solenoid of radius R is carrying
+O current I(t) = kte(k > 0), as a function of time
+(t = 0). counter clockwise current is taken to be
+(1) 2 (2) 4 positive. A circular conducting coil of radius
+3 2R is placed in the equatorial plane of the
+solenoid and concentric with the solenoid. The
+3 current induced in the outer coil is correctly
+(3) v3 (4)
+2 depicted, as a function of time, by :-
+Official Ans. by NTA (2)
+I I
+Sol Pil? td ) (=o (2) ¢=0 >
+of 2 18 18 ‘
+I _ (uy, -)
+f, -18 I I
+(3) ,<9 (4) <9
+when yu, is filled between lens and mirror t t= t
+2 2 2-2u, +2
+P= 3 ig tt -l) = 48 Official Ans. by NTA (2)
+Sol. Qouter = (UpnKte)47R2
+18
+2-M, e=— = Cea [1 = at]
+2 = 6 _ 3uy
+3u, =4 _ —Ce™ [1 —at]
+u, = 4/3. ‘induced = (Re sistance)
+At t= 0 linduced = -ve.
+JEE Exam Solution www.esaral.com 2
+wSa fa | JEE | NEET | Class 8 - 10 Download eSaral APP-_ BP EG
+8. A massless spring (k = 800 N/m), attached with | 10. A convex lens of focal length 20 cm produces
+a mass (500 g) is completely immersed in | kg images of the same magnification 2 when an
+of water. The spring is stretched by 2 cm and object is kept at two distances x, and x,
+released so that it starts vibrating. What would (x; > X,) from the lens. The ratio of x, and x,
+be the order of magnitude of the change in the iS :-
+temperature of water when the vibrations stop (1)5:3 (2)2:1
+completely ? (Assume that the water container (3)4:3 (4)3:1
+and spring receive negligible heat and specific Official Ans. by NTA (4)
+heat of mass = 400 J/kg K, specific heat of eo,
+water = 4184 J/kg K) Sol. Magnification is 2
+(1) 103K (2) 104K (3) 101K (4) 105K 3f
+.. If image is real, x; = —
+Official Ans. by NTA (4) 2
+Sol. By law of conservation of energy f
+If image is virtual, x, = 5
+Sk’ = (m,s,; + m,s,) AT
+AL 3:1.
+16x10° X,
+AT = —.—— = 3.65 x 10>.
+4384 11. Diameter of the objective lens of a telescope is
+9. A particle 'P' is formed due to a completely 250 cm. For light of wavelength 600nm.
+inelastic collision of particles 'x' and 'y' having coming from a distant object, the limit of
+de-Broglie wavelengths 'A,' and 'A,' resolution of the telescope is close to :-
+respectively. If x and y were moving in opposite (1) 1.5 x 10-7 rad (2) 2.0 x 10-7 rad
+directions, then the de-Broglie wavelength of (3) 3.0 x 10-7 rad (4) 4.5 x 10-7 rad
+'P' is :- Official Ans. by NTA (3)
+d Ay
+(1) Ax + Ay (2) A, +A, Sol. Limit of resolution = =
+_hiky 1.22 x600x10°
+G) ja — | (4) A, — Ay =
+xy 250 x10
+Official Ans. by NTA (3) = 2.9 x 107 rad.
+12. Moment of inertia of a body about a given axis
+Sl @—> <® - @> is 1.5 kg m2. Initially the body is at rest. In order
+By momentum conservation to produce a rotational kinetic energy of
+P, -P, = Pp 1200 J, the angular accleration of 20 rad/s2
+must be applied about the axis for a
+h h h .
+—-— = duration of :-
+Ae dy dy (1)2s (2) 5s
+Lh (3) 2.5 s (4) 3s
+rp = h, --] Official Ans. by NTA (1)
+yO Sol. Given moment of inertia 'T’ = 1.5 kgm?
+Angular Acc. "a" = 20 Rad/s2
+JEE Exam Solution www.esaral.com 3
+\ a
+wSa fa | JEE | NEET | Class 8 - 10 Download eSaral APP BP EY
+1 (4) 20 x 10° N
+KE = 7 Io Official Ans. by NTA (4)
+1 Sol. Force on the surface (25% reflecting and rest
+1200 = > 1.5 x @? absorbing)
+pe 25 (21), 75 (1 ~125(1)
+op = 120X2 _ 600 ~ 100.c) 100(c) 100\C
+1.5
+= 2 125 50
+© = 40 rad/s = (| = 20.83 x 10-8 N.
+® = W) + at 100 \3x10
+40=0+20t
+15. The area of a square is 5.29 cm2. The area of
+t = 2sec.
+13. The logic gate equivalent to the given logic 7 such squares taking into account the
+circuit is :- significant figures is :-
+A (1) 37 cm?
+B (3) 37.03 cm?
+(1) OR (2) AND (4) 37.030 cm2
+(3) NOR (4) NAND Official Ans. by NTA (4)
+Official Ans. by NTA (1)
+Ans. (3)
+Sol. Method 1
+Truth table can be formed as Sol. Total Area = A, + A, +...... Ay
+[A |B | Equivalent | =A+At......... 7 times
+polo; 0 | = 37.03 m2.
+[| Addition of 7 terms all having 2 terms beyond
+Fifo; 1
+decimal, so final answer must have 2 terms
+Hence the Equivalent is "OR" gate. beyond decimal (as per rules of significant digits.)
+Method 2 A‘ 16. The physical sizes of the transmitter and
+A receiver antenna in a communication system
+(A'B)' = A+B are :-
+B B' (1) proportional to carrier frequency
+ATE . .
+. (OR G ) (2) inversely proportional to modulation
+14. 50 W/m energy density of sunlight is normally
+incident on the surface of a solar panel. Some frequency
+part of incident energy (25%) is reflected from (3) inversely proportional to carrier frequency
+the surface and the rest is absorbed. The force . . .
+. (4) independent of both carrier and modulation
+exerted on 1m? surface area will be close to
+(c = 3 x 108 m/s) :- frequency
+(1) 15 x 10-8 N Official Ans. by NTA (3)
+(2) 35 x 10° N Sol. The physical size of ant f reci d
+(3) 10 x 10-8 N ol. e physical size of antenna of reciver an
+JEE Exam Solution www.esaral.com 4
+\ a
+wSa fa | JEE | NEET | Class 8 - 10 Download eSaral APP-_ BP EG
+transmitter both inversely proportional to 2KqD eee |
+carrier frequency. ~ D 12D? 2D°
+17. Four point charges —q, +q, +q and —q are placed _ 9kqd?
+on y-axis at y = —2d, y = -d, y = +d and ~ pt
+y = +2d, respectively. The magnitude of the | 18. The specific heats, Cp and Cy of a gas of
+electric field E at a point on the x-axis at diatomic molecules, A, are given (in units of
+x = D, with D >> d, will behave as :- J mol-! K-!) by 29 and 22, respectively.
+Another gas of diatomic molecules, B, has the
+(1) Bx i (2) Ex + corresponding values 30 and 21. If they are
+D D treated as ideal gases, then :-
+1 1 (1) A has one vibrational mode and B has two
+G)Ex Tr (QEx Ter (2) Both A and B have a vibrational mode each
+(3) A is rigid but B has a vibrational mode
+Official Ans. by NTA (4) oo ,
+(4) A has a vibrational mode but B has none
+1.
+So Official Ans. by NTA (4)
+Sol. For A
+R=C,-C,=7
+Tr fR 44
+d | C,= — =22>f=—7 =63
+4q in na
+d ene Bop 6 B _77 5 (Rotation + Translational)
+xX = f=6 Ny . .
+oeeeeeeerer EB), 0, 1 (Vibration)
+| oa ne For B
+-q ewe
+° C mR 21>f 2
+= _ = => =__
+y 2 9
+a _77 > (Rotation + Translational)
+Electric field at p = 2E,cos0, —2E,cos0, ~~ 0 (Vibration)
+2Kq D 2Kq D 19. The position vector of a particle changes with
+= (4D) (@ 4D)” (Qa? +D'] [2d 4D?) time according _ to the relation
+F(t)=15t?i+(4—20t?)}. What is the
+_ 2 2-3/2 2 2 \-3/2
+~ 2KqD| (d + Dy" - 4d" +D*) ] magnitude of the acceleration at t = 1 ?
+(1) 40 (2) 100
+2 -3/2 2 -3/2
+2KqD d 4d (3) 25 (4) 50
+=p |p) Tl pe -
+Official Ans. by NTA (4)
+Applying binomial approximation «- d << D . .
+Sol. F=15t?i+(4—20t’)j
+2KqD|, 3d’ 3x 4d?
+= ——|1-—— -| 1-—.- . dr 2 *
+D 2D 2D v= a = 30ti + (401) j
+JEE Exam Solution www.esaral.com 5
+\ an,
+wSa fa | JEE | NEET | Class 8 - 10 Download eSaral APP-_ BP EG
+dv . . Linear momentum conservation
+a=— =30i-40j v'
+m2v+2mv=mx0+m-—=x2
+dt 2
+|a]=50m/s?. vi= W2v.
+La . . we 22. A wooden block floating in a bucket of water
+20. A test particle is moving in a circular orbit in
+the gravitational field produced by a mass 4 . .
+has 5 of its volume submerged. When certain
+density p(t) = 2 Identify the correct relation amount of an oil is poured into the bucket, it
+between the radius R of the particle's orbit and is found that the block is just under the oil
+its period T : surface with half of its volume under water and
+( 1) T IR? is a constant half in oil. The density of oil relative to that of
+(2) TR is a constant NOs = (2) 0.7 (3) 0.6 (4) 0.8
+(3) T2/R3 is a constant ‘ ‘ ‘ ‘
+(4) T/R is a constant Official Ans. by NTA (3)
+Official Ans. by NTA (4) Sol. In 1* situation
+VoPo& = V Pw8
+R
+Sol. m= |p Ant’ dr Vo _ Pp 4 .
+: Vv, p, 5 (4)
+m = 4nKR here Vj, is volume of block
+V, is submerged volume of block
+vx V4nk pp is density of block
+T on Py is density of water
+R = Jank ° & Let p, is density of oil
+finally in equilibrium condition
+21. A particle of mass 'm' is moving with speed '2v'
+. . Dt ; V, V,
+and collides with a mass 2m eich ViPp & = —pog+—p,g
+speed 'v' in the same direction. After collision, 2 2
+the first mass is stopped completely while the 2Pp = Po + Pw
+second one splits into two particles each of Po 3 _o¢6
+mass 'm', which move at angle 45° with respect = P, 5
+to the origianl direction. 23. Two cars A and B are moving away from each
+The speed of each of the moving particle will other in opposite directions. Both the cars are
+be :- moving with a speed of 20 ms~! with respect
+to the ground. If an observer in car A detects
+/(2V2
+(1) Vv ( V2) (2) 2/2v a frequency 2000 Hz of the sound coming from
+(3) ay (4) v2 car B, what is the natural frequency of the sound
+. source in car B ?
+Official Ans. by NTA (2) (speed of sound in air = 340 ms-!) :-
+(1) 2250 Hz (2) 2060 Hz
+v' (3) 2150 Hz (4) 2300 Hz
+v=0 "Wi:
+Sol, e—>2v ey | | ° #945. Official Ans. by NTA (1)
+2m mo os
+v Sol. 20m/s f f, 20m/s
+<—e e—
+A(observer) B(source)
+Applying Doppler effect for sound
+JEE Exam Solution www.esaral.com 6
+\ a
+wSa fra | JEE | NEET | Class 8 - 10 Download eSaral APP BP EY
+VtV, Zz
+f= v-v, fy (Vo & v, is taken © when E = -13.6 ne’
+approaching each other) As Het is 15t excited state
+340 + (-20) .Z=2,n=2
++ —
+2000 = 340 —(-20) ° E= —-13.6 eV
+As total energy of He+ in 1st excited state is
+fy = 2250 Hz. —13.6 eV, ionisation energy should be +13.6eV.
+24. A wedge of mass M = 4m lies on a frictionless | 26. Two materials having coefficients of thermal
+plane. A particle of mass m approaches the conductivity '3K' and 'K' and thickness 'd' and
+wedge with speed v. There is no friction '3d', respectively, are joined to form a slab as
+between the particle and the plane or between shown in the figure. The temperatures of the
+the particle and the wedge. The maximum outer surfaces are '0,' and '0,' respectively,
+height climbed by the particle on the wedge is (9, > 0,). The temperature at the interface is :-
+given by :- d 3d
+1) 5 2) —_
+() Fe Q
+0, +0 8, 90
+Av? v2 (1) 2 1 (2) 1472
+5g 2g
+0, 20, 8, 58,
+Official Ans. by NTA (3) 3) 7+ > (4) 7+
+3. 3 6 6
+Official Ans. by NTA (2)
+7 d 3d
+Sol. _ M=4m Vv. Sol. ofae[ «| "
+rest
+Let the temperature of interface be "0"
+Applying Linear momentum conservation 1,= 1, {Steady state conduction}
+mv = (m + M)v, 3KA(0, —8) F KA(0-8,)
+Vv d 3d
+VET
+© 5 98, 0,
+@= 44
+applying work energy theorem 10 10
+\ \ 27. A thin smooth rod of length L and mass M is
+-mgh = ~(m + M)v,2 — = mv? rotating freely with angular speed @, about an
+2 . 2 ; ;
+axis perpendicular to the rod and passing
+wv? through its center. Two beads of mass m and
+solve, h = Se negligible size are at the center of the rod
+initially. The beads are free to slide along the
+25. A Het ion is in its first excited state. Its rod. The angular speed of the system , when
+ionization energy is :- the beads reach the opposite ends of the rod,
+(1) 6.04 eV (2) 13.60 eV will be :-
+(3) 54.40 eV (4) 48.36 eV
+Official Ans. by NTA (2 1) MO 9) Meo
+BORE AND. OY 2) (1) M+3m 2) M+m
+Sol. Energy levels in Hydrogen like atom is given
+by
+JEE Exam Solution www.esaral.com 7
+\ on
+wSa fa | JEE | NEET | Class 8 - 10 Download eSaral APP-_ BP EG
+4 Mo, 4 Mo,
+(3) M+2m 4) M+6m | lacs,
+KGV,
+Official Ans. by NTA (4) | |
+Sol. Applying angular momentum conservation,
+about axis of rotation New potential (common)
+L, = Ls total charge
+Ve = total it
+2 149 Ma} *7 /°
+— (nt+I)CV_ @+DV
+~ KC+nC K+n
+Mo, . .
+>Oo= Mi6m’ 29. Ina conductor, if the number of conduction
+electrons per unit volume is 8.5 x 1028 m-3 and
+28. The parallel combination of two air filled . . wy
+; : mean free time is 25fs (femto second), it's
+parallel plate capacitors of capacitance C and . . ee
+approximate resistivity 1s :-
+nC is connected to a battery of voltage, V. When (m, = 9.1 x 10-3! kg)
+: : e7~ 7:
+the capacitors are fully charged, ag maecty is (1) 10-5 Qm (2) 10-6 Om
+removed and after that a dielectric material of (3) 10-7 Qm (4) 10-8 Qm
+dielectric constant K is placed between the two . TA (4
+plates of the first capacitor. The new potential eos, DY N (4)
+difference of the combined system is :-
+m
+Sol. = om
+V p 2
+1) >— 2)V net
+Oo 2)
+= 1.67 x 10°°Qm
+3) (n+))V (4) nV 30. A string 2.0 m long and fixed at its ends is
+(K +n) K+n driven by a 240 Hz vibrator. The string vibrates
+Official Ans. by NTA (3) in its third harmonic mode. The speed of the
+wave and its fundamental frequency is :-
+(1) 320m/s, 120 Hz (2) 180m/s, 80 Hz
+(3) 180m/s, 120 Hz (4) 320m/s, 80 Hz
+ime | | Official Ans. by NTA (4)
+Cc nC
+Sol. V
+3] — |=240
+Sol. r/
+After fully charging, battery is disconnected 3 740
+2x2
+| E CV v = 320 m/s
+Ov fundamental f 3) gon
+undamental frequency = > 2 2x2 = Z.
+Total charge of the system = CV + nCV
+=(n+ 1CV
+After the insertion of dielectric of constant K
+JEE Exam Solution www.esaral.com 8
+

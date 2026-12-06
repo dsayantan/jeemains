@@ -1,0 +1,477 @@
+’Saral
+~ ==,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP_ B
+FINAL JEE-MAIN EXAMINATION - SEPTEMBER, 2020
+Held On Wednesday, 2 September 2020
+TIME : 9: 00 AM to 12 : 00 PM
+1. TfIxl < 1, lyl< 1 and x #y, then the sum to infinity 10-+ -
+of the following series t.,, =? Cal? (x) 9 Pix 6
+(x+y) + (x2+xy+y2) + (x3+x2y + xy2+y3)t.....
+10—r a
+x+y—xy X+y—xy =C ql" BT (xy 9 6
+OGowd-y © Groary) ae
+If t, , ; is independent of x
+x+y+xy x+y+xy 10-r r
+3) ————— 4) >> —-—=0 =4
+SGwdty © G-od-y) 9 6 ~ *
+Official Ans. by NTA (1) maximum value of t; is 10 K (given)
+Sok Ixl<1l,lyl<1,x#y => Bes o° B* is maximum
++y) + (x2 + xy + y2) + (3 + x2y + xy? + y3
+“ Y) FRE FY FY) +O HRY + RY’ FY) By AM 2 GM (for positive numbers)
+By multiplying and dividing x -y: a Be ee a. 1
+4
+(x? ~y*) +(x? ~y*) (x4 -y*) +... 2 2 222 2 (a
+A 4 16
+x-y
+64
+(EEX HJ ty tyt ten) =
+oi So, 10K = "C16
+2 y? => K = 336
+iee iy
+=k Ty 3; If a function f(x) defined by
+x—y
+ae~+be*, -1<x<l
+2 2
+_ (x ~y")~xy@~y) f(x) =4 ex? , 1<x<3
+1-x)d- =
+(I-xd-ya-y) ax°+2cx , 3<x<4
+_| x+y-xy
+~ (1—x)(1-y) be continuous for some a, b, c € R and
+2. Let a>0, B > 0 be such that a3 + B? = 4. If the (0) + f'(2) = e, then the value of of a is :
+maximum value of the term independent of x in e e
+(1) 33.43 (2) 37372
+1 _1\10 2_ _ 2
+the binomial expansion of (ax! +Bx ‘) is 10k, e° —3e—13 e+ Se 13
+then k is equal to : 1 e
+3) > 4) >=——
+(1) 176 (2) 336 3) e —3e+13 4) e? —3e +13
+(3) 352 (4) 84 Official Ans. by NTA (4)
+Official Ans. by NTA (2)
+Sol. Let t, , ; denotes x x
+ae’ +be“, —-l<x<l
+a 1)? Sol. f(x) =Jex’, 1<x<3
+1 ¢ f 9+Bx ©
+mt Stak a | soon ax? +2cx, 3<x<4
+. 1
+JEE Exam Solution www.esaral.com
+wSaral
+~,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP_ B
+For continuity at x = |
+E E
+Lim f(x) = Lim f(x) P(E) = P(B,) x P B. + P(B,)P B.
+x31 xo lt 1 2
+= fetbet=d= ll) 120,115
+= —x—+—x—
+5 2 30 2 20
+For continuity at x = 3
+; . Required probability :
+Lim f(x) = Lim f(x)
+x73" x33"
+1 20 2
+= —_— —
+=> 9c = 9a + 6c p(B) _ 7309 _3 _8
+> c=3a «(2) E 120 1 15 2,3 17
+£0) + f2)=e 2 30 2 2 3 4
+(ae* — bex), -9 + (2cx),_5 =e
+8 , om out
+# jaobedere 3) 5. Area (in sq. units) of the region outside
+From (1), (2) & (3) 5
+a — 3ae + ae? + 12a=e | and inside the ellipse F442 =]
+2 3 4 9
+=> a(e2+ 13-3e)=e
+is :
+e
+=> a= >——_ (1) 344 - 2) (2) 6(m — 2)
+e* —3e4+13
+(3) 3(a - 2) (4) 6(4 — x)
+4. Box Icontains 30 cards numbered | to 30 and Box Official Ans. by NTA (2)
+II contains 20 cards numbered 31 to 50. A box
+is selected at random and a card is drawn from |} Sol, = we =|
+it. The number on the card is found to be a
+non-prime number. The probability that the card xy?
+was drawn from Box | is : 479 =1
+1 & 2 2
+(1) 7 (2) 3 1(0, 3)
+Si
+kK
+(3) 7 (4) 5 f \
+N 4 (2, 0)
+Official Ans. by NTA (1) \ Ay
+Sol. Let B, be the event where Box-I is selected. \ Sy
+& B, > where box-II selected
+1 Area of Ellipse = mab = 67
+P(B,) = P(B,) = > Required area,
+=m x 2 x 3 — (Area of quadrilateral)
+Let E be the event where selected card is non
+prime. = Gi Lend
+For B, : Prime numbers :
+{2, 3, 5, 7, 11, 13, 17, 19, 23, 29} = 6 - 12
+For B, : Prime numbers : = 6(m — 2)
+{31, 37, 41, 43, 47}
+. 2
+JEE Exam Solution www.esaral.com
+’Saral
+&,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss
+6. Let S be the set of all X<R for which the system | 7. Let A be a 2 X 2 real matrix with entries from
+of linear equations {0, 1} and IAI # 0. Consider the following two
+2x —y +22=2 statements :
+(P) If A # L, then IAI = —1
+x-ly + hz = —4 (Q) If IAI = 1, then tr(A) = 2,
+xtaryt+z=4 where I, denotes 2 x 2 identity matrix and tr(A)
+has ne acluviad. ‘Then the ser 8 denotes the sum of the diagonal entries of A. Then:
+(1) (P) is true and (Q) is false
+(1) contains more than two elements. (2) Both (P) and (Q) are false
+(2) is a singleton. (3) Both (P) and (Q) are true
+(3) contains exactly two elements. hy ME) te Biles and 0) ts fie
+Official Ans. by NTA (4)
+(4) is an empty set. Sol. IAI #0
+Official Ans. by NTA (3) For (P): A # 1,
+Sol. 2x —y + 2z=2 | | } 4 i 1 i 1
+So, A= or or or
+X-2y+az=-4 1 0 1 0 1 1 0 1
+X+Ay+z=4
+? 10
+For no solution : rd
+IAl can be -1 or 1
+2 -1 2 .
+So (P) is false.
+D=/1 -—2 A;=0 For (Q): Al = 1
+or (Q); =
+1 A 1
+t , / ;
+A=
+=> A2-24+10-A+2A+2)=0 01] jo if* | 1
+=> -222424+1=0 => t(A) =2
+=> Qis true
+> A74=1 _1 8. The contrapositive of the statement "If I reach the
+2 station in time, then I will catch the train" is :
+(1) If I will catch the train, then I reach the station
+2 -1| 2 1 -1 2 in time.
+D,=|-4 2 =2)2 2 A (2) If I do not reach the station in time, then I will
+4 hr 1 n A 1 not catch the train.
+(3) If I will not catch the train, then I do not reach
+= Ot 4B) the station in time.
+(4) If I do not reach the station in time, then I will
+whichis not equal to zero for :
+catch the train.
+I Official Ans. by NTA (3)
+A= 1, 3 Sol. Let p denotes statement
+p : I reach the station in time.
+; 3
+JEE Exam Solution www.esaral.com
+’Saral
+&,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss
+q : I will catch the train. 10. Let X = {x e N: 1 < x < 17} and
+Contrapositive of p > q Y = {ax + b: xeX anda, b € R, a> 0}. If mean
+is ~q > ~p and variance of elements of Y are 17 and 216
+~q — ~p: I will not catch the train, then I do not respectively then a + b is equal to :
+reach the station in time. (1) 7 (2)7
+9. Let y = y(x) be the solution of the differential
+equation, (3) 9 (4) -27
+D+ sinx fy coe efit! Official Ans. by NTA (1)
+yt+l dx =e -Tfy(t) =a | gol 92 = variance
+l= mean
+dy
+and dx at x = 7 is b, then the ordered pair
+n
+(a, b) is equal to : De =u)
+o _ i=l
+4 n
+(1) (2, 1) (2) (2.3)
+w= 17
+(3) (1, -1) (4) , 1)
+Official Ans. by NTA (4)
+> (ax +b)
+2+sinx dy x=1 S17
+Sol. y+l dx =~ cS x, y>90 = 7 -
+dy —cOsx => 9a+b=17 (1)
+— ——— dx
+y+l 2+sinx o2 = 216
+By integrating both sides :
+17
+fnly +1l=—énl2+sinx|1+énK SY (ax +b-177
+x=1
+—____———- =216
+>yrls= _K_ (y+ 1>0) ~ My
+o ~ 2+sinx y
+K 17 5
+= — _] 2% 9)?
+= y@) 2+sin xX da a“?
+> ———— =216
+Given yO)=1 > K=4 17
+So, y(x) = ——— - 1 => #81 - 18 x 9a? + a? 3 x (35) = 216
+° 2+sinx
+= = 216
+a= yin) = I => 2-2" =9 & a=3(a>0)
+24
+dy —cOSX
+de a = (yon) 2 ! => From (1), b =-10
+So, b=-7
+So, (a, b) = (1, oa
+. 4
+JEE Exam Solution www.esaral.com
+’Saral
+&,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss
+11. ‘Ifthe tangent to the curve y = x + sin y at a point Let L be the common normal to parabola
+3 y = x2 + 7x + 2 and line y = 3x — 3
+(a, b) is parallel to the line joining 4 and > slope of tangent of y = x2 + 7x +2 at P=3
+1 dy
+52], then : =z #| = 3
+E dx For P
+2 = = —2 =—
+()b=a (2) b=t+a >2x+7=3>x >y 8
+So P(-2, -8)
+(3) IB eval = ch) latal = | Normal at P: x + 3y + C=0
+Official Ans. by NTA (3) ;
+Sol. Slope of tangent to the curve y=x+siny 3 Es G8 [Peete ie Te
+Normal: x + 3y + 26 =0
+7-3
+at (a, b) is —2 4 13. The plane passing through the points (1, 2, 1),
+57o (2, 1, 2) and parallel to the line, 2x = 3y, z = 1
+also passes through the point :
+sy) ; (1) (0, 6, -2) (2) (-2, 0, 1)
+=> — =
+dx x=a (3) (0, -6, 2) (4) Q, 0, -l)
+Official Ans. by NTA (2)
+dy Cass
+a” 1+cos va (from equation of curve)
+X
+Sol. Two points on the line (L say) 3 =5) z=1 are
+dy} _ dy
+* . =1 cos. , (0,0, 1) & 3,2, D
+So dr's of the line is < 3, 2,0 >
+=> cosb=0
+= sinb=+1 Line passing through (1, 2, 1), parallel to L and
+Now, from curve y=x+t sin y coplanar with given plane is
+b=a+sinb aA ow A A
+¢—%493 tne 90. 1) satisfi
+fh alzlsinbl=1 f=i+2j+k+t(3i+2j),teR (2, 0, 1) satisfies
+12. Let P(h, k) be a point on the curve y = x? + 7x + 2, the line (for t = —1)
+nearest to the line, y = 3x — 3. Then the equation = (-2, 0, 1) lies on given plane.
+of the normal to the curve at P is : A f th tion is 2
+(1) x + 3y - 62 =0 (2) x -3y-11=0 nswer of the question is (2)
+(3) x — 3y + 22 =0 (4) x + 3y + 26=0 We can check other options by finding eqution of
+Official Ans. by NTA (4) plane
+é _— x-l y-2 z-l
+Sol. y=x +7x+2 é — E : . _ _qle
+fi quation plane: |1+2 2-0 1-1/=0
+2+2 1-0 2-1
+P
+é L => 2(x - 1) -3(y - 2) -S(z-1) = 0
+=> 2x -3y —-5z+9=0
+; 5
+JEE Exam Solution www.esaral.com
+’Saral
+&,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss
+14. Let a and B be the roots of the equation | 16. Thesumof the first three terms of aG.P. is S and
+5x2 + 6x —2 =0. If S, = a8 + B2, n = 1,2,3...., their product is 27. Then all such S lie in :
+then : (1) [-3, 2) (2) (-o, 9]
+(1) 5S, + 6S5 = 2S, (3) (20, -9]U [3, 0) (4) 00, -3] UI9, 2)
+(2) 5S, + 6S5 + 28, = 0 Official Ans. by NTA (4)
+) GBs t 283 + ad, = 0 Sol. Let three terms of G.P. are “, a, ar
+(4) 6S, + 5S; = 28, r
+Official Ans. by NTA (1) product = 27
+3= =
+Sol. o and B are roots of 5x2 + 6x -2=0 Oe Meas
+=> 502+ 6a-2=0 § a3 43643
+> S5om24 6am! 20"=0  ...(1)
+(By multiplying @) Hor x
+Similarly 5B"*2 + 6B! — 2B" =0 ...(2) 3 4
+—+3r
+By adding (1) & (2) t__ 5/3? (By AM > GM)
+2
+5842 + 68,4; — 28, = 0
+Forn =4 3
+=> —+3r26 ...()
+r
+5S, + 6S, = 2S,
+3
+15. IfR={(x,y): x,yeZ, x2 + 3y?< 8} is a relation Forr<0 ~+3r<-6  ...(2)
+on the set of integers Z, then the domain of
+. From (1) & (2)
+R-! is:
+M(B = @ELON ey
+17. A line parallel to the straight line 2x — y = 0 is
+(3) {-2, -l, 0, 1, 2} (4) {0, 1} 2 2
+Official Ans. by NTA (2) tangent to the hyperbola a a =1 at the point
+Sol. R= {(x, y) : x, yez, x? + 3y2 < 8} (x,, y;). Then x7 +5y; is equal to :
+For domain of R-1 (1) 5 (2) 6
+(3) 8 (4) 10
+& Official Ans. by NTA (2)
+7 Sol. Slope of tangent is 2, Tangent of hyperbola
+8 9; 2
+x
+18 ~ 2 <1 at the point (x,, y;) is
+4 2
+& XX; YY
+i et oy =
+3 4.92 (T = 0)
+Collection of all integral of y's Slope : 7 = 2=>|x, =4y,| (1)
+For x = 0, 3y? <8
+=> ye {-1, 0,1} (X,, y;) lies on hyperbola
+; 6
+JEE Exam Solution www.esaral.com
+’Saral
+_ —
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss
+2 14+V17 1-vV17
+x oY ay xo tN7 gj tev (Rejected)
+> -—~=1 ...(2) 2 2
+4 2
+From (1) & (2) tei7]. [i4vi7
+=> K€} -«o,-——— |U] ———,o
+(4 y 2 2 2 2
+SE S| dy? 2 1
+4 2 2
+So. a= 1+17
+2 yi-2shfaa7 oo
+Now x,2 + 5y,;? = (4y,)? + 5y,?
+3
+_ 2a. 2m
+5 26 1+ sin +1COS
+= (2)y)? = 21 x 7 19. The value of | 2 9} js:
+_2n 2m
+1+sin— —icos—
+9 9
+18. The domain of the function f(x) =sin™ (a
+x°+
+1 . 1 ;
+is (co, -a]U[a, 2%). Then a is equal to : (1) 5 (3 -i) (2) -5(¥3-')
+1+V17 f1Pet
+) (2) —— thi 44-3
+7 , (3) 5( iv3) (4) 5 (1 iv3)
+Official Ans. by NTA (2)
+17 17
+2 2
+Official Ans. by NTA (1) 1+sin27/9+icos2n/9
+Sol. The value of on On
+14sin~ ~icos
+Sol. f(x) -sin( 57 9 9
+x +1
+For domain : ;
+1+sin 5 I | +e0s( 3 =")
+-1 <I _ 2 18 2 18
+x +1 (5 * . ( “4
+. . . 1+sin}| —-——— |—icos| —-—
+Since Ixl + 5 & x2 + 1 is always positive 2 18 2 18
+So Less. oye
+x +1 3
+So for di in: 1+eg ete
+o for domain : _ 18 18
+Ixl45 24 eg tein
+wai: 18 18
+=> Ixl+5<x24+1
+=>0<x2-kl -4 55m _. 5x 52)
+2cos 46 | eg COR
+144/17 1-17 =
+e 05 (tn Ix) 7) Seog? 8 aii” os”
+36 36 36
+. 7
+JEE Exam Solution www.esaral.com
+’Saral
+s as
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss
+5A
+5x .. 5m) => 8=—+C >/48=5A+6C|  ...(3)
+cos— +isin— 6
+_ 36 36
+5x .. 5a P(2) =4
+cos — — isin —
+36 36 8
+> s-a[3-6+4]+c
+enn ) i5a/18 \°
+= —_ =l(e"
+(Sas (*"") = 4-78 .¢3[B=2A3d
+St ; From 3 & 4, C = -12
+= cos— +isin52/6
+a So P(0) = C =
+= _v3 +i/2 2
+~ 2 ‘ 21. ~The integral fiix-11-x Idx is equal to :
+0
+20. If p(x) be a polynomial of degree three that has
+a local maximum value 8 at x = 1 and a local Official Ans. by NTA (1.50)
+minimum value 4 at x = 2; then p(0) is equal to: 2
+(1) 12 (2) -24 Sol. i x—1]~x|dx
+(3) 6 (4) -12 °
+Official Ans. by NTA (4) Let f(x) Ilx - 1I-xl
+y= Pix) 1, x21
+Sol. A) ~ |11-2xl, x<1
+(2, P(2))
+D WY
+Since p(x) has realtive extreme at yn. “, Yy,
+x=1&2 0 2
+2
+sop(x)=Oatx=1&2 A
+=> p(x) = A& - 1) & - 2)
+1 3
+= p(x) = [ AG? -3x+2)dx Angtl=,
+or
+3 3 2
+p(x) = a(S +2. +C (1) 12 1 2
+i} (1—2x)dx + fx =—T+ flax
+P(1) 8 0 1/2 0
+From (1) A 1
+_ 2 2 2
+1 3 ~ [x-x E+[x -x]., +b,
+s-a(3-3+2}+c
+2 2 =
+. 8
+JEE Exam Solution www.esaral.com
+’Saral
+&,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss
+22. Let d,bandé be three unit vectors such that 24. If the letters of the word 'MOTHER' be permuted
+and all the words so formed (with or without
+la—b? +la—-éP=8. meaning) be listed as in a dictionary, then the
+position of the word 'MOTHER' is 5;
+= Ce IR Lone? |
+Then |4+2bi +1a+2cl' isequalto__. Official Ans. by NTA (309.00)
+Official Ans. by NTA (2.00) Sol. MOTHER
+Sol. |al=lbI=lél=1 IE
+2>H
+_ =? |, =,
+|a-b| +|a-b] =8 35M
+. . 40
+=> laP +1bP? -2a.b+1aP +1éP? -24.¢ =8
+SR
+=> 4-2(4.b+a¢)=8 6>T
+- So position of word MOTHER in dictionary
+=
+ara 2x5!42x 4143x314 241
+la+2bP +1a+26/ = 240 + 48 + 18 +2+ 1
+=la7 +41 bP +4a.b+1aP +416P +426 = [309]
+ie 25. The number of integral values of k for which the
+= line, 3x + 4y = k intersects the circle,
+=10-8 x? + y2-2x — 4y + 4 = 0 at two distinct points is
+=[2]
+Official Ans. by NTA (9.00)
+24 3 n Sol. Circle x? + y?- 2x -4y + 4=0
+XtX°4¢X04..4x"-n
+23. If lim ——————————_ = 820, (n EN) th
+xl x-1 (DEN) then > «If +(y-2P=1
+the value of n is equal to 5 Centre : (1, 2) radius = |
+Official Ans. by NTA (40.00) line 3x + 4y — k = 0 intersects the circle at two
+distinct points.
+2 2
+Sol. lim aS = 820 => distance of centre from the line < radius
+x1 x-
+| 3x1+4x2-k| |
+_ 2 _ n_ =>
+= tinf EE M1) 09 V3? +4?
+xolLx—-]1 x-l x-l
+=> |ll-kl<5
+> 1424... +n = 820
+=> 6<k< 16
+=> nin+ 1) =2 x 820
+=> ke {7, 8,9, ...... 15} since k € I
+= n(n+1)=40x 41
+Number of K is [9]
+Since n € N, so
+. 9
+JEE Exam Solution www.esaral.com
+

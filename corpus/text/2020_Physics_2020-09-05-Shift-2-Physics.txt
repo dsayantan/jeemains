@@ -1,0 +1,432 @@
+’Saral
+“ are
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss
+FINAL JEE-MAIN EXAMINATION - SEPTEMBER, 2020
+Held On Saturday, 5 September 2020
+TIME : 3: 00 PM to 6 : 00 PM
+1. ‘In the circuit, given in the figure currents in
+different branches and value of one resistor are ox ~~
+shown. Then potential at point B with respect Avea =A : A,
+to the point A is : Z —
+P Sol. d t GG A
+WAAL”
+D 2V
+E i B . . . .
+Before inserting After inserting
+= 20 slab dielectric slab
+EA
+A T F Ca C;=C,+C,
+Iv G 2A
+Ey lw Ke A, &)A
+()+1V Q)-1V @)-2V. (4) 42V C= ae Cat
+Official Ans. by NTA (1)
+wy C= Aes - “—
+E WY o B
+i
+1A ; Ke,gwx € w(l-x)  2&, dw
+= 2C. Se
+Sol. a Ga d d
+1A=i, iy i,=2A 4x+/-x=26
+A = Wi F
+O Y 2A
+|
+x=—
+Let us asssume the potential at A = V, = 0 2
+Now at junction C, According to KCL 3. Ten charges are placed on the circumference
+1, +15 =1y of a circle of radius R with constant angular
+1A +i, =2A separation between successive charges.
+i; = 2A Alternate charges 1, 3, 5, 7, 9 have charge (+q)
+Now Analyse potential along ACDB each, while 2, 4, 6, 8, 10 have charge (—q) each.
+Va +1+i,(2)-2= Vp, The potential V and the electric field E at the
+04+142(1)-2=V, centre of the circle are respectively:
+vp =3-2 (Take V = 0 at infinity)
+Vg = 1 Amp 7 = 10q He 10q
+2 A parallel plate capacitor has plate of length '7’, dd) *~ 4ne,R An & R?
+width 'w' and separation of plates is 'd’. It is
+connected to a battery of emf V. A dielectric 10q
+slab of the same thickness 'd' and of dielectric 2) V=0,E= Ane. R?
+constant k = 4 is being inserted between the °
+plates of the capacitor. At what length of the (3) V=0, E=0
+slab inside plates, will be energy stored in the
+10q
+capacitor be two times the initial energy stored? (4) V= ane R ;E=0
+G)l/4 (@l/2 @B)l/3 (4) 21/3
+Official Ans. by NTA (3) Official Ans. by NTA (3)
+JEE Exam Solution www.esaral.com 1
+’Saral
+~,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss
+k Sol. M= pu,NiA
+Sol. Potential of centre = V = = 2) Here
+R . uy:
+i, = Relative permeability
+K(q) N = No. of turns
+Vo= “R i = Current
+A = Aea of cross section
+M = u,NiA = pnlidA
++q M = u,niV = 1000(1000) 0.5 (10-3)
+-q T 4 = 500 = 5 x 102 Am?
+Sy Zé 5. An infinitely long straight wire carrying current
++a *y A2E I, one side opened rectangular loop and a
+amen Me ¢ weet : «45
+wee | cone VTE conductor C with a sliding connector are
+tes ea located in the same plane, as shown in the
+“a é \. ] -q figure. The connector has length / and
+o ae 2E he resistance R. It slides to the right with a velocity
++q ‘ +q v. The resistance of the conductor and the self
+—q inductance of the loop are negligible. The
+induced current in the loop, as a function of
+separation r, between the connector and the
+K(0) straight wire is :
+Ve = R = one side opened long
+fs conducting wire loop
+Electric field at centre E, =DE “—
+I > {1
+Let E be electric field produced by each charge
+at the centre, then resultant electric field will be wMevnsesreees
+r——>
+8 ;
+Iv/ Tvl
+i @
+ga wel m Rr 2n Rr
+ae 2u, Ivl u, Iv1
+72 72 (3) ——— (4) 7 a
+77° m Rr 4n Rr
+Official Ans. by NTA (2)
+2E 2E .
+i
+Sol. B= i
+Ec, = 0, Since equal electric field vectors are =
+acting at equal angle so their resultant is equal b= Loi ‘ar 5 _—
+to zero. nr
+4. An iron rod of volume 10-3 m3} and relative . rd —
+we . ; db Upié dr r
+permeability 1000 is placed as core in a sas =
+solenoid with 10 turns/cm. If a current of dt 2nr dt
+0.5 A is passed through the solenoid, then the Ly ive
+magnetic moment of the rod will be : 2 Ge te
+(1) 0.5 x 102 Am? (2) 50 x 102 Am? ;
+2 2 2 2 ja Pi egbe, We
+(3) 500 x 102 Am (4) 5 x 102 Am = Ron’ Rr
+Official Ans. by NTA (4)
+JEE Exam Solution www.esaral.com 2
+NW
+“ec S a fa | JEE | NEET | Clas 8 - 10 Download eSaral APP Ss
+6. The acceleration due to gravity on the earth's om “yy i,
+surface at the poles is g and angular velocity S, % a
+of the earth about the axis passing through the 2m”
+pole is w. An object is weighed at the equator | Sol. 1.5m da
+and at a height h above the poles by using a S Le
+spring balance. If the weights are found to be fettially S,L = 2m
+same, then h is : (h<<R, where R is the radius
+of the earth) SLs 4/2" +(3/2)
+Ro . Ro Ro ko ha =3s m
+(1) 8g (2) 4g (3) g (4) 26 z
+Ax =§,L-—S,L =0.5 m
+Official Ans. by NTA (4) x
+Sol. g. =g —Ro&® So sinceeX = 1m .. Ax = 2
+So while listener moves away from S,
+, Then, Ax (= S,L — S,L) increases
+and hence, at Ax = A first maxima will appear.
+_ o(1-2] ~ oe Ax=2=8,L-S5L
+= Ry ans l=d-2>5d=3m
+8. A driver in a car, approaching a vertical wall
+notices that the frequency of his car horn, has
+changed from 440 Hz to 480 Hz, when it gets
+2gh reflected from the wall. If the speed of sound
+a - 8 — RD in air is 345 m/s, then the speed of the car is
+(1) 36 km/hr (2) 24 km/hr
+Now Re” _ 2gh (3) 18 km/hr (4) 54 km/hr
+R Official Ans. by NTA (4)
+p= @ Sol. cP “ |
+2g af
+7. Two coherent sources of sound, S, and S,,
+produce sound waves of the same wavelength, f, = frequency heard by wall = f, (|
+% = 1m, in phase. S, and S, are placed 1.5 m .
+apart (see fig.) A listener, located at L, directly f, = frequency heard by driver after reflection
+in front of S, finds that the intensity is at a from wall
+minimum when he is 2m away from S,. The Vv, + Ve V, +V,
+listener moves away from S,, keeping his 6 -[ 2 [2g
+distance from S, fixed. The adjacent maximum A ev
+of intensity is observed when the listener is at a=
+a distance d from S,. Then, d is : fh Vs +¥
+6. a8 Ve %
+a0 sy, 44 Ve +V,
+S, ee 12(v, + v,) = L(y, - v,)
+1.5m d 23V, = Vg
+S, y,= a2? =15m/s
+(1) 12m (2) 3m (3) 5m (4) 2m sais a8
+Official Ans. by NTA (2) ="5 = 54 km/hr
+JEE Exam Solution www.esaral.com 3
+’Saral
+~,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss
+9. In an adiabatic process, the density of a
+diatomic gas becomes 32 times its initial value. J/Axis of rotation,
+The final pressure of the gas is found to be n
+times the initial pressure. The value of n is:
+1 Sol.
+1) 326 2) = 3) 32 4) 128
+(1) (2) 32 (3) (4) (ii
+Official Ans. by NTA (4)
+Sol. In adiabatic process Moment of inertia in case (i) is I,
+PV’ = constant Moment of inertia in case (ii) is I,
+I, = 2MR?
+1
+m
+P| — | =constant 3 2
+[ p BH 5 ue
+as mass is constant
+P x py T, = 2n,j—e T= ne
+Med Med
+P Y
+—t = (2) = (32)"5 =27 = 128
+Pe, af 2MR* _ 2
+10. A radioactive nucleus decays by two different T, 1, 3 wR? V3
+processes. The half life for the first process is 2
+10s and that for the second is 100s. the effective | 12, In the circuit shown, charge on the 5 uF
+half life of the nucleus is close to: capacitor is :
+(1) 9 sec (2) 55 sec
+(3) 6 sec (4) 12 sec 2uF 4uF
+Official Ans. by NTA (1)
+iB SuF
+Sol. AN a
+T, *c 6V 6V
+1 1 1
+eat (1) 5.45 uC (2) 16.36 uC
+Te TT, T
+(3) 10.90 pC (4) 18.00 nC
+TT, _ 1000 100 Official Ans. by NTA (2)
+Tes= ap qin =a = 9.09
+T a Tt 110 11 Jur x 4uF
+wi 6 6
+Tap =9 F a
+11. A ring is hung on anail. It can oscillate, without Let potential of
+. eae woe . : Sol. q;—— SuF ; _
+slipping or sliding (i) in its plane with a time pointO v,=0
+period T, and, (ii) back and forth in a direction 6
+perpendicular to its plane, with a period T,. the 6V oO 6V 6
+T Now, using junction analysis
+1
+ratio T will be : We can say, q,; +q.+q3;=0
+° 2(x — 6) + 4(x — 6) + 5(x) = 0
+2 V2 2 3 _ 36 _ 36(5) _ 180
+ORF ®>F OF OF x= GET Ty
+Official Ans. by NTA (1) q3 = 16.36 HC
+JEE Exam Solution www.esaral.com 4
+’Saral
+&,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss
+13. In an experiment to verify Stokes law, a small 1 E
+spherical ball of radius r and density p falls | 15. The quantities x=———,y=— and
+under gravity through a distance h in air before Vo &o B
+entering a tank of water. If the terminal velocity
+of the ball inside water is same as its velocity Zz 1 are defined where C-capacitance,
+Just before entering the water surface, then the CR
+value of h is proportional to : R-Resistance, /-length, E-Electric field,
+(ignore viscosity of air) B-magnetic field and € , bg,-free space
+(1) r (2) r4 (3) 3 (4) r2 permittivity and permeability respectively.
+Official Ans. by NTA (2) Then :
+@ (1) Only x and y have the same dimension
+h (2) x, y and z have the same dimension
+Sol.
+soiieser ape: (3) Only x and z have the same dimension
+After falling through h, the velocity be (A) ‘Onigegsoo. 2 have the same cltmsnsion
+equal to terminal velocity Official Ans. by NTA (2)
+m— 297
+2gh => —* (p,-P) 1] —_— |
+7 ; Sol. x= i, a = [x]=[LT"]
+n= Tt 8 Pe=P) ye
+=o k= 81 1
+>hert y= cll => [y]=[U’T"]
+14. Two different wires having lengths L, and L,, B
+and respective temperature coefficient of linear
+expansion a, and Gly, are joined end-to-end. 1: £ fi (=U TY
+Then the effective temperature coefficient of RC
+linear expansion is : . .
+So, x, y, z all have the same dimensions.
+1,0, LL,
+4 2 (2) Jao 16. A galvanometer is used in laboratory for
+(1) a,+o, (L,+L,) (Oa : . . .
+. detecting the null point in electrical
+, Oo, +, 4 o,L,+a,L, experiments. If, on passing a current of 6mA
+3) 2 (4) L, +L, it produces a deflection of 2°, its figure of merit
+Official Ans. by NTA (4) is close to:
+Lo, L,,a, i +
+Sol. At T°C L= Ty + Ly | (1) 3x 103 A/div.
+L,+L,), o,, ° :
+At T+ AT Log =L,+L, [ a ] (2) 333° A/div.
+where L, =L,(1+a,AT) (3) 6 x 10-3 A/div.
+: (4) 666° A/div.
+L, =L,(1+a@,AT)
+Official Ans. by NTA (1)
+Leg = (Ly + Ly) 1+ yygAT)
+= i
+Aa a Fag TI Ly gt ae Lape Sol. Figure of Merit = C = —
+=> L, + Ly) Qayg = Lo, + LyQy 8
+L,a,; +L,a
+>q=-_ oe 3
+avg L, +L, =c= = 3x10 Am?
+JEE Exam Solution www.esaral.com 5
+’Saral
+~,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss
+17. The velocity (v) and time (t) graph of a body | 18. A spaceship in space sweeps stationary
+in a Straight line motion is shown in the figure. interplanetary dust. As a result, its mass
+The point S is at 4.333 seconds. The total dM(t)
+distance covered by the body in 6s is : increases at a rate at = bv’ (t), where v(t)
+is its instantaneous velocity. The instantaneous
+v(m/s) 4 A_B acceleration of the satellite is:
+2 S D_+ tins)
+0 2bv?
+1 2 3 4 6 (1) -—~
+—2 M(t)
+Cc
+by’
+49 ) “2OMat
+(1) 12m 2) (
+— by3
+37 (3) — bv3(t)
+(3) 11 m (4) 3 if
+; bv’
+Official Ans. by NTA (4) (4) ——
+M(t)
+4| A_B
+v(m/s) 2 se
+Sol. 6 Ss D-t Ga wi Official Ans. by NTA (4)
+1 asa A
+—2
+Cc
+dm(t
+Sol. ont) =bv
+dt
+1 13
+OSs = 44+— =
+3. 3
+dm
+Bice = ¥Y—_
+1 5 thast dt
+= 2-—=—
+SD 33
+Area of OABS is A, | _ amid
+Area of SCD is A, Force on statellile = va
+Distance = |A,| + |A5|
+1B 32 M(t) a = — v (bv?)
+= —|— +1 |4=—
+fy | 3 3
+3
+apetdvred ais
+a3 3
+Distance = |A,| + |A,|
+ll
+_.3 ny v dM(t)
+3 3 dt
+va
+_ 37 Hu
+=% iit
+JEE Exam Solution www.esaral.com 6
+NW
+~e S a fa | JEE | NEET | Clas 8 - 10 Download eSaral APP Ss
+19. Two Zener diodes (A and B) having breakdown | 20. The correct match between the entries in
+voltages of 6V and 4V respectively, are column I and column II are :
+connected as shown in athe circuit below. The I Il
+output voltage Vy variation with input voltage Radiation Wavelength
+linearly increasing with time, is given by : (a) Microwave (i) 100m
+(Vinpur = OV at t = 0) (figures are qualitative) (b) Gamma rays (ii) 10-15 m
+B (c) A.M. radio waves (iii) 10-10 m
+AK 6VA4y = }R=4002 (d) X-rays (iv) 10-3 m
+Vu aac Vo (1) (a)-Gi), (b)-G), Hs ()-outt)
+(2) (a)-(i), (b)-Gii), (©)-Gv), (d)-Gi)
+Vv, 6V (3) (a)-(ili), (b)-Gi), (€)-(i), (d)-(iv)
+a (4) (a)-(iv), (b)-(i), (c)-(), (d)-(ii)
+(1) Official Ans. by NTA (4)
+tere 5 Sol. Energes of given Radiation can have
+Vv 6V The following relation
+E Rays > Ex Rays > Emicrowave > Eam Radiowaves
+(2) a Ay-Rays = AX-Rays < Annicrowave < ham Radiowaves
+tine 5 According To tres.
+Vy (a) Microwave —> 10-3m (iv)
+4V
+(3) L (b) Gamma Rays — 10-15m (ii)
+- time —> - (c) AM Radio wave — 100 m (i)
+: (d) X-Rays > 10-!%m (iii)
+(4) - ‘a 21. The surface of a metal is illuminated alternately
+- with photons of energies E, = 4eV and
+Official Ans. by NT ‘A (4) E, = 2.5 eV respectively. The ratle of marinoun
+speeds of the photoelectrons emitted in the two
+Sol. Till input voltage Reaches 4V No zener is in cases as ag voxocis. Riciion. wf tines mate tn
+Breakdown Region So Vy) = V; Then Now when (ev) s —
+V; changes between 4V to 6V One Zener with aceeieat ns. by BDA. (2A)
+4V will Breakdown are P.D. across This zener Sab: Ey =p + Bpoth)
+will become constant and Remaining Potential E,= 9+ K, @)
+5 E, - E, = K,-K,
+will drop. acro
+Resistance in series with 4V Zener. Now Miu
+Now current in circuit increases Abruptly and Vo
+source must have an internal resistance due to KL 4
+which. Some potential will get drop across the K,
+source also so correct graph between V, and K, = 4K,
+t. will be Now from equation (2)
+Vo => 42.5 = 4K, -K,
+GY [sey 1.5 = 3K,
+ays K, = 0.5eV
+Now putting This
+t Value in equation (2)
+We have to Assume some resistance in series 2.5= 0+ 0.5eV
+with source.
+JEE Exam Solution www.esaral.com 7
+’Saral
+~,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss
+22. Nitrogen gas is at 300°C temperature. The | 24. A body of mass 2kg is driven by an engine
+temperature (in K) at which the rms speed of delivering a constant power 1J/s. The body
+a H, molecule would be equal to the rms speed starts from rest and moves in a straight line.
+of a nitrogen molecule, is____. After 9 seconds, the body has moved a distance
+(Molar mass of N, gas 28 g) (inm)_ st.
+Official Ans. by NTA (41.00) Official Ans. by NTA (18.00)
+P= constant
+Sol. V [3RT u=0
+Oh Mims = VM Sol. | | fo v
+Vu, = Vip x=0 x=0
+BRI, — [3RTy, P= tay
+My, Mu, aoe =P
+573 _ Ty at
+2h _, Ty = 40.928
+28 2 2 v Pp!
+23. <A thin rod of mass 0.9 kg and length Im is Jvdv=— [at
+suspended, at rest, from one end so that it can : :
+freely oscillate in the vertical plane. A particle , Ww
+fee ; ' ; v_ Pt 2Pt
+of move 0.1 kg moving in a straight line with —=— > v=|—
+velocity 80 m/s hits the rod at its bottom most > m
+point and sticks to it (see figure). The angular aise ap
+speed (in rad/s) of the rod immediately after the —_—= = 4
+sa . dt m
+collision will be_ tt.
+ft tax (22 tye
+im [dx =,J— [rat
+| 0 Mm 5
+Wy ,
+Official Ans. by NTA (20.00) xe [2P te 7 [2P 2 0
+Sol. o m 3/2 m 3
+(M, L)
+2 /2x1 2x93?
+2 3
+mo+y
+soe soe 2
+. an collision After collision =~x27= 18
+I, =L, 3
+mv = Ie 25. A prism of angle A = 1° has a refractive index
+MI? pu = 1.5. A good estimate for the minimum
+mvL (ME mt Jo angle of deviation (in degrees) is close to N/
+: 10. Value of N is __ :
+0.1 x 80 x 1 -(O%" sort Jo Official Ans. by NTA (5.00)
+3 Sol. Sy;,= (4-1) A
+s-(2+4)o =(15- Dl
+10 10 =05
+8= 4. wo 5
+10 Bite eo —
+20 sa 0
+os m sec N=5
+JEE Exam Solution www.esaral.com 8
+

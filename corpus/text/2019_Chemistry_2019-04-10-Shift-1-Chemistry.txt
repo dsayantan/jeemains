@@ -1,0 +1,358 @@
+\ aoe
+wSa fa | JEE | NEET | Class 8 - 10 Download eSaral APP B
+FINAL JEE-MAIN EXAMINATION — APRIL, 2019
+Held On Wednesday 10th APRIL, 2019
+TIME: 9:30 AM To 12: 30 PM
+1. The major product of the following reaction 2. A bacterial infection in an internal wound
+grows as N'(t) = Ny exp(t), where the time t is
+is: in hours. A dose of antibiotic, taken orally,
+needs 1 hour to reach the wound. Once it
+OH reaches there, the bacterial population goes
+| rm uiv. dN
+CH,CHCH,CH,NH, —tihyl formate (Jequiv) down as —— =-5N2?. What will be the plot of
+3 2 triethylamine dt
+No t after 1 hour ?
+— Vs. r 7
+N vs. t after ou
+OH
+| N N
+(1) CH,CHCH,CH,NHCHO N nN
+() (2)
+(2) CH,CH=CH-CH,NH, t(h) t(h)
+No N.
+0 (3) N (4) N
+6 H t(h) t(h)
+| .
+(3) CH,CHCH,CH,NH, Official Ans. by NTA (1)
+Sol. From 0 to | hour, N' = Nj et
+dN
+From 1 hour onwards at = —5N2
+OH So at t= 1 hour, N' = eNg
+(4) CH.,-CH-CH=CH, dN
+— =-5N2
+dt
+Official Ans. by NTA (1 N t
+y [N?aN _ -5 fat
+eNo 1
+Sol OH ethyl formate (Lequiv.) 1 _ 1
+CH,—CH-CH,-CH,-NH, triethylamine N eN, = 5(t — 1)
+No _1 5Npy (t — 1)
+= 0 _—
+OH 0 Ne
+| ll N 1
+CH,-CH-CH,-—CH,-NH-C-H N = 5N,(t — 1) + °
+No 1
+as NH, is a better nucleophile than OH. N = SNot + 2 No
+which is following y = mx + C
+JEE Exam Solution www.esaral.com 1
+wSa fra | JEE | NEET | Class 8 - 10 Download eSaral APP BP EY
+3. The correct order of catenation is : 6. Which of the following is a condensation
+(1) C>Si>GezSn (2)C>Sn> Si = Ge polymer ?
+(3) Ge>Sn>Si>C (4) Si>Sn>C>Ge (1) Buna - S (2) Nylon 6, 6
+Official Ans. by NTA (1) (3) Teflon (4) Neoprene
+Sol. As we move down the group, bond strength Official Ans. by NTA (2)
+decreases, thereby decreasing the catenation | So]. Nylon-6,6 is a condensation polymer of
+tendency. hexamethylene diamine and adipic acid.
+Hence the order is as expected Buna-S, Teflon and Neoprene are addition
+C >Si> Ge = Sn polymer.
+4. The oxoacid of sulphur that does not contain 7. At 300 K and 1 atmospheric pressure, 10 mL
+bond between sulphur atoms is : of a hydrocarbon required 55 mL of O, for
+(1) HyS40¢ (2) H)S,0, complete combustion and 40 mL of CO, is
+(3) H,S,0; (4) HS,0, formed. The formula of the hydrocarbon is :
+Official Ans. by NTA (2) (1) C,H, (2) C,H,Cl
+Sol. H,S,0, H,S,0, (3) CyHi9 (4) CyH,
+0 ° 0. (—O Official Ans. by NTA (4)
+LS Ns jou HO. AONC-0H
+Ho” I 0 1 4 Sol. C,H, + [x+2] O, —> xCO, + 5 H,0
+H,S,0, H,S,0, y
+S 0 O 10 1o[x +4) 10x
+Il I il
+HO~ oH HO~S S>ou
+O . y
+By given data, 1o[x+2] = 55 we (1)
+H,S,0, does not contain bond between sulphur 4
+atoms. 10x = 40 wv (2)
+5. Consider the statements Sl ang 82: . .x=4,y=6> C,H,
+SI: Conductivity always increases with 8. Ethylamine (C,H;NH,) can be obtained from
+decrease in the concentration of eauolyte. N-ethylphthalimide on treatment with :
+82: Molar conductivity always incrteases with (1) NaBH, (2) CaH,
+decrease in the concentration of electrolyte. (3) HO (4) NH,NH
+The correct option among the following is : 2 ue
+(1) Both S1 and S2 are correct Official Ans. by NTA (4)
+(2) S1 is wrong and S2 is correct 0
+(3) S1 is correct and S2 is wrong
+(4) Both S1 and S2 are wrong Sol. N-Et as C,H;NH,
+Official Ans. by NTA (2)
+Sol. On dilution, no. of ions per ml decreases so O
+conductivity decreases hence S1 is wrong. reagent is NH,-NH, byproduct will be
+N= 1000 x «
+M— Cc O
+On dilution C and « both decreases but effect N-H
+of C is more dominating so A,, increases N-H
+hence S2 is right. O
+JEE Exam Solution www.esaral.com 2
+\ a
+wSa fa | JEE | NEET | Class 8 - 10 Download eSaral APP-_ BP EG
+9. The isoelectronic set of ions is : 11. Match the refining methods (Column I) with
+3 Lia os 3 metals (Column II).
+(1) N*, Lit, Mg” and O Column I Column II
+(2) Lit, Na+, O2- and F- (Refining methods) (Metals)
+(3) F-, Lit, Nat and Mg?+ (I) Liquation (a) Zr
+(II) Zone Refining (b) Ni
+3- O2-. F-
+(4) N*, O*, F- and Nat (III) Mond Process (c) Sn
+Official Ans. by NTA (4) (IV) Van Arkel Method (d) Ga
+Sol. N-3— 1s? 2s? 2p (1) () — (b); UD — (c); (HD) — (d); IV) — (a)
+. (2) ) — (b); UD — (d); HD) — (a); (IV) — (©)
+Lit > 1s? : . :
+(3) ( — (©); AD — (a); GID — (b); (IV) — (d)
+Mg*? —> Is? 2s? 2p® (4) Z) — (©); AD — (d); (ID — (b); IV) — (a)
+O-2 -» 1s? 2s2 2p6 Official Ans. by NTA (4)
+Sol. Liquation is used for Sn.
+- 2962 Ip6
+Fr Is? 2s? 2p Zone refining is used for Ga.
+Nat — 1s? 2s? 2p® Mond's process is used for Ni.
+N-3, O-2, F- and Nat are isoelectronic Van arkel process is used for Zr.
+10. The species that can have a trans-isomer is : 12. Congidegthe tollowsaasstatements
+, P , (a) The pH of a mixture containing 400 mL of
+(en = ethane-1, 2-diamine, ox = oxalate) 0.1 M H,SO, and 400 mL of 0.1 M NaOH
+(1) [Pt(en)Cl,] (2) [Cr(en)(ox)]* (by i be oe mead 1.3. epend
+onic product of water is temperature dependent.
+Z 1 4) [P 1,]2+ ; ; .
+(3) [Zn(en)Cly] (@) [Pt(en)2Chp] (c) A monobasic acid with K, = 10-5 has a
+Official Ans. by NTA (4) pH = 5. The degree of dissociation of this
+acid is 50%.
+Sol. (1) ClY Pt Yn (d) The Le Chatelier's principle is not applicable
+an ™~ to common-ion effect.
+no trans isomer possible because the correct statement are :
+bidentate ligand will be co-ordinating (1) (a), (b) and (d) (2) (a), (b) and (c)
+only at 90° angle in square planar complex (3) (a) and (b) (4) (b) and (c)
+Official Ans. by NTA (2)
+Sol. (a) H,SO, + 2NaOH —> Na,SO, + 2H,O
+- + 400x.1=40 400x.1=40
+“V1 20 0
+(2) Ox> Cry
+“TS ray 20x2 1 He (+)
+a =. =7, => pH =-log| =~
+no trans isomer possible 800 20 20
+.. pH = 1.3 so (a) is correct
+Kw, ) AH iol
+I> (6) log| Kw, } 2.303R|T, _T,
+(3) cle " so ionic product of water is temp. dependent
+; Cl hence (b) is correct.
+sp hybridized so no trans possible (c) K, = 10-5, pH = 5 => [H*] = 10°
+K ca” K [H*].0
+,_= 7, » —~ =,
+Cl +2 42 a (1-a) a (1-a)
+hi coKT 5-4 8 = 50%
+o = >1-a=-arQa=T7=
+(4) ent gn ai (1—a) A= > O= "5 °
+Cl Xen’ so (c) is correct.
+trans and cis both are possible (d) Le-chatelier's principle is applicable to
+common —Ion effect so option (d) is wrong
+“. correct answer (2)
+JEE Exam Solution www.esaral.com 3
+N as
+wSa fa | JEE | NEET | Class 8 - 10 Download eSaral APP BP EY
+13. Major products of the following reaction are : | 15. The major product of the following reaction is :
+ON
+CHO vy __Hi (excess) _y
+(i) 50% NaOH A
+OO
+CY + HCHO (ii) H30* NC oX
+OH I
+(1) CH;0H and HCO,H (1) SI (2) SI
+CH,OH COOH NC I OH NC oN
+oC i OF
+(3) (4)
+NC OH NC I
+COOH Official Ans. by NTA (3)
+(3) CH,0H and Ans. (1)
+Sol ON HI(excess) OH
+ol. — >
+CH,OH
+(4) HCOOH and CY NC ox N=C~ ]
+Phenolic —OH does not react with HI and
+Official Ans. by NTA (4) benzylic —O- having —CN attached will react
+with HI by Sy2 mechanism.
+CHO 16. Amylopectin is composed of :
+(i) 50% NaOH (1) a-D-glucose, C,-C, and C,—-C, linkages
+a .
+Sol. + HCHO ~Gyn,0° (2) a-D-glucose, C,—C, and C,—-C, linkages
+(3) B-D-glucose, C,-C, and C,—C, linkages
+This j . f 6 (4) B-D-Glucose, C,;—C, and C,—C, linkages
+is is cross cannizaro reaction so more reactive Official Ans. by NTA (1)
+carbonyl compound is oxidized and less reactive | Sol. Amylopetcin is a homopolymer of a-D-glucose
+where C,—-C, linkage and C, — C, linkage are
+CH,OH present.
+is reduced so answer is +HCO>H | 17, Consider the hydrates ions of Ti2+, V2+, Ti3+ and
+Sc3+. The correct order of their spin-only
+i. . magnetic moments is :
+14. The principle of column chromatography is : (1) Sc3+ < Ti3+ < Ti2t < V2+
+. . (2) Ti3+ < Ti2+ < Sc3+ < V2+
+(1) Capillary action. (3) Sc < Tis < Vt < Tit
+(2) Gravitational force. (4) V** < Ti+ < Ti+ < Sc*#
+Official Ans. by NTA (1)
+(3) Differential adsorption of the substances on | Sol. Tit? = 1s? 2s? 2p® 3s? 3p® 3d2
+the solid phase. unpaired electrons = 2.
+spin only magnetic moment (wu) = /2(2+2)
+(4) Differential absorption of the substances on = J/g BM
+the solid phase. Tit? = 1s? 2s? 2p® 3s2 3p® 3d!
+Official Ans. by NTA (3) unpaired electrons = 1
+icial Ans. by
+w= J1(1+2)= J3 B.M
+Sol. Main principle of column chromatography is V+2 = 1s2 252 2p® 382 3p% 3d3
+differential adsorption of the substance on the = Be +2)= J15 B.M
+solid phase. Sct3 = 1s? 2s? 2p® 3s2 3p®
+w= 0
+JEE Exam Solution www.esaral.com 4
+\ =a
+wSa fa | JEE | NEET | Class 8 - 10 Download eSaral APP-_ BP EG
+18. A gas undergoes physical adsorption on a | 20. During the change of O, to Oj, the incoming
+surface and follows the given Freundlich electron goes to the orbital :
+adsorption isotherm equation (D) o* °P, (2) m*Py (3) n* °P, (4) 7 Py
+Official Ans. by NTA (3)
+X _ 4405 Sol. Molecular orbital diagram of O, is
+7" Ci
+Adsorption of the gas increases with : fp, Tp, *
+(1) Decrease in p and decrease in T 2p 7 ft] . ‘ a»
+(2) Increase in p and increase in T --¢ Tap, Tp, > - -(11]1 11]
+(3) Increase in p and decrease in T ‘ 411 of
+(4) Decrease in p and increase in T ‘Sop, f
+Official Ans. by NTA (3) ‘ ;
+xX
+Sol. Freundlich adsorption isotherm mm Kp°5 os
+Ss
+2s a ‘. 2s
+x Ww’ ----|11|
+sO ON increasing pressure, — increases ss o [1]
+m wa
+physical adsorption decreases with increase in 9,.
+temperature so option (3) is correct.
+19. Three complexes, oF,
+[CoCl(NH3)s]?* (1), ig (Ws. Is
+[Co(NH,);H,O]3+ (II) and ----< »---[1]
+[Co(NH;),]3*+ (IID) “T4y] ¢
+absorb light in the visible region. The correct is
+order of the wavelength of light absorbed by An incoming electron will go in Top, orbital.
+them is : 21. Increasing rate of Syl reaction in the following
+(1) (ID) > ) > dD (2) () > UD) > di) compounds is ,
+(3) (D > Cd) > did) (4) (ID) > UD > MeO
+Official Ans. by NTA (2)
+Sol. A complex having strong field ligand has
+tendency to absorb light of highest energy. (A) (B)
+Among the three complexes. I I
+[Co(NH,),]"* will absorb radiation of highest or or
+H.C H,CO
+energy and least wavelength.
+(C) (D)
+[Co(NH,),H,O]" has field weaker than the (1) (A) < (B) < ©) < (D)
+(2) (B) < (A) < (D0) < ©
+above compound and therefore absorb radiation (3) (B) < (A) < (C) < (D)
+of lesser energy and more wavelength. (4) (A) < (BB) <M) < ©
+; Official Ans. by NTA (3)
+[CoCl(NH,); |" has the weakest field and | Sol. Rate of Sy is directly proposional to stability
+f first f d carbocati i
+therefore will absorb light of least energy and ° us ome canoe non . answer ‘6 1
+highest wavelength. or or or “OT
+Strength of ligand NH; > H,O > Cl. CH,O H.C
+™ &) +H (C) (A) (B)
+JEE Exam Solution www.esaral.com 5
+\ =
+wSa fra | JEE | NEET | Class 8 - 10 Download eSaral APP-_ BP EG
+22. Consider the following table : 24. The graph betweeen |y|? and r(radial distance)
+al(k Pa dm’ mol)|b/(dm mol) is shown below. This represents :-
+642.32 0.05196
+|B | 155.21 0.04136
+2
+431.91 0.05196 Wy
+| D | 155.21 0.4382
+r
+a and b are vander waals constant. The correct (1) 3s orbital (2) 1s orbital
+statement about the gases is : (3) 2p orbital (4) 2s orbital
+(1) Gas C will occupy lesser volume than gas A; Official Ans. by NTA (4)
+gas B will be lesser compressible than gas D ; ;
+(2) Gas C will occupy more volume than gas A; Sol. Graph of fy?| vis r, touches r axis at 1 point so
+gas B will be lesser compressible than gas D it has one zadial node and since at r = 0, it has
+(3) Gas C will occupy more volume than gas A; some value so it should be for 's' orbital.
+gas B will be more compressible than gas D . n-£—-1=1 where /=O>5n-1=1
+(4) Gas C will occupy lesser volume than gas A; “n= 2 => "2s' orbital
+gas B will be more compressible than gas D | 75, At room temperature, a dilute soluton of urea
+Official Ans. by NTA (3) is prepared by dissolving 0.60 g of urea in
+Sol. e¢ Gas A and C have same value of 'b' but 360 g of water. If the vapour pressure of pure
+different value of 'a' so gas having higher water at this temperature is 35 mmHg,
+value of 'a' have more force of attraction so lowering of vapour pressure will be
+molecules will be more closer hence (molar mass of urea = 60 g mol"'):-
+occupy less volume. (1) 0.027 mmHg (2) 0.028 mmHg
+e Gas B and D have same value oF a’ but (3) 0.017 mmHg (4) 0.031 mmHg
+different value of 'b' so gas having lesser .
+value of 'b' will be more compressible. Official Ans. by NTA (3)
+so option (3) is correct. Sol. Lowering of vapour pressure = p® — p = p®.X.ojute
+23. The increasing order of the reactivity of the
+following compounds towards electrophilic .. Ap = 35 x we
+aromatic substitution reactions is :- eT y
+Cl CH, COCH,
+.O1 .O1
+= —— = 35x ——_
+O QO OQ 9° * 014-20 20.01
+(I) (II) (IID) = .017 mm Hg
+QIi<W<T (2)01<I< I 26. The synonym for water gas when used in the
+(3) W<I<TI (4) W<<I production of methanol is :-
+Official Ans. by NTA (3) (1) natural gas (2) laughing gas
+Sol. Rate of aromatic electophilic substitution is (3) syn gas (4) fuel gas
+CH, Cl COCH, Official Ans. by NTA (3)
+Sol. water gas = CO + H,
+> > is also called syn gas because it is used for
+synthesis of methanol.
+(II) (I) (IID)
+JEE Exam Solution www.esaral.com 6
+N are
+wSa fa | JEE | NEET | Class 8 - 10 Download eSaral APP-_ BP EY
+27. A process will be spontaneous at all Sol. CH,-CH-CH-CH, CHOH 9
+temperatures if :- CH, Br
+(1) AH > 0 and AS < 0
+(2) AH < 0 and AS > 0 In polar protic solvent S,, mechanism is
+(3) AH > 0 and AS > 0 favourable hence reaction complete via Sui
+(4) AH < 0 and AS < 0 mechanism
+Official Ans. by NTA (2)
+Sol. AG = AH — TAS Gy
+CH,-CH-CH-CH, —~ 3? CH,-C-CH-CH,
+for spontaneous process at all temp. AG < 0 and | | -Br |
+: . CH, Br CH,
+it is possible when AH < 0 and AS > 0.
+Hydride
+28. The major product of the following reaction 0-CH shift
+is :- CH,-OH ®
+—C _ — —Ce _
+CH, ¢ CH,—CH, Golvolysis) CH, ¢ CH,—CH,
+CH, HH CH,
+im
+CH,OH
+CHs-F-CH CH 29. The regions of the atmosphere, where clouds
+H Br . . .
+form and where we line respectively, are :-
+(1) Stratosphere and Troposphere
+CH,
+| (2) Troposphere and Stratosphere
+(1) CH,-C-—CH CH,
+iL CH (3) Troposphere and Troposphere
+3
+(4) Stratosphere and Stratosphere
+CH Official Ans. by NTA (3)
+3
+(2) CHy-¢-CH = CH, Sol. Troposphere is the lowest region of atmosphere
+H bounded by Earth beneath and the stratosphere
+above where most of the clouds form and where
+life form exists.
+CH,
+(3) CH hcg CH 30. The alloy used in the construction of aircrafts
+3 2 3
+| ig:
+OCH, is :
+(1) Mg - Sn (2) Mg — Mn
+Gis (3) Mg - Al (4) Mg - Zn
+(4) CH,-C = CH CH, Official Ans. by NTA (3)
+Official Ans. by NTA (3) Sol. Meg — Al alloy is used for construction of
+aircrafts.
+JEE Exam Solution www.esaral.com 7
+

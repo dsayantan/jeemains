@@ -1,0 +1,189 @@
+‘’Saral 3
+eC a fa JEE | NEET | Class 8 - 10 Download eSaral APP >
+FINAL JEE—-MAIN EXAMINATION — JULY, 2021
+Held On Tuesday 20th July, 2021
+TIME: 3:00 PM to 06:00 PM
+
+SECTION-A 6. In an electromagnetic wave the electric field vector
+
+1. If the Kinetic energy of a moving body becomes and magnetic field vector are given as E= Eo i
+four times its initial Kinetic energy, then the and B= Bok respectively. The direction of
+percentage change in its momentum will be : . . . .
+
+propagation of electromagnetic wave is along :
+(1) 100% (2) 200% a
+1) (k
+(3) 300% 80 (4) 400% ) ( )
+Official Ans. by NTA (1) (2) 5
+
+2. A boy reaches the airport and finds that the (3) (-i)
+escalator is not working. He walks up _ the
+stationary escalator in time t. If he remains (4) (-i)
+stationary on a moving escalator then the escalator Official Ans. by NTA (4)
+takes him up in time t). The time taken by him to 7. For 2 sHenLCR cicuifeenn R = 100 0,
+walk up on the moving escalator will be :
+
+si : ie vw L = 0.5 mH and C = 0.1 pF connected across
+(1) t s (2) > 2 * @G) t a 4)tb—-t 220 V-50 Hz AC supply, the phase angle between
+2 1 2 1
+Official Ans. by NTA (3) current and supplied voltage and the nature of the
+3. A satellite is launched into a circular orbit of radius circuit is :
+R around earth, while a second satellite is (1) O°, resistive circuit
+launched into a circular orbit of radius 1.02 R. The (2) = 90°, predominantly inductive circuit
+percentage difference in the time periods of the (3) 0°, resuneneeteteanit
+two satellites is :
+(1) 1.5 (2) 2.0 (4) = 90°, predominantly capacitive circuit
+(3) 0.7 (4) 3.0 Official Ans. by NTA (4)
+Official Ans. by NTA (4) ;
+
+4. With what speed should a galaxy move outward 8. vane oer iis ileane Braphs represent ae
+with respect to earth so that the sodium-D line at behavior of an ideal gas ? Symbols have their
+wavelength 5890 Ais observed at 5896 A? usual meaning.
+
+(1) 306 km/sec (2) 322 km/sec PV PV
+(3) 296 km/sec (4) 336 km/sec
+Official Ans. by NTA (1) (1) x (2) -——
+5. The length of a metal wire is ¢;, when the tension
+T T
+in it is T, and is 4% when the tension is T>. The
+PV PV
+natural length of the wire is :
+T, -2,T,
+(1) [¢.0, (2) 4£7,-6,7, (3) (4)
+T, ~ T,
+(3) = — (4) ait T T
+ar Official Ans. by NTA (3)
+Official Ans. by NTA (2)
+JEE Exam Solution www.esaral.com 1
+wSaral 1
+© a ra JEE | NEET | Class 8 - 10 Download eSaral APP Ss
+9. A particle is making simple harmonic motion | 14. For a certain radioactive process the graph between
+along the X-axis. If at a distances x; and x» from In R and t(sec) is obtained as shown in the figure.
+the mean position the velocities of the particle are Then the value of half life for the unknown
+v,; and v, respectively. The time period of its radioactive material is approximately :
+oscillation is given as :
+24x? 24x? 8 R = decay rate
+() T=2n 22) TH 20, JP *
+Vy V2 Vy + V5 ~ 6
+2 2 o 2 “ 4
+(3) T=2n ane (4) T=2n,|22— 2
+it Vv; vv;
+Official Ans. by NTA (4) 10 20 30 40 50 60
+10. An electron having de-Broglie wavelength A is time, t(sec)
+incident on a target in a X-ray tube. Cut-off (1) 9.15 sec (2) 6.93 sec
+avelength of emitted X-ray is :
+mares — =—$ a (3) 2.62 sec (4) 4.62 sec
+2m*c7A?
+(1) 0 (2) 72 Official Ans. by NTA (4)
+mer? he 15. Consider a binary star system of star A and star B
+(3) h (4) ne with masses ma and mg revolving in a circular
+Official Ans. by NTA (3) orbit of radii ra and rg, respectively. If Ta and Tg
+oo . are the time period of star A and star B,
+11. A body rolls down an inclined plane without .
+, oo, <— respectively,
+slipping. The kinetic energy of rotation is 50% of a
+en:
+its translational kinetic energy. The body is :
+(1) Solid sphere a % (4)
+(2) Solid cylinder T; (ts
+(3) Hollow cylinder (2) Ty = Ts
+(4) Ring (3) Ta > Tp (if ma > mp)
+Official Ans. by NTA (2) (4) Ta > Tp (if ta> rp)
+12. If time (4), velocity (v), and angular momentum (/) Official Ans. by NTA (2)
+tak the fund. tal units. Then th
+are en ase em — en ©! 46. Atan angle of 30° to the magnetic meridian, the
+dimension of mass (m) in terms of f, v and / is : . . .
+' apparent dip is 45°. Find the true dip :
+Dirty '
+yiiyr (1) tant 3 (2) tan’ ——
+2) [ev] 3
+(3) Vv" i
+41 2 3
+(4) [evr] (3) tan! (4) tan! ~=
+V3 2
+Official Ans. by NTA (4)
+13. The correct relation between the degrees of OMiaial Ans. By NES)
+freedom f and the ratio of specific heat y is : 17. A body at rest is moved along a horizontal straight
+2 2 line by a machine delivering a constant power. The
+Cl) f= y-l (2) f= yl distance moved by the body in time t’ is
+i i proportional to :
++
+3) f= (4) f= 3 1 1 3
+7 Qe Qe (3) t4 (4) t4
+Official Ans. by NTA (1) Official Ans. by NTA (1)
+JEE Exam Solution www.esaral.com 2
+wSaral 1
+© a fa JEE | NEET | Class 8 - 10 Download eSaral APP Ss
+18. Two vectors P and Q have equal magnitudes. If | 2, A body of mass 'm' is launched up on a rough
+the magnitude of P + Q is n times the magnitude inclined plane making an angle of 30° with the
+of BO), then angle between Band Gig: horizontal. The “een of friction between the
+nat wat body and plane is ~~ if the time of ascent is half
+(1) sin” (a=) (2) cos'( 2) 5
+n+l n+l of the time of descent. The value of x is .
+2 2 .
+_ -l “ -1 .
+(3) sin” n 4) eos" n Official Ans. by NTA (3)
+n +1 n+l
+3. In the given figure switches S,; and S, are in open
+Official Awe Gy NTA (4) condition. The resistance across ab when the
+19. Two small drops of mercury each of radius R switches S; and S» are closed is _____.
+coalesce to form a single large drop. The ratio of on 4G 62
+total surface energy before and after the change is :
+' , a b
+3 +93 . .
+(1) 23:1 (2) 1:2 3) 231 (4) 1:2 roo4a to
+Official Ans. by NTA (1)
+Official Ans. by NTA (10)
+20. The magnetic susceptibility of a material of a rod
+is 499. Permeability in vacuum is 42 x 107 H/m. | 4 Two bodies, a ring and a solid cylinder of same
+Absolute permeability of the material of the rod is : material are rolling down without slipping an
+4 inclined plane. The radii of the bodies are same.
+(1) 4x x 10° H/m j :
+The ratio of velocity of the centre of mass at the
+(2) 2n x 10% H/m bottom of the inclined plane of the ring to that of
+4
+(3) 30 x 10° H/m the cylinder is zs . Then, the value of x is .
+(4) x x 107% H/m
+Official Ans. by NTA (2) Official Ans. by NTA (3)
+5: For the forward biased diode characteristics shown
+SECTION-B in the figure, the dynamic resistance at Ip = 3 mA
+1. A zener diode having zener voltage 8 V and power will be___.
+dissipation rating of 0.5 W is connected across a _
+potential divider arranged with maximum potential 4
+drop across zener diode is as shown in the diagram. 5 8
+The value of protective resistance Rp is ...........Q.. y
+6
+Re n ela
+Pp 4
+V,=8V
+BP rrrmrrrrnmrrnrnn
+2 it
+0.1 0.2 0.3 0.4 0.5 0.6 0.7 a 09 V,(V)
+20 V
+Official Ans. by NTA (25)
+Official Ans. by NTA (192 )
+JEE Exam Solution www.esaral.com 3
+NW
+~e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP Ss
+6. A series LCR circuit of R = 50, L = 20 mH and | 8. A certain metallic surface is illuminated by
+C = 0.5 uF is connected across an AC supply of monochromatic radiation of wavelength 4. The
+250 V, having variable frequency. The power stopping potential for photoelectric current for this
+dissipated at resonance condition is___—x: 10 ow. radiation is 3Vo. If the same surface is illuminated
+Official Ans. by NTA (125) with a radiation of wavelength 2A, the stopping
+7, One mole of an ideal gas at 27°C is taken from A potential is Vo. The threshold wavelength of this
+to B as shown in the given PV indicator diagram. surface for photoelectric effect is___h.
+The work done by the system will be___ x 10" J. Official Ans. by NTA (4)
+[Given : R Bi J/ mole K, In2 = 0.6931] 9. A body rotating with an angular speed of 600 rpm
+(Round off to the nearest integer) is uniformly accelerated to 1800 rpm in 10 sec.
+The number of rotations made in the process is__.
+200 wonecnnnnnnnyA(PIVi) Official Ans. by NTA (200)
+Ly"
+= NO 10. A radioactive substance decays to (4) of its
+Be 100 =---m-mmnnnsFo=mannnna= BOP LV) initial activity in 80 days. The half life of the
+| radioactive substance expressed in days is___.
+Official Ans. by NTA (20)
+2 4
+v(m’)
+Official Ans. by NTA (17258)
+JEE Exam Solution www.esaral.com 4
+

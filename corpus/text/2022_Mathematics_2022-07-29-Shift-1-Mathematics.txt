@@ -1,0 +1,551 @@
+wSaral
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP_ B acd
+FINAL JEE-MAIN EXAMINATION - JULY, 2022
+Held On Friday 29 July,2022
+TIME :9:00 AM to 12:00 NOON
+SECTION-A Sol. AB=0=>I1ABI=0
+1. Let R be a relation from the set {1, 2, 3.........,60} |A| |BJ=0
+to itself such that R = {(a, b) : b = pq, where “~~
+A|=0 B|=0
+p, q = 3 are prime numbers}. Then, the number of Al [BI
+elements in Ris: If |Al #0, B = 0 (not possible)
+If IB| 4 0, A = 0 (not possible)
+(A) 600 (B) 660 Hence IAI = |BI = 0
+(C) 540 (D) 720 => AX =0 a infinitely many solutions
+Official Ans. by NTA (B) 4. If (0-a) (40—a) * GO-a0-a tot
+Ans. (B) —_ td
+(180 —a) (200—a) = 256’ then the maximum value
+Sol. Number of possible values of a = 60, for b = pq, of a ist!
+If p = 3, q =3, 5, 7, 11, 13, 17, 19 (A) 198 (B) 202
+(C) 212 (D) 218
+Ifp=5 q=5,7, 11 Official Ans. by NTA (C)
+Ifp=7 q=7 Ans. (C) Sol.
+Total cases = 60 x 11 = 660 By splitting
+2. Ifz=2+3i, then z+ (Z) is equal to: L ( 11 }+( 1 1 )
+(A) 244 (B) 224 20|\20-a 40-a 40-a 60-a
+(C) 245 (D) 265 1 1
++...+| ———— - ———_
+Official Ans. by NTA (A) x -a 200- ;)
+Ans. (A) =55( 1 1 Jang
+20\20-a 200-a/™ 256
+Sol. 2° +(Z) =(2+3i) +(2-3i)°
+sass bends og (20 — a) (200 - a) = 256 x 9
+= 20 CQ,2 + C,2 Bi)’ + C,2 Bi)) 2 -220a + 1696 =0
+=2 (324+ 10x 8(—9)4+5 x2 x 81) = 244 a=8, 212
+3. Let A and B be two 3 x 3 non-zero real matrices Hence maximum value of a is 212.
+such that AB is a zero matrix. Then x =x :
+5. if lim 2¢ + Be + ysinx 2
+(A) The system of linear equations AX = 0 has a x0 xsin” x 3
+unique solution where a, B,y € R, then which of the following is
+(B) The system of linear equations AX = 0 has NOT correct ?
+infinitely many solutions (A)o+P' +7 =6
+(C) B is an invertible matrix (B) oB + By+ya+1=0
+(D) adj (A) is an invertible matrix (C) a + By’ + yo +3=0
+Official Ans. by NTA (B) (D) a -B’+y =4
+Ans. (B)
+Official Ans. by NTA (C)
+Ans. (C)
+JEE Exam Solution www.esaral.com 1
+wSaral
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP_ B acd
+Sol. 7. Let the solution curve y = y (x) of the differential
+2 3 2 3 3 d
+lim a[texe SF +)eo[tee SF +. Jer[s- | equation (1 + e”) (@ + y) = | pass through the
+x0 rr X
+constant terms should be zero point (o. z) Then, lim e’y(x) is equal to :
+x00
+>a+Bp=0 4
+™ ™
+coeff of x should be zero (A) a (By
+>a-Bp+y=0 oes (D) 22
+coeff of x’ should be zero 2 2
+Official Ans. by NTA (B)
+oi 2B _Y\ fo By
+lm—_\3!_3! 3! 3! 3! 3!) 2 Ans. (B)
+x30 x? 7 3 dy 1
+Sol. —+ty= — >
+a £8 dx l+e
+—_— = 0
+7 2*2
+. . . fide x
+a BY So integrating factor is e =e
+6-6 6°79
+Lpe-1 3 So solution is y-e* = tan! (e’)+e
+> a=1, =-1, Y =-—
+FI _ 1
+6. The integral { 1 di is equal to: Now as curve is passing through [o ) so
+) 3+2sinx +cosx
+= ott
+(A) tan’ '(2) (B) tan’ '(2) 4 4
+(©) 4 tan'(2)-2 (py + = lim(y-e*)=lim| tan (e*) + |= 37
+2 8 2 x00 X00 4 4
+8. Let a line L pass through the point of intersection
+Official Ans. by NTA (B) of the lines bx + 10y — 8 = 0 and 2x — 3y = 0,
+Ans. (B) 4 ;
+beR- ei \ If the line L also passes through the
+Sol.
+point (1, 1) and touches the circle 17 (x’ + y’) = 16,
+= x 2x .. _ x yi,
+2 2 sec” —.dx then the eccentricity of the ellipse + a= lis:
+I- J dx _ J 2 5 "b
+pI F2SINX+COSX 4 r¢an2* LAtan~ 44 (A) 2: B) 3
+2 2 5 5
+1 2
+Put tan =t,so (C) [5 (D) \/3
+I dt ; t Official Ans. by NTA (B)
+I = |——.—- = tan ' (x41) =tan'2-—
+Sol. __ Line is passing through intersection of
+bx +10y —8 =Oand 2x-3y =O0is
+(bx +10y—8)+A(2x-3y) =0. As line is
+passing through (1,1) so A=b+2
+JEE Exam Solution www.esaral.com 2
+wSaral
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP [> acd
+Now line (3b +4)x—(3b—4) y—8 = Ois 10. Let a=3i+ j and b=i+2j+k.Let c be
+. 2 2 > (7 > > >
+tangent to circle 17(x ty ) =16 a vector satisfying ax ( x c| =h+dAc. If
+5 8 4 b and © are non-parallel, then the value of A is :
+_0—_— Sa NN. = ——
+| 2 Ay? 7 (A)-—5 (B) 5
+Official Ans. by NTA (A)
+; 3 Ans. (A)
+= b =2>¢e= 5 Sok G@=3'+ j,b=i+2j+k
+9. If the foot of the perpendicular from the point As ax(b xé) =b+de
+AC 1, 4, 3) on the plane P : 2x + my + nz = 4, is => 4.¢(b)—(ab)e =b+he
+7 -
+(- 2, > 5), then the distance of the point A from >a4-E€=1,a-b=-A
+the plane P, measured parallel to a line with mad (3 it] ).(i +2j+ ix) =—A
+direction ratios 3, — 1, — 4, is equal to : => A=-5
+11. The angle of elevation of the top of a tower from a
+(A) 1 (B) 26 point A due north of it is a and from a point B at a
+distance of 9 units due west of A _ is
+22 D)v14
+© 2N2 Ove -1( 3) tf the di f the point B from th
+Official Ans. by NTA (B) cos VB . If the distance of the point B from the
+Ans. (B) tower is 15 units, then cot a is equal to:
+6 9
+A(-1,4,3) 4 7
+(O35 (D)3
+Official Ans. by NTA (A)
+3-1-4) Ans. (A)
+C B Sol.
+P
+| - Z|
+Let B be foot of L coordinates of B =| —2,—,—
+2 2 aN
+Direction ratio of line AB is <2,1,3>s0 LZ - “a
+O
++1 4 3 wv B<—9 a0 ©
+So equation of AC is away a7 ay 4
+3 —l —4 KB
+So point C is (3a —1,A+4,-4/ +3) . But C lies given OB = 15
+3
+on the plane, so cos B =
+6A —-2-A+4-12A4+9=4 v13
+= A=1=C(2,3,-1) XS
+=> AC =V26 3
+2
+tan bp = —
+P 3
+JEE Exam Solution www.esaral.com 3
+wSaral
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss gs
+P 13. Let the circumcentre of a triangle with vertices
+2 h A(a, 3), B(b, 5) and C(a, b), ab > 0 be PCI, 1). If
+the line AP intersects the line BC at the point
+B
+15 ° Qck,, k,), then k, + k, is equal to :
+4 2
+tan B = * “2 @B>7 ©F w4
+ah Official Ans. by NTA (B)
+3 — 15 Ans. (B)
+O
+15 B (6, 5)
+4 E
+(a, b)
+B A v
+9 (0, b)
+D Fa
+OA + AB’ = 225 (0,3) ‘Aa, 3)
+OA’ + 81 = 225
+P
+ae .
+A“ 12 0 Mn =O
+at+a b+3
+D| ——,——
+tan a _10 2 2
+12
+12
+cota =12 =2 D a, 0*3
+10 5 2
+; m,, =0
+12. The statement (p A q) > (p A r) is equivalent to : b+ 3
+(A)q=> (Ar) (B) p > (p At) —-1=0
+O(pan>Praqg O)Pag=r 2
+Official Ans. by NTA (D) b+3-2=0
+Ans. (D) —_
+Sol. (pAq)>(par
+(pra)>(P.r) (bt 5+b)_(af
+~(paq)v(par) a tha
+(~py~q)v (par) m,-mM,,=—1
+(~pv(par))v~q
+(~pvp)A(~pvr)v~q (-=*- 27! |_ iy
+b-a a—l
+(~pvr)v~q ——-]
+2
+(~pv~q)vr 6) (2. |
+—l—-a a—3
+~ (p A q) vr
+12 =(1 +a) (a-3)
+(pAq)=>r 12=a -3a+a-3
+=> a-—2a-15=0
+(a—5)(a+3)=0
+JEE Exam Solution www.esaral.com 4
+’Saral
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss gs
+a=S5ora=-3 ant _t
+Given ab > 0 Sol, a b=7=$
+a(-1) > 0 4.b= fal[o|cos¢
+-a>0 '
+a<0 i.b =cosg=—-
+Accept ho .
+AP line A (-3, 3) P(L, 1) cos 0 = (a+b).(a+26+2(axb))
+3-1 la-+6|[a+26 +2(axb}
+y-1=] — |(x-])
+—3-] - . .
+~2y+2=x-1 la+6| =(4+b).(4+6)
+=> Appling .....(1) lavéf =242486
+Line BC B(-1, 5)
+C3, -1) =2+ V2
+6 axb=|4llblsinon
+(y-5)=F@+) axb ||] [sing
+y 5 =3x+3 ixb=—e when fi is vector. 4 and b
+2)
+. let C=axb
+Solving (1) & (2)
+x +2 (3x+4+ 8)=3
+=> 7x+16=3 See
+7x =-13 c.a=0
+x- 8 é.b=0
+a8 «2
+a+2b+2¢
+y=a(-) +8
+7 (4) 2.0 on.
+=14+44+ —44a.b+8b.c+4c.a
+_ -39+56 2
+7 4
+=7+—=74+2 2
+17 J2
+yY=T
+7 Now
+x+ysotl 4 (a+b).(a+26 +26)
+7 7 ;
+= [a] +24.6+0+6.4+2]6] +0
+14. Let a and Db be two unit vectors such that the 2 1
+=] + —+— ~+2
+angle between them is me If @ is the angle between V2 V2
+~ a Aa n aA ~ =3 + 3
+the vectors (a+5) and (a+2b+2(ax6)), V2
+3
+an 34+ =
+then the value of 164 cos’@ is equal to : cos 0 = V2
+(A) 90 + 27/2 (B) 45 + 18/2 V2+J2¥7+2V2
+2
+(C) 90 + 32 (D) 54 + 902 9(V/2 +1)
+. cos § = ——___+7___
+Official Ans. by NTA (A) 2(2 +V2)(7 + 2/2)
+Ans. (A)
+JEE Exam Solution www.esaral.com 5
+wSaral
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP_ B
+— (2) ee) tna
+= —— |rdr
++g _ (82)(9) (v2+1) (7-22) me
+164 cos 9 = ~~ >___4—___ 1 2\P
+V2 (7+2V2)(7-2V2) (a0) gr
+énl0 /\ 2 0
+_ (82) (9) N2-447-2v2 | -( 1 \2
+2 (41) logl0 )\2
+9
+~ (90/2)[ 5v2 +3] . 2 log, 10
+=90 +272 16. The area of the region
+a
+log,,t {es :|x-l1|< <V5-2"} al to:
+15. Iff(a)= [aaa a > 0, then f (e’) + f (e’) (~y): ISy ss equaes
++
+1
+5 in'(2) 1 Sn 3
+is equal to: (A)y sin \'5)—2 (B) 4-2
+9 3a 3 Smt ol
+(A) 9 (B) 5 OZ +5 (D) 7-5
+_ 9 _ 9 Official Ans. by NTA (D)
+(C) (D)
+log (10 2 log (10
+og,(10) og.(10) Ans. (D)
+Official Ans. by NTA (D) Sol
+Ans. (D)
+~ fnt
+Sol. f(e’)= | —¢......(1
+©) JTioasy) (1) 4, OF1.2) D
+a ent aN
+f(a) = | ——*—_at SJ B21)
+| (én10)(1+t) NV"
+! ! oOo. A
+t=->x=- -1 (1,0) 9
+Xx t
+dt = Tax
+\ x |x -I|<y<V5-x?
+‘ —fnx 1
+= |——y [-J5 Ja When |x -1|=V5—x?
+(rato) 1)
+' x = (x-1) =5-x?
+1 ¢ énx 2
+f(a) = —— [—“*~a => x?-x-2=0
+(a) én10 lta) x
+; >x=2,-l
+3 1 *% ént ;
+f(e") = ~nl0 et ® Required Area = Area of AABC + Area of region
+1
+Add (1) & (2) BCD
+f(e’) + fe”) 101
+& 2 2
+«(oa}hth “pes 65) 405)
+£nloO ; (1+t) t -121
+1 ¢ ent
+= | —— | | —dt
+(aod sa)
+ént =r
+JEE Exam Solution www.esaral.com 6
+wSaral
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP |B acd
+17. Let the focal chord of the parabola P : y = 4x _ ax 2
+along the line L : y = mx +c, m > O meet the » V3 V3
+2
+parabola at the points M and N. Let the line L be a y =4x ;
+tangent to the hyperbola H : x’ - y’ = 4. If O is the > Ca — 4x
+vertex of P and F is the focus of H on the positive . 3
+1-2x=
+x-axis, then the area of the quadrilateral OMEN is : 7% * x= 3x
+=
+(A) 2V6 (B) 214 B
+3y +2
+(C) 4V6 (D) 4/14 y= [2]
+Official Ans. by NTA (B) 5
+Ans. (B) y'=2V3y +4
+=>|y?-2vBy-4=0
+(x1,y1) Area
+OT ‘ e x, 22 x, \
+" _
+0.0) ORS, Zo--7 7 Fz) 2)0 y, O  y, 0
+— 1
+N (xy) = P[-2v3y, + iy.
+=mx+C
+- (V2) Vi2+16
+Sol. O (0,0) =v2ly, -y,| = i
+2 2
+H: xX YL 1 =V56
+4 4 -2/14
+Focus (ae, 0) 18. The number of points, where the function
+F(2V2,0) f: ROR, f («) = Ix - Il cos Ix - 21 sin Ix - 11 +
+Line L : y = mx +c pass (1,0) (x —3) Ix’ — 5x + 4l, is NOT differentiable, is :
+seecene(1) (A)1 (B)2 ()3 4
+2 2 Official Ans. by NTA (B)
+Line L is tangent to Hyperbola. 7 - 7 =1 Ans. (B)
+Sol. f(x) = [x — ll cos Ix — 2I sin Ix — 11+ (x — 3) x’ — 5x
+C=4Va’m’ — 0? +4
+= Ix - Il cos Ix — 2] sin Ix — 11+ (x -3)| x—- Illk -4
+C=+V4m’*-4
+From (1) = Ix - 11 [cos Ix — 21 sin Ix — 11+ (x - 3) Ix -4l]
+Non differentiable at x = 1 and x =4.
+—m =+V¥4m’ -4
+5 . 19. Let S = {1, 2, 3, ..., 2022}. Then the probability,
+quaring
+m =4m?—4 that a randomly chosen number n from the set S
+4=3m such that HCF (n, 2022) = 1, is :
+128 166
+2 140, 00,
+(as m > 0) Aton ®) torr
+127 112
+C=-m (337 (D) 337
+ca. Official Ans. by NTA (D)
+V3 Ans. (D)
+JEE Exam Solution www.esaral.com 7
+’Saral
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP |B acd
+Sol. Total number of elements = 2022 Official Ans. by NTA (D)
+2022 = 2x3x337 Ans. (D)
+HCF (n, 2022) = 1 ;
+x?-2
+is feasible when the value of 'n' and 2022 has no | Sol f(x)= 81.3! )
+common factor. ;
+A = Number which are divisible by 2 from f'(x) = 81.3" >) £n3.3(x? 2) 2X
+{1,2,3.....2022}
+n(A) = 1011 (2) 702 5)?
+= =(81x6)3" / x(x?-2) &3
+B = Number which are divisible by 3 by 3
+from {1,2,3......2022} + _ + +
+n(B) = 674 — |. ~~
+A(\B = Number which are divisible by 6 -V2 0 v2
+from {1,2,3........2022} x = 6 is point of local min
+6,12,18........., 2022 x22)
+£'(x) =(486.0n3)3° 7) x(x?-2)
+337 =n(AfB) ST
+a(x)
+n(AUB) = n(A) + n(B) — n(A/B) ey ay
+g'(x)=3" 7) (x?=2) 4x30) ax.(x?-2)
+= 1011+ 674-337
+~ 1348 . 4x.(x?=2) 30° 7) an3.3(x? -2)' 2x
+C= Number which divisible by 337 from
+Dyer 10224 3°") (x? -2)|x° —2+4x? +6x7ln3(x? -2) |
+C= {337,674,1011,1348,1685,20222} ,
+eo 3
+/ | \ J g'(x)=3" 7) (x? =2)| 5x? -2.+-6x"&n3(x? -2) |
+Already Already Already £"(x) _ kg'(x)
+counted in counted in counted in
+Set (AUB) Set (AUB) Set (AUB) f"(v2) _ 0,£"(V2") S 0,8"(V2 | <0
+Total elements which are divisible by 2 or 3 or 337
+= 1348 +2 = 1350 x = 2 is point of inflection
+Favourable cases = Element which are neither . ;
+t. f"(x) > 0 for x > V2 so f(x) is increasing
+divisible by 2, 3 or 337
+= 2022 - 1350 SECTION-B
+= 672 1. Let S = {0 © (0, 2x) : 7 cos’O — 3 sin’ — 2
+Required probability = 672 112 cos’20 = 2}. Then, the sum of roots of all the
+equired’ propaouny = 2022 337 equations x’ — 2 (tan’@ + cot’®) x + 6 sin’ = 0
+2 a 844 Be S, is,
+20. Let f(x) = 307) , X € R. Then which of the Official Ans. by NTA (16)
+following statements are true ? Ans. (16)
+P:x=0Oisa point of local minima of f Sol. 7cos’@ — 3sin’@ — 2cos’20 = 2
+Q: x =*/2 is a point of inflection of f 4 cos’ + 3cos20 — 2cos'20 = 2 ;
+2 (1 + cos 20) + 3cos 20 — 2 cos’20 = 2
+R:f is increasing for x > /2 2 cos’20 — 5 cos20 = 0
+(A) Only P and Q (B) Only P andR cos20 (2cos20 — 5) = 0
+20 =
+(C) Only Q andR (D) All, P, Q andR cos20 = 0
+JEE Exam Solution www.esaral.com 8
+wSaral
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP |B acd
+_ q Sol. (a,—4a,—7) L to (3,-1,2b)
+20= (2n+1), a= 2b (i)
+_ t (a,4a,—7) L to (b,a,—2)
+6=(Qn+1)7 3a + 4a— 14b=0
+x 3n 5a 7x ab — 4a°+ 14=0 .. (ii)
+S= (ee From Equations (i) and (i1)
+2b'— 16b’ + 14=0
+For all four values of 8 b= 1
+x —2 (tan’@ + cot’@) x + 6 sin’ = 0 a =4b'=4
+=>x’-4x+3=0 x+1]_y-2_z_,
+Sum of roots of all four equations = 4 x 4 = 16. 5 — 3 "17
+. o=5k-1,8 =3k+2,y=k
+2. Let the mean and the variance of 20 observations As (at, B, 7) satisfies x — y + z= 0
+X. X5++-X,, be 15 and 9, respectively. For a € R, if S5k-1-(3k+2)+k=0
+k=1
+the mean of (x, + a)’, (x, + OL) sees (x,, + a) is 178,  a+B+y=9k+1=10
+then the square of the maximum value of o@ is | 4 Let G,, Q5, d;,... be an AP. If ye =4, then
+equal to . rl
+4a, isequalto_ tt.
+Official Ans. by NTA (4)
+Ans. (4) Official Ans. by NTA (16)
+. Ans. (1
+so. Sox, =15x20=300 — ...(i) ns. (16)
+Sok 54, %,%) |
+5 22? 2
+x 2 ..
+4+— — (15) =9 (di) S_ 4 &,
+20 5 patios
+5x, =234x 20 = 4680 Sia (iit,
+2 2 2 27
+2
+xX,+a@
+DOO 198 (x, +0)? =3560 1
+20 s = q +d _4_
+2 2 1
+=> Vix} +2a>°x, +a? =3560 a)
+4680 +600 + 20a” =3560 mer? =2,—4
+>a’ +30a+56=0 Or 4a, =16
+=> (a +28)(a+2)=0 5. Let the ratio of the fifth term from the beginning to
+a =—2,-28 the fifth term from the end in the binomial
+S f maxi lue of o is 4 1
+Coen Wa OF ONS expansion of [xe + a , in the increasing
+3. Let a line with direction ratios a, —4a, —7 be 3
+perpendicular to the lines with direction ratios 3, powers of = be 46 - 1. If the sixth term from
+—1, 2b and b, a, —2. If the point of intersection of 43
+. xX+l  y-2 Zz the beginning is _@ , then a is equal to .
+the line atb ae and the plane B
+x-y+z=O0is (a, B, y), thena+f6+y is equal to Official Ans. by NTA (84)
+———_ Ans. (84)
+Official Ans. by NTA (10)
+Ans. (10)
+JEE Exam Solution www.esaral.com 9
+wSaral
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss gs
+soa, 2 2G")! _ Ve P! (P+1)! (P+2)!
+Ts “Cua2"yeory* 1 Sol. A=|(P+1)! (P+2)! (P+3)!
+(P+2)! (P+3)! (P+4)!
+n-8 n-8
+32434 =6"4
+1 1 1
+6" =6 A=P\(P+1)\(P+2)!] P+1 P+2 P+3
+> ~ (P+2)(P+1) (P+3)(P+2) (P+4)(P+3)
+>n-8=1>n=9
+A=2P!(P+1)!(P+2)!
+T, =, (2"*y°a") =
+3 Which is divisible by P“ &(P +2)"
+“a =84
+o 0=3,P=1
+6. The number of matrices of order 3 x 3, whose
+Ans. 4
+entries are either 0 or 1 and the sum of all the 1 1 1
+8. If >—~,07,hCU+t Uae Ut Open tet
+entries is a prime number, is__ . 2x3x4 3x 4x5 4x5x6
+‘ 1 k
+Official Ans. by NTA (282) — i
+100 x 101 x 102 101° then 34 k is equal to
+Ans. (282)
+Sn Ba Ms Official Ans. by NTA (286)
+Sol A=/a,, a, a); la, €{0,1} ,
+3; Ax, As, Ans. (286)
+Yia, =2,3,5,7 1 1 1 k
+ij Sol, —+—H.....+ ————__ = —
+2.34 3.4.5 100.101.102 101
+Total matrix = °C, +’ C, +? C, +? C,
+4-2 5-3, 102-100 _ 2k
+— 282 2.34 3.4.5 100.101.102 101
+. 1 1 1 1 1 1 2k
+7. Let p and p + 2 be prime numbers and let 33.34'34 45° * 100.101. 101102 101
+Pp! (pti)! (p+2)! 1 1 2k
+A=|(p+))! (p+2)! (p+3)! 2.3 101.102 101
+(p+2)! (p+3)! (p+4)!
+Then the sum of the maximum values of a and B, 6 102
+“34k = 286
+such that p* and (p + 2)? divide A, is ,
+, 9. Let S = {4, 6, 9} and T = {9, 10, 11, ..., 1000}. If
+Official Ans. by NTA (4)
+A= {a, +a+..ta: keN, a, a, a, ...,a € S},
+Ans. (4)
+then the sum of all the elements in the set T — A is
+equal to .
+JEE Exam Solution www.esaral.com 10
+wSaral
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP_ B
+Official Ans. by NTA (11) Sol. Image of centre c, =(1,3) inx-—y+1=Ois given
+Ans. (11) by
+Sol. S={4,6,9} T= {9,10,11....1000} x,—l _” -3 _ -2(1-3+1)
+1 -1 P+
+A{a, +a, +...+a, :KeN} & a,eS
+. >x,=2,y,=2
+Here by the definition of set ‘A’
+A= {a :a=4x46y +92} .. Centre of circle c, = (2,2)
+Except the element 11, every element of set T is of .. Equation of c, be x+y? —4x—4y+ 38 =0
+of the form 4x + 6y + 9z for some x, y, z EW 5
+“ T-A= {11} 38 7
+Ans. 11 Now radius of c, is 4+ 4———= 5
+10. Let the mirror image of a circle c, : x +y—-2x-
+6y +a=Oinliney=x+1 bec: 5x’ + 5y’+ 10gx (radius of cy) = (radius of c,)
++ 10fy + 38 = 0. If ris the radius of circle c,, then 2 48
+a. + 6r’ is equal to > 10gea = 0 Fee
+Official Ans. by NTA (12)
+; 6r? = 48 12 _ v
+Ans. (12) ..a+0r “5 5
+JEE Exam Solution www.esaral.com 11
+

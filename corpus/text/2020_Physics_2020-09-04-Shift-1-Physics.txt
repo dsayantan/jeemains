@@ -1,0 +1,511 @@
+’Saral
+“ a
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss
+FINAL JEE-MAIN EXAMINATION - SEPTEMBER, 2020
+Held On Friday, 4 September 2020
+TIME : 9: 00 AM to 12 : 00 PM
+1. <A beam of plane polarised light of large
+cross sectional area and uniform intensity of Sol. Y on =] 42
+3.3 Wm? falls normally on a polariser (cross Cy i
+sectional area 3 x 10+ m?) which rotates about where 'f' is degree of freedom
+its axis with an angular speed of 31.4 rad/s.
+The energy of light passing through the (A) Monoatomic f = 3, y = 1 + 2_5
+polariser per revolution, is close to : e 2
+(1) 10x 105 J (2) 5.0x 104 J (B) Diatomic rigid molecules,
+(3) 1.0 x 104 J (4) 1.5 x 104 J 2 4
+f=S5,y=1l+ 57
+Official Ans. by NTA (3) 3.5
+Sol. Intensity, I = 3.3 Wm (C) Diatomic non-rigid molecules
+Area, A = 3 x 10-4 m2
+2 9
+Angular speed, w = 31.4 rad/s f=7,y= 1S a
+1 . . ce.
+ae oe in one time period (D) Triatomic rigid molecules
+fi —_ 6 _ 142 — *
+1 ve 6 3
+.. Average energy = IjA x 3
+3. Choose the correct option relating wavelengths
+_ (3.3)(3x 10+) of differnet parts of electromagnetic wave
+~ 2 spectrum :
+=5 x10) (1) Merays < micro waves < Aradio waves < visible
+2. Match the C,/Cy ratio for ideal gases with (2) Avisibie > Aecrays > Aradio waves > Amicro waves
+cineca type eel comers = (3) radio waves > Aenicro waves 7 visible > x-rays
+Molecular type Cp/C
+A) M . yP I o ¥ (4) )visibte < Ninioro waves < radio waves < Axrays
+t
+on) Monaatamic S Official Ans. by NTA (3)
+(B) Diatomic rigid (IL) 9/7 Sol. Information based
+molecules
+. . a Dsstioweves > Arnteroweven™™ visible > Do rtgs
+(C) Diatomic non-rigid = (IIT) 4/3 . ; . .
+4. A air bubble of radius 1 cm in water has an
+molecules : *
+. oo. upward acceleration 9.8 cm s~?. The density of
+(D) Taaieaie fee ¥) 2/8 water is 1 gm cm-3 and water offers negligible
+molecules drag force on the bubble. The mass of the
+(1) ATV, B-L Cll, D-Ill bubble is (g = 980 cm/s?)
+(2) A-IV, B-IL, C-I, D-II
+(1) 3.15 gm (2) 4.51 gm
+(3) A-II, B-IV, C-II, D-I
+(4) A-IL, B-Ill, C-I, D-IV Lab J ean 4) Lae Brn
+Official Ans. by NTA (1) Othetal. sams, Lor BELA, i)
+JEE Exam Solution www.esaral.com 1
+’Saral
+~,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss
+4n 4n Ax
+Sol. Volume V = aT =o =4.19cm> Sol. Given Eg = (2 +a2 yp? > Vin =0
+a = 9.8 cm/s? Vv, KO
+B -—mg = ma Jav——JEods
+B
+x
+AX
+B ta -~|——— dx
+_- — V,-V,=
+M= a b x oo oreo
+mg
+put x2 + a=Z
+m = (YPo8) _ VPo 2x dx = dz
+g +a 1 ae
+x
+2 t Adz [ A] _ A
+_, ee el 2 a
+1423 1.01 A es A
+980 V.= (x2 42)!2 ~ (x2 442)?
+5. Dimensional formula for thermal conductivity | 7 Starting from the origin at time t = 0, with initial
+is (here K denotes the temperature) .
+velocity 5; ms‘, a particle moves in the x-y
+(1) MLT3K (2) MLT-2K
+plane with a constant acceleration of
+(3) MLTK-2 (4) MLT?K-! -
+Official Ans. by NTA (4) (10i+4j)ms~. At time t, its coordinates are
+da dT (20 m, yp m). The values of t and yo, are
+Sol. -- ee respectively :
+dd (1) 4s and 52 m (2) 2s and 24 m
+Gy (3) 2s and 18 m (4) 5s and 25 m
+k= a(t) Official Ans. by NTA (3)
+Xx 4 nA
+5A Sol. Given i=5jm/s, 4=10i+4j. final
+[k]= IMET 1 = [MLT?K7!] coordinate (20, yo) in time t
+~ (LE ][KET] is
+6. On the x-axis and a dsitance x from the origin, S,=4,t+ ; a,t2
+the gravitational field due to a mass distribution
+AX 1
+is given by C2402? in the x-direction. The 20-0=0+ a % 10 x t?
+magnitude of gravitational potential on the f= Sees
+X-axis at a distance x, taking its value to be zero
+ae I
+at infinity, is : s, =uxt+ at
+A A
+1 2) 7232 1
+(1) (x2+4a2)!? (2) (2 +022 yo = 5x24 54% 2 =18m
+(3) A(x? + a2)32 (A) AG? + a7)? 2 sec and 18 m
+Official Ans. by NTA (1)
+JEE Exam Solution www.esaral.com 2
+’Saral
+~,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss
+8. Given figure shows few data points in a photo 3
+. . T T
+electric effect experiment for a certain metal. Sol. Given i, = 2, ry = 2 cm, 0, = 20 — 77> 2
+The minimum energy for ejection of 5
+: ™ T
+electron from its surfface is : (Plancks constant ip = 3, tp= 4 cm, Og = 20 - 3 =
+h = 6.62 x 104 J.s)
+10
+pa fo
+A C 4nR
+[|] Bey)
+> | BKs 5,0) Ba Ja, 8aRy _ 6
+| A fe zi Bg I, OpRa 5
+5, ¢ 14 9
+okt Si 10. Fora transverse wave travelling along a straight
+(1) 2.27 eV (2) 2.59 eV line, the distance between two peaks (crests) is
+(3) 1.93 ev (4) 2.10 ev 5 m, while the distance between one crest and
+one trough is 1.5 m. The possible wavelengths
+Official Ans. by NTA (1) (in m) of the waves are :
+Sol. Graph of V, and f given (B 5.5, 0)
+hv = o oe eV, 1 i, 1
+atB V,=0, v=5.5 CL) LEAS 5 sxwsuens (2) 4°67"
+> hx55x 1l04=06
+34 14 111
+5 - a veo (3) 1,3, 5, cu @) apo
+1.6107
+9. A wire A, bent in the shape of an arc of a circle, Official Ans. by NTA (4)
+carrying a current of 2A and having radius | Sol. Given T to C 1.5m
+2 cm and another wire B, also bent in the shape CtoC 5m
+of arc of a circle, carrying a current of 3A and d
+having radius of 4 cm, are placed as shown in T toC = (2n, + 1) 2
+the figure. The ratio of the magnetic fields due
+. CtoC =n A
+to the wires A and B at the common centre O
+. 13 Om +) <3n, =10n, +5
+5 2n,
+n.=lrn,=S>A=1
+B n, =4,n,=15>5A= 17
+eR n, =7,n = 253A = 1/5
+aN 11. A small bar magnet placed with its axis at 30°
+60 with an external field of 0.06 T experiences a
+torque of 0.018 Nm. The minimum work
+required to rotate it from its stable to unstable
+(1) 4:6 (2)6:4 equilibrium position is :
+(1) 9.2 x 103 J (2) 6.4 x 102 J
+(3) 6:5 (4)2:5
+(3) 11.7 x 103 J (4) 7.2 x 10 J
+Official Ans. by NTA (3) Official Ans. by NTA (4)
+JEE Exam Solution www.esaral.com 3
+’Saral
+~,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss
+Sol. Torque on a bar magnet : I = MB sin 0
+(m/2) vy (m/s) (m2) V;
+Here, 0 = 30°, I = 0.018 N-m, B = 0.06 T — > e o> o>
+Sol. A B(lest) (A) V, (B) (m3)
+=> 0.018 = M x 0.06 x sin 30° . .
+Initial Final
+1
+= 0.018 = M x 0.06 x 2 Applying momentum conservation
+=>M = 0.6 A m2 Ox V, += (0) = —¥, +—_¥,
+2 3 2 3
+Now v = — MB cos 9
+ae stable equilibrium (0 = O°) : _ W.Va, No w
+u=— 2 2 3 ==
+Position of unstable equilibrium (0 = 180°) :
+u; = MB Since, collision is elastic (e = 1)
+= work done : AU Vv, -V,
+e=1l= ~ => Vo =Vpg—-Va . (2
+=> W = 2MB V, o= Va- Va + (2)
+=> W=2 x 0.6 x 0.06
+= -2 Vv,
+oe We tex lord On solving (I) & (2) : Vy=—
+option (4) is correct
+Now, De-Broglie wavelength of A before
+m
+12. Particle A of mass my, = > moving along the collision :
+x-axis with velocity vo collides elastically with
+1 = h Ah
+m *~m,Vv, {m Vv
+another particle B at rest having mass mg = 3° 2}?
+If both particles move along the x-axis after the
+collision, the change AA in de-Broglie 1 Ph
+wavelength of particle A, in terms of its =o mV,
+de-Broglie wavelength (Ay) before collision
+is: Final De-Broglie wavelength :
+DS 10h
+2 ‘ Vv, mV,
+m,V, mt x2 0
+2 5
+AK =220 A= By
+QB) A= 2hy Cy Aa= 4% Now AA = dy — Ao
+Official Ans. by NTA (1) 10h 2h
+Ms mV, mV,
+JEE Exam Solution www.esaral.com 4
+’Saral
+~,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss
+eh, Zh, Sol. When bar magnet is entering with constant
+_— _ — speed, flux will change and an e.m.f. is
+= Ak= ‘hy, =P Bh A rey e g
+induced, so galvanometer will deflect in
+=> Ad = 42 positive direction.
+= 4h
+option (1) is soxrect When magnet is completely inside, flux will not
+. . change, so reading of galvanometer will be
+13. A small bar magnet is moved through a coil at
+constant speed from one end to the other. zene
+Which of the following series of observations When bar magnet is making on exit, again flux
+wil be seen on the galvanometer G attached will change and on e.m.f. is induced in opposite
+across the coil ? direction to not of (a), so galvanometer will
+deflect in negative direction.
+G Looking at options, option (3) is correct.
+14. A battery of 3.0 V is connected to a resistor
+<| g —[Imagnet dissipating 0.5 W of power. If the terminal
+: b voltage of the battery is 2.5 V, the power
+dissipated within the internal resistance is :
+(1) 0.50 W (2) 0.125 W
+Three positions shown describe : (a) the (3) 0.072 W (4) 0.10 W
+magnet's entry (b) magnet is completely inside .
+' . Official Ans. by NTA (4)
+and (c) magnet's exit.
+(a) (b) ©) i
+(1) — —_
+Sol.
+1 3V of
+(a) (b) (c)
+=> PR =0.5W
+Also, V = E — ir
+(a) (b) (c) .
+2.5 =3-ir
+3
+2) md nd = ir = 0.5
+Power dissipated across 'r' : P, = i2r
+(a) (b) (c) Now iR = 2.5
+(4) C)-C)-(4) ir = 0.5
+wo = OR
+Official Ans. by NTA (3) City cemalings 6 +e
+JEE Exam Solution www.esaral.com 5
+’Saral
+~,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss
+P. iR Pp, R P 1 ow
+Now =—- = 2=— 3 755 > E= ~m—
+P oir P rr” P ‘2 16
+P. Energy loss : E; — Ey
+>P,= 5
+1 , low
+0.50 Fo 316
++= => P,=0.10 W
+; . 1 1 1 1
+option (4) is correct. = amv od —% 3m 3]
+15. Blocks of masses m, 2m, 4m and 8m are
+arranged in a line on a frictionless floor. Another HidBiow less
+block of mass m, moving with speed v along %p = _SMSTEY TOSS 100
+the same line (see figure) collides with mass m Original energy
+in perfectly inelastic manner. All the
+subsequent collisions are also perfectly
+inelastic. By the time the last block of mass 8m 1 4f15
+starts moving the total energy loss is p% of the av 16
+original energy. Value of 'p' is close to : ~~ a . «100 = 93.75%
+—mv
+2
+—rv
+TAG Z ey Y = Value of P is close to 94.
+mom 2m 4m 8m 16. The specific heat of water = 4200 J kg! K-!
+and the latent heat of ice = 3.4 x 105 J ket.
+100 grams of ice at O°C is placed in 200 g of
+(77 (2) 37 water at 25°C. The amount of ice that will melt
+4% Be as the temperature of water reaches 0°C is close
+(3) 87 (4) 9 to (in grams) :
+Official Ans. by NTA (4) (1) 61.7 (2) 63.8
+Vv (3) 69.3 (4) 64.6
+ad m
+so. IM OM 1 OM _ Official Ans. by NTA ()
+m 2m 4m 8m Sol. Here the water will provide heat for ice to melt
+All collisions are perfectly inelastic, so after the therefore
+final collision, all blocks are moving together. my Sy AO = Mice Lice
+So let the final velocity be v', so on applying
+momentum conservation: 0.2x 420025
+Mse= aacind
+mv = l6m v' > v' = v/16 ms 3.4x10
+T 1 2 = 0.0617 kg
+Now initial energy E; = [MV
+2 = 61.7 gm
+1 v\ Remaining ice will remain un-melted
+Final energy : E, = ~*16mx| —
+2 16 so correct answer is |
+JEE Exam Solution www.esaral.com 6
+wSaral
+e JEE | NEET | Clas 8 - 10 Download eSaral APP Ss
+17. A Tennis ball is released from a height h and | S0l- Velocity at ground (means zero height) is non-
+. . zero therefore one is incorrect and velocity
+after freely falling on a wooden floor it ol. . .
+versus height is non-linear therefore two is also
+hs incorrect.
+rebounds and reaches height 3° The velocity v2 = 2gh
+dv
+versus height of the ball during its motion may oh = 2g = const.
+be represented graphically by :
+(graph are drawn schematically and on not to ay = ee
+dh Vv
+scale)
+Here we can see slope is very high when
+velocity is low therefore at Maximum height the
+v slope should be very large which is in option
+h 3 and as velocity increases slope must decrease
+1 h(v) ‘ ‘
+(1) there for option 3 is correct.
+18. A two point charges 4q and —q are fixed on the
+; d d .
+X-axis at X = —> and x = —, respectively. If
+oi 2 2
+h/2 . . . . .
+(2) hv) a third point charge ‘q' is taken from the origin
+h . :
+to x = d along the semicircle as shown in the
+figure, the energy of the charge will :
+Vv
+4 4
+hs nw) i
+(3)
+. 2q°
+(1) increase by 3ne,d
+(2) increase by 4ne,d
+h/2
+(4) no 4q?
+(3) decrease by 3ne,d
+q?
+(4) decrease by dna Al
+Official Ans. by NTA (3) TE
+Official Ans. by NTA (3)
+JEE Exam Solution www.esaral.com 7
+’Saral
+~,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss
+
+Sol. Potential of -q is same as initial and final point | Sol. Thin infinite uniformly charged planes
+of the path therefore potential due to 4q will produces uniform electric field therefore option
+only change and as potential is decreasing the . .
+
+: 2 and option 3 are obviously wrong.
+energy will decrease
+Decrease in potential energy = q (V; — V») And as positive charge density is bigger in
+Decrease in potential energy magnitude so its field along Y direction will be
+k4q k4q | _ 4q? bigger than field of negative charge in X
+= d/2 3d/2| | 3né,d direction and this is evident in option 1 so it is
+Therefore correct answer is 3. correct.
+
+19. Two charged thin infinite plane sheets of | 20, Take the breakdown voltage of the zener diode
+uniform surface charge density o, and o_ used in the given circuit as 6V. For the input
+where |o,| > |o_| intersect at right angle. Which voltage shown in figure below, the time
+of the following best represents the electric variation of the output voltage is : (Graphs
+field lines for this system : drawn are schematic and not to scale)
+
+°. R,
+10V
+Vo Vin V,
+‘Oy
+(1) —10V
+Vv
+o. (1) t
+(2) a V
+(2) t
+V
+o (3) t
+Vv
+oO.
+(3)
+(4) t
+Official Ans. by NTA (2)
+Sol. As there are two zener diodes in reverse
+. polarity so if one is in forward bias the other
+will be in reverse bias and above 6V the reverse
+bias will too be in conduction mode. Therefore
+@ when voltage is more than 6V the output will
+(4) be constant. And when it is less than 6V it will
+follow the input voltage so correct answer is
+two.
+Official Ans. by NTA (1)
+JEE Exam Solution www.esaral.com 8
+wSaral
+e JEE | NEET | Clas 8 - 10 Download eSaral APP Ss
+21. In a compound microscope, the magnified a1 Te 19
+virtual image is formed at a distance of 25 cm => UW = (29 - S76 | —
+from the eye-piece. The focal length of its
+objective lens is 1 cm. If the magnification is now by lens formula
+100 and the tube length of the microscope is
+20 cm, then the focal length of the eye-piece ee _ + =f, = 25x19 2 fen
+lens (incm)is_ ss 25 -19/5 f, 106
+Official Ans. by N'A (5) 22. ABC is a plane lamina of the shape of an
+equilateral triagnle. D, E are mid points of AB,
+Sol. § AC and G is the centroid of the lamina. Moment
+f=lem 25em O > object of inertia of the lamina about an axis passing
+Oo IL 4b I, > image formed by 1" lens through G and perpendicular to the plane ABC
+lk L, > image formed by 2™ lens is Ip. If part ADE is removed, the moment of
+inertia of the remaining part about the same axis
+——___>
+20cm
+_ Nilo :;
+io. x is 16 where N is an integer. Value of N is
+for first lens = — ~~ =7 ? Y=
+vy, -x it x-l
+vy 1 A
+also magnification |m,| = a, = i
+D E
+for 2™4 lens this is acting as object
+B Cc
+29 -
+$0 Uy = -(20 — vj) = — <A Official Ans. by NTA (11)
+Sol. Let side of triangle is a and mass is m
+and vy = —25cm
+A
+D 25
+angular magnification |m,| = | |~ [u, | D E
+2 2
+GP nrg B Cc
+Total magnification m = m,m, = 100 —_j,
+MOI of plate ABC about centroid
+(| 2-1 .
+x-l 29 - i _m a 3 _ ma?
+zl ° 3 [| Lav3 12
+25 =100 =1=80(x-1)—4x triangle ADE is also an equilateral triangle of
+20(x -1)-x side a/2.
+8] Let moment of inertia of triangular plate ADE
+> 76x =8l>x= 76 about it's centroid (G’) is I, and mass is m,
+JEE Exam Solution www.esaral.com 9
+’Saral
+~,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss
+m f(s) _m ,
+' V3a° 4\2 4 m(S I
+4 = MOI of small disc L, = —* =—
+2 4
+_ ma) __m_a?_ ma?
+= 12\2)  4x124 192 by angular momentum conservation
+a I I 4
+a [ lo, + 4) = Io, + Fo, = @ =
+Js
+ee 1, 5
+initial kinetic energy K, = ~1@,
+/ aa °
+distance GG' = V3. W323 . fs
+so MOI of part ADE about centroid G is Fitial RRS uenctey Bo
+_ (fg) If, (4a, _ 1, 24
+pent ofa) 192 412 ~ ara s| “2% 5)
+_ 5ma”
+~ 192 K,-K _
+p% at x 100% = 44 «100 = 20%
+now MOI of remaining part K, |
+ma’ Sma’ Ilma~_ 11], .
+=70 192 12x16 16 24. <A closed vessel contains 0.1 mole of a
+= Nell monoatomic ideal gas at 200 K. If 0.05 mole
+43 A olvoular dive of ase M snd dade B is of the same gas at 400 K is added to it, the final
+rotating about its axis with angular speed «). equilibrium temperature (in K) of the gas in the
+R vessel will be closed tog.
+If another stationary disc having radius 2 and
+. . Official Ans. by NTA (266)
+same mass M is dropped co-axially on to the
+rotating disc. Gradually both discs attain
+constant angular speed ,. The energy lost in Sol. As work done on gas and heat supplied to the
+the process is p% of the initial energy. Value gas are zero,
+of p is ___. total internal energy of gases remain same
+Official Ans. by NTA (20) \ ;
+u, tu, =u) +uU,
+at (0.1) C, (200) + (0.05) C, (400) = (0.15)C, T
+Sol.
+@, W, T= > = 266.67k
+oe ee ag MR?
+Let moment of inertia of bigger disc is I= a
+JEE Exam Solution www.esaral.com 10
+’Saral
+~,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP_ B
+25. In the line spectra of hydrogen atom, difference
+between the largest and the shortest
+wavelengths of the Lyman series is 304 A. The
+corresponding difference for the Paschan series
+in A is: _
+Official Ans. by NTA (10553)
+Sol. 4=>——~
+a)
+np ony
+for lyman series
+iN = * _ fm =oton=1l)
+Myo obo 7
+Pa?
+le
+1 ol 3 (n = 2 ton= 1)
+-
+AK =A, -Ay = 7 = 304A>0=912A
+for paschen series
+a, =—“——- = 9c (n= ton = 3)
+M11 7 -
+Po
+c 144c
+hy =—— =—— (n=4ton=3
+2=> 4] 7 ( )
+Pa
+Aha hy dy = AH ge = BIC 81912
+7 7 7
+= 10553.14 A
+JEE Exam Solution www.esaral.com 11
+

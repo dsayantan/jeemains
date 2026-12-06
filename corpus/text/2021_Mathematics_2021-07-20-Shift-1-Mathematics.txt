@@ -1,0 +1,143 @@
+wSaral 2
+e a ra JEE | NEET | Class 8 - 10 Download eSaral APP Ss
+FINAL JEE—-MAIN EXAMINATION — JULY, 2021
+Held On Tuesday 20th July, 2021
+TIME: 9:00 AM to 12:00 NOON
+SECTION-A Official Ans. by NTA (1)
+1. The Boolean expression (p ~ ~ q) > (qv~p) is |} 7. If z and @ are two complex numbers such that
+equivalent to : |z@| = 1 and arg(z) — arg(@) = = , then
+(q>p (2)p=>4q -
+G)~qI>BO (4)p>~q arg (ize | is:
+Official Ans. by NTA (2) oe
+2. Let a be a positive real number such that (Here arg(z) denotes the principal argument of
+a . complex number z)
+J e* I] dx = 10e — 9 where [x] is the greatest
+" gt @* @t w=
+integer less than or equal to x. Then a is equal to : 4 4 4 4
+(1) 10 —log.(1 +e) (2) 10 + log.2 Official Ans. by NTA (3)
+(3) 10 + log,3 (4) 10 + log.(1+ e) ALLEN Ans. (2)
+Official ans. by NES (2) oo _ | 8 Ifina triangle ABC, AB = 5 units, ZB=cos! (2)
+3. The mean of 6 distinct observations is 6.5 and their 5
+variance is 10.25. If 4 out of 6 observations are 2. and radius of circumcircle of AABC is 5 units,
+4, 5 and 7, then the remaining two observations . . j
+ares then the area (in sq. units) of AABC is :
+(1) 10, 11 (2) 3, 18 (1) 10+6V2 (2) 84.22
+(3) 8, 13 (4) 1, 20 (3) 6+8y3 (4) 442V3
+Onda a) | Official Ans. by NTA (3)
+4. The value of the integral J log, (/i-x+Vi+x)dx | 9+ Let [x] denote the greatest integer < x, where
+-I x € R. If the domain of the real valued function
+is equal to: 9
+1nd : f(x) = Jo
+= “_? * =3
+(1) 5 log. 244-5 (2) 2log, 2+2—1 Ix]
+7 a; is (-«,a)U[b,c)U[4,0),a<b<c, then the value
+(3) log, 25-1 (4) 2 loge no Cte B eo is:
+Official Ans. by NTA (2) (1) 8 (2)1
+ALLEN Ans. (3) (3)-2 (4) -3
+5. If a and f are the distinct roots of the equation Official Ans. by NTA (3)
+x + ()'4x + 32 = 0, then the value of 10. Let y = y(x) be the solution of the differential
+967 12 967.12 : .
+a& (a= 2 +P G1) is equal aa equation xtan{) dy = (yan) -x| dx,
+(1) 56 x 3 (2) 56 x3 x x
+(3) 52 x 3" (4) 28 x 37° l\ x
+Official Ans. by NTA (3) -I<xs iy(+] = Then the area of the region
+2 <
+6. LetA=| spas R be written as P + Q where P bounded by the curves x = 0 ee and y = y (x)
+a 0 , “fd,
+is a symmetric matrix and Q is skew symmetric in the upper half plane is:
+matrix. If det(Q) = 9, then the modulus of the sum of (1) af -1) (2) ol —3)
+all possible values of determinant of P is equal to :
+(1) 36 (2) 24 (3) 45 (4) 18 (3) Lon _2) (4) Lon -1)
+JEE Exam Solution www.esaral.com 1
+wSaral 2
+e a ra JEE | NEET | Class 8 - 10 Download eSaral APP Ss
+Official Ans. by NTA (1) Official Ans. by NTA (2)
+11. The coefficient of x’ in the expansion of | 16, Let ‘a’ be a real number such that the function
+(1—x)' x? +x +1) is: f(x) = ax’ + 6x — 15, x € R is increasing in
+1) 1c 2) 100
+()) ‘os, (2) oo, (-~.3) and decreasing in (3,0) . Then the
+(3)-— "Cie (4) -— "Cis 4 4
+Official Ans. by NTA (2) function g(x) = ax” — 6x + 15, x € R has a:
+12. Let A= [aj] be a3 x 3 matrix, where (1) local maximo at z= = 3
+lo, ifisj 4
+aj=y —x 0 if |i—j|=1 (2) local minimum at x = a
+2x 8 , otherwise. a
+: 3
+Let a function f : R > R be defined as f(x) = det(A). (3) local mamigiip.atx= <7
+Then the sum of maximum and minimum values of SS 3
+. (4) local minimum at x = —
+f on R is equal to: 4
+: 20 : 88 Official Ans. by NTA (1)
+( ay a 7 17. Leta function f: R > R be defined as
+20 88 sinx—-e* if x <0
+(3) = (G) “a .
+27 if f(x)= a+[-x] if 0<x<l
+Official Ans. by NTA (4) 2x—b if x 21
+13. Let 4=2i+ j —2k and b=i+ i. If ¢ is a vector Where [x] is the greatest integer less than or equal
+to x. If fi ti R, th +b)i ]
+such that a-¢=|¢|,|¢—a|= 2/2 and the angle . ee eating on Ry then (a+ bas equa
+(0:
+between (4x b) and @ is a then the value of cy (2) 3
+° (3)2 (4) 5
+(a x b) sg g fos Official Ans. by NTA (2)
+18. Words with or without meaning are to be formed
+(1) 2 (2)4 using all the letters of the word EXAMINATION.
+5 The probability that the letter M appears at the
+(3)3 (4) - fourth position in any such word is:
+1 1 1 2
+Official Ans. by NTA (4) OF Wy Or Oa
+14. The number of real roots of the equation Official Ans. by NTA (2)
+tan’ Vx(x+1)tsin' Vx? 4x41 == ig: 19. The probability of selecting integers a <[-5,30]
+4 such that x? + 2(a + 4)x — 5a + 64 > 0, for all
+(1 (2) 2 x € R, 1s:
+(3) 4 (4) 0 7 2 1 1
+‘ (l) Se (2)— (3)— Gis
+Official Ans. by NTA (4) 36 9 6 4
+15. Let y = y(x) be the solution of the differential Official Ans. by NTA (2)
+y 20. Let the tangent to the parabola S : y* = 2x at the
+é x 2
+equation e*y1—y'dx + (] dy = 0,y(1) =—I. point P(2, 2) meet the x-axis at Q and normal at it
+Then the val F(v(3)¥j Ito: meet the parabola S at the point R. Then the area
+0 THe WalevOk (yy 18 Equal to! (in sq. units) of the triangle PQR is equal to:
+(1) 1-4e? (2) 1-4e° 95 35 15
+(3)1 + 4e (4) 1+ 4e° is Oe Ch (4) 25
+JEE Exam Solution www.esaral.com 2
+wSa fa | JEE | NEET | Class 8 - 10 Download eSaral APP Ss
+Official Ans. by NTA (1) 7. Let a, b, c, d be in arithmetic progression with
+common difference X. If
+8 SECON xta-c x+b x+a
+1. Let a,b,c be three mutually perpendicular x-1 xto x+bl=2,
+vectors of the same magnitude and equally inclined x-b+td x+d x+c
+at an angle 8, with the vector at+b+c. Then
+36 cos?20 is equal to then value of A” is equal to .
+Official Ans. by NTA (4) Official Ans. by NTA (1)
+1861 0 8. There are 15 players in a cricket team, out of
+2 LetA=/0 1 —-1| and B= 7A” — 20A’ + 21, which 6 are bowlers, 7 are batsmen and 2 are
+’ 0 wicketkeepers. The number of ways, a team of 11
+where I is an identity matrix of order 3 x 3. If players be selected from them so as to include at
+B = [b,j], then bj3 is equal to j least 4 bowlers, 5 batsmen and | wicketkeeper,
+Official Ans. by NTA (910) is
+3. Let P be a plane passing through the points Official Ans. by NTA (777)
+Gl, o. 1), (, “ay 1) and (0, 1, ~2). Let a vector 9. Let y = mx + c, m > 0 be the focal chord of
+a=ai+pPj+yk be such that a is parallel to the y? =—Gievhich is tenis (x + 10) +97 =4,
+plane =F, pe(jeniicily 10 (i +2) +3k) and Then, the value of 4V2 (m + c) is equal
+a-(i+j+2k)=2 , then (a — B + y) equals to.
+. Official Ans. by NTA (34)
+Official Ans. by NTA (81) (2)
+4, The number of rational terms in the binomial 10, Ththe val 7a (2—cosxveos2x } wt is anal
+( 1 ou " to e*, then a is equal to .
+expansion of \44 + 5° is, Official Ans. by NTA (3)
+Official Ans. by NTA (21)
+5; If the shortest distance between the lines
+r, =ai+2j+2k+A(i-2j+2k), 2 ER, a > 0
+and r =-4i-k+y(3i-2j-2k), u &€ Ris 9, then
+a is equal to .
+Official Ans. by NTA (6)
+6. Let T be the tangent to the ellipse E : x’ + 4y° =5
+at the point P(1, 1). If the area of the region
+bounded by the tangent T, ellipse E, lines x = 1 and
+x = V5 is a5 + B+ y cox'{J] then
+lJa+B+y| is equal to ‘
+Official Ans. by NTA (1)
+JEE Exam Solution www.esaral.com 3
+

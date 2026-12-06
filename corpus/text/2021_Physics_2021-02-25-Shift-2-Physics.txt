@@ -1,0 +1,340 @@
+wSaral :
+e a ra JEE | NEET | Class 8 - 10 Download eSaral APP Ss acd
+FINAL JEE-MAIN EXAMINATION — FEBRUARY, 2021
+Held On Thursday 25th February, 2021
+TIME: 3:00 PM to 06:00 PM
+SECTION-A 3. | Thermodynamic process is shown below on a
+— P-V diagram for one mole of an ideal gas. If
+1.‘ For extrinsic semiconductors; when doping V, = 2V, then the ratio of temperature T,/T,
+level is increased; is:
+(1) Fermi-level of p-type semiconductor will go P
+upward and Fermi-level of n-type L@LVLT) iD
+semiconductors will go downward. \ PV “ = constant
+(2) Fermi-level of p-type semiconductors will 2(P,,V2,T,)
+go downward and Fermi-level of n-type Vv
+semiconductor will go upward. vi V,
+(3) Fermi-level of both p-type and n-type 1 1
+semiconductros will go upward for T > Tp (1) 2 (2) 2 (3) J2 (4) V2
+K and downward for T < T, K, where T Official Ans. by NTA (3)
+is Fermi temperature.
+: . 1(P,,V,,T,
+(4) Fermi-level of p and n-type semiconductors (P.VeT) ‘
+: : PV“ = constant
+will not be affected. \
+Official Ans. by NTA (2) Sol. g 2(PVaT))
+Sol. (2) conceptual V, Vv,
+2. In a ferromagnetic material, below the curie PV%= c
+temperature, a domain is defined as : nRT
+vy VZ=C¢
+1) a macroscopic region ith zero
+) to P 6 “ ° T=cl V%
+magnetization.
+T Vv. 1/2 QW. 1/2
+(2) a macroscopic region with consecutive T= [¥) = (=
+magnetic dipoles oriented in opposite ' '
+direction.
+das
+(3) a macroscopic region with randomly '
+oriented magnetic dipoles. 4. A stone is dropped from the top of a building.
+When it crosses a point 5 m below the top,
+(4) a macroscopic region with saturation another stone starts to fall from a point 25 m
+magnetization. below the top. Both stones reach the bottom of
+building simultaneously. The height of the
+Official Ans. by NTA (4) building is :
+()35m (2)45m (3)50m_ (4) 25m
+Sol. (4) conceptual Official Ans. by NTA (2)
+JEE Exam Solution www.esaral.com 1
+wSaral Q
+e a ra JEE | NEET | Class 8 - 10 Download eSaral APP» ES
+® Sol. (4) For parallel combination k,, = kj+ k,
+[sm keg= 4k
+25m I I" particle
+H 10 m/s nn
+Sol. et particle T= 2n k.,
+u=0 ; ;
+7. If a message signal of frequency 'f,,' is
+amplitude modulated with a carrier signal of
+S.. 20 frequency 'f,’ and radiated through an antenna,
+Time for particle to meet = t' = Sua =t07 2sec the wavelength of the corresponding signal in
+air is :
+Time taken by I* particle to reach ground = 3sec
+oo oe
+5. Given below are two statements : Official Ans. by NTA (4)
+Statement I : In a diatomic molecule, the ae
+rotational energy at a given temperature obeys Sol. (4) *= ff.
+Maxwell's distribution. :
+. . 8. A charge 'q' is placed at one corner of a cube
+Statement II : In a diatomic molecule, the ok .
+. . as shown in figure.The flux of electrostatic field
+rotational energy at a given temperature equals =. .
+the translational kinetic energy for each Embsoueh the . area Is -
+molecule.
+In the light of the ab tat ts, ch th NY Ley
+n the light iit ggsiatement ieee 4 ay
+correct answer from the options given \\
+below : \
+(1) Statement I is false but Statement II is true. 7 Ve Y
+(2) Both Statement I and Statement II are false. x
+(3) Both Statement I and Statement II are true. ; qo 5 q q 4 q_
+(4) Statement I is true but Statement II is false. (1) 4e, (2) 24¢, (3) 48¢, (4) 8&
+Official Ans. by NTA (4) Official Ans. by NTA (2)
+Sol. (4) Translational degree of freedom = 3 x
+Rotational degree of freedom = 2 H E
+= SU i
+6. Two identical springs of spring constant '2k' are G <tr ]
+attached to a block of mass m and to fixed Sol f
+. . ° B
+support (see figure).When the mass is /
+displaced from equilibrium position on either x*p C
+side, it executes simple harmonic motion. The
+time period of oscillations of this sytem is : flux through cube = c=
+| yl
+} | flux through surfaces ABEH, ADGH, ABCD
+| 2k m 2k will be zero
+ommengmmermmnnl 1 q
+od (EFGH) = 6 (DCFG) = 6 (EBCF) = 3 be
+0
+m }m }m m
+(1) 2x {an 2k (3) 2a 2k (4) ny 4
+Official Ans. by NTA (4) ~ 24 €,
+JEE Exam Solution www.esaral.com 2
+wSaral 7
+codalra JEE | NEET | Class 8 - 10 Download eSaral APP-_ BP EY
+9. The wavelength of the photon emitted by a 10v? 2
+_<Yo _ Yo
+hydrogen atom when an electron makes a (1) Tesin 0 (2) Sgsin0
+transition from n = 2 to n = 1 state is:
+(1) 194.8 nm (2) 913.3 nm 2 2
+2 Yo Yo
+(3) 490.7 nm (4) 121.8 nm (3) 5 gsind (4) desind
+Official Ans. by NTA (4)
+Official Ans. by NTA (1)
+1 1 1
+Sol. 3 = R(e-3r) Official Ans. by ALLEN (BONUS)
+A = 121.8 nm. —o
+10. An LCR circuit contains resistance of 110 Q | Sol. a0 a K
+and a supply of 220 V at 300 rad/s angular 10
+frequency. If only capacitance is removed from Angular momentum conservation about A
+the circuit, current lags behind the voltage by 2
+. ; Mv, a cos 8 + 7 ma2o
+45°. If on the other hand, only inductor is 5
+removed the current leads by 45° with the 5
+applied voltage. The rms current flowing in the =mva + 5 mao!
+circuit will be :
+2
+(1) 1A (2) 2.5 A mya | 2+ cos | <mva
+(3) 1L5A (4) 2A
+Official Ans. by NTA (4) v= > =%% [2+ cox
+5
+Sol. tan 45° = —~=°". x, = x 1 1
+ou fan ~ @CR RoE > AC | mv? + =Ie? = — my? = mgh
+9 2 10
+= resonance No option Maching
+Vv 12. An electron of mass m, and a proton of mass
+TR m, = 1836 m, are moving with the same speed.
+— 220 _ 2A The ratio of their de Broglie wavelength Aetetvon
+~ 110 ~ ) proton
+11. A sphere of radius 'a' and mass 'm' rolls along will be :
+a horizontal plane with constant speed vo. It (1) 1836 (2) 1
+encounters an inclined plane at angle @ and
+climbs upward. Assuming that it rolls without (3) 918 (4) =
+slipping, how far up the sphere will travel ?
+Official Ans. by NTA (1)
+S .
+Vo —__
+A Ae _ MY _ 1836
+Sol. A, h
+m,Vv
+JEE Exam Solution www.esaral.com 3
+wSaral 2
+e a ra JEE | NEET | Class 8 - 10 Download eSaral APP Ss acd
+13. Y =A sin(@t + 9) is the time-displacement
+equation of a SHM. At t = 0 the displacement Lo V;
+A IE Se
+of the particle is Y = 9 and it is moving along Sol. oy
+vy, LT
+negative x-direction. Then the initial phase
+angle 0, will be : velocity along the plate will not change.
+“V1 COS @ = Vy cos B
+™ ™ 5x 2n
+OF 3 OF WF
+K, vi cos’B
+Official Ans. by NTA (3) K, v2 ~ cos’a
+So 16. The point A moves with a uniform speed along
+/— lan the circumference of a circle of radius 0.36 m
+_A K A and covers 30° in 0.1 s. The perpendicular
+1.
+So NY projection 'P’ from 'A' on the diameter MN
+represents the simple harmonic motion of 'P’.
+non Sn The restoration force per unit mass when P
+initial phase 7 +3 = touches M will be :
+14. Ife is the electronic charge, c is the speed of A
+light in free space and h is Planck's constant, Zl\s
+M 4 N
+_ _1 (el b... ee
+the quantity Ane, ho oe imensions of :
+(3) [M L T"] (4) [M L T°] (3) 50 N (4) 9.87 N
+Official Ans. by NTA (1) Official Ans. by NTA (4)
+le
+Sol. F = An E, r
+E= x x
+Sol. Nal
+2 2
+ve _fr_ (M°L°T° )
+4ne, he} EA
+15. An electron with kinetic energy K, enters
+between parallel plates of a capacitor at an angle 30° 0.1 s
+‘a’ with the plates. It leaves the plates at angle 360°51.2s=T
+'B' with kinetic energy K,. Then the ratio of
+kinetic energies K, : K, will be : o= 2m - =
+T
+- 2 2
+sin’ B cos’ B cosB cosB
+Qa 2@—Z- 3) A EF
+cos” O cos” O cosa sina At M, F=mwA > —= w@A
+m
+Official Ans. by NTA (2)
+JEE Exam Solution www.esaral.com 4
+Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP Ss acd
+17. The truth table for the followng logic circuit | 18. The stopping potential for electrons emitted
+is: from a photosensitive surface illuminated by
+“ light of wavelength 491 nm is 0.710 V. When
+the incident wavelength is changed to a new
+B Y value, the stopping potential is 1.43 V. The new
+wavelength is :
+(1) 329 nm (2) 309 nm
+0 111 (3) 382 nm (4) 400 nm
+(1) Official Ans. by NTA (3)
+ue so, gee,
+1240
+0 oOl1 491 7 od + 0.71. ......)
+1 oO] 0
+1 ot _ b + 1.43 (2)
+“. & = 382 nm Ans.
+0 Oj; 1 19. Match List I with List I.
+(3) List I List II
+1 1/0 (a) Rectifier (i) Used either for stepping
+up or stepping down the
+a.c. voltage
+0 ol 0 (b) Stabilizer (ii) Used to convert a.c.
+(4) voltage into d.c.
+i ld voltage
+(c) Transformer (iii) Used to remove any
+Official Ans. by NTA (2) ripple in the rectified
+Sol. y = (AB+ AB) output voltage
+(d) Filter (iv) Used for constant
+Y= AB- AB output voltage even
+y= (A+B). (A+B) when the input voltage
+a _ or load current change
+y=A-A+ AB +AB + BB Choose the correct answer from the options
+y = AB+ AB given below :
+A |B | Y=AB+4B (1) @)-Gi), ()fiv), (i), @-Gii)
+TE (2) (a)-Gii), (b)-Gv), (c)-G), (d)-Gi)
+0 1 0 (3) (a)-Gi), (b)-G), (¢)-Gv), (d)-Gii)
+1 0 0 (4) (a)-Gi), (b)-G), (¢)-Gii), (d)-Gv)
+1 1 1 Official Ans. by NTA (1)
+JEE Exam Solution www.esaral.com 5
+wSaral Es
+e a ra JEE | NEET | Class 8 - 10 Download eSaral APP» ES
+Sol. (a) Rectifier — AC to DC 2. Two small spheres each of mass 10 mg are
+(b) Stabilizer > used for constant output suspended from a point by threads 0.5 m long.
+voltage even when input voltage or current They are equally charged and repel each other
+change. to a distance of 0.20 m. The charge on each of
+(c) Transformer — Step - up or step - down ac a
+voltage. the sphere is 5p <1" C. The value of ‘a’ will
+(d) Filter — used to remove any ripple in the be
+0 ae aie eens vecieat ‘civ en 10 mo"
+. t t tt t
+onsi er e if raction pa fem Oo aine rom Official Ans. by NTA (20)
+the sunlight incident on a pinhole of diameter
+0.1pm. If the diameter of the pinhole is slightly :
+increased, it will affect the diffraction pattern 0.5 Or 0.5
+. Sol. Ti
+such thtat : faseeessaPieesseee)
+(1) its size decreases, and intensity decreases ot o
+(2) its size increases, and intensity increases T cos 0 = mg = 10 x 10-6 x 10 = 104
+(3) its size increases, but intensity decreases oe
+(4) its size decreases, but intensity increases T sin 0 = oe =F
+Official Ans. by NTA (4) ,
+; ma OF
+Sol. sin 8 = “al tan® = [0.24 mg
+when a increases, 8 decreases,
+. 210 1
+width decreases q =——==- 10
+width decreases so intensity will increases 3yV24
+SECTION-B 0.95 x 10-8 = x10"
+1. The peak electric field produced by the 50
+radiation coming from the 8 W bulb at a ae . } ; .
+3. The initial velocity v; required to project a body
+; ; x [uu 9e V vertically upward from the surface of the earth
+distance of 10 m is 10 _— n- Dine to reach a height of 10R, where R is the radius
+f th th be d ibed in t f
+efficiency of the bulb is 10% and it is a point onus eatin, may Oe Gescries wh rms ©
+source. The value of x is_ x
+Official Ans. by NTA (2) escape velocity v, such that v; = y x v,. The
+1 .
+Sol. I= 5 c €gE,2 value of x will be __.
+Official Ans. by NTA (10)
+8 11 1 ie -GMm -GMm 1
+Yo —_x E m _ m 4 2
+anx10? 27 4*°* uc? Sok iR.ORO 2
+2 floc, [20GM
+= x 4/—— = = —_—_
+Bo" 10" Vx v= VqIR
+JEE Exam Solution www.esaral.com 6
+wSaral Q
+e a ra JEE | NEET | Class 8 - 10 Download eSaral APP» ES
+4. The wavelength of an X-ray beam is 10A. The | 8. Two identical conducting spheres with
+mass of a fictitious particle having the same negligible volume have 2.1 nC and —0.1 nC
+charges, respectively. They are brought into
+_ Xx
+energy as that of the X-ray photons is 3h kg. contact and then separated by a distance of
+0.5 m. The electrostatic force acting between
+The value of xis _ the spheres is_ CX 10 NN.
+(h = Planck's constant) 1
+Official Ans. by NTA (10) [Given : 4n& = 9499 SI unit]
+hc 2 Official Ans. by NTA (36)
+Sol. zy mc
+(2.1-0.1)
+Sol. gq = ~———— rC = InC
+h 2
+m=3
+. 9x10? «1078
+5. A reversible heat engine converts one-fourth f= (0.5)’ = 36 x 10°
+of the heat input into work. When the A f6A F
+temperature of the sink is reduced by 52 K, its : wo . 6 ontgigone comer P or an
+efficiency is doubled. The temperature in equilateral triangle PQR having 3 wires of
+Kelvin of the source will be resistance 2Q each and leaves by the corner R.
+Official Ans. by NTA (208) _ a The currents ijin ampere is.
+1 T,
+Sol. N=q= ly 6A
+20
+qT 3 P
+T,” 4 . .
+q, 1,
+7-52 _1 22 20
+T, 2
+6. The percentage increase in the speed of
+transverse waves produced in a stretched string Q R
+if the tension is increased by 4%, will be
+_. Official Ans. by NTA (2)
+Official Ans. by NTA (2) Sol. For parallel combination current devides in the
+inverse ratio of resistance.
+T
+Sol. = fr . 2
+v Lu ipg = 6* 6A
+AV. LAT 10. Two particles having masses 4 g and 16 g
+vyo2T respectively are moving with equal kinetic
+energies. The ratio of the magnitudes of their
+. PxQ=QxP, the angle between p and Q is inear momentum is n: 2. The value of n wi
+7 If PxQ=QxP, th le bet dQ 1 2. The val f ll
+0 (0° < 0 < 360°). The value of '6' will be be ______.
+° Official Ans. by NTA (1)
+Official Ans. by NTA (180) Sol pe _ Dp;
+Sol. -PQ sin 0 “2x4” 2x16
+= PQ sin 0
+Q Pp 1
+=> 0 = 180° —= =
+P2 2
+JEE Exam Solution www.esaral.com 7
+

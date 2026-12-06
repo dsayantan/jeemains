@@ -1,0 +1,427 @@
+’Saral
+~, .
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP_ B
+FINAL JEE-MAIN EXAMINATION - SEPTEMBER, 2020
+Held On Wednesday, 6 September 2020
+TIME : 9: 00 AM to 12 : 00 PM
+1. Which of the following points lies on the locus (h + mk? = 2 endl
+of the foot of perpendicular drawn upon any Add equaiton (1) and (2)
+k2(1 + m2) + h2(1 + m?) = 4(1 + m2)
+xy? h2 +k? =4
+t t to the ellipse, —+—=l|f f .
+alien We Ne eee 4 2 ieee x2 + y? = 4 (Auxilary circle)
+its foci ? . (-1.v3) lies on the locus.
+(1) (-1.V3 ) (2) (-1.V2 ) 2. Two families with three members each and one
+family with four members are to be seated in
+(3) (2,v3) (4) (1,2) a row. In how many ways can they be seated
+Official Ans. by NTA (1) so that the same family members are not
+: ; separated ?
+Sol. Let foot of perpendicular is (h,k)
+(1) 2!3!4! (2) BY)3.(4!)
+(3) (3!)2.(4!) (4) 31(41)3
+— id Official Ans. by NTA (2)
+mo | PS Sol. Total numbers in three familes = 3 + 3+ 4= 10
+ys
+| so total arrangement = 10!
+Family 1} |Family 2] |Family 3
+3 3 4
+P , Favourable cases
+x" sy .
+7 t5 =! Given) = 3! 3!x3!x4!
+4 2 Arrangment of 3 Families Interval Arrangment of families members
+; 2 | “. Probability of same family memebers are
+=2, b= e=,/1-— =——
+a=2, pav2» Oya 5 ocether = Stat
+B Sees TOL 700
+“. Focus (ae,0) =( .0) so option(2) is correct.
+Equation of tangent 1}
+2
+y=mx+vVam*+b° J tcos(t )at
+3. lim) .___{
+y=mx+ lam? +9 x (x -1)sin(x-1)
+Passes throguh (h,k)
+(k — mh)? = 4m? + 2 (1)
+line perpendicular to tangent will have slope (1) does not exist (2) is equal to ;
+=
+m . . 1
+(3) is equal to 1 (4) is equal to —>
+1 2 2
+yoten (x- 2) Official Ans. by NTA (1)N
+=-x+¥V2
+my =~% v2 (Bonus-Answers musbe zero)
+JEE Exam Solution www.esaral.com 1
+’Saral
+&,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP_ B
+(xt)? 5. The values of 4 and u for which the system of
+) teos(t” )dt linear equations
+0
+Sol. lim —*——_____ — x+ty+z=2
+al (x -1)sin(x-1) (3) mee
+x +2y + 3z=5
+Apply L Hopital Rule a¢3y44a~
+ltr. 2(x-1).(x-1)" cos(x—1)’ + (3) has infinitely many solutions are, respectively
+x1 (x -1).cos(x —1)+sin(x -1) 0 (1) 5 and 7 (2) 6 and 8
+3 4 (3) 4 and 9 (4) 5 and 8
+“tim 208-1) -c0s(x 1) Official Ans. by NTA (4)
+xl («~1)) eos(a 1) sin(x —1) Sol. For infinite many solutions
+(x-1) D=D,=D,=D,=0
+111
+2(x-1) oi)
+fin St ae __ Now D=|l 2 3/=0
+xol j =
+(x-1) coafx —i} 4 ea 13.4
+(x-1)
+1.(24 -9)-1(A4-3)+1.3-2)=0
+. 2(x-1) cos(x—1) hs ied
+= him A>
+xo] sin(x—1) 2 11
+cos(x —1)+—-——
+(x-1) Now D,=|5 2 3/=0
+on taking limit wo 35
+_ 0 4 2(10 — 9) — 1(25 — 3p) + 1115 — 2p) = 0
+14h H=8
+4. If {p} denotes the fractional part of the number | 6. The area (in sq. units) of the region A = {(x,y)
+| : Ixl + lyl < 1, 2y? > Ixl} is:
+p. then g (>is equal to in 1 A 1 3 7 @ 5
+I 5 3 7 6 3 6 6
+(1) 8 (2) 8 (3) 8 (4) 8 Official Ans. by NTA (4)
+Official Ans. by NTA (1) Sol. Ix! + lyl<1
+2y? > Ixl
+3200 (3° yn
+Sol. | = 3 ae
+os
+ane
+ZS A2?
+LS
+100 SSS”
+_ (1+8) SF
+8 WV
+\_ aw
+ER
+{+ IMC $+ moe 8 4+ “out” Se
+. SS]
+SS
+_ f1+8m Y
+8
+For point of intersection
+_l xty=l1>x=l1-y
+8
+JEE Exam Solution www.esaral.com 2
+eSaral
+&,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss kad
+2 x >2 2 xX a a 2
+meg 8. If D(% —a)=Mand )(x,-a) =a, (n,a> 1)
+2y2=1l-y>2y2+y-1=0 " "
+Qy-lD(iwy+l=0 then the standard deviation of n observations
+1 XsXo.000-,X, 18
+y=— or-1
+- (1) nva-1 (2) Ja-1
+1 1
+Now Area of AOAB =>x1x1=— (3)a-1 (4) ./n(a-1)
+td. Official Ans. by NTA (2)
+ion R, =—x—x—=-—
+Area of Region R, 7°99 78 .
+1 2x ~a) 2% ~a)
+1 7 1 Sol. S.D = |—=—-| >——_
+Area of Region R, =—= [Vx dx == ° n n
+25 6
+Now area of shaded region in first quadrant
+= Area of AOAB - R, - Ry 2
+_ ae
+-5-(3}-(2) _5 Vn =)
+2 \o) \8) 24
+4{5)_5 {Given D(x, ~a)=n D(x, -a) =na}
+‘ = — |j=— i=l i=l
+So required area m4) 6
+so option (4) is correct. =va-1
+7. Out of 11 consecutive natural numbers if three | 9- Let L, be a tangent to the parabola
+numbers are selected at random (without y* = 4(x + 1) and L, be a tangent to the parabola
+repetition), then the probability that they are in y? = 8(x + 2) such that L; and L, intersect at
+A.P. with positive common difference, is : right angles. Then L, and L, meet on the straight
+15 5 5 10 lins:2
+Op Pm O38 Mo (I)x+3=0 (2) x + 2y =0
+Official Ans. by NTA (3) (3) 2x + 1=0 (4)x+2=0
+Sol. Out of 11 consecutive natural numbers either Official Ans. by NTA (1)
+6 even and 5 odd numbers or 5 even and 6 | Sol. y2 =4(x + 1)
+odd numbers ;
+when 3 numbers are selected at random then equation of tangent y = m(x + 1) +—
+total cases = !1C, mn,
+Since these 3 numbers are in A.P. Let no's are 1
+a,b,c y So tm
+2b => even number y= 8x +2)
+even + even 7
+a+C> | oad 4 odd equation of tangent y=m'(x+2)+—
+so favourable cases = ®C, + 5C, I
+=15+10=25 y=m'x+2{ mrt)
+m
+P(3 numbers are in A.P. ms ae = since lines intersect at right angles
+C, 165 33 a eel of
+JEE Exam Solution www.esaral.com 3
+’Saral
+~,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss
+1 Sol. f(x + y) = f(x). fY)
+Now y=mx+m+— _...(1) »
+m
+Dif (x)=2 where x,y € N
+x ' 1 I
+y=m x+2{ m ) fC) + fQ2) + f@B) +... © = 2 ...(1) (Given)
+i i Now for f(2) putx=y =1
+yo—hx+2(—Z—m) f2 = fa +1) = fd). fF) = Fy?
+£3) = f2+ 1 = f2). FD = (FC)
+y —— -2{ m +4) (2) Now put these values in equation (1)
+in a fC) + (fC)? + [FCP + «..20 = 2]
+From equation (1) and (2)
+fl),
+1 41 1 oA =
+mtm+ 2-2 x-a{m+ 1-#(1)
+nm m m
+2
+> fj=Hrz
+[m+t}xra{m+t)=0 ( ) 3
+m m ,
+: = 2.)
+“X+3=0 Now #(2)-(2)
+10. The negation of the Boolean expression
+pv (~paq) is equivalent to : #(4) {2}
+() ~pv~q (2) ~Ppv4q
+(3) ~pA~q (4) pAa~q (2)
+Official Ans. by NTA (3 4) (3) 4
+® 6) then the value of #(4) mere =—
+Sol. Negation of ¢v(~paq) f(2) 3 9
+3
+pv(~paq) = (pv~p)A(pyvaq) 12. The general solution of the differential equation
+=(T)(pva) (istry? rey? +xy=0 is :
+X
+=(pva)
+. . (where C is a constant of integration)
+now negation of (pv q) is
+= 1 V1+x? +1
+~(pvq)=~ pa~q Jity? +V1l4+x? =—log, | ZL Jac
+(1) 2 Vl+x?-1
+11. If f(x +y) = f(x) fly) and DF (x)=2.x,y EN, iat
+“ (2) tty? —Viex =1iog, [ye
+where N is the set of all natural numbers, then Z Vl+x° -1
+F(4) ps1, (vi+x?-1
+the value of 1S Vity? +V1+x? =—log,| ——— |+C
+f(2) (3) 2 Vl+x° +1
+1 4 1 2 re)
+() > Gh = (3) = (4) > fay view <2 l+x_-1
+y +x° =—log, +C
+° ° ° ° a 2 | axe 41
+Official Ans. by NTA (2)
+Official Ans. by NTA (1)
+JEE Exam Solution www.esaral.com 4
+’Saral
+~,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss kad
+dy Sol. For point A
+2 2 2.2 Gy _
+Sol Vlt+x’ t+y°+x’y tag 0 2/3—k (2,23)
+tan 60° = ———_— A 60°
+dy 2-1 Oe
+=> f(1+x) (l+y?)+xy—=0
+( y( y’) Yoox 3 =2V3-k a 0°
+CN
+Vise ity =o * k=V3
+X
+so point A(1,V3) x=l
+5 i ydy --(" +x° x 1 Now slope of line AB is mag = tan120°
+Visys mm =-V3
+My, =—V3
+Now put | +x? = u? and 1 + y? = v? Now equation of line AB is
+2xdx = 2udu and 2ydy = 2vdv y- V3 =-V3(x-1)
+=> xdx = udu and ydy = vdv
+substitude these values in equation (1) V3x + y = 23
+waite nisin Now satisfy options
+a = “la 14. Let a,b,c,d and p be any non zero distinct real
+5 ace numbers such that (a2 + b? + c?)p2 — 2(ab + be
+= fav =- [au + cd)p + (b? + c2 + d2) = 0. Then :
+we
+(1) a,c,p are in G.P. (2) a,c,p are in A.P.
+ye ff +t (3) a,b,c,d are in G.P. (4) a,b,c,d are in ALP.
+wl Official Ans. by NTA (3)
+I u—1 Sol. (a2 + b? + c*)p? + 2(ab + be + cd)p + b? + c2 + d?
+=>v=-u-——log,;—_|+c =0
+2 utl
+=> (a’p? + 2abp + b2) + (b2p2 + 2bep + c?) +
+— 4 eo” a4 (c2p? + 2cdp + d?) = 0
+= Vl+y? =—v1+x" poe => (ab + b)? + (bp +c)? + (cp + d)2 =0
+This is possible only when
+i oi ap + b=0 and bp+c=0 andcp+d=0
+=> VJl+y? +V14+x? = og. Vee +c
+2 V1+x7?-1 pe Fal
+a b c
+13. A ray of light coming from the point (2,2v3) bic d
+or —=—=—
+a be
+is incident at an angle 30° on the line x=l at the y a hod ane in GE
+point A. The ray gets reflected on the line
+_ _ayi : 1 1 |
+BS 1 and meets x-axis at the aan B. Then, the 15. If l= fax)” dx and I, = ie -x°)" de
+line AB passes through the point: ; 4
+1 such that I, = al, then a equals to
+(1) (3- (2) (3,-v3)
+(1) 5050 (2) 5050
+5051 5049
+v3
+3) ue (4) (4.-V3) gy 5049 4) 5051
+5050 5050
+Official Ans. by NTA (2) Official Ans. by NTA (1)
+JEE Exam Solution www.esaral.com 5
+’Saral
+~,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss
+f(t )- F(t)
+1, = [(1-x”) "a — f(y)" AG) WAT =2at +b
+Sol. Li Sl x") dx and I, = JC x?) dx Sol. tt
+and I, = Al, a(t; —t;)+b(t, -t
+ale =H) 4) oti) + b(t D pated
+I _' 1 50 \!01 t,-t
+=I ~* ) a > a(t, +t) +b=2at+b
+t,+t
+' Fe 100 => t= *
+I, = JQ =x) dx 2
+~ § 17. The region represented by
+{z=x+iy €C: lzl — Re(z) < 1} is also given
+1 - Mss 50 \100 by the inequality :
+I, = |(1-x )dx = [x (1-x ) dx ()y2>x4+1 (2) y2> 2x + 1)
+0 0
+1
+(3) y2<x+ = (4) y2<2l x42
+I, =I - fx x” (1-x°)"" dx : 7
+ew we Official Ans. by NTA (4)
+e Sol. z=x+iy
+Now apply IBP Izl — ke(z) < 1
+" 59 100 d(x) d(x 4 50 \! => af Xe +y? -x<l
+I, -t.-|xf (1-2 ) ax FOC), (AOS) (I-x ) |
+yx ty <1
+Let (1 — x%) =t qe Se
+—50x49dx = dt = xy <1 oes"
+1o1 |X! lol = y <$2x+1
+het, -|x 2S -(-2) he ;
+eso} 101 sk 50) 101 =y? <2{x+3]
+x=0 2,
+11 1 18. Ifo and £ be two roots of the equation
+I, =], -0-—.__ L, =],-zeL x? — 64x + 256 = 0.
+. 50 101 ~ 5050 ;
+1 5051 [s J (2 J
+Then the value of | >| +/—z] is
+I, +——-I|, =I, > ——L=l 5 5
+"50507 | 50507 | aye
+(1) 1 (2) 3
+© gel (3) 4 (4) 2
+” 5051 Official Ans. by NTA (4)
+Sol. x2 — 64x + 256=0
+I _ 3050 | a+ B = 64, a8 = 256
+> 5051 | 3 \l8 3 \18
+a B
+.IL=al [= (8)
+16. The position of a moving car at time t is given
+3/8 3/8
+by f(t) = at? + bt +c, t > 0, where a, b and c oer
+are real numbers greater than 1. Then the B -
+average speed of the car over the time interval _ a+B
+: : ; 7 NS8
+[t,,t,] is attained at the point : (ap)
+(1) a(t, - t:) +b (2) (ty - t))/2 64
+(3) 2a(t; + t,) +b (4) (ty + t,)/2 7 (256)""
+Official Ans. by NTA (4) =2
+JEE Exam Solution www.esaral.com 6
+’Saral
+&,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss
+19. The shortest distance between the lines | 20. Let mand M be respectively the minimum and
+maximum values of
+x-l y+l z
+—_ = =7 andx+y+z+1=0,
+0 a cos’x l+sin*?x  sin2x
+Ix -yt+z4+3=Ois: l+cos’x sin’ x sin 2x Then the
+1 I 1 cos’ x sin’x 1+sin2x
+N= 2) 1 3) 4)
+(1) 2 2) @) V2 oe V3 ordered pair (m,M) is equal to
+Official Ans. by NTA (4) (1) (-3,-1) (2) (-4,-1)
+Sol. Line of intersection of planes (3) (1,3) (4) (-3,3)
+xty+z+1=0 (1) .
+ony +243 =0 2) Official Ans. by NTA (1)
+eh tal i -6 cos x l1+sin?x  sin2x
+l+cos’x  sin’x sin 2x
+27-4 Sol.
+x= (3) cos’ x sin? x 1+sin2x
+put in equaiton (1) R, > R, - Ry, R; > R,- R;
+z=-3y+1 (4)
+from (3) and (4) -l1 1 0
+3Bx+4 ay +1 = 1 0 -1
+ij ytisz cos x sin’x 1+sin2x
+_(_4 1 =-1(sin? x)—1(1+sin2x +cos’ x
+x ( a (sin*x)—1(
+2 1 4 =-sin2x -2
+~3 "3 m=-3,M=-l
+now shortest distance between skew lines 21. Let AD and BC be two vertical poles at A and
+x-1 ytl z B respectively on a horizontal ground. If
+0 -1 1 AD = 8 m, BC = 11 mand AB = 10 m; then
+4 1 the distance (in meters) of a point M on AB
+x-(-$) v-(3) z~0 from the point A such that MD? + MC? is
+> 1 4 minimum is_.
+3 3 Official Ans. by NTA (5.00)
+. . C(10,11)
+sp (b-a).(exd)
+PT Eexd ot
+Al
+where 4—(1,—1,0) 8
+_ 41 ; Sol.
+(373? A(0,0) M(h,0) B(10,0)
+mm >
+¢ =(0,-1,1) 10
+(MD)? + (MC)? = h? + 64 + (h—- 10)? + 121
+i-(-7 ul ' = 2h? — 20h + 64 + 100 + 121
+3. 3 = 2(h? — 10h) + 285
+1 = 2(h — 5)? + 235
+= &D=" it is minimum if h = 5
+JEE Exam Solution www.esaral.com 7
+’Saral
+~,
+e a fa JEE | NEET | Clas 8 - 10 Download eSaral APP_ B
+22. The angle of elevation of the top of a hill from | 94, Jf a and j are unit vectors, then the greatest
+a point on the horizontal plane passing through
+the foot of the hill is found to be 45°. After value of V3|a+b]+|a-B] is _.
+walking a distance of 80 meters towards the top, Official Ans. by NTA (4.00)
+up a slope inclined at an angle of 30° to the . a
+horizontal plane, the angle of elevation of the Sol. v3ii +p +[i-b
+top of the hill becomes 75°. Then the height of -/3 ( 2+ 2cos®) +2 —2c080
+the hill (in meters) is_.
+Official Ans. by NTA (80.00) -J6 (vi +0030) +/2 (vi = 00s 0)
+0 0
+=2y3|cos—| +2|sin—
+Zh a ie
+NS 2 2
+<,}[2V3} +(2) =4
+a ae —_
+aw
+——
+et Tat ae 25. Let f : R > R be defined as
+s_ 4
+tan?" = +40 —40V3 i
+x sin( +} 45%" , x<0
+243 | h x
+~ a f(x)= 0 , x=0
+: i+ a 40/3 ( ) I . The value
+= 2h +80-80V3 + V3h +40V3 -120=h x oos( + 4a » X20
+= h(V3 +1)=40 +403
+= hs of 4 for which f"(0) exists, is _.
+.. Height of hill = 40 + 40 = 80m Official Ans. by NTA (5.00)
+23. Set A has m elements and Set B has n elements. 5 . Ll 5x?
+=X, —olls i
+If the total number of subsets of A is 112 more a Xx * ne
+than the total number of subsets of B, then the f(x) =0 ifx=0
+value of m.n is _. 5 1 5
+Official Ans. by NTA (28.00) f(x)=x eon Ax ifx> 0
+Sol. 2™— 22 = 112 LHD of f'(x) at x = 0 is 10
+m=7,n=4 RHD of f'(x) at x = 0 is 2A
+(27 — 24 = 112) if f"(0) exists then
+mxn=7x4=28 20 = 10
+=>A=5
+JEE Exam Solution www.esaral.com 8
+

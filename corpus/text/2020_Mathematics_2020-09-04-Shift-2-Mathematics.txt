@@ -1,0 +1,332 @@
+’Saral
+&, .
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP_ B
+FINAL JEE-MAIN EXAMINATION - SEPTEMBER, 2020
+Held On Firday, 4 September 2020
+TIME : 3: 00 PM to 6 : 00 PM
+50 n
+7 2. Let UX, =UY, =T, where each X; contains 10
+tan™ x,|x|<1 i=l isl
+1. The function f(x) = I is : elements and each Y; contains 5 elements. If
+5 xl Dlx bl each element of the set T is an element of
+exactly 20 of sets X;'s and exactly 6 of sets Y;'s,
+(1) continuous on R-{1} and differentiable on then n is equal to :
+R - {-l, 1}. (1) 45 (2) 15
+(2) both continuous and differentiable on (3) 50 (4) 30
+R — {-l}. Official Ans. by NTA (4)
+(3) continuous on R — {-1} and differentiable Kn
+on R — {-1, 1}. Sol. n(X;) = 10. UX, =T,> n(T) = 500
+(4) i. and differentiable on each Ambar of T belongs ta exaarly 20
+‘ 500
+Official Ans. by NTA (1) elements of X; > 20 = 25 distinct elements
+* + tan x x €(-00,-1]U[1,<0) so =a = 25 >n=30
+4 > > > 6
+eal f(x)= _(x I 1) x e(-1,0] 3. Let A 4 ‘ be in R. If a and f are the roots of
+2 the equation, x? — x + 2A = 0 and a and y are
+x-l x <(0 1) the roots of the equation, 3x2-10x+27A = 0,
+2 > 2
+then fy is equal to :
+for continuity at x = —1
+(1) 36 (2) 27
+~
+L.H.L. = a 47° (3) 9 (4) 18
+RHL.=0 ratiata Ans. , NTA (4)
+so, continuous at x = -1 Sol. a+ B= 1, of = 20
+for continuity at x = 1 10 27h
+LHL. = 0 ergs OPE ge
+RHL =< 24ta2 7
+ms Ag 2 y¥-B= 3;
+so, not continuous at x = | 5
+: ee __ 9, 9 2
+For differentiability at x = -1 ae oye =B=-xi sy=3
+1 1 B 2 2° 3 3
+LED. = 74-5 Be seat
+1 2 3
+R.H.D. = 5 9 7 2
+“thoccee <B=7=>B=>
+so, non differentiable at x = —1 2 3 3
+. 1
+JEE Exam Solution www.esaral.com
+’Saral
+~,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss
+> 4 Sol. a, =a, + (n—- 1d
+a=1-3=3 => 300=1+(Mm-1)d
+=> (n- 1)d = 299 = 13 x 23
+n= an since, n € [15, 50]
+9 9 -. n= 24 andd = 13
+4 ay4 = Ag = 1 + 19 x 13 = 248
+By 3°9 => a4 = 248
+aT" s_, = +248} = 2490
+9 n4 — 2 ~
+4. The solution of the differential equation | 6 The distance of the point (1, — 2, 3) from the
+plane x—y+z = 5 measured parallel to the line
+dy y+3K_ gg igs
+dx log.(y +3x) x_Y_ _
+23 6 °
+(where C is a constant of integration.)
+(1) x-2 log.(y+3x)=C 1 7
+© 1) 7 2) 1 3) 5 4) =
+(2) x-log,(y+3x)=C (1) 2) @) 7 4) 5
+1 Official Ans. by NTA (2)
+(3) x- 5 (log.(y+3x))* = C
+2 . j x _ yY_Z
+Sol. equation of line parallel to —=+=— passes
+1 2 3 -6
+(4) y + 3x-5 (log.x)? = C through (1, —2, 3) is
+Official Ans. by NTA (3) x-1_yt2_z-3_.
+Sol. ¢n(y + 3x) = z (let) 2 3 -6
+' d . x=2r+1
+{2 .3)-% Cd) y = 3r -2,
+y +3x \dx dx z=-6r +3
+So 2r+1-3r+2-6r+3=5
+dy (3 yt3x_ . = -7r+1=0
+dx” n(y+3x) — (8iven)
+1
+1 7
+ie 9 = 15
+2 Sos YS Se zee
+>zdz=dx> yaxte a y a
+.- (9. 11) 15)"
+1 Distance is = 1) (2-4) 3-8)
+— zn +34) = x4+C (? ‘ 7 * 7
+1 2 2 2
+> x-5 (inly +3 NP =C = G -(2) +(5)
+7 7 7
+5. Let aj, a)..., a, be a given A.P. whose common
+difference is an integer and S, = a, + a) + ..4+a,. = L [449436
+If a, = 1, a, = 300 and 15 <n < 50, then the a
+ordered pair (S,_4.4, 4) is equal to : _ 1 49 =1
+(1) (2480, 249) (2) (2490, 249) 7
+(3) (2490, 248) (4) (2480, 248)
+Official Ans. by NTA (3)
+. 2
+JEE Exam Solution www.esaral.com
+’Saral
+&,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss
+7. Let f : (0, ©) — (0, ©) be a differentiable >pah
+function such that f(1) = e and 9
+For A = > &p=5,A,=A,=0
+2.2. De
+tee Eg Now check option 24 + w= 14
+t—x 9. The minimum value of 2sinx + 2c0sx jg :-
+If f(x) = 1, then x is equal to : i
+t—-
+1 1 (1) 2 v2 (2) qi?
+(1) 2e (2) 2 (3) e (4) — \
+° ° 1-2 “a
+Official Ans. by NTA (4) (3) 2 (4) 2
+Official Ans. by NTA (1)
+2¢2 2p2. nq
+Sal. Le Lime cet Sol. Usnign AM > GM
+t>x t-x
+ae a 2 sinx 7 cosx
+using L.H. rule > — oe 2
+. 2tf? (x) _ x’ -2f '(t).£(t) sinx+cosx
+L = o_o => gens a py eosx > > { 2 }
+=> L= 2xf(x) (f(x) — x f(x)) = 0 (given) ell
+. sinx cosx )__ n2
+F'oodx pdx => min(2"* +2°*)=2
+= faxes Fas a P
+10. [ * tan? x -sin? 3x(2sec’ x -sin® 3x + 3tan x-sin6x)dx
+=> fn If(x)l = én xl + C M%
+. f) =e, x > 0, f(x) > 0 equal to ;
+1
+=> f(x) = ex, aS |e = 1 9 my at 3 _t 4) 2
+| fee Gay OE
+8. If the system of equations .
+Official Ans. by NTA (3)
+X+y+z=2
+nf3
+2x+4y-z=6 Sol. I= fe tan’ x-sec’ x-sin* 3x) + (3tan4x -sin33x -cos3x))dx
+3x +2y+Az=u a
+has infinitely many solutions, then : 1¢ . 4 4
+(3) 2. += 14 (4)A + 2u = 14 se 4yn/3
+Official Ans. by NTA (3) => T= ((sin3x)"(tan x)")776
+Sol. For infinite solutions 1
+= = = = as
+A=A,=A,=A, =0 = 18
+1 1 1 11. The circle passing through the intersection of
+NowA=0 >) 4 -l/=0 the circles, x2 +y2— 6x = 0 and x? + y?- 4y =0,
+3 2 2X having its centre on the line, 2x — 3y + 12 = 0,
+also passes through the point :
+ae tie = (1) (1, -3) (2) I, 3)
+= (3) C3, 1) (4) (-3, 6)
+> 1 1 Official Ans. by NTA (4)
+A 64 1 0 Sol. Let S be the circle pasing through point of
+0 “oy intersection of S, & S5
+_—  S=S8,+AS,=0
+2 => S: (x2 + y?— 6x) + A (x2 + y? — 4y) =0
+; 3
+JEE Exam Solution www.esaral.com
+’Saral
+~,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss kad
+6 An 14. Ina game two players A and B take turns in
+=>S: x+y (2 ){( 4) ¥=0..(1) throwing a pair of fair dice starting with
+player A and total of scores on the two dice, in
+Centre (= aoe ies on each throw is noted. A wins the game if he
+Tra +A throws a total of 6 before B throws a total of
+2x ~ ty re 9 > r= 5 — 7 and B wins the game if he throws a total of
+put in > S 1X6 + yo + ox - OY = .
+Now check options point (-3, 6) 7 before A throws a total of six The game stops
+lies on §. as soon as either of the players wins. The
+12. The angle of elevation of a cloud C from a point probability of A winning the game is :
+P, 200 m above a still lake is 30°. If the angle 31 5
+of depression of the image of C in the lake from () 61 (2) 6
+the point P is 60°, then PC (in m) is equal to : 5 30
+(1) 400 (2) 400 V3 GO 3 4 er
+Official Ans. by NTA (1) 1 5
+Sol. Let PA = x . Bol, PO) =a Pk?) = og
+For AAPC P al pas P(A) = W + FEW + FFFFW + .....
+J
+AC = = 200 K 200 10s 31 A (2) (2) i
+= —+—x—x—4+]—) | —] +...
+“ee : Ss 6 6 36 6 \6/ \36) 6
+AC! = AB + BC!
+AC! = AB + BC I
+x Cc! = 6 _ 36
+i = a =
+AC! = 400 + B ,- b> 61
+216
+From AC!PA : AC! = ./3 PA an ;
+15. Let x = 4 be a directrix to an ellipse whose
+4 [00 H +] = ¥3x = x =(200)(V3) ;
+5 centre is at the origin and its eccentricity is ~
+Xx
+from A APC : PC = WB => PC = 400
+3 If P C1, B), B > O is a point on this ellipse, then
+13. If a and b are real numbers such that the equation of the normal to it at P is :-
+. 1) 7x -4y=1 (2) 4x - 2y = 1
+~1+iv3 (
+@ + af =a + bo, where a = ——>——, then (3) 4x — 3y =2 (4) 8x — 2y =5
+Official Ans. by NTA (2)
+a + b is equal to: 5 5
+: xy
+(1) 57 (2) 33 (3) 24 (4) 9 Sol. Ellipse : zip
+Official Ans. by NTA (4) a
+So. = a= (o3 = 1) tersteie: + oo ae Placa i
+= (2+0)=a+bo cians + Gi &e= 5
+=> 244423 +4 6.2703 + 4.2. @ + wf >a=2 & =a? (1-2) =3
+=a+bo . :
+=> 16+ 320+ 240°+8+o=atbo -> Ellipse is ~-+2-=1
+=> 244+ 240+ 3m=a+t bo 4 3
+=> 240+ 330=a+ bo 3
+=> a=0,b=9 pis (13]
+; 4
+JEE Exam Solution www.esaral.com
+7
+“e S a fa | JEE | NEET | Clas 8 - 10 Download eSaral APP Ss
+4x 3y 18. If for some positive integer n, the coefficients
+Normal is : T7373 of three consecutive terms in the binomial
+expansion of (1+x)®*5 are in the ratio
+=> 4x-2y=1 5:10: 14, then the largest coefficient in this
+16. Contrapositive of the statement: expansion is :-
+If a function f is differentiable at a, then it is (1) 792 (2) 252 (3) 462 (4) 330
+also continuous at a’, is :- Official Ans. by NTA (3)
+(1) If a function f is continuous at a, then it is Sol. Letn+5=N
+not differentiable at a. Ne: Ne : Ne = 5:10:14
+(2) If a function f is not continuous at a, then
+2 ds 8 Ne N+l=r
+it is differentiable at a. —% Nr
+(3) If a function f is not continuous at a, then "
+it is not differentiable at a. No, N-r 7
+(4) If a function f is continuous at a, then it is No rtd 5
+differentiable at a. = ra4 N= il
+Official Ans. by NTA (3) => (14x)!
+Sol. p = function is differantiable at a Largest coefficient = !!C, = 462
+q = function is continuous at a 19. If the perpendicular bisector of the line segment
+contrapositive of statement p > q is joining the points P (1, 4) and Q (k, 3) has y-
+~qo>~p intercept equal to —4, then a value of k is :-
+17. The area (in sq. units) of the largest rectangle () Vis (2) 2 G3) Ji4 4) -4
+ABCD whose vertices A and B lie on the x-axis Official Ans. by NTA (4)
+and vertices C and D lie on the parabola,
+y= x? —I below the x-axis, is : Rey
+Os Ore O* wyzz | SH _
+33 33 3 33
+Pd,4)
+Official Ans. by NTA (1)
+Sol. Area (A) = 2t- (1 - t2) Slope = i _ tl
+(O<t<1) I-k
+A = 2t — 28 Equation of L' bisector is
+dA : y +4 =(k-1) (x- 0)
+aa Ct 0) (1,0) >yt+4=x(k-l)
+1,0
+et eh Girt) = F44-SSa-y
+= Ann = [-2)-5 = BK oe 16s k=4-4
+JEE Exam Solution www.esaral.com S
+’Saral
+~,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss kad
+20. Suppose the vectors x,, x, and x, are the
+solutions of the system of linear equations,
+Ax = b when the vector b on the right side is Sol
+ol.
+equal to b,, b, and b,; respectively. If
+xty=2
+1 0 0 1
+X=|1],x, =| 2],x, =] 0],b, =| 0 Let P (3cos8, 3 sin®)
+1 1 1 0 Q (3 cos0, —3 sinO)
+|(3cos68+3sin@)? —4|
+=> ap = am
+2
+0 0
+b, =|2] and b, =| 0}. then the determinant of => ape 5+9sin20 <7
+0 2 2
+23. Let {x} and [x] denote the fractional part of x
+A is equal to :- and the greatest integer < x respectively of a
+: real number x. If [ oddx [Txldx and
+(D5 (2) 4 Oa (4) 2 P 0 do
+Official Ans. by NTA (4) 10(n2 — n), (n € N, n > 1) are three consecutive
+Sol. Ax, = b, terms of a G.P., then n is equal to
+AX, = by Official Ans. by NTA (21)
+Ax = bs n 1 1
+n
+yon (xJdx =n |(xJdx =n |x dx =
+10 oO [1 0 0 Sol. J J J ,
+—, ajli 2 O=)0 2 0 ; ;
+peapos [Ixldx = [x -{x})dx = 2-5
+‘ ; 2 2
+4 —
+=> lAl= 5= 2 wen on
+= =) =—10-n(n—-1) (where n > 1)
+21. A test consists of 6 multiple choice questions, gl 2
+each having 4 alternative answers of which n-1
+only one is correct. The number of ways, in => “Ta >n=21
+which a candidate answers all six questions
+such that exactly four of the answers are | 24- If @=2i+j+2k, then the value of
+correct, 1s , ath Dim a.
+Official Ans. by NTA (135) lix@xi] +[ix@xpl +{kx@xbl is equal
+Sol. Ways = °C, - 14 - 3? to
+= “7 9 Official Ans. by NTA (18)
+= ,
+22. Let PQ be a diameter of the circle x2+y?=9. If Sol. Zla—(aiil
+a and B are the lengths of the perpendiculars = z(I al +(a-i)° -2-i) )
+from P and Q on the straight line, x + y = 2 : ,
+respectively, then the maximum value of af is = 3lal —2(a)
+__ = 2laP
+Official Ans. by NTA (7) => 18
+; 6
+JEE Exam Solution www.esaral.com
+7
+“ec Sa ra | JEE | NEET | Clas 8 - 10 Download eSaral APP_ B
+25. If the variance of the following frequency
+distribution :
+Class : 10-20 20-30 30-40
+Frequency : 2 x 2
+is 50, then x is equal to _____
+Official Ans. by NTA (4)
+Sol. *: Variance is independent of shifting of
+origin
+=> %:15 25 35 or -10 O 10
+f 32 x 2 2 x 2
+=x, f, 3\2
+= Variance (07) = sf
+200 +0 +200
+=> 50= sad {x =0}
+=> 200 + 50x = 200 + 200
+> x=4
+. 7
+JEE Exam Solution www.esaral.com
+

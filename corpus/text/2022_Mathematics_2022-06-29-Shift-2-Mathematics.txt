@@ -1,0 +1,363 @@
+NW
+~e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP B
+FINAL JEE—-MAIN EXAMINATION — JUNE, 2022
+Held On Wednesday 29th June, 2022
+TIME: 3:00 PM to 06:00 PM
+SECTION-A 2 -1 ;
+; 3. Let A= . If B=1- °C, (adjA) + °C,
+1. Let o be a root of the equation 1 + x’ + x’ = 0. 0 2
+On, 2002 3088 djAy — ..—C, (adjA)’, then the ; f all
+Then the value of a" + a” — a” is equal to: eae a SY, a Oe Ru Gt A
+elements of the matrix B is:
+(A) 1 (B) o (A) -5 (B) -6
+(C)l+a (D)1+2a (C) -7 (D) -8
+Official Ans. by NTA (C)
+Official Ans. by NTA (A)
+Ans, (C)
+Ans. (A
+“ Sol B=(I—adjA)’ =| _ af 4 4
+Sol. x'+x°+1=0 yee eT) 6-1) Lo Aa
+>(x+x4+1)(x-x+1)=0 Sum of its all elements = —7.
+; - ae 4. The sum of the infinite series
+=>x=+0,+@ where m= 1” and imaginary.
+1 ey oy is equal to:
+Soa! ne@e™ af44et=l 6 6 6° 64 6° 6° a q "
+2. Let arg (z) represent the principal argument of the (A) 425 (B) 429
+216 216
+complex number z. The, Izl = 3 and arg (z - 1) -
+288 280
+(C) —— OD) ==
+™. 125 125
+arg (z + 1) = — intersect:
+4 Official Ans. by NTA (C)
+(A) Exactly at one point Ans. (C)
+(B) Exactly at two points Sol. S=1+ 3 , 12 Re 22 35 bi
+6 6 6 6°
+(C) Nowhere 5 15 12 2
+. Se . >= 7 og bee
+(D) At infinitely many points. 6 6 6 6 6
+Official Ans. by NTA (C) i —_
+on subtraction
+Ants (G) 5 4 7 10 13
+Sel+ot+statate.
+6 6 6 6 6
+3 4 7 10 13
+—S= It+atatatate.
+Sol. 36 6 6 6 6
+Izl=3 .
+on subtraction
+25 3.3 3 8
+—Salt+tttaotot..=sz
+36 6 6 6 5
+5-288
+125
+JEE Exam Solution www.esaral.com 1
+NU,
+~e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP B
+x? —1)sin? (2x
+5. The value of lim (a —Tjaa is equal to: Sol. f(x)=| 1+ feat x— frat
+xol_ x" —2x" +2x-1 0 0
+a) rm f(x) = Ax —B wf)
+(A) - (B) 3
+2 A=1+ ff(odt=1+ [(At-B)dt
+(C) 2 (D) 0 0
+Official Ans. by NTA (D) = A=2(1-B) (ii)
+Ans. (D 1.
+®) Also B= ftf(Odt= [(At —Btydt
+2 _ 1p? “i _ 2 0 0
+Sol. lim ts Deis = _ in( 22) ) een 5
+(DED m1 —x) A=3B uli
+6. Let f:R-—R_ be a function defined by
+From (2), (3)
+Kix) = (x-3)" (x-5)", n,, n, € N. The, which of
+- a4 poe
+the following is NOT true? 13° AB
+(A) For n, = 3, n, = 4, there exists a € (3,5) where so f(6) = 8
+fattains local maxima. °
+8. If f[ V2x -V2x—x? Jax é
+(B) For n, = 4, n, = 3, there exists a € (3,5) where / ‘
+attains local manima. I a 2 2
+en ye ao = a
+(C) For n, =3, n, =5, there exists a € (3,5) where f it ry 5 Jove fe 2 joven
+attains local maxima. 1
+2
+(D) For n, = 4, n, = 6, there exists a € (3,5) where (A) flr vi-y Jay
+0
+f attains local maxima. un ¥
+Official Ans. by NTA (C) (B) {=- viv: 4 ay
+Ans. (C) °
+1
+2
+Sol. f'(x)=(x-3)""(x-5)"(n, ng a J © it AiG Jay
+Nn, + n, 0
+Option (3) is incorrect since 1 y?
+2
+for n, = 3,n,=5 (D) [ey «fy
+0
+f(x) = 8(x — 3)°(x —5)' [5 -2 Official Ans. by NTA (C)
+- 30 Ans. (C)
+minima at x a. rn
+Sol. LHS= {{V2x -V2x-x7 Jax =5-2
+7. Let f be a real valued continuous function on [0,1] Fs 3 2
+i 1 2
+and f(x)=x+ [o —t)f(t)dt. Then which of the RHS- fi- f\-y? ay + {2 hy 4]
+9 0 1
+following points (x,y) lies on the curve y = f(x)? 5 ok
+I+—-—
+(A) (2, 4) (B) C1, 2) 3 4
+(C) (4, 17) (D) ©, 8) So.1<1 tH, Ji*)a
+Official Ans. by NTA (D) ee i ~viTy y
+0
+Ans. (4)
+JEE Exam Solution www.esaral.com 2
+NW
+~e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP B
+9. If y = y (x) is the solution of the differential | 11. Let a triangle ABC be inscribed in the circle x° —
+. dy
+2x 2\ex — =
+equation (1 +e") +2(1+y" Je =Oand y(0)= 0, V2(x+y)+y? =Osuch that ZBAC = 7. IF the
+2
+then oly (9) +(y(log, ¥3)) jis ali length of side AB is V2 , then the area of the
+(A) 2 By <2 AABC is equal to:
+(C)4 (D) -1
+(A) (V2 +V6)/3 (B) (v6 + V3)/2
+Official Ans. by NTA (C)
+Ans. (C) (©) (3+V3)/4 (D) (V6 +2V3)/4
+Sol dy . e* men ot Official Ans. by NTA (Dropped)
+. l+y? 14+e2 Ans. (Dropped)
+on integration Sol. Radius of given circle is 1.
+a yates te? <0 BC = diameter = 2, AB =/2
+“ y(0) =0 AC =\BC? - AB? = y2
+T _ Vet
+so, C= => tan! y + 2tan ‘e =F ABC =5 AB.AC=1
+d
+from eq.(i), () ==] A
+dx x=0
+| C
+arg y(In 3) =-—— B
+V3
+6| y') +(y(in V3)" | = 6-14 ;| a
+3 e Let 22 = Vt _2+3 lie on the vl
+10. Let P : y’ = 4ax, a > 0 be a parabola with focus . : aN S.-i Eiirath SaTea(owomeenyae «= Sigs ot
+S.Let the tangents to the parabola P make an angle z = 5, for some p, qéR. The shortest distance of
+of : with the line y = 3x + 5 touch the parabola P the plane from the origin is:
+3 5
+' A) ,/— B) ,/——
+at A and B. Then the value of a for which A,B and (A) 109 (B) 142
+S are collinear is:
+1
+I 71 142
+eI aly C2) ay om Official Ans. by NTA (B)
+Official Ans. by NTA (D) Ans. (B)
+Ans. (D)
+nt Sol. (2, -1, —3) satisfy the given plane.
+Sol. Lines making angle — with y =3x+5 .
+4 So 2p+q=8 wee (A)
+Bane eS a ee, Also given line is perpendicular to normal plane so
+Which are perpendicular to each-other so, A, S, B 3p +2q-1=0 on OD
+are collinear for all a > 0.
+=> p=15,q=-22
+A Eq. of plane 15x — 22y +z-5=0
+; its distance from origin B =
+i s dis igin =—=——= = ,/—_~
+5 Vio V142
+JEE Exam Solution www.esaral.com 3
+NW =
+~e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP B
+13. The distance of the origin from the centroid of the | 15. | Let A, B, C be three points whose position vectors
+triangle whose two sides have the equations fespectively ate:
+> A A A
+x — 2y + 1 = 0 and 2x — y — 1 = 0 and whose a=i+4j+3k
+orthocenter is a is: b=2iro] koe
+3 3 5
+c =3i-2j+5k
+A) v2 B) 2
+A) ®) If a is the smallest positive integer for which
+C) 2V2 D)4 ct oh =f
+(G} v2 ) a,b,c are non-collinear, then the length of the
+Official Ans. by NTA (C) median, in AABC, through A is:
+Ans. (C
+Sok AB=x-2y+1=0
+69 66
+AC=2x-y-1=0 (C) “al (D) oa
+So ACL, 1) Official Ans. by NTA (A)
+Ans. (A
+Altitude from B is BH=x + 2y—7=0 >B @, 2) (4)
+= ~ae. 1 a&—Ael
+Altimde from Cis CH= 2m + y—7 SM (2; 3) | Ok SBA eee
+Centroid of AABC =E(2 2) OE = 2/2 a,b,¢ are non-collinear for a = 2 (smallest
+. . . positive integer)
+14. Let Q be the mirror image of the point P(1, 2, 1)
+‘ : 5 9
+with respect to the plane x + 2y + 2z = 16. Let T be Mid-point of BC = M( 3.0.5.
+a plane passing through the point Q and contains
+9 9 82
+- AM = 4 +16+ 4 =—
+the line r=-k+2(i+j+2k),2€R. Then, which :
+16. The probability that a relation R from {x,y} to
+of the following points lies on T? . : of
+{x,y} is both symmetric and transitive, is equal to:
+(A) 2, 1, 0) (B) (1, 2, 1) 5 ‘5
+(A) — (B) —
+(C) C1, 2, 2) (D) (1, 3, 2) 6 6
+11 13
+Official Ans. by NTA (B) (©) 16 (D) 16
+Official Ans. by NTA (A)
+Ans. (B)
+; Ans. (A)
+Sol. Image of PC, 2, 1) inx + 2y +2z-16=0
+ig given by O(4, 8, 7) Sol. Total no. of relations = 2™™ = 16
+x y z4l Fav. relation = >, {(x, x)}, {(y, y)}, (& IY, y)}
+oe tat & Oe ae {(x, x), (yy), (& yy, X)}
+1 1 2
+5
+Prob. = —
+= 2x —z=1 so B(1, 2, 1) lies onit. we 16
+JEE Exam Solution www.esaral.com 4
+NW
+~e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP B
+17. The number of values of ae N such that the | 19. Negation of the Boolean statement
+variance of 3, 7, 12 a, 43 — ais a natural number is: (pvq)=> ((~ r) Ww p) is equivalent to:
+(A) 0 (B) 2
+(C5 (D) infinite (A) pA(~q)ar (B) (~p)A(~q)ar
+Official Ans. by NTA (A) (C) (~ p) AqAr (D) pAqa (~ r)
+Ans. (A)
+Official Ans. by NTA (C)
+Sol. Mean =13
+2 2 Ans. (C)
+Vari _9+49+144+a° +(43—a)° 12 eN
+arrance = 5 “ies Sok Pyvq>(~rvp)
+2a’ -at+l =~(pvq)v(~rvp)
+=>——eN
+5 =(~ pA~q) Vv (pv ~r)
+=> 2a°— a+ 1-—5n=0 must have solution as =[~pvp)A(~qvp)]v~r
+natural numbers =[~qvp)v~r
+its D = 40n —7 always has 3 at unit place Its negation is ~pAqar
+=D can't be perfect square 20. Let n>5 be an integer. If 9" - 8n- 1 = 64 a and
+So, a can't be integer.
+6"—5n-1 = 25 B, then o — B is equal to:
+18. From the base of a pole of height 20 meter, the ,
+angle of elevation of the top of a tower is 60°. The 2 ie) aes 8 5 tet CB" - 3°)
+pole subtends an angle 30° at the top of the tower. (B) 1 +°C, (8-5) +"C, (8 -5') +...+"C, (8° - 5")
+Then the height of the tower is: (C) "C, (8-5) +"C, (8° -5°) +...+°C, (8°* = 5"")
+(A) 153 (B) 203 (D) "C, 8-5) +°C, (8-5) +.4°C, 8-5")
+Official Ans. by NTA (4) Ans. (C)
+Ans. (4 "_8n—
+4 Sol. g = A HNC, HOB HC BT +.
+So. PT=—_=AB
+v3 B="C,+'C5+'C,5'+....
+AB =f option (3) will be the answer.
+h-20
+ECTION-B
+h = 3(h—- 20) ee
+h = 30 7 a ar aa Por 4 ow i
+1. = Let a=i-2j+3k,b=i+j+kand c be a vector
+A > > 5 > 3S
+sr" such that &s(¢)= Gan b.c =5. Then, the
+h
+A B 2S
+value of 3} c.a |is equal to 7
+20
+J 60° ‘
+P T Official Ans. by NTA (10)
+Ans. (Bonus)
+JEE Exam Solution www.esaral.com 5
+NU =
+~e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP B
+Sol. a+bxe=0 4. The number of solutions of the equation sin x =
+axb+lbP €—Sb=0 cos’ x in the interval (0,10) is__.
+1 Official Ans. by NTA (4)
+It gives C= 3 101 + 3)+ 2k) Aung. (4)
+so 3a.c =10
+But it does not satisfy a +bxé=0. Sol. sin’x + sinx-1 = 0
+This question has data error. a -14J5 _ ave
+Alternate (Explanation) : ~ 5 7
+According to given a&b Onily-4-roots
+ab =1-24+3=2 ....(i)
+but given equation 3s For real numbers a,b (a > b > 0), let
+a=—(bxé) ; t
+= es om 2 2 ed
+=> 4b = 4-b =0 Area (sy) +y <a and 2421] 0%
+which contradicts. .
+2s Let y = y(x), x > 1, be the solution of the and
+differential 1) Va axy =, with x oy
+ifferential equation (x — aU >" er (x,y):x? +y > band=> +55 <1 — Sr
+a
+4 * 4] Then the value of (a—b)’ is equal to__.
+y(2) = pe If y3)= + then the value of (a q ~~
+Ze Be Official Ans. by NTA (12)
+a + B is equal to ' Ans. (12)
+Official Ans::hy NTA (14) Sol. given ma—mnab = 30 7 and mab—nb’ = 18 x
+Ans. (14) on subtracting, we get (a-b)’ =a’ — 2ab + b’= 12
+Sol. EE ag — 6. Let f and g be twice differentiable even functions
+dx x-l (x-l)°
+1 {1 .
+ye 1 Fa] on (—2, 2) such that 1(4)-0.1($)-0.70)=1
+(x-1)?} 2e* 5
+and g| — |=0, g(1) = 2 Then, the minimum number
+e° +1 4
+y(3) = Bee
+- of solutions of f(x) g"(x) + f\(x)g'(x) = 0 in (-2,2)
+a+Bp=14 is equal to__.
+3. Let 3, 6, 9, 12,... upto 78 terms and 5, 9, 13, 17.... Official Ans. by NTA (4)
+upto 59 terms be two series. Then, the sum of the Ans. (4)
+terms common to both the series is equal to__.
+Sol. Let h(x) = f(x) g'(x) > 5 roots
+Official Ans. by NTA (2223)
+*: f (x) iseven >
+Ans. (2223)
+. 1 1 1 1
+Sol. For series of common terms f}—|j=f) — =f] -~|=f] —|=0
+4 2 2 4
+a=9, d=12, n=19
+' 3 3
+19 g(x) is even > g| — |=g] -— |=0
+S,= gee) +18(12)] = 2223 4 4
+JEE Exam Solution www.esaral.com 6
+NW
+~e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP B
+g'(x) = 0 has minimum one root 0 -a -~ 0
+Sol M= ;M= =-a'l
+h'(x) has at last 4 roots a O 0 -a
+a =f =3) ® e
+7. Let the coefficients of x and x~ in the expansion N = M+ M'+ wu. +M"= [-0? + a a%t... JI
+15
+1 _ 9249
+of | 2x5 at , X > 0, be m and n respectively. If = -q? Eee ry
+J Ilt+a
+r is a positive integer such mn’ = ° C.. 2', then the I-M=(l+q@)1
+value of r is equal to__. (I—-M’)N =-o (a+ 1) =-2
+Official Ans. by NTA (5) a=1
+Ans. (5) 10. Let f(x) and g(x) be two real polynomials of degree
+Sol T.,= Cy'.5c.2" or 2 and 1 respectively. If f(g(x)) = 8x” — 2x, and
+. . g(f(x)) = 4x” + 6x + 1, then the value of f(2) + g(2)
+mam "C42 .
+is ‘
+n=-l
+ean aaell as SC, 5 Official Ans. by NTA (18)
+8. The total number of four digit numbers such that Ans. (18)
+each of the first three digits is divisible by the last | Sol. (g(x) = 8x’ — 2x
+digit, is equal to 5 (f(x) = 4x’ + 6x +1
+Official Ans. by NTA (1086) So, g(x) = 2x -1 g(2) =3
+Ans. (1086) & f(x) = 2x" + 3x +1
+Sol. Let the number is abcd, where a,b,c are divisible f(2)=8+6+1=15
+by d.
+No. of such numbers Ans. 18
+d=1, 9x 10 x 10= 900
+d=2 4x5x5=100
+d=3 3x4x4=48
+d=4 2x3x3=18
+d=5 1x2x2=4
+d=6,7, 8,9 4x4=16
+1086
+0 -a .
+9, Let M= 0 | where o iS a non-zero real
+a
+49 ‘
+number an N= )°M*. If (- M)N = ~2I, then
+k=1
+the positive integral value of a is ,
+Official Ans. by NTA (1)
+Ans. (1)
+JEE Exam Solution www.esaral.com 7
+

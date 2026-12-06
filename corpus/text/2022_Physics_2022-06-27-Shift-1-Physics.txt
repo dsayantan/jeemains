@@ -1,0 +1,409 @@
+NW
+~e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP B
+FINAL JEE—-MAIN EXAMINATION — JUNE, 2022
+Held On Monday 27th June, 2022
+TIME: 9:00 AM to 12:00 PM
+SECTION-A A
+'S
+1. A projectile is launched at an angle ‘a’ with the vv. =
+Sol. RG Ve
+horizontal with a velocity 20 ms! . After 10 s, its
+inclination with horizontal is ‘B’. The value of tanB B vy C
+G
+will be : (g = 10 ms”) .
+(A) tana +5seca (B) tana —5seca V= tand=—=
+RG
+(C) 2tana —5seca (D) 2tana+5seca
+1= Ye Sipe =v,
+Official Ans. by NTA (B) = Vac = "RG
+Ans. (B
+ns. (B) 3. A sliver wire has mass (0.6+0.006)g, radius
+20 m/s “5
+(0.5 ee 0.005) mm and length (4 =e 0.04) cm. The
+Sol. maximum percentage error in the measurement of
+v. =u. =20cosa its density will be :
+(A) 4% (B) 3%
+v, = 20sina -10x10
+. (C) 6% (D) 7%
+v, 20sina—-100 Official Ans. by NTA (A)
+tan 8 = =—___—_
+v, 20cosa Ans. (A)
+=tana-—5seca Sol. M =(0.6+0.006)g
+2. A girl standing on road holds her umbrella at 45° pe (0.5 ip 0.005) nae
+with the vertical to keep the rain away. If she starts
+running without umbrella with a speed of i= (4 * 0.04) cm
+15J2kmh", the rain drops hit her head gam
+V
+vertically. The speed of rain drops with respect to = Ap _ Am . 2dr . Al
+the moving girl is : pom r l
+25 (Volume of cylinder = nr'l)
+(A) 830kmh" (B) pee
+_ 0.006 “ 2x 0.005 m 0.04
+0.6 0.5 4
+(C) ay kmh (D) 25kmh"'
+v2 Ap -2
+100 x — =4x10~ x100
+Official Ans. by NTA (C) P
+Ans. (C) AP 100 = 4%
+p
+JEE Exam Solution www.esaral.com 1
+NW =
+~e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP B
+4. A system of two blocks of masses m = 2 kg and Sol. Ax. = m,Ax, +m,Ax,
+M = 8 kg is placed on a smooth table as shown in “ m, +m,
+figure. The coefficient of static friction between 10x6+30 ( Ax,)
+two blocks is 0.5. The maximum horizontal force F = — 4o..
+that can be applied to the block of mass M so that
+. Ax, =—2cm
+the blocks move together will be :
+Block of mass 30 kg will to move towards 10 kg.
+- 6. A72 Q galvanometer is shunted by a resistance of
+M F 8 ©. The percentage of the total current which
+passes through the galvanometer is :
+(A) 0.1% (B) 10%
+0 0
+(A) 9.8N (B) 39.2 N rg ‘ (D) 0.25%
+Official Ans. by NTA (B
+(C) 49 N (D) 78.4 N ictal Ana NTS (8)
+. Ans. (B)
+Official Ans. by NTA (C)
+. Ans. (C) Sok. S= --
+2k mal
+S05 i
+8kg M 8= 12
+es
+Sol. Ii
+a =0.5g =4.9m/s?
+(4 Jue = 3x6
+For moving together 8
+I to I
+—=105>—~=— %I=—x100=10%
+F iy I 10 I
+Ei ncx = MQ 7. Given below are two statements :
+-10x4.9 Statement I: The law of gravitation holds good
+=49N for any pair of bodies in the universe.
+
+5. Two blocks of masses 10 kg and 30 kg are placed Statement II : The weight of any person becomes
+on the same straight line with coordinates (0, 0) cm zero when the person is at the centre of the earth.
+and (x, 0) cm respectively. The block of 10 kg is In the light of the above statements, choose the
+moved on the same line through a distance of 6 cm correct answer from the options given below.
+towards the other block. The distance through (A) Both statement I and Statement IT are true
+which the block of 30 kg must be moved to keep (B) Both statement I and Statement II are false
+the position of centre of mass of the system (C) Statement I is true but Statement II are false
+unchanged is : (D) Statement I is false but Statement II is true
+(A) 4 cm towards the 10 kg block Omieial sus. by NIA)
+
+(B) 2 cm away from the 10 kg block Ans. (2)
+(C3 ern towards the 10 ka block Sol. ee, ‘ — law so it hold good for any
+(D) 4 cm away from the 10 kg block Pa ESS
+Official Ans. by NTA (C) The value of g at centre is zero.
+Ans. (C) So statement I and Statement II are true.
+JEE Exam Solution www.esaral.com 2
+NW
+“eC Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP_ B
+
+8. What percentage of kinetic energy of a moving | Sol. Susceptibility y =99
+particle is transferred to a stationary particle when “
+it strikes the stationary particle of 5 times its mass? fh, Sm 8 Ly
+(Assume the collision to be head-on elastic Mo
+collision) = My (1+ Z)
+
+(A) 50.0% (B) 66.6% =47x107 [1 + 99 |
+(C) 55.5% (D) 33.3% ~4rx10%
+Official Ans. by NTA (C) 11. The current flowing through an ac circuit is given
+Ans. (C) by
+Sol. Velocity after collision T=5sin (12021) A
+(m, —m, )u, + 2m,u, :
+Vv, = How long will the current take to reach the peak
+m,+m, ‘
+value starting from zero?
+5m-m)0+2m.u,_u 1
+V.= ( 0} =! A) — B) 60
+° m+5m 2 () G08 (B) 60s
+2 1 1
+1 u C) —s D) —~s
+rm“ -0 () 350 0) 540
+%AKE = a a x 100 Official Ans. by NTA (D)
+9 Mo _ Ans. (D)
+2 2 1
+= Uo 109 = 209 55 6% Sol. o= 12h —> ee ec
+9u; 9 , T 60
+
+9. | The velocity of a small ball of mass ‘m’ and cea, | ee 2 hy
+density d,, when dropped in a container filled with o.oo" 240
+glycerine, becomes constant after some time. If the | 1, Mach List-I with List—II:
+density of glycerine is d,, then the viscous force
+acting on the ball, will be : List —I List — II
+
+d, d, (a) | Ultraviolet | (i) Study crystal
+a a rays structure
+(C) mg (4 — 7 (D) mg (2 - 7 (b) | Microwaves | (ii) | Greenhouse
+° ‘ effect
+Official Ans. by NTA (B) Infrared ai) | Stenilizi
+Ans. (B) (c) nfrare (iii) an “
+F.=me—F waves surgica
+7 ao instrument
+mt one-(Got
+1
+d. Choose the correct answer from the options given
+=mg|1-—
+d, below:
+
+10. The susceptibility of a paramagnetic material is 99. (A) (a) — (itd), (b) - (iv), (c) ~ i), (d) ~@
+The permeability of the material in Wb/A-m is : (B) (a) — (iii), (6) — (), (©) ~ (ai), (4) — (iv)
+[Permeability of free space (C) (a) — (iv), (b) — (ati), (©) — (it), (d) — (i)
+
+My =42x10'Wb/ A-m] (D) (a) — (aii), (b) — (iv), (¢) — @), (d) — Gi)
+CA) darsc? (B) 427x107 ne my NTA (A)
+(C) 42x10 (D) 42 x10° ne. 1)
+Official Ans. by NTA (C) Sol. (Fact)
+Ans. (C)
+JEE Exam Solution www.esaral.com 3
+NW =
+~e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP B
+13. An a particle and a carbon 12 atom has same | 15. The displacement of simple harmonic oscillator
+kinetic energy K. The ratio of their de-Broglie after 3 seconds starting from its mean position is
+wavelength (A, ews ) is : equal to half of its amplitude. The time period of
+(A) 1: B (B) B21 harmonic motion is :
+B (A) 6s (B) 8s
+one ‘I (D} Bye (C) 12s (D) 36s
+ial Ans. by NTA (B
+Official Ans. by NTA (B) Official Ans. by NTA (D)
+| Ans. (B)
+; Ans. (D)
+P
+Sol k=—-=>Pa Jim A
+2m Sol. X = Asinoat Pa tas
+Now 1= z A
+P =>— = Asin3o
+1 1 a
+So, Aa—>A a =
+P Vm => sin3o= :
+A, _N3
+cn l >30= a
+14. A force of 1ON acts on a charged particle placed
+between two plates of a charged capacitor. If one = ed a 2a
+plate of capacitor is removed, then the force acting 18 T
+on that particle will be : =. =369
+(ASN (B) ION 16. Anob t ds a stati f
+(©) 20N (D) Zero ‘ no anne moves va s a stationary source o
+Official Ans. by NTA (A) sound with a velocity equal to one-fifth of the
+Ans. (A) velocity of sound. The percentage change in the
+Q -Q frequency will be :
+: E (A) 20% (B) 10%
+‘ae (C) 5% (D) 0%
+_ yo Official Ans. by NTA (A)
+ol.
+Ans. (A)
+Q q2
+F=qE=q|— |=——=l10N v+u
+q if A é A E, Sol. Ty = (*)
+Now, when one plate is removed.
+Q Q wi
+. f=|—" If,
++|4 ° v |?
++] + , 4
+g &
++|+ 6
+0 h==h
+TAG, hoi
+€o % change = “a x100
+F =gE'=-24_=5n ,
+2A€, ==x100 = 20%
+5
+JEE Exam Solution www.esaral.com 4
+NU
+~e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP B
+17. Consider a light ray travelling in air is incident into
+ai : Sol. 13.6( 5-2 ]=102
+a medium of refractive index J2n . The incident ”
+angle is twice that of refracting angle. Then, the n=2
+angle of incidence will be : h
+L, = Or x 1
+1
+(A) sin! (vn) (B) cos™ i
+2 z 2h
+Pon
+(©) sin” (V2n) (D) 2cos (a
+2 h _6.6x10™
+AL=L, -L, -on DD
+Official Ans. by NTA (D) T 2x =
+Ans. (D)
+=1.05x10™ J-—s
+i= 2r
+sinixn, =sinrxn, 19. Identify the correct Logic Gate for the following
+Sol, sinix1= sind xal2n, output (Y) of two inputs A and B.
+sini a: |+ sa: }
+— = v2n A—S | oO:
+sin =
+B : i : : :
+2sin —cos—
+22 on mm | huFhUmuECUT
+sin! PPP PoE GG
+Yo Pa Op
+. Output | ; | :
+L n : : : : : :
+COS — = ,/— : ; ' : : ; :
+_ fe ) A
+—=cos =
+2 2 B Y
+(A)
+i=2cos* {t
+v3) I
+B) B ¥
+18. A hydrogen atom in is ground state absorbs 10.2 (B)
+eV of energy. The angular momentum of electron A
+of the hydrogen atom will increase by the value of B Y
+C
+: (Given, Plank’s constant = 6.6 x 10“ Js) ©)
+(A) 2.10x10™ Js (B) 1.05x10™ Js A
+4 So : YX
+(C) 3.15x10™ Js (D) 4.2x10™* Js (D) G
+Official Ans. by NTA (B) Official Ans. by NTA (B)
+Ans. (B) Ans. (B)
+Sol.
+JEE Exam Solution www.esaral.com 5
+NW
+~e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP B
+Por of 1 fo | 1. In a carnot engine, the temperature of reservoir is
+Fo foo fT 527°C and that of sink is 200 K. If the workdone
+oOo | Tt | i by the engine when it transfers heat from reservoir
+na to sink is 12000 kJ, the quantity of heat absorbed
+by the engine from reservoir is x 10°J.
+PEP Official Ans. by NTA (16)
+1 1
+PET et (1, ) Tape =527 +273 =800K
+NAND Gate
+W =12000KJ =12x10°J
+— Q, = a
+Y=A.B
+20. A mixture of hyd d has vol n=1-2 a _ _ 200 Aneto”
+A mixture 0 rogen and oxygen has volume a ae — > a
+we * T Q@ 800 @
+2000 cm’, temperature 300 K, pressure 100 kPa
+3 12x10° 6
+and mass 0.76 g The ratio of number of moles of 4 = ~Q =Q, =16x10°S
+i}
+hydrogen to number ot siales magia) in ‘the ae A 220 V, 50 Hz AC source is connected to a 25 V,
+mixture will be : 5 W lamp and an additional resistance R in series
+(A) a (B) 3 (as shown in figure) to run the lamp at its peak
+3 A brightness, then the value of R (in ohm) will be
+a} 16
+Cc) — D) — —_———'
+(C) ie (D) i on
+Official Ans. by NTA (B) sw q Lamp
+Ans. (B) R
+Sol. PV =nRT
+100 x 10° x 2000 x 10°
+= 25 (~)
+3 x 800 220 V,
+50 Hz
+n= 80x10 Official Ans. by NTA (975)
+n, +n, =0.08 Ans. (975)
+n, x2-+n, x32=0.76 So PS¥
+5 =25i
+(0.08 — Ms )2 +N, (32) = 0.76
+n, = 0.02 jai
+5
+n, =0.06 V%-iR
+™m 8 1
+n, 1 (220-25)=—R
+R=195x5=975Q0
+JEE Exam Solution www.esaral.com 6
+NW
+~e Sa fa JEE | NEET | Class 8 - 10 Download eSaral APP B
+3. In Young’s double slit experiment the two slits are Sol V, 3 E-ir
+)
+0.6 mm distance apart. Interference pattern is V, 2 E-iyr
+observed on a screen at a distance 80 cm from the E
+slits. The first dark fringe is observed on the screen _ a 84r xr
+directly opposite to one of the slits. The E- = xr
++r
+wavelength of light will be nm.
+; 3 8(4+r)
+Official Ans. by NTA (450) —=—
+2 4(8+r)
+Ans. (450)
+24+ 3r= 16+ 4r
+d=0.6x10°
+Sol. r=8Q0
+D=80x107
+5 6. The current density in a cylindrical wire of radius 4
+Ist Dark fti _DA_d j= d
+aa = ae ~D mm is 4x10° Am™. The current through the outer
+=450x10°m portion of the wire between radial distance ‘ and
+4. A beam of monochromatic light is used to excite Ris ae
+the electron in Li™* from the first orbit to the third
+Official Ans. by NTA (48)
+orbit. The wavelength of monochromatic light is
+; Ans. (48)
+found to be xx107'°m. The value of x is
+[Given he = 1242 eV nm] Sol. J= ‘
+Official Ans. by NTA (114)
+I=JA
+Ans. (114) RY
+Sj 6 2 fv
+Sol. Z=3 _ |e (8)
+al 2{ 1 1
++-e2(5-3 = 4x10" xR? x=
+mak, =e, = 4x10" xa x(4x10*) x5 = 4824.
+1 1 1 ; | ;
+A = R(9) 19 =8R 7. A capacitor of capacitance 50 pF is charged by 100
+V source. It is then connected to another uncharged
+A= on =114x10"m identical capacitor. Electrostatic energy loss in the
+process is nJ.
+5, A cell, shunted by a 8 Q resistance, is balanced
+. Official Ans. by NTA (125)
+across a potentiometer wire of length 3m. The
+balancing length is 2 m when the cell is shunted by ants, (225)
+4Q resistance. The value of internal resistance of Sol. Energy loss = i CC, (V, -V, y
+the cell will be Q. 2€,+C,
+fficial Ans. by NTA rae rae ‘
+Official Ans. by (8) _ 150x50x10 a (100-0) =125 ne
+Ans. (8) 2 (50 + 50)10
+JEE Exam Solution www.esaral.com 7
+NW =
+~e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP B
+8. The height of a transmitting antenna at the top of a | 10. A pendulum of length 2 m consists of a wooden
+tower is 25 m and that of receiving antenna is, 49 bob of mass 50 g. A bullet of mass 75 g is fired
+m. The maximum distance between them, for towards the stationary bob with a speed v. The
+auislaeiagr cammuminsiton dvs 18 Gltuee bullet emerges out of the bob with a speed 5 and
+Sight) is KV5 x10°m. The value of K is .
+the bob just completes the vertical circle. The
+[Assume radius of Earth is 64x10" m] (Calculate walinevat's fe ms". (if g = 10 m/s?)
+upto nearest integer value) ,
+Official Ans. by NTA (10)
+Official Ans. by NTA (192)
+Ans. (10)
+Ans. (192
+ns. (192) Sol. Considering Only Horizontal direction
+Sol. LOS = J2Rh, +2Rhp
+= V2R (fy + Shp )
+= 12x 64x10" (/25 + /49)
+_ 2
+= 1925 x10? m. >) cS V3
+K =192 a
+—5gR
+9. The area of cross-section of a large tank is 0.5 m’. P,; = P,
+It has a narrow opening near the bottom having
+area of cross-section 1 cm’. A load of 25 kg is
+applied on the water at the top in the tank. (75v) ne 50(/5gR) +75u.
+Neglecting the speed of water in the tank, the 3
+velocity of the water, coming out of the opening at 7 5(u 7 :) -50 100
+the time when the height of water level in the tank 3
+is 40 cm above the bottom, will be cms |, v=10m/s
+[Take g = 10 ms *]
+Official Ans. by NTA (300)
+: Ans. (300)
+fe cceesien
+Sol. V25kg
+40cm ) savers
+a
+250 2) _ 1»
+F +75 + pa(40x10 )=2, 7 ee
+Sty CO et | tneime"
+100 2
+V=3 m/s
+V = 300 cm/s
+JEE Exam Solution www.esaral.com 8
+

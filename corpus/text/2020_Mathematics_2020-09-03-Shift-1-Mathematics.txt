@@ -1,0 +1,396 @@
+’Saral
+&, .
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP_ B
+FINAL JEE-MAIN EXAMINATION - SEPTEMBER, 2020
+Held On Thursday, 3 September 2020
+TIME : 9: 00 AM to 12 : 00 PM
+1. A die is thrown two times and the sum of the For intersection
+scores appearing on the die is observed to be 142¢=24m_.... Gi)
+a multiple of 4. Then the conditional probability .
+that the score 4 has appeared atleast once is : Lams wees (il)
+1 1 ¢ =—m weseve CUD)
+(Os Oo from (ii) m = 0
+! I from (iii) ¢ = 0
+— 4 —
+3) 5 (4) 5
+Official Ans. by NTA (2) These values of m and ?¢ do not satisfy
+Sol. A : Sum obtained is a multiple of 4. equation (1).
+A= {( 3) (2 2) B 1) (2 6) 3 5) (4 4) Hence the two lines do not intersect for any
+(5, 3), (6, 2), (6, 6)} values of @ and m.
+B : Score of 4 has appeared at least once. 3. The foot of the perpendicular drawn from the
+: line joini h ;
+B= {(1, 4), 2 4), 3, 4), 4 4). 6,4), 6 4), ?—_ |
+» 45 >i, t :
+4, 1), 4,2). 3), 4, 5), 4, 6)} bos Bn egy vee On. The Pam
+()x+2y-z=1 (2)x-2y+z=1
+B P(BO A) oe = _z7=
+Required probability = p(2)-7eo (3) 4 y 2z = 1 (4) 2x + y Z= 1
+Official Ans. by NTA (4)
+P(4,2,3)
+_ 1/36 1 4
+9/36 9
+; Sol. Fy
+2. The lines A vi B
+a a (1,-2,3) (1,1,0)
+F=(i-j)+4(2i+k) and a oo
+Equation of AB = f=(i+ j)+A(3j—3k)
+f =(2i-j)+m(i+ j-k)
+Let coordinates of M = (1, (1 + 3A), —3A).
+(1) Intersect when ¢ = | and m = 2 . . - -
+PM =-31+ (3A -1Dj-3(A + Dk
+1
+(2) Intersect when ¢ = 2 and m = 5 AB=3)-3k
+(3) Do not intersect for any values of ¢ and m .- PMLAB > PM.AB =0
+(4) Intersect for all values of ¢ and m
+=> 3GA-1)+9A+4+1)=0
+Official Ans. by NTA (3)
+Sol. F=i10+20)4 j(—D+k(D) ay tu -
+¥ =i(2+m)+ j(m—1)+k(—m) . M=(1,0, 1)
+Clearly M lies on 2x + y-ze=l1.
+. 1
+JEE Exam Solution www.esaral.com
+’Saral
+&,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss
+4. A hyperbola having the transverse axis of ¥ 4
+‘ : . * yo_
+length ,/9 has the same foci as that of the ellipse . Equation of hyperbola : 21/2 =I
+3x2 + 4y? = 12, then this hyperbola does not
+pass through which of the following points ? 1
+> «ayer
+2
+(1 o1 fi 1
+OO? © V2 ce
+Clearly 3 V2 does not lie on it.
+dg 3
+(3) f2° (4) | 9’ | 5. The area (in sq. units) of the region
+xX, :O<sy<x?41,0sysxe41,
+Official Ans. by NTA (2) iG ¥) . F
+1
+2 2 ~<x<2}is:
+Sol. Ellipse ; —-+2-=1 2
+4 3
+79 23
+5 4 Or Qa]
+os = ] es Se
+eccentricity "| 42
+» 2 » 2
+“. foci = (+1, 0) (3) 24 @ 16
+1 Official Ans. by NTA (3)
+for hyperbola, given 2a = /2 > a= V2 1
+Sok. O<y<x?+10<y<x+l, 5 <x<2
+“. hyperbola will be
+x oy
+1/2 b
+A (2,3)
+5 LS
+eccentricity = 42h? AS
+eS
+ss
+ogy (a, Lt2b? 9 4) Ss
+“. foci = ya 2% 0 % 1 2
+Ellipse and hyperbola have same foci
+1
+Required area = (ee + 1)dx +4043)x1
+[1+ 2b? 2 a
+=> ,/——=l
+2
+19 5 79
+=— + -—- = —
+oe _l 24 2 24
+2
+. 2
+JEE Exam Solution www.esaral.com
+’Saral
+&,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss
+6. If the first term of an A.P. is 3 and the sum of Let P = (3t?, 6t); N = Gt?, 0)
+its first 25 terms is equal to the sum of its next M = (3t2, 3t)
+15 terms, then the common difference of this ;
+. Equation of MQ: y = 3t
+ALP. is:
+3
+1 1 - Q -(2 3
+1 eas 2 oon oe »:
+(DZ Q) 5 4
+1 1 Equation of NQ
+— A —
+(3) 4) <
+3t 2
+: 75. __y ie St")
+Official Ans. by NTA (4) (32 3°]
+Sol. Sum of Ist 25 terms = sum of its next 15 terms 4
+=> (T, +... + Ty5) = (Tag + «..-. + Tao)
+4 1
+> (T; TP cenine UE Ty) = 2(T, a a Ts) y-intercept of NQ = 4t= q => i=
+* 2x3 39d)] = 2 ox 2 + 2d]
+> 3 2x + ( J] = 2 sel 2 + . mo-22 1
+“ 4 4
+1
+> d= 6 PN = 6t =2
+8. For the frequency distribution :
+7. Let P be a point on the parabola, y2 = 12x and Variate (x) :
+N be the foot of the perpendicular drawn from anale We + Be XB veeX1s
+P on the axis of the parabola. A line is now Frequency (f) : f, f f, ....f,5
+drawn through the mid-point M of PN, parallel where 0 < xX; < X, < X3 <.... < X,5 = 10 and
+to its axis which meets the parabola at Q. If the 15
+4 ee >0, the standard deviation cannot be :
+isl
+y-intercept of the line NQ is ~, then :
+; (1) 2 (2) 1
+1 (3) 4 (4) 6
+(1) MQ = 3 (2) PN = 3 Official Ans. by NTA (4)
+2 al 2
+\ Sol, 0" <2 (M-m)
+(3) MQ= 7 (4) PN = 4
+. Where M and m are upper and lower bounds
+Official Ans. by NTA (3) .
+P of values of any random variable.
+(0.4/9 2 ;
+M 8 <7 10-0)"
+Sol.
+. => 0<o0<5
+“ OF 6.
+; 3
+JEE Exam Solution www.esaral.com
+’Saral
+&,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss
+ft A B= {-3}
+9, Jlx-bullaxis equal to : B—A =(3, 5)
+AUB=R
+(1) 1? (2) 2n?
+me 11. If y2 + log. (cos? x) = y, * -(-2 | then :
+3 6 4, = . . = y, |, ‘
+(3) J2n 4) > 2°2
+Official Ans. by NTA (1) (1) ly"(O)l = 2 (2) ly\(O)l + ly") = 3
+tn x (3) ly'(O)l + ly"(O)L = 1 (4) y"(O) = 0
+so Jl-!x![dx=2 fin—xIdx Official Ans. by NTA (1)
+—t 0
+Sak eta eas ah = xe(-4,4]
+; ol. y? + In (cos? x) = y 09
+=2 [(n—x)dx
+0 for x =0 y=O0orl
+Differentiating wrt x
+x) 4 => 2yy'-2tanx=y'
+=2|/ ax-—| =
+2 Io At (0, 0) y'=0
+10. Consider the two sets : er (0, 1) ae
+A = {m é€ R: both the roots of Ee Heart tnt yee.
+x2-(m+ Dx +m+4-=0 are real} and 2yy" + 2(y'? — 2 sec? x = y"
+B = [-3, 5). At (0,0) y" =-2
+Which of the following is not true ? ALO, I) y" =2
+(1) A-~B = Cm, -3) U (5, ») ee
+(2) A OB = {-3} 12. The function, f(x) = (3x — 7)x2, x € R, is
+increasing for all x lying in :
+(3) B-A = (-3, 5)
+4,AUB=R 3
+ae Wy Ce, 0)u [3.0]
+Official Ans. by NTA (1)
+Sok. A:D2>0
+14
+=> (m+ 1)2-4(m+4 20 (2) (-~, 0) U 15°.
+=> m+2m+1-4m-162>0
+=> m-2m-1520 (3) [-». 4)
+=> (m-—5)(m+3)20
+=> me (-%, -3] U [5, ») 14
+(4) |-*%. -7Z] VU (, «)
+2 A= (-0, -3] U [5, 0) 15
+B = [-3, 5) Official Ans. by NTA (2)
+A -B = (-~, -3) u [5, »)
+. 4
+JEE Exam Solution www.esaral.com
+’Saral
+&,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss
+Sol. f(x) = (3x — 7)x24
+5 f(x) = 3x53 — 7x28 x-2 2x-3 3x-4
+Sol A=|2x-3 3x-4 4x-5
+14 3x-5 5x-8 10x-17
+=> f(x) = 5x78 - 3x18
+= Ax3 + Bx? + Cx + D.
+_15x-14 R, > R,-R, R; > R;— Ry
+3x13
++ _ 4 x-2 2x-3 3x-4
+SE a
+0 14/15 A=|x-1 x-1 x-1
+: Heiser earn x2 2-2) 4—2
+13. The value of (2.!P) — 3.2P, + 4.3P, —.... up to
+51th term) + (1! — 2! +3! —..... up to 51" term) x-2 2x-3 3x-4
+is equal to : =(x-1) («-2)| 1 | I
+1 2 6
+(1) 1+ (51)! (2) 1 — 51(51)!
+G) 1 + G2)! a) t = —3(x — 1)? (x — 2) = 3x3 + 12x2 — 15x +6
+fficial Ans. TA
+Official Ans. by N (3) - B+CHl2-15=-3
+Sol. S = (2.!pp — 3.2p, + 4.3p, ......... upto 51 terms)
+15. The solution curve of the differential equation,
++ (1! + 2! 4 3! .......... upto 51 terms)
+d
+[- "py = 0!) (1 + e*) (1 + y?) a7) which passes
+X
+o S=(2xK1!-3x2!44x 3! +5251!)
+through the point (0, 1), is :
++ (1! - 2! 43! ww. GD)
+= (2!-3!4+ 4! w+ 52! 1+e*
+( + + ) (1) y2 =-1]+4+ y log. [+e")
++ (1! - 2!43!-4! 4 .0...4+ 61D!)
+= 1! + 52!.
+1+e*
+(2) y+ 1 = y{log.| —— J +2
+x-2 2x-3 3x-4
+14. If A=|2x-3 3x-4 4x-5]/ =
+l+e *
+3x-5 5x-8 10x-17 (3) y2=14 y log, [e*}
+Ax? + Bx? + Cx + D, then B + C is equal to:
+l+e*
+(1) -1 (2) 1 (4) y24+1= s(t, (427) ,.2|
+(3) -3 (4) 9
+Official Ans. by NTA (3) Official Ans. by NTA (1)
+. 5
+JEE Exam Solution www.esaral.com
+’Saral
+&,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss
+dy 5 Sol. a, B are roots of x? + px +2=0
+Sol. (+ e%) (1+ y?) =
+a, ¢ y) “ox y > @+pat+2=0& B2+pp+2=0
+> a+ ya ay [ e Ja > + = ate roots of 2x2 + x+1=0
+1+¢* a B P
+gal =fn(lt+e*)+c 1 1
+=> y But Oo B are roots of 2x? + 2qx + 1 =0
+.. It passes through (0, 1) > c = —fn2
+=> p=2q
+y etsy mo LE) Also a + B =-p ap = 2
+2
+1 1 1 1
+16. Ifthe number of integral terms in the expansion [« -4) [F 4 c 4) [p +4)
+of (31/2 + 51/8)" is exactly 33, then the least value
+of nis:
+2 a
+(1) 264 (2) 256 -(2=) Bi -1)// aB+1 (se)
+a B B a
+(3) 128 (4) 248
+Official Ans. by NTA (2) 5
+_ (pa — 3) © pB-3) (B+)
+Sol. Tp ="C. (3)2 (jp @=n (ap)?
+Clearly r should be a multiple of 8. 9
+. =— (pap + 3p(a + B)+9)
++: there are exactly 33 integral terms 4
+Possible values of r can be
+9 2, 9 2
+0, 8, 16, ........., 32x 8 =a? ead )
+-. least value of n = 256.
+18. Let [t] denote the greatest integer < t. If for some
+17. Ifa and B are the roots of the equation
+._| l-x+Ixl
+1 1 % © R-{0, 1}, im|-————_ |=L | then L is
+x2 + px + 2 = 0 and - and B are the roots of x0] A-x +[x]
+the equation 2x2 + 2qx + 1 = O, then equal to :
+(1) 1 (2) 2
+1 1 1 1
+(a-4) (Bs [a+t) (p++) is equal to:
+a B B a. 1
+3) 5 (4) 0
+9 9 Official Ans. by NTA (2
+() FO+p 2) FO-#) ew
+9 9 a * xo0-}A-x-1 r-1
+— — n2 _— 2
+3) 7 O-p») (4) 7O+@)
+Official Ans. by NTA (3) RHL : lim jet
+x90*]A-x +1 x
+; 6
+JEE Exam Solution www.esaral.com
+’Saral
+~,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss
+For existence of limit
+x |
+LHL = RHL 21. LetA= F 5: x € R and A* = [aj]. If
+—% 1 _! 1 a,,; = 109, then aj, is equalto__
+IA-11 IAI 2
+Official Ans. by NTA (10)
+. L=—=2 A x |
+Sol. “li 9
+19 2m [sin ‘ +sin | 3 +sin | ) i lt
+3 = = —— —~ | is equal to:
+5 Ve 65 aral|* [x T_per x
+1 O}}1 O x 1
+» IE »)
+Oz 2) 3
+Ata x°+1 x|]x?41 x
+3) = (4) = “fox af, x 4
+2, 2
+Official Ans. by NTA (3)
+4 ; 16 | (7 +1? +x? x(x? +1) +x
+Sol. 2n-{ sin (+) sin 3) sin FS) x(x? +1) +x +l
+4 5 16 ay, = (x? + 1)? + x2 = 109
+=2n-[tan"( 4) -tan 5) +tn™(28))
+3 12 63 => xk = 43
+a, =x2+1=10
+(68) 4/16 *
+=2n-—| tan 16 + tan a
+‘ 1 x? x? x? x?
+22. If tin | (1 cox cos + cos cos} =2-k,
+_o_ Ee 3m
+~ ay 2 then the value of kis ig.
+20. The proposition p > ~ (p ~ ~q) is equivalent Official Ans. by NTA (8)
+to:
+. 1 x? x? x? x? -k
+(1) (<p) v q (2) q Sol. ty -cos% con® on con® =2
+(3) (~p) a q (4) (~p) v (-q)
+Official Ans. by NTA (1)
+o 2
+Sol. p—~(pa~q) [1-cos* | ( cos” lo
+> lim S55 =p 22
+— v~( cs ) x0 2 5
+oe Oy
+2 4
+=~pv~pvq
+=“(pad)vd > 28 =2kSk=8.
+=~pvq
+. 7
+JEE Exam Solution www.esaral.com
+’Saral
+&,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP_ B
+23. The diameter of the circle, whose centre lies on
+the line x + y = 2 in the first quadrant and which > 3
+q 1 og, we [Let |F Af TE? 1 om, a Nb then he
+touches both the lines x = 3 and y = 2, is 1-i i-1
+oS greatest common divisor of the least values of
+Official Ans. by NTA (3) ‘
+m and n is _.
+y=2 Official Ans. by NTA (4)
+Sai iy (sil i
+ol. | —— =| — =
+Sol. 1-i i-l
++y=2 : m/2 n/3
+a5 Z [aea') (=) 4
++: center lies on x + y = 2 and in Ist quadrant i =
+center = (a, 2 — a) => (im? = (-j)8 = 1
+where a > Oand2-a>0>0<a<2
+m n
+-- circle touches x = 3 and y = 2 7 4 = 4k, and 3 = 4k,
+=> |3-al= 12 - (2 -—a)l = radius
+=> m = 8k, and n = 12k,
+3 Least value of m = 8 and n = 12.
+> B-a=lal> a= 5
+.. GCD=4
+.. radius = @
+= Diameter = 20 = 3.
+111
+24. The value of (0.16)%5(3""3 tea = is equal
+to_ ts
+Official Ans. by NTA (4)
+Sol. (0. 16)83(5¢p Frese lO |
+1
+(aya
+25
+4
+logr5\| —2
+“(9 0Y 24
+2 2
+. 8
+JEE Exam Solution www.esaral.com
+

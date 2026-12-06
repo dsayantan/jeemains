@@ -1,0 +1,1018 @@
+{
+ "Physics": {
+  "Ray Optics": {
+   "total": 16,
+   "num": 3,
+   "mcq": 13,
+   "share": 10.5,
+   "tiers": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "C",
+    "C",
+    "C"
+   ]
+  },
+  "Capacitance": {
+   "total": 13,
+   "num": 3,
+   "mcq": 10,
+   "share": 8.4,
+   "tiers": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "C",
+    "C"
+   ]
+  },
+  "Rotational Motion": {
+   "total": 10,
+   "num": 2,
+   "mcq": 8,
+   "share": 6.9,
+   "tiers": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "B",
+    "B",
+    "B",
+    "B",
+    "C"
+   ]
+  },
+  "Semiconductor Electronics": {
+   "total": 8,
+   "num": 2,
+   "mcq": 6,
+   "share": 5.1,
+   "tiers": [
+    "A",
+    "A",
+    "A",
+    "B",
+    "B",
+    "B",
+    "C",
+    "C"
+   ]
+  },
+  "Thermodynamics": {
+   "total": 7,
+   "num": 1,
+   "mcq": 6,
+   "share": 4.6,
+   "tiers": [
+    "A",
+    "A",
+    "A",
+    "B",
+    "B",
+    "B",
+    "C"
+   ]
+  },
+  "Electrostatics": {
+   "total": 7,
+   "num": 1,
+   "mcq": 6,
+   "share": 4.5,
+   "tiers": [
+    "A",
+    "A",
+    "A",
+    "B",
+    "B",
+    "B",
+    "C"
+   ]
+  },
+  "Dual Nature of Matter and Radiation": {
+   "total": 6,
+   "num": 1,
+   "mcq": 5,
+   "share": 4.2,
+   "tiers": [
+    "A",
+    "A",
+    "A",
+    "B",
+    "B",
+    "C"
+   ]
+  },
+  "Wave Optics": {
+   "total": 6,
+   "num": 1,
+   "mcq": 5,
+   "share": 4.2,
+   "tiers": [
+    "A",
+    "A",
+    "A",
+    "B",
+    "B",
+    "C"
+   ]
+  },
+  "Current Electricity": {
+   "total": 5,
+   "num": 1,
+   "mcq": 4,
+   "share": 3.5,
+   "tiers": [
+    "A",
+    "A",
+    "B",
+    "B",
+    "C"
+   ]
+  },
+  "Oscillations": {
+   "total": 5,
+   "num": 1,
+   "mcq": 4,
+   "share": 3.1,
+   "tiers": [
+    "A",
+    "A",
+    "B",
+    "B",
+    "C"
+   ]
+  },
+  "Units, Dimensions, Errors and Experimental Skills": {
+   "total": 5,
+   "num": 1,
+   "mcq": 4,
+   "share": 3.6,
+   "tiers": [
+    "A",
+    "A",
+    "B",
+    "B",
+    "C"
+   ]
+  },
+  "Laws of Motion": {
+   "total": 5,
+   "num": 1,
+   "mcq": 4,
+   "share": 3.4,
+   "tiers": [
+    "A",
+    "A",
+    "B",
+    "B",
+    "C"
+   ]
+  },
+  "Mechanical Properties of Fluids": {
+   "total": 5,
+   "num": 1,
+   "mcq": 4,
+   "share": 3.4,
+   "tiers": [
+    "A",
+    "A",
+    "B",
+    "B",
+    "C"
+   ]
+  },
+  "Gravitation": {
+   "total": 5,
+   "num": 1,
+   "mcq": 4,
+   "share": 3.4,
+   "tiers": [
+    "A",
+    "A",
+    "B",
+    "B",
+    "C"
+   ]
+  },
+  "Electromagnetic Induction": {
+   "total": 5,
+   "num": 1,
+   "mcq": 4,
+   "share": 3.1,
+   "tiers": [
+    "A",
+    "A",
+    "B",
+    "B",
+    "C"
+   ]
+  },
+  "Nuclei": {
+   "total": 4,
+   "num": 1,
+   "mcq": 3,
+   "share": 2.7,
+   "tiers": [
+    "A",
+    "B",
+    "B",
+    "C"
+   ]
+  },
+  "Moving Charges and Magnetism": {
+   "total": 4,
+   "num": 1,
+   "mcq": 3,
+   "share": 2.7,
+   "tiers": [
+    "A",
+    "B",
+    "B",
+    "C"
+   ]
+  },
+  "Kinematics": {
+   "total": 4,
+   "num": 1,
+   "mcq": 3,
+   "share": 2.4,
+   "tiers": [
+    "A",
+    "B",
+    "B",
+    "C"
+   ]
+  },
+  "Atoms": {
+   "total": 4,
+   "num": 1,
+   "mcq": 3,
+   "share": 2.6,
+   "tiers": [
+    "A",
+    "B",
+    "B",
+    "C"
+   ]
+  },
+  "Mechanical Properties of Solids": {
+   "total": 4,
+   "num": 1,
+   "mcq": 3,
+   "share": 2.4,
+   "tiers": [
+    "A",
+    "B",
+    "B",
+    "C"
+   ]
+  },
+  "Electromagnetic Waves": {
+   "total": 4,
+   "num": 1,
+   "mcq": 3,
+   "share": 2.6,
+   "tiers": [
+    "A",
+    "B",
+    "B",
+    "C"
+   ]
+  },
+  "Work, Energy and Power": {
+   "total": 4,
+   "num": 1,
+   "mcq": 3,
+   "share": 2.8,
+   "tiers": [
+    "A",
+    "A",
+    "B",
+    "C"
+   ]
+  },
+  "Kinetic Theory of Gases": {
+   "total": 3,
+   "num": 1,
+   "mcq": 2,
+   "share": 1.8,
+   "tiers": [
+    "A",
+    "B",
+    "C"
+   ]
+  },
+  "Waves and Sound": {
+   "total": 3,
+   "num": 1,
+   "mcq": 2,
+   "share": 2.2,
+   "tiers": [
+    "A",
+    "B",
+    "C"
+   ]
+  },
+  "Alternating Current": {
+   "total": 3,
+   "num": 0,
+   "mcq": 3,
+   "share": 2.0,
+   "tiers": [
+    "A",
+    "B",
+    "C"
+   ]
+  },
+  "Centre of Mass and Collisions": {
+   "total": 2,
+   "num": 0,
+   "mcq": 2,
+   "share": 1.4,
+   "tiers": [
+    "A",
+    "C"
+   ]
+  },
+  "Thermal Properties and Calorimetry": {
+   "total": 2,
+   "num": 0,
+   "mcq": 2,
+   "share": 1.5,
+   "tiers": [
+    "A",
+    "B"
+   ]
+  },
+  "Magnetism and Matter": {
+   "total": 1,
+   "num": 0,
+   "mcq": 1,
+   "share": 0.8,
+   "tiers": [
+    "B"
+   ]
+  }
+ },
+ "Chemistry": {
+  "Equilibrium": {
+   "total": 15,
+   "num": 3,
+   "mcq": 12,
+   "share": 10.1,
+   "tiers": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "C",
+    "C"
+   ]
+  },
+  "Coordination Compounds": {
+   "total": 15,
+   "num": 3,
+   "mcq": 12,
+   "share": 9.7,
+   "tiers": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "C",
+    "C",
+    "C"
+   ]
+  },
+  "Aldehydes, Ketones and Carboxylic Acids": {
+   "total": 13,
+   "num": 3,
+   "mcq": 10,
+   "share": 8.4,
+   "tiers": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "C",
+    "C",
+    "C"
+   ]
+  },
+  "Chemical Bonding and Molecular Structure": {
+   "total": 12,
+   "num": 2,
+   "mcq": 10,
+   "share": 7.9,
+   "tiers": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "C",
+    "C"
+   ]
+  },
+  "Basic Principles of Organic Chemistry": {
+   "total": 10,
+   "num": 2,
+   "mcq": 8,
+   "share": 6.9,
+   "tiers": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "B",
+    "B",
+    "B",
+    "B",
+    "C",
+    "C"
+   ]
+  },
+  "Some Basic Concepts of Chemistry": {
+   "total": 10,
+   "num": 2,
+   "mcq": 8,
+   "share": 6.6,
+   "tiers": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "B",
+    "B",
+    "B",
+    "B",
+    "C",
+    "C"
+   ]
+  },
+  "Biomolecules, Polymers and Everyday Chemistry": {
+   "total": 8,
+   "num": 2,
+   "mcq": 6,
+   "share": 5.6,
+   "tiers": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "B",
+    "B",
+    "B",
+    "C"
+   ]
+  },
+  "Organic Compounds containing Nitrogen": {
+   "total": 7,
+   "num": 1,
+   "mcq": 6,
+   "share": 4.5,
+   "tiers": [
+    "A",
+    "A",
+    "A",
+    "B",
+    "B",
+    "C",
+    "C"
+   ]
+  },
+  "Chemical Thermodynamics": {
+   "total": 6,
+   "num": 1,
+   "mcq": 5,
+   "share": 3.8,
+   "tiers": [
+    "A",
+    "A",
+    "B",
+    "B",
+    "B",
+    "C"
+   ]
+  },
+  "Classification of Elements and Periodicity": {
+   "total": 6,
+   "num": 1,
+   "mcq": 5,
+   "share": 4.2,
+   "tiers": [
+    "A",
+    "A",
+    "A",
+    "B",
+    "B",
+    "C"
+   ]
+  },
+  "Redox Reactions": {
+   "total": 5,
+   "num": 1,
+   "mcq": 4,
+   "share": 3.2,
+   "tiers": [
+    "A",
+    "A",
+    "B",
+    "B",
+    "C"
+   ]
+  },
+  "Electrochemistry": {
+   "total": 5,
+   "num": 1,
+   "mcq": 4,
+   "share": 3.4,
+   "tiers": [
+    "A",
+    "A",
+    "B",
+    "B",
+    "C"
+   ]
+  },
+  "Chemical Kinetics": {
+   "total": 5,
+   "num": 1,
+   "mcq": 4,
+   "share": 3.4,
+   "tiers": [
+    "A",
+    "A",
+    "B",
+    "B",
+    "C"
+   ]
+  },
+  "Atomic Structure": {
+   "total": 5,
+   "num": 1,
+   "mcq": 4,
+   "share": 3.6,
+   "tiers": [
+    "A",
+    "A",
+    "B",
+    "B",
+    "C"
+   ]
+  },
+  "Alcohols, Phenols and Ethers": {
+   "total": 5,
+   "num": 1,
+   "mcq": 4,
+   "share": 3.6,
+   "tiers": [
+    "A",
+    "A",
+    "B",
+    "B",
+    "C"
+   ]
+  },
+  "Solutions": {
+   "total": 5,
+   "num": 1,
+   "mcq": 4,
+   "share": 3.1,
+   "tiers": [
+    "A",
+    "A",
+    "B",
+    "B",
+    "C"
+   ]
+  },
+  "d- and f-Block Elements": {
+   "total": 5,
+   "num": 1,
+   "mcq": 4,
+   "share": 3.5,
+   "tiers": [
+    "A",
+    "A",
+    "B",
+    "B",
+    "C"
+   ]
+  },
+  "Hydrogen and s-Block Elements": {
+   "total": 3,
+   "num": 1,
+   "mcq": 2,
+   "share": 1.7,
+   "tiers": [
+    "A",
+    "B",
+    "C"
+   ]
+  },
+  "p-Block Elements": {
+   "total": 3,
+   "num": 1,
+   "mcq": 2,
+   "share": 2.3,
+   "tiers": [
+    "A",
+    "B",
+    "C"
+   ]
+  },
+  "Hydrocarbons": {
+   "total": 3,
+   "num": 1,
+   "mcq": 2,
+   "share": 1.7,
+   "tiers": [
+    "A",
+    "B",
+    "C"
+   ]
+  },
+  "States of Matter": {
+   "total": 2,
+   "num": 0,
+   "mcq": 2,
+   "share": 1.2,
+   "tiers": [
+    "B",
+    "C"
+   ]
+  },
+  "Haloalkanes and Haloarenes": {
+   "total": 1,
+   "num": 0,
+   "mcq": 1,
+   "share": 0.9,
+   "tiers": [
+    "B"
+   ]
+  },
+  "Practical and Analytical Chemistry": {
+   "total": 1,
+   "num": 0,
+   "mcq": 1,
+   "share": 0.8,
+   "tiers": [
+    "B"
+   ]
+  }
+ },
+ "Mathematics": {
+  "Vector Algebra": {
+   "total": 18,
+   "num": 3,
+   "mcq": 15,
+   "share": 12.2,
+   "tiers": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "C",
+    "C"
+   ]
+  },
+  "Matrices and Determinants": {
+   "total": 16,
+   "num": 3,
+   "mcq": 13,
+   "share": 10.6,
+   "tiers": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "C",
+    "C",
+    "C"
+   ]
+  },
+  "Conic Sections": {
+   "total": 14,
+   "num": 3,
+   "mcq": 11,
+   "share": 9.1,
+   "tiers": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "C",
+    "C",
+    "C"
+   ]
+  },
+  "Complex Numbers and Quadratic Equations": {
+   "total": 11,
+   "num": 2,
+   "mcq": 9,
+   "share": 7.3,
+   "tiers": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "C",
+    "C"
+   ]
+  },
+  "Limits, Continuity and Differentiability": {
+   "total": 11,
+   "num": 2,
+   "mcq": 9,
+   "share": 7.5,
+   "tiers": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "B",
+    "B",
+    "B",
+    "B",
+    "C",
+    "C"
+   ]
+  },
+  "Trigonometry and Inverse Trigonometry": {
+   "total": 9,
+   "num": 2,
+   "mcq": 7,
+   "share": 5.8,
+   "tiers": [
+    "A",
+    "A",
+    "A",
+    "B",
+    "B",
+    "B",
+    "B",
+    "C",
+    "C"
+   ]
+  },
+  "Sequences and Series": {
+   "total": 9,
+   "num": 2,
+   "mcq": 7,
+   "share": 6.1,
+   "tiers": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "B",
+    "B",
+    "B",
+    "B",
+    "C"
+   ]
+  },
+  "Sets, Relations and Functions": {
+   "total": 9,
+   "num": 2,
+   "mcq": 7,
+   "share": 6.2,
+   "tiers": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "B",
+    "B",
+    "B",
+    "B",
+    "C"
+   ]
+  },
+  "Definite Integration and Areas": {
+   "total": 8,
+   "num": 2,
+   "mcq": 6,
+   "share": 5.6,
+   "tiers": [
+    "A",
+    "A",
+    "A",
+    "B",
+    "B",
+    "B",
+    "B",
+    "C"
+   ]
+  },
+  "Circles": {
+   "total": 7,
+   "num": 1,
+   "mcq": 6,
+   "share": 4.4,
+   "tiers": [
+    "A",
+    "A",
+    "A",
+    "B",
+    "B",
+    "C",
+    "C"
+   ]
+  },
+  "Probability": {
+   "total": 7,
+   "num": 1,
+   "mcq": 6,
+   "share": 4.7,
+   "tiers": [
+    "A",
+    "A",
+    "A",
+    "B",
+    "B",
+    "B",
+    "C"
+   ]
+  },
+  "Statistics": {
+   "total": 6,
+   "num": 1,
+   "mcq": 5,
+   "share": 3.7,
+   "tiers": [
+    "A",
+    "A",
+    "B",
+    "B",
+    "C",
+    "C"
+   ]
+  },
+  "Binomial Theorem": {
+   "total": 5,
+   "num": 1,
+   "mcq": 4,
+   "share": 3.0,
+   "tiers": [
+    "A",
+    "A",
+    "B",
+    "C",
+    "C"
+   ]
+  },
+  "Straight Lines": {
+   "total": 5,
+   "num": 1,
+   "mcq": 4,
+   "share": 3.6,
+   "tiers": [
+    "A",
+    "A",
+    "B",
+    "B",
+    "C"
+   ]
+  },
+  "Application of Derivatives": {
+   "total": 4,
+   "num": 1,
+   "mcq": 3,
+   "share": 2.8,
+   "tiers": [
+    "A",
+    "B",
+    "B",
+    "C"
+   ]
+  },
+  "Differential Equations": {
+   "total": 4,
+   "num": 1,
+   "mcq": 3,
+   "share": 2.3,
+   "tiers": [
+    "A",
+    "B",
+    "B",
+    "C"
+   ]
+  },
+  "Three Dimensional Geometry": {
+   "total": 3,
+   "num": 1,
+   "mcq": 2,
+   "share": 2.2,
+   "tiers": [
+    "A",
+    "B",
+    "C"
+   ]
+  },
+  "Permutations and Combinations": {
+   "total": 3,
+   "num": 1,
+   "mcq": 2,
+   "share": 2.0,
+   "tiers": [
+    "A",
+    "B",
+    "C"
+   ]
+  },
+  "Indefinite Integration": {
+   "total": 1,
+   "num": 0,
+   "mcq": 1,
+   "share": 0.7,
+   "tiers": [
+    "C"
+   ]
+  }
+ }
+}

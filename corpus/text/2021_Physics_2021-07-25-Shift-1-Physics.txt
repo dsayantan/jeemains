@@ -1,0 +1,211 @@
+\
+Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP » acd
+FINAL JEE-MAIN EXAMINATION — JULY, 2021
+Held On Sunday 25th July, 2021
+TIME: 9:00 AM to 12:00 NOON
+SECTION-A 5. A particle of mass 4M at rest disintegrates into two
+1. For a gas Cp — Cy = R in a state P and particles of mass M and 3M respectively having
+Cp — Cy = 1.10 R in a state Q, Tp and To are the non zero velocities. The ratio of de-Broglie
+temperatures in two different states P and Q wavelength of particle of mass M to that of mass
+respectively. Then 3M will be :
+(1) Tp=To (2) Tp< Tg (1) 1:3 (2)3:1 (3) 1: V3 (4)1:1
+(3) Tp = 0.9 To (4) Tp > Ta Official Ans. by NTA (4)
+Official Ans. by NTA (4) 6. Some nuclei of a radioactive material are
+2. Given below are two statements : one is labelled as undergoing radioactive decay. The time gap
+Assertion A and the other is labelled as Reason R. between the instances when a quarter of the nuclei
+Assertion A : Moment of inertia of a circular disc have decayed and when half of the nuclei have
+of mass 'M' and radius 'R' about X, Y axes (passing decayed is given as :
+through its plane) and Z-axis which is (where 1 is the decay constant)
+perpendicular to its plane were found to be I, I (1) iin2 (2) In2
+and I, respectively. The respective radii of gyration 24h d
+about all the three axes will be the same. 1 no
+Reason R: A rigid body making rotational motion (3) Ae (4) _2
+has fixed mass and shape. In the light of the above a i
+statements, choose the most appropriate answer Ort meusay NIA (4)
+from the options given below : cota ch List I.
+|
+(1) Both A and R are correct but R is NOT the
+correct explanation of A. (@) | C-A-B=0 |@ C
+(2) A is not correct but R is correct. fo
+(3) A is correct but R is not correct. B
+(4) Both A and R are correct and R is the correct (b) | A-GC_-B=0 |G) é
+explanation of A. ae B
+Wha wean ” he ” eee ade
+3. What should be the order of arrangement of oo —
+de-Broglie wavelength of electron (A,), an (©) | B-A-C=0 | Gli) C
+a-particle (A,.) and proton (A,) given that all have af
+the same kinetic energy ? B
+(1) Ac = Ap = Aa (2) he < Ap <a () )A+B=-C_ | (iv) A
+(3) Ae > Ap > Da (4) Ae = Ap > Aa fe
+Official Ans. by NTA (3) c B
+4. Identify the logic operation carried out. Choose the correct answer from the options given
+A below :
+Y (1) (a) > (av), (b) > G), (€) > Git), (d) > Gi)
+B (2) (a) > (iv), (b) > Gil), (€) > @), (d) > Gi)
+(1) OR (2)AND (3)NOR_ (4) NAND (3) (a) > (iii), (0) > Gi), (©) > Gv), @) > @
+Official Ans. by NTA (2) (4) (a) > @, (b) > Gav), (©) > Gi), (d) > (ai)
+Official Ans. by NTA (2)
+JEE Exam Solution www.esaral.com 1
+Aw coy
+e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP » es
+8. A parallel plate capacitor with plate area 'A' and | 11. Two wires of same length and radius are joined
+distance of separation 'd' is filled with a dielectric. end to end and loaded. The Young's modulii of the
+What is the capacity of the capacitor when materials of the two wires are Y; and Y>. The
+permittivity of the dielectric varies as : combination behaves as a single wire then its
+d Young's modulus is :
+&(X) =€ +h, for [0<x<5 OY.Y. IVY.
+° 2 (l) Y= 2 (2) Y=
+3(Y, + Y,) Y, + Y,
+d
+= - —<x< Y, Y. Y,Y.
+€(x) = € + k(d—x), for (5 x a] (3) Y=—12— (4) Y=—12-
+2(Y, + Y,) Y, + Y,
+2/kA
+(1) ( : ) (2) kA Official Ans. by NTA (2)
+0
+2 2n| * + “| 12. The half-life of Au is 3 days. If atomic weight of
+2& '98Au is 198 g/mol then the activity of 2 mg of
+3) 0 (4) kA 7 2¢, '8 Au is [in disintegration/second] :
+2 | 2e, —kd (1) 2.67 x 10" (2) 6.06 x 10'8
+3) 32.36 x 10" 4) 16.18 x 10"
+Official Ans. by NTA (2) @) * oe *
+Official Ans. by NTA (4)
+9, A monoatomic ideal gas, initially at temperature T; . . .
+Hoes 13. Two billiard balls of equal mass 30 g strike a rigid
+is enclosed in a cylinder fitted with a frictionless wall with same speed of 108 kmph (as shown) but
+piston. The gas is allowed to expand adiabatically at different angles. If the balls get reflected with
+to a temperature T, by releasing the piston the same speed then the ratio of the magnitude of
+suddenly. If /; and J, are the lengths of the gas impulses imparted to ball ‘a’ and ball 'b' by the wall
+column, before and after the expansion along 'X' direction is :
+T VY Y
+respectively, then the value of — will be: ,
+T, nt , 454
+2 2 x b xX Xx x
+ay {4} a | 2) t
+L L ay" ay"
+ball (a) ball (b)
+l l
+3) 2 4) +
+Oy Oy (1) 1:1 (2) V2:1 (3)2:1 (4) 1: V2
+Official Ans. by NTA (2) Official Ans. by NTA (2)
+10. A ray of laser of a wavelength 630 nm is incident 14, In the Young's double slit experiment, the
+he sli ‘es in ti
+at an angle of 30° at the diamond-air interface. It is distance between the slits varies in time as
+. . . oo, d(t) = dp + ag sin@t ; where do, @ and ap are
+going from diamond to air. The refractive index of
+4 dis 2.42 and that of ait is 1. Ch h constants. The difference between the largest
+. that . t
+anon’ ane Nee OE NS eose ane fringe width and the smallest fringe width obtained
+correct option. over time is given as :
+(1) angle of refraction is 24.41° 2aD(d,) 2Da
+1 0 2 0
+(2) angle of refraction is 30° (1) (d> -a3) 2) (dj —a;)
+(3) refraction is not possible XD xD
+_ (3) 5a (4) —~——
+(4) angle of refraction is 53.4° d, d, +a,
+Official Ans. by NTA (3) Official Ans. by NTA (2)
+JEE Exam Solution www.esaral.com 2
+Aw a
+e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP Es
+15. Two different metal bodies A and B of equal mass | 18. In amplitude modulation, the message signal
+are heated at a uniform rate under similar V,,(t) = 10 sin (2m x 10° t) volts and
+conditions. The variation of temperature of the .
+bodies is graphically represented as shown in the Carrier signal
+figure. The ratio of specific heat capacities is : V(t) = 20 sin (22 x 10’ t) volts
+The modulated signal now contains the message
+150 signal with lower side band and upper side band
+Oo 120 Pt | At | ff frequency, therefore the bandwidth of modulated
+= 90 pf TA | | fet signal is o kHz. The value of o is:
+5 «0 Ata] | (1) 200 kHz (2) 50 kHz
+EH
+‘ ea SH (3) 100 kt 4) 0
+Ar} | | tl Official Ans. by NTA (1)
+1 2 3 4 5 6 7 8 ;
+Time t(s) 19. Water droplets are coming from an open tap at a
+8 3 3 4 particular rate. The spacing between a droplet
+M2 = © (4) = i,
+3 8 4 3 observed at 4° second after its fall to the next
+Official Ans. by NTA (2) . . droplet is 34.3 m. At what rate the droplets are
+16. A linearly polarized electromagnetic wave in 5
+vacuum is coming from the tap ? (Take g = 9.8 m/s*)
+E = 3.1cos| (1.8)z-(5.4x10°)t ji N/C (1) 3 drops / 2 seconds
+is incident normally on a perfectly reflecting wall (2) 2 drops / second
+at z = a. Choose the correct option (3) 1 drop / second
+(1) The wavelength is 5.4 m (4) 1 drop /7 seconds
+(2) The frequency of electromagnetic wave is
+54x 10° Hz. Official Ans. by NTA (3)
+(3) The transmitted wave will be | 20. The minimum and maximum distances of a planet
+3.1cos| (1.8)z—(5.4x10°)t ]i N/C revolving around the Sun are x; and x. If the
+(4) The reflected wave will be minimum speed of the planet on its trajectory is vo
+3.1cos| (1.8)z +(5.4x10°)t fi N/C then its maximum speed will be :
+Official Ans. by NTA (4) VX? V 9X2
+17. In the given figure, there is a circuit of (1) x (2) x
+potentiometer of length AB = 10 m. The resistance ?
+per unit length is 0.1 QO per cm. Across AB, a (3) Vo Xy (4) Vy Xy
+battery of emf E and internal resistance 'r' is X, X,
+connected. The maximum value of emf measured Official Ans. by NTA (4)
+by this potentiometer is :
++ E r SECTION-B
+1. A body of mass 2 kg moving with a speed of
+4 m/s. makes an elastic collision with another body
+A 550 cm S LO 450em B at rest and continues to move in the original
+direction but with one fourth of its initial speed.
+te The speed of the two body centre of mass is
+6V 20 K 0 /s. Then the value of x is ,
+()5V (2)2.25V (@G)6V (4) 2.75 V
+Official Ans. by NTA (1) Official Ans. by NTA (25)
+JEE Exam Solution www.esaral.com 3
+Aw a
+e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP Es
+2. Student A and Student B used two screw gauges of | 6. The value of aluminium susceptibility is 2.2 x 10°.
+equal pitch and 100 equal circular divisions to The percentage increase in the magnetic field if
+measure the radius of a given wire. The actual space within a current carrying toroid is filled with
+value of the radius of the wire is 0.322 cm. The P yng
+absolute value of the difference between the final aluminium is a Then the value of x is
+circular scale readings observed by the students A 10
+and B is ___._ Official Ans. by NTA (22)
+[Figure shows position of reference 'O' when jaws
+of screw gauge are closed] 7. A particle of mass 1 mg and charge q is lying at the
+Given pitch = 0.1 cm. mid-point of two stationary particles kept at a
+O O distance '2 m' when each is carrying same charge
+'q'. If the free charged particle is displaced from
+its equilibrium position through distance ‘x’
+(x << 1 m). The particle executes SHM. Its angular
+frequency of oscillation will be ____ x: 10° rad/s
+0 10 ifq’ =10C’.
+; 90 92 9 Official Ans. by NTA (6)
+Screw gauge Screw gauge
+(A) (B) 8. An electric bulb rated as 200 W at 100 V is used in
+Official Ans. by NTA (13) a circuit having 200 V supply. The resistance 'R'
+3. An inductor of 10 mH is connected to a 20 V that must be put in series with the bulb so that the
+battery through a resistor of 10 kQ and a switch. bulb delivers the same power is __—Q.
+After a long time, when maximum current is set up
+in the circuit, the current is switched off. The Official Ans. by NTA (50)
+current in the circuit after 1 us is —-mA.Then x | 9» | A pendulum bob has a speed of 3 m/s at its lowest
+. 4 100 position. The pendulum is 50 cm long. The speed
+is equal to . (Take e = 0.37) 5
+Official Ans. by NTA (74) of bob, when the length makes an angle of 60° to
+4. A circular conducting coil of radius 1 m is being the vertical will be (g = 10 m/s")__ m/s.
+heated by the change of magnetic field B passing Official Ans. by NTA (2)
+perpendicular to the plane in which the coil is laid. 10. A ‘cle of Loy: ag
+The resistance of the coil is 2 uQ. The magnetic . partic © ° mass m 1s moving in Ume t on a
+field is slowly switched off such that its magnitude trajectory given by
+changes in mes 7-10 ot2i+ 5B(t— 5)j
+=F agri ye
+B= 1 x10 A | Where o and B are dimensional constants.
+The energy dissipated by the coil before the The angular momentum of the particle becomes
+magnetic ne is switched off completely is the same as it was for t = 0 at. time
+= mJ.
+Official Ans. by NTA (80) t=____seconds.
+5. In the reported figure, two bodies A and B of Official Ans. by NTA (10)
+masses 200 g and 800 g are attached with the
+system of springs. Springs are kept in a stretched
+position with some extension when the system is
+released. The horizontal surface is assumed to be
+frictionless. The angular frequency will be
+rad/s when k = 20 N/m.
+k 4k
+SAFE EAE E AAA A AAA PPP PPP PP PPP PP PP DD ad
+Official Ans. by NTA (10)
+JEE Exam Solution www.esaral.com 4
+

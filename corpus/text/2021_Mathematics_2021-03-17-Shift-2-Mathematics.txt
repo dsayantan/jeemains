@@ -1,0 +1,536 @@
+WW :
+© Sa ra JEE | NEET | Class 8 - 10 Download eSaral APP Ss gs
+FINAL JEE-MAIN EXAMINATION — MARCH, 2021
+Held On Wednesday 17th March, 2021
+TIME: 3:00 PM to 06:00 PM
+SECTION-A
+; . x . 't [sin 27x] -1 =
+1. Let f : R > R be defined as f(x) = e~* sinx. If | 2, If the integral (SS dx =ae'+Pe 2+y,
+F: [0, 1] — R is a differentiable function 0 ©
+such that Fo) = ftw dt. then the value of where a, B, y are integers and [x] denotes the
+0 greatest integer less than or equal to x, then the
+(ce f(x))e"dx lies in the i I value of a + B + y is equal to :
+| (x) +f(x))e*dx lies in the interva (1) 0 (2) 20 (3) 25 (4) 10
+w [2 28) ° [= 31) Official Ans. by NTA (1)
+AEN” ALA AEN ALA 10;_: 10; _-
+360 360 360 360 Sol. Let p= jones dx = pene x] dx
+) | 360° 360 | 360° 360 [sin2nx]
+Official Ans. by NTA (2) Function fx) =a is periodic with
+Sol. f(x) =e “sinx period ‘1'
+Therefore
+Now, F(x) = |f(t)dt => Fx) = f(x) Lr
+I=10f caer dx
+e
+0
+1 1
+[=| (F(x) +f(x))e* dx = i} (f(x) + £(x))-e* dx :
+0 [sin 27x ]
+0 =10{-—< dx
+1 1 0 e
+= 2[ f(x)-e* dx = 2[e*sinx-e" dx
+0 0 1/2,_: 1 :
+-10 jeer dx + { [sin 27x] dx
+f 0 e” 1/2 e*
+= 2 sin x dx
+0
+1
+= 2(1 — cos 1) =10{ 0 {Pas
+e*
+1111 we
+T=2<1-| 1-++— 4+ 542...
+[ [2 [4 [6 [8 } ]
+=-10[e* dx
+ta1-2 42-74 2
+=10(e1-e'”)
+1-2 <I<l 2 42
+4 l4 [6 Now
+ul S| 331 10-e'-10-e'”= ae’ +e” +¥ (given)
+12 360 >az= 10,6 =-10,y=0
+= 1b | >a+p+y=0 Ans. (1)
+12 360
+> Ie 20) Ans. (2)
+360 360
+JEE Exam Solution www.eSaral.com 1
+wSaral 1
+e a ra JEE | NEET | Class 8 - 10 Download eSaral APP Ss acd
+3. Let y = y(x) be the solution of the differential So solution of D.E.
+equation cosx (3sinx + cosx + 3)dy = 1 x
+(1 +y sinx Gsinx + cosx + 3))dx, y(cosx) = én + tan, ic
+x
+O<x<7 y(0) = 0. Then , »() is equal to: 2+ tan
+2/3 +9 2/3 +10
+(1) 2log, [23+8) (2) 2log, [2S10) 1+tan~
+6 => y(cosx)=/n ——2]i¢ for0<x<=
+V3 +47 33-8 2+tan~ 2
+(3) 2log, 7 (4) riog,( 93-8) 2
+4 Now, it is given y(O) = 0
+Official Ans. by NTA (2)
+1
+Sol. cosx(3sinx + cosx +3)dy > o=Mn[]+c >
+= (1+ysinx(3sinx +cosx +3))dx
+d 1 1+tan~
+£Y _ (tan x)y = ——___—_ = y(cosx)=én ——2 +¢n2
+dx (3sin x + cosx +3)cosx 24 tan *
+Jrtanx dx | | 2
+LF.=e = ens"! — |cos x|
+m
+For X=
+mcosx ¥x | 05] 3
+2
+Solution of D.E. 1e
+1 y 1 =n v3 +én2
+y(cosx) = { (cosx)- —————_—_—— dx +C 2 1
+cosx(3sin x +cosx +3) at
+d
+y(cosx) = {——*~—__ dx+C
+3sinx +cosx +3 2/3 +10
+y =2£n| ——— Ans.(2)
+sec’ —
+y(cosx) = —_\_2/ __axsc 6
+tan? +6tan +4 4. The value of Y(°C,: °C, )is equal to :
+r=0
+Now (1) 1124 (2) 1324 (3) 1024 (4) 924
+sec?) Official Ans. by NTA (4)
+2
+Let I, = | > dx +C 6
+Sol. 6c .6
+2[ tan? *+3tan% +2] X CC
+2 2 m=
+_ 6 . 6 6, 6 6.6
+Put tanxt=t = J soc? Xdx =dt = "Cg Cg + OC ys OC, +. + OCG PC,
+2 2 2 Now,
+i-($5-loen (14x)°(1+x)°
+t+3t+2 t+2y(t+1
+mt t+ Me +}) =(°C, + SC,x + °C, x? $......+ °Cgx°)
+1 1
+-{(4-4)e (°Co + °C,x + SCX? +o + 8CQX®)
+x Comparing coefficeint of x° both sides
+t+1 tan, +1 60 .6¢C 6c 6c 6c .6C =2C
+= fy|| —— = fn|| —+— 0 6+ 1+ 5 bee F 6 o> 6
+t+2 tan~ +2 = 924
+2 Ans.(4)
+JEE Exam Solution www.eSaral.com 2
+wSaral E
+e a ra JEE | NEET | Class 8 - 10 Download eSaral APP» acd
+1 —4 5
+_ [r]+[2r]+.....+[nr] -1<x°4+-<2 = —<x’<=
+5. The value of lim——__.——_ , where r 3 3 3
+n—-00 n
+. = |O< x < > (1)
+is non-zero real number and [r] denotes the 3 tee
+greatest integer less than or equal to r, is equal 2
+and cos] x -2] is defined if
+to: 3
+2 -1 8
+Tt _ 2.04 _-* 2 x
+(5  @r (3)2r (4) 0 sx 3s? = 8853
+Official Ans. by NTA (1) , oO
+Sol. We know that 3
+r<f[r] <r +1 So, form (1) and (2) we can conclude
+and 2r < [2r] < 2r + 1 5
+3r < [3r] < 3r+ 1
+. . . 3
+nt < [nr] < nr + 1 2
+Case - Lif 0<x? <=
+3
+r+ 2r+....4 nr
+< [r] + [2r] +....+ [nr] < (rt 2r +...4 on) tn sin '(0) + cos '(—1) =x?
+n(n+1)° n(n+1) 1 2 ee
+> eUl+[2r]+....+{nr] 2 ren SX=t
+2 = 2 2 2
+n n 7 but 7¢ 0.2)
+Now, 3
+= No value of ‘x’
+lim Men + Dt _ Tt , 5
+noe Qn? 2 Case - Il if —<x? <=
+3 3
+n(n+l)r 1 -1 _ 2
++n sin (1)+cos (0)=x
+. 2 _t
+and tim n ~ 2 Tv Tv Pe 2
+=> 7+ =-=x
+So, by Sandwich Theorem, we can conclude 2 2
+that >x2=fn7
+25
+lim [r]+[2r]-+......+[nr] _f but x¢/—,>
+n> n 2 33
+Ans. (1) = No value of 'x'
+6. The number of solutions of the equation So, number of solutions of the equation is zero.
+l 2 Ans.(2)
+sin | [x 4] eos | x -2] =x’, 7. Let a computer program generate only the
+3 3 digits 0 and 1 to form a string of binary
+for x € [-I, 1], and [x] denotes the greatest numbers with probability of occurrence of 0 at
+integer less than or equal to x, is : 1
+(1) 2 (2) 0 even places be 5 and probability of
+(3) 4 (4) Infinite 1
+Official Ans. by NTA (2) occurrence of 0 at the odd place be 3° Then
+Sol. Given equation the probability that '10' is followed by '01' is
+equal to :
+in|? | Px 2 |. 2
+sin 3 + COS 3 =x 1 1 1 1
+1) — 2.> 3) > 4) —
+(1) 18 (2) 3 (3) 6 (4) 9
+Now, sin’ [x +4| is defined if Official Ans. by NTA (4)
+JEE Exam Solution www.eSaral.com 3
+wSaral :
+e a ra JEE | NEET | Class 8 - 10 Download eSaral APP Ss acd
+Sol. oad lace ever yace oad ace even place Sol. For Iz ~ 1 | < V2 »% lies on and inside the circle
+1 ) 0 1 of radius V2 units and centre (1, 0).
+or even place odd place even place odd place
+1112 214141
+> — + ee et + — se et 0
+23 2 3 22 32 se I,@=1
+> + ( \ SAS AS,
+° SSX
+8. The number of solutions of the equation VJ
+T
+x + 2 tanx = 3 in the interval [0, 27] is : SS
+(x+y)=1
+(1) 3 (2) 4 (3) 2 (4) 5
+Official Ans. by NTA (1)
+™ For S
++2tanx =— i
+Sol. x + “tanx 2 Let z = x + iy
+TX Now, (1 - i) @ = (1 —-i) & + iy)
+> 2tanx =~ —x Re(d -iz) = x+y
+>xt+y21
+— tanx _1,,2 => 8, 08, 7S; has infinity many elements
+2 #4 Ans. (3)
+10. If the curve y = y(x) is the solution of the
+y C yotanx differential equation
+2(x2 + x54)dy — y(x + x!4)dx = 2x94 dx ,x >0
+.. which passes’ through the point
+wi x 4 |
+Pg 11 3 08. 2 |, then the value of y(16) is equal
+mR 3g 31.8
+™ = Tt Mess, 31 8
+xX="5- x= ° (1) 4{3t+ S10 3| 2 [2+ S10 3)
+2 v 1 3°30" (3 73108
+y=" 5% +4
+31 8
+(3) 424-80, (4) (34 Sos, |
+Number of soluitons of the given eauation is 33 3 3
+3", Official Ans. by NTA (3)
+9. Let S,, S; and S; be th detned so, 2¥-2 =
+. et S,, S, and S, be three sets defined as olay Ox 8 41
+S, ={zeC:lz-11< V2} ; ,
+S, ={z¢C:Re((1—i)z)>1} ree) =e 2” 1
+S, ={zeC:Im(z)<1} x
+Then the set 8; 1S, S3 yx? -{ x4. yl? ax
+(1) is a singleton : x/4 (43/4 44)
+(2) has exactly two elements iD
+(3) has infinitely many elements J x dx
+(4) has exactly three elements (x-* 41)
+Official Ans. by NTA (3)
+JEE Exam Solution www.eSaral.com 4
+wSaral ”
+codalra JEE | NEET | Class 8 - 10 Download eSaral APP-_ BP EY
+x=t* > dx = 40 dt
+t?-4t? dt 3 42 x
+ea 7 Sol. [4 5V2 yl/=0
+5k L
+gf) ,
+2
+afar —4/—— at 3 4/2 x
+trl => |0 k-6V2 0|=0
+40 4 7,
+—-=In(t?4+1)+¢ 5 kz
+3. 3
+aa => (k-6v2 )(3z-—5x)=0
+yx”? 4x FA in(x24 +1)+C . ( v2)( z—5x)
+3 3 if 3z-5x=0 > 3(x + 2d) - 5x =0
+4 4A => x = 3d (Not possible)
+1-—log, 2=—-—log,2+C
+3 3 3 > k=6J2  =>k2=72 Option (1)
+sce 1 13. Let O be the origin. Let OP=xi+yj—k and
+3 OQ =-i+2j+3xk, x, y €R, x >0, be such that
+y =x" — SV in(x" 4+1)- ve |PQ| —./20 and the vector Op is perpendicular
+4 4 4 = OR —=23.2.73_70 :
+y(16) =—x32-—x 4In9—— to OQ. If OR=3i+zj—7k, z € R, is coplanar
+3 3 3 with OP and QQ, then the value of x? + y? + z?
+14 3243 (2 8 it
+= = 4) —-—]n3 1S equal to
+ao ane 3 3 M7 @9 @2 @!1
+11. If the sides AB, BC and CA of a triangle ABC Official Ans. by NTA (2)
+have 3, 5 and 6 interior points respectively, then Sol. OP | 06
+the total number of triangles that can be ‘
+=> -x + 2y —- 3x =0
+constructed using these points as vertices, is => y =2x (i)
+equal to : 42
+(1) 364. = (2) 240~—s (3) 333—Ss (4) 360 [PQ] =20
+Official Ans. by NTA (3) => (x + 1? + (y - 2)? + (1 + 3x)? = 20
+>xe=l1
+OP, OQ, OR are coplanar.
+Sol. x y -l
+=> |-l 2 3x/=0
+Total Number of triangles formed 3 zg —T7
+= 4C, — 3C, -5C; -6C,
+= 333 Option (3) 12 -1
+12. If x, y, z are in arithmetic progression with —+|-1 2 3/=0
+common difference d, x # 3d, and the 302 7
+3 4/2 x => 1-14 - 3z) - 2(7 -9) - 1 (z- 6) =0
+. . ‘ >z=-2
+determinant of the matrix |4 5/2 y | is zero, .
+5k “X24 y24272=1+4+4=9 Option (2)
+Zz
+then the value of k? is
+(1) 72 (2) 12 (3) 36 (4) 6
+Official Ans. by NTA (1)
+JEE Exam Solution www.eSaral.com 5
+wSaral é
+codalra JEE | NEET | Class 8 - 10 Download eSaral APP-_ BP EY
+14. Two tangents are drawn from a point P to the 1
+circle x? + y? — 2x — 4y + 4 = 0, such that the * [2-sin ()) x<0
+angle between these tangents is tan”! (2) ; Sol. f(x)= 0 x=0
+(12 x{2-sin( +)
+where tan 5 € (0, 7). If the centre of the x
+circle is denoted by C and these tangents touch 1 1 1
+. oe —| 2—sin— |—x| —cos— | -— |] x<0
+the circle at points A and B, then the ratio of x x x2
+the areas of APAB and ACAB is : Mo = ' io
+Q) 11:4 @Q)9:4 (3)3:1 (4) 2:1 (2-sin4}+x{-cos4{-4)} x>0
+Official Ans. by NTA (2)
+A P -24sint—1eost x <0
+’ Xx x x
+y MOd= 114
+Sol. 2-sin—+—cos— x>0
+x xX xX
+/ f'(x) is an oscillating function which is
+9 non-monotonic in (—o, 0) U (0, ~).
+Option (2)
+tan 0 12 16. Let L bea tangent line to the parabola y? = 4x — 20
+an §@ =—
+5 at (6, 2). If L is also a tangent to the ellipse
+0 x2 2
+PA= cot, > + =], then the value of b is equal to:
+1 3. 1 40. (1) 11 (2) 14 (3) 16 (4) 20
+”. area of APAB = 2 sn =a 5nd Official Ans. by NTA (2)
+Sol. Tangent to parabola
+_ 1{ 12208 | ing 2y = 2x + 6) — 20
+2\1-cos@ >y=x-4
+5 Condition of tangency for ellipse.
+1+— 16 = 2(1)? +b
+118 2 27
+— })_13 (2) = yt >b=14 Option (2)
+2 5 \\13 218 13 26 5
+1-—— . tan(1 cos 0)
+13 17. The value of the limit lim 7) is
+> sin(2n sin 0)
+1. 1/12 6 :
+area of ACAB = —sin® -4(2) =— a
+2 2\13/ 13 l I 1
+9 (1) -Z (2) —> (3) 0 (4) 7
+. area of APAB _7 Option (2) 2 4 A
+areaof ACAB 4 Official Ans. by NTA (1)
+15. Consider the function f : R > R defined by 3
+. tan(x(1—sin 0))
+(1 Sol. lim ———___.—
+f(x) = 2-sin| — |||x|,x #0 60  sin(2nsin? 0)
+w= x . Then f is :
+0 ,x=0 tim —tan(zsin? 0)
+(1) monotonic on (-«, 0) U (0, «) ~ 60 sin(27sin? 6)
+(2) not monotonic on (—o, 0) and (0, ©) 5 5
+(3) monotonic on (0, ©) only -lim -{ antnsin ®) 2nsin’ 0 vo
+(4) monotonic on (-%, 0) only 60 msin’ 0 sin(2nsin? Q) 2
+Official Ans. by NTA (2) |
+= Option (1)
+JEE Exam Solution www.eSaral.com 6
+wSaral Es
+e a ra JEE | NEET | Class 8 - 10 Download eSaral APP» ES
+18. Let the tangent to the circle x2 + y? = 25 at the Option (4)
+point R(3, 4) meet x-axis and y-axis at point P = (pAq)A@ pv)
+and Q, respectively. If ris the radius of the circle = PAW (Not a tautology)
+ing through the origin O and having cent Option (1)
+assing thro e origin O and having centre
+P s ne e wns _ | 20. If the equation of plane passing through the
+at the incentre of the triangle OPQ, then r? is . . . .
+mirror image of a point (2, 3, 1) with respect
+equal to
+. xX+1 y-3  z+2 .
+529 ; 125 3 625 4 585 to line > DO and containing the
+() 64 2) 72 (3) 72 (4) 66 i x-2 l-y z+l., + By + 54
+ine ——— =——— =—— is ax Z=
+Official Ans. by NTA (3) ©9300 2. «4 SOX ThYTY ,
+Sol. Tangent to circle 3x + 4y = 25 then a + B + y is equal to :
+(1) 20 (2) 19 (3) 18 (4) 21
+25 Q Official Ans. by NTA (2)
+0G
+125 ul Li xt+l y-3_ z+2
+12 ol. ine 2 1 -]
+P P (2,3,1)
+O
+25
+(25) \
+(20 — 1,4 +3,-A —2)
+OP + OQ + OR = 25
+25 25 25. 25 —
+Incentre = RS ee RS)
+25 25 PM 1 (2i+j-k)
+(25 23) 1
+7 12°12 44-6 +h +A 4+3=0 > hae
+2 _—
+_ aal25) _ 9,625 _ 625 . M=(02,>
+PS) = aa 72 2°2
+. «. Reflection (-2, 4, -6)
+Option (3)
+. . x-2 y-l1 z+l
+19. If the Boolean expression (pAq)@(p@q) is
+a tautology, then @ and @ are respectively given Plane: | 3 -2 1 |=0
+by 4 —3 5
+Qo,9 AAV By AA => (x-2)C10+3)-Vy-1d5-4+@+)CD=0
+Official Ans. by NTA (1) => -7x+ 14-lly+1l-z-1=0
+Sol. Option (1) => 7x+ lly +z=24
+. a=7,p=11ly=1
+(PAq) ——>(P > q) at+Bp+y=19 Option (2)
+=~(paAq)v(~pvq) SECTION-B
+= (~pv~q)v (~pvq) 18
+= ~pv(~qvq) 1. If 1, log, (4* — 2) and log,, G +8) are in
+=~pvt arithmetic progression for a real number x,
+Option (2) then the value of the determinant
+(pag)A(pvq)=(PAQ) (Not a tautology) a[x-t} x1 x
+. 2
+Option (3) .
+1 0 x| is equal to :
+(pvq)v(p > 4)
+x 1 0
+= (pAq)v(~pvq) Official Ans. by NTA (2)
+=~pvq (Not a tautology)
+JEE Exam Solution www.eSaral.com 7
+wSaral 2
+e a ra JEE | NEET | Class 8 - 10 Download eSaral APP Ss acd
+18 3. Let f : [-3, 1] — R be given as
+Sol. 21og,)(4* —2) =1+ log,,| 4° +
+fx) min {(x +6),x?}, -3<x <0
+x)=
+(4-2 =10{ 4") max{Vx,x?}, 0Sx<I1.
+(4x2 + 4 — 4(4x) — 32 = 0 If the area bounded by y = f(x) and x-axis is
+(4x — 16) (4x + 2) =0 A, then the value of 6A is equal to____t.
+4x = 16 Official Ans. by NTA (41)
+x=2 Sol. f:[-3, 1] >R
+3 1 4 min {(x +6), x°| , -3<x<0
+= 3(-2) _ _ f(x) =
+1 0 2) = 3-2) -10-4) + 4d) max {V/x, x?} - O<x<l
+2 1 0
+=-6+4+4+4=2
+2. Let f : [- 1, 1] > R be defined as f(x) = ax? + bx +c x x
+for all x < [-1, 1], where a, b, c € R such that X46 Ix
+f(-1) = 2, f’-1) = 1 and for x € (-1, 1) the ‘ ‘
+maximum value of f"(x) is I If f(x) < a,
+2 3.2 ~«~O 1
+x € [-1, 1], then the least value of a is equal
+to_
+Official Ans. by NTA (5) ee f 4 ;
+So. f: [1.1] >R area bounded by y = f(x) and x-axis
+f(x) = ax2+ bx +c -2 0 1
+f(-l)=a—-b+c=2. ...(1) = [ +6)dx +f x7dx+ [Vx dx
+f(-l)=-2a+b=1__...(2) = ° °
+f"(x) = 2a
+(x) 4
+1 ~ 6
+=> Max. value of f"(x) = 2a = 3
+6A = 41
+>a t b 3. c S 4 Let t t dt n=)"
+= 73 = _ 3 = . . x ’
+4 7 4 et tana, tanB and tany; a, B, y >
+f(x) x 3 (23 n € N be the slopes of three line segments OA,
+- 4 2 4 OB and OC, respectively, where O is origin.If
+St circumcentre of AABC coincides with origin
+and its orthocentre lies on y-axis, then the value
+f2 | 3o.+cos3 +cos3y )’
+oheeef | | of ( £0830. +¢08 cos3y | equal to :
+: i : cos a cosB cosy
+3 —l 1
+Official Ans. by NTA (144)
+For, x € [-l, 1] = 2 < f(x) <5
+-. Least value of a is 5
+JEE Exam Solution www.eSaral.com 8
+wSaral Es
+e a ra JEE | NEET | Class 8 - 10 Download eSaral APP» ES
+Sol. Since orthocentre and circumcentre both lies on | 6. Let the coefficients of third, fourth and fifth
+y-axis ath ' ( a ) 0b
+‘ S x+—
+= Centroid also lies on y-axis terms in the expansion 0 x)’ eM, Oe
+=> Yceos a = 0 in the ratio 12 : 8: 3. Then the term independent
+cos a + cos B + cos y = 0 of x in the expansion, is equal to__it«x.
+=> cos3a + cos3B + cos3y = 3cosa cosB cosy Official Ans. by NTA (4)
+. n n-r a ‘
+« Cos3a + cos3B + cos3y Sol. T.., ="C,(x) (=)
+cosa cosB cosy x
+n ryn-3r
+4(cos’ a+ cos’ + cos’ y) —3(cosa + cos + cosy) = NC, a’x
+~ cosa cosB cosy "C,a’: "C,a’: "C, at =12:8:3
+= 12 After solving
+5. Consider a set of 3n numbers having variance 1
+4. In this set, the mean of first 2n numbers is n= 6, aes
+6 and the mean of the remaining n numbers is For term independent of 'x' > n = 3r
+3. A new set is constructed by adding | into r=2
+each of first 2n numbers, and subtracting 1 from 6 1Y 15
+each of the remaining n numbers. If the “. Coefficient is “C, 2 “4
+variance of the new set is k, then 9k is equal Nearest integer is 4.
+to_ Ans. 4
+Official Ans. by NTA (68) ab “ 0
+Sol. Let number be aj,4),a3, ...... do,, by,b,b3....b, | 7. Let a-| tl and a" lel] such that
+c
+ot th (5p
+~ 3n AB =B and a+ d = 2021, then the value of
+~ ya + ye -87n ad — be is equalto
+Official Ans. by NTA (2020)
+Now, distribution becomes
+a + 1, apt Last 1, saan +1, by - 1, | gop a l@ > Belo
+b, -1.....b, - 1 c d B
+Variance AB=B
+Vath’ +>(b-) (12n+2n4+3n-n) =(A-DB=0
+= 4 | > |A-I|=0, since B #0
+3n 3n
+5 3 (a-1) by, 0
+_ (Sia +2n+2)\a)+(}'b +n-2)'b) c (@-1)~
+3n ad — be = 2020
+(Sia? +2n+2)'a)+(S'b" +n-2)'b) 16) | 8 Let X be a vector in the plane containing
+~ 3n 7 3 vectors a=2i-j+k and b=i+2j-k. If the
+87n +3n + 2(12n) —2(3n) (18) vector x is perpendicular to (31+2j-k) and
+- 3n 3
+- 17V6
+108 (18) its projection on a is 16 , then the value of
+=> k=—-}— 2
+3 5 3
+=> 9k = 3(108) — (16)? = 324 - 256 = 68 IX!’ is equal to.
+Ans. 68.00 Official Ans. by NTA (486)
+JEE Exam Solution www.eSaral.com 9
+wSaral
+e a ra JEE | NEET | Class 8 - 10 Download eSaral APP S acd
+Sol. Let ¥=)Aa+pb (A and p are scalars) 10. Let P be an arbitrary point having sum of
+540, ron ay 4 kL the squares of the distance from the planes
+= +) + —A)+ _
+=I WICH AYE RAW) x+y+z=0, k-—nz=Oandx-2y+z =0,
+Since X:Gi+2j—k)=0 equal to 9. If the locus of the point P is
+3A + 8u = 0 vo (1) x? + y2 + z2 = 9, then the value of / — n is equal
+176 to .
+Also Projecti f x a is ——— mee.
+so Projection of X on 4a is 5 Official Ans. by NTA (0)
+Sol. Let point P is (a, B,
+x-a_17V6 . . Pe) . .
+lal = 2 [sr + — (SE) _9
+64 —-p=51 vees(2) V3 Ve +n? V6
+From (1) and (2) Locus is
+a (xty +2)? | (Ux—nz)? | (x-2y-+)"
+= 4 n n X+y+zZ x — nz x-2y+z
+xX =131-14j+11k 3 a Pam +4 ‘ =9
+Ix|? = 486 Ans. 1 i 1 2
+2 2,,2;4, D . i). _
+x (Lahey +Z (it }e2n(4 Paw 9=0
+9. Let I, ={x” (loglxl)" dx. where n € N. If Since its given that x2 + y2+ 72 =9
+1 After solving @ =n
+(20)I,9 = al, + BIg, for natural numbers o and B,
+thena-fBequalto_ «yg.
+Official Ans. by NTA (1)
+Sol. I = |x” (logl|xl)" dx
+1
+20 |° 1 x2
+I, =|(loglxl)” x — | ndog|xl)"".—.—dx
+,= [toatl 3] —fadogisb 2
+201, = e7° - nl,
+1. 20K, = e29 — 101,
+201, = e209 — OI,
+a= 10,8 =9
+JEE Exam Solution www.eSaral.com 10
+

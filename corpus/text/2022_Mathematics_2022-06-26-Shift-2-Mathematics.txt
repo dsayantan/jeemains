@@ -1,0 +1,537 @@
+NU
+eC Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP B
+FINAL JEE-MAIN EXAMINATION — JUNE, 2022
+Held On Sunday 26th June, 2022
+TIME: 3:00 PM to 06:00 PM
+SECTION-A a 1 1
+1. Let f : R-»R be defined as f(x) = x-l1 and | Sol A=|1 2 3)/=0
+2 1 3 5
+g: R -{1,-1} sR be defined as g(x)=——.
+vol => o(10-9)-1(5-3)+1(-2)=0
+Then the function fog is :
+. => a-24+1=0
+(A) one-one but not onto function
+(B) onto but not one-one function >a=l
+(C) both one-one and onto function 511
+(D) neither one-one nor onto function A. =|4 2 3/=0
+Official Ans. by NTA (D) B35
+Ans. (D)
+2 => 5(10-9)- 1(20- 3B) + 1112 — 2B)
+Sol. f(x)=x-1 3; gx)=>—
+xed => 5-204+38 + 12-28
+f(g(x)) = g(x) - 1
+© > => 3+ f8=0
+=~) -X =x +!
+x2 -1 x? -1 > B =3
+1 ;
+f(g(x)) =——; x +1, even function 2 2 -1)"
+BO) =a 3. If = | = and p-y—C) then
+— Hence f(g(x)) is many one function n=l (3 +(-1)') n=l (3+(-1)')
+|
+II = is equal to:
+y:x-y=l
+1 u 11 11
+Za (=) (A) 9 (B) 1 Oyo OFZ
+(#2) seth Official Ans. by NTA (C)
+y
+‘ -.+ Ans. (C)
+-l 0 ( 11 1 1
+A= Py ag Pg
+Range:- y € (—c, -1] U (0, ~) Sol. 2 4 2 @&
+Hence, Range 4 Co-domain => f(g(x)) is into i i 1
+function A= [S4 get }4( Jette tannt]
+2: If the system of equations ox + y+ z=5,x+2y+
+3z=4,x+3y+5z=B, 5 5
+has infinitely many solutions, then the ordered pair a é i? jut
+(a, B) is equal to: 4 16
+(A) (1-3) (B) (-1, 3) , 14 1 16 aa
+=— XK =—_
+(C) (1, 3) (D) (-1, -3) 93 16 15 15
+Official Ans. by NTA (C) got a
+Ans. (C) 24 2) 4
+For infinitely many solutions, B= (+ el " | 4: (Zs yt 4: |
+ae ara
+A=0=A, =A, =A, as ae
+JEE Exam Solution www.esaral.com 1
+NU,
+~e Sa fra | JEE | NEET | Class 8 - 10 Download eSaral APP B
+toot So. 4
+2 16
+B=—~+——_
+a pa 2
+4 16
+>pu1,4,1,16
+2 3 16 15 x
+9 0 Tt Qn
+Bie =>
+15 No. of non-differentiable points = 1 (m)
+A _. 15 No. of not continuous points = 0 (n)
+B 15 (-9) (m, n) = (1, 0)
+Aol 6. Consider a cuboid of sides 2x, 4x and 5x and a
+B 9 closed hemisphere of radius r. If the sum of their
+i cos(sinx)—cosx _ surface areas is a constant k, then the ratio x : r, for
+4. 0 x! is equal to : which the sum of their volumes is maximum, is :
+1 1 1 1 (A)2:5  (B)19:45 (C)3:8 (D) 19: 15
+(A) 3 (B) q (C) 6 (D) D
+Official Ans. by NTA (B)
+Official Ans. by NTA (C)
+Ans. (C) Ans. (B)
+__ cos(sinx)—cosx (0 Sol. Surface area = 76 x’ + 3mr° = constant (K)
+Sol, im" 9
+. . V =40x? oe
+: (=*5*) : (=) 3
+2-sin| ————— }-sin}) ————— , 4
+lim] —~—2 2 _\ 2 J [76 x’ + 3nr° = K]
+ae x Pe K -76x’
+— 3n
+| ‘ [=+s) : (2s) (z*s0* aa
+sin} ———— | || sin} ———— | |} ———— . K—76x2 2
+3 2 2 2 xX —sinx r=| ————_
+lim 2) ]>>—__ “Sa ene a [ 3x )
+x0 [| (2-3) x D
+2 2 2);
+os V=40x9e4 |
+. {xX —sin’ x (?) 3 3n
+lim] ——— | :|}—
+x0 2x 0 1
+Apply L-Hopital Rule : dv _ 120x2 + 2 “| K 76x" J { ae)
+. 2x—2sinxcosx dx 3 2 3 3
+lim sa
+x30 2.4.x° Put
+ting ene 0 : Again apply L-Hopital rule
+x30 8x” 0 1
+—76x? \2 { -76(2
+him 272 008(2) W 0-9 120x+2n3{ KT) {529-0
+m0 B(3)x? dx 3 2 3n 3x
+1
+fig 2A onal) — ens) x4> a as x4> 4 => 120x? ae Eaer ioe |
+x90 24(4x°) 24 2 6 3 3n
+5. Let f (x) = min {1, 1 +x sinx}, O< x <2z. If mis a k —76x? x40
+the number of points, where f is not differentiable 190 3n ;
+and n is the number of points, where f is not sxe
+. . , 45 | K=76x" |? (45), k-76x?
+continuous, then the ordered pair (m, n) is equal to = 19* = 3, | = (4) x? —_—
+(A) (2, 0) (B) (1, 0) , 5 ,
+C) (1,1) (D) (2, 1) 3 { S8Y 2 at |
+Od, : | Bat > S—|Z5
+Official Ans. by NTA (B) x 19
+Ans. (B) a 45
+JEE Exam Solution www.esaral.com 2
+NW
+~e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP B
+7. The area of the region bounded by y’= 8x and y’ = 1 ft—-x
+FE —— dx=g(x)+c
+16 (3 — x) is equal to :- Sol. “x V1+x
+A> BP O16 wM?I9 Put x = cos 20
+dx =— 2sin20 - d@
+Official Ans. by NTA (C) i
+| Ans. (C) = fp tan 0(-4sin6-cos)ao
+Sol. y =8x;y = 16(3 —x) 1
+: = {(——(-4sin?0)a0
+y =-16(x — 3) Joel mn )
+a
+4a -_ fi = 60820 44
+X Xp cos20
+Z dy 5
+SSS =F In|sec 20 + tan26| + 20+
+4 CN = In Isec 20 - tan 201+ 20 +c
+are =f =n cos xe
+finding their intersection pts. aes
+y =8x &y = -16(x- 3) = nt cvicx ee .
+8x =—-16x + 48 Xx
+_ = |
+24x = 48 25
+x=2;y=24 . “. g(1)=0
+A=2. |(x_—x,)dy e()=tf Esooe
+# Required Area 0 %
+4 2 2 ! = = et
+=2, [3-2 -= |dy e(3}-ml YaI+5
+j_16 8
+“=| «OP (5}-m 3-1
+y? ys A . 2 3 +1]| 3
+= 71393416 3x8
+x x
+y 9. If y = y(x) is the solution of the differential
+=2(3x4 4x4x4 4x4x4x2 d
+Te 6 O3x8x2 equation x +2y =xe"y(1)=0 then the local
+X
+=2( 2-4-2) =2«12{1-3] =2x12x~ =16 maximum value of the function z(x) = x’y(x)-e’,
+3. 3 3 3
+xeRis:
+8. if ft Fax =2(x) +e.(1)=0, then (3) is equal 1 A
+a ee (A)l-e (B)0 (C) 2 (D) ¢
+wt Official Ans. by NTA (D)
+¥3-1) x V3+1) 1
+log, | == —— 42 log,| = |+2 Ans.
+(A) 00 (ES 3B) PB /*3 “
+gat +2y =xe*
+' v3+1) 2 ate vB-1 _t Sol dx
+OrlRays Oana) #2
+Official Ans. by NTA (A) me
+LF. =x"
+Ans. (A) *
+y.x° = fxre*dx
+JEE Exam Solution www.esaral.com 3
+NW
+~e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP B
+7 fe* (x? 42x —2x-24 2)dx 11. If m is the slope of a common tangent to the curves
+yx =e (x°-2x+2)+ce eye! ,
+and x’+y’ = 12, then 12m’ is equal to :
+a= (A) 6 " (B) 9 °
+O=e(1+0)+c (C) 10 (D) 12
+Cent Official Ans. by NTA (B)
+(x) =x’ y(x)-e" Ans. (B)
+=e(x —2x+2)-e-e xiv
+=e(x-l)-e Sol. 16° 9”
+dz , equation of tangent to the ellipse is
+oe 2 te (x-1) =0 ymin fet +0"
+x (x—1)(2+x-1)=0 y=mx +v16m* +9 ....(i)
+e (x—1)(x+1)=0 x+y =12
+x=-1,1 equation of tangent to the circle is
+f \ = y =mx+V12V14+m? (ii)
+“ ! for common tangent equate eq. (i) and (ii)
+x =-1 local maxima. Then maximum value is 5 4
+. => 16m’ +9=12(1+m)
+2(-I)=~-e 16m’ - 12m’ =3
+10. If the solution of the differential equation 4m’ =3
+12m =9
+WY per (x? -2)y =(x? -2x)(x? -2)e™ satisfies
+dx 12. The locus of the mid point of the line segment
+y(0) = 0, then the value of y(2) is _______. joining the point (4, 3) and the points on the ellipse
+(A) 1 (B)1 (C)0 Me x’ + 2y° =4 is an ellipse with eccentricity :
+Official Ans. by NTA (C
+y (C) i a
+Ans. (C) (A) = (B) oh
+= pf e*(x?-2)dx — pf e*(x?-2x+2x-2) 1 1
+Sol. /.F.=e e dx (C) ¥ (D) —
+= p@*(x?-22) 2 2
+Official Ans. by NTA (C)
+y: ee (x?-2x) = fee (x? - 2x)(x° —2)e*dx a)
+i
+Let e*(x? —2x) =t =)
+e*(x*-2x) _ fat P 43 e——_e—_-e a
+50, ¥ = fet at (4,3) : Q (2cos 6,2 sin 6)
+Atx =0,t=0 Coordinate of D is
+x=2,t=0 2cos6+4 V2sin0+3
+: ‘ 9, = 9 = (h, k)
+=te-—e+c
+x=0;0-1=0-l+c>ceH=l 2h—-4 _
+— =cos0 ;
+forx=2;y-1=0-1+1=0 2 -+ (i)
+y(2) =0 2k =3 < sind
+v2 ii)
+(i) + (ii), then we get
+JEE Exam Solution www.esaral.com 4
+NW
+~e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP B
+( 3) 30=15%
+2 2 27 ¥~5
+(2). 2k-3) _, (X=?) U2) _, A=2
+2 V2 l i ; ;
+2 Required plane :- 8x —y + 3z-14=0
+2 Required eccentricity is Check options
+[.o4 15. If the _ lines F=(i-j+k)+2(3)-k) and
+e=,/1 “5 = Va
+t= (ai ~ i) + u(2i -3k) are co-planar, then distance
+x? 2
+13. The normal to the hyperbola a 7 =1 at the of the plane containing these two lines from the
+point (8,3V3 ) on it passes through the point : point (0,0) is:
+2 2
+(A) (1 5,-2y3) (B) (9,2V3) (A) 9 (B) 11
+4
+(C) (-1 (D) (_1 =
+hen} fv) © (D) 2
+Official Ans. by NTA (C) Official Ans. by NTA (B)
+Ans. (C) Allen Ans. (B)
+77 =!, (8:33), gor, Pld h)+A(31-K)
+So. @ 9 ; lie on Hyperbola then
+t= ai-j tu 2i-3k
+oa =a? =*-16 ( ) ( ) R x0g Led
+& e Ll and L2 are coplanar
+equation of normal at (8, 373 ) : 0 3-4
+oo ee 0 -3/=0
+16x 9y
+—+—— =164+9 l-a) 0 1
+8 33 (1-a)
+2x +v/3y =25 -3(2+3(1-*))=0
+Check options. ‘ i 3 ~ a
+14. ‘If the plane 2x + y — 5z = Ois rotated about its line 5
+of intersection with the plane 3x — y + 4z-7=0 =e "3
+by an angle of Tt then the plane after the rotation Now, -
+ij k
+passes through the point : i=|0 3 -l\/= i(-9) —j(2)+ k(-6)
+(A) (2, -2, 0) (B) (-2, 2s 0) 20 -3
+(C) C1, 0, 2) (D) (-1, 0, -2) = (9, 2, 6)
+Official Ans. by NTA (C) Equation of plane :
+Ans. (C) 9(x-1)+2(y+ 1) +6(z-1)=0
+oe P rr in. = 9x +2y +6z-13=0
+OL Git 7-82) + Ae“ pean 7) = Perpendicular distance from (°, 0, 0)
+Rotated by 7/2 5
+[9-5 +0+0-13)
+(24+3A)x +(1 —A)y + (5 + 4A)z-— 70 =0 _|\_ 3 _ 2 2
+ox +y—52=0 V81+36+4 | Vi21 11
+2(2+32)+( -A)—-5(-5 +44) =0
+>4+6A+4+1-A+25-20A=0
+JEE Exam Solution www.esaral.com 5
+NU,
+“eC Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP B
+16. Let 4=i1+)+2k,b=2i-3j+k and ¢=i-j+k be Given x, + x’, =70
+three given vectors. Let ybe a vector in the plane "7 Ae =15(given)
+of 4 and b Whose projection on ¢ is x If ¥.j=7, > X,+X,+....X,, = 750 .- (i)
+3 Now
+then v(i + k) is equal to : Mean of correct observation is 16
+X' AX, +... + X59 =16
+(A) 6 (B) 7 (C) 8 (D) 9 50 ~
+Official Ans. by NTA (D) xX’, +x, +x, +....x, = 16x50 w+. (il)
+Ans. (D) eq. (1i) — eq. (i)
+ok => x’,-x,=16x50-15 x50
+Sol. v=Aa+pb x’, -x,=50&x,+x’,=70
+V¥=A(1,1,2)+u(2,-3,1) x’, = 60
+x, =10
+V=(A42u,A—3y,2A4u 2 2 2
+( ) = XTX Het X50 _ 1.52
+s4_4 5&2 50 (iii)
+v= ‘Valu SS ‘
+le] V3 ng? NUTR Fe XS0 162 .
+A-3n=7 V.c =2 50 .. (AV)
+from (iti)
+A+ 2u-A4+3pN4+2A4+p=2 ‘ ,
+she (10) E Xj +X4 ten tXey 9055
+A+3pn=1 (x} +x} +....+X%9)
+=> 4=2-2254.+ —
+A-3=7 50
+(x; 4x2 4..x2 )
+Dh = 8 = 997 = 2: 3 50
+50
+N=4 From (iv)
+p=-l of =O) (Besta |g)
+We get ¥ =(2,7,7) oo. «o 50
+2 x
+O = — +227-256
+17. The mean and_ standard deviation of 50 50 *
+observations are 15 and 2 respectively. It was O° =72 + 227-256
+found that one incorrect observation was taken o =43
+18. 16sin(20°) sin(40°) sin(80°) i 1 to:
+such that the sum of correct and incorrect sin(20") stn ig 600") 3s equal to
+observations is 70. If the correct mean is 16, then (A) V3 (B) 23 (C) 3 (D) 43
+the correct variance is equal to : Official Ans. by NTA (B)
+(A) 10 (B) 36 (C) 43 (D) 60 Ans. (B)
+Official Ans. by NTA (C) Sol. 16 sin20° sin 40° sin 80°
+Ans. (C) = 16 sin 40° sin 20° sin 80°
+Sol. No. of observations: - 50 = 4(4 sin (60 — 20) sin (20) sin (60 + 20))
+mean (X) =15 = 4x sin (3 x 20°)
+Standard deviation (oj=2 [*. sin 30 = 4 sin(60 — 8) x sin 8 x sin (60 + 8)]
+Let incorrect observation is x, & correct = 4 x sin 60°
+observation is (x’
+(x) oof
+2,
+JEE Exam Solution www.esaral.com 6
+NW
+~e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP B
+19. If the inverse trigonometric functions take (2)
+principal values, then tv (~p) |g=t| (paq)|(paq)vr| tv ( P)
+(3 if4)). 2. (. af4))) | >
+cos "| 505 tam | | +5 sin| tan | is equal (pAq)vr
+to:
+T TT TT
+mye OG OB ING
+Official Ans. by NTA (C)
+Ans. (C)
+Sol. Let G3)
+4 4 r=~p/tv(~P)!(paq)|(paq)vr|tY@P)
+wn", =8> w= — =>
+(p A q) vr
+4
+a
+3 caso?
+E=cos' [rooso+ sin 0|
+10 5
+( 3.3 2 *) (4)
+=cos | —x—+—-—
+10m 53 5 rv (~p) |r=~q (pq) (pAq)vr rv(~p)
+=cos! (a+ =cos! eas =cos! = == ~
+50.25 50 a)93 (paq)yvr
+20. Let r € {p. q, ~P, ~a) be such that the logical
+statement rv(~p)=>(paq)vr is a tautology.
+;
+Then ‘r’ is equal to :
+(A) p (B) q (C) ~p (D) ~q
+Now final answer is option no. 3.
+Official Ans. by NTA (C) SECTION-B
+Ans. (C) 1. Let ¢-R_-»R Satisfy f(x + y) = 2‘f(y) + 4°f(x), Vx,
+Sol. By options 3. ah £'(4)
+y € p. If f(2) =3, then 14.—— is equal to :
+(1) (2)
+P=tlq |~P| tv P| (paq) |(pag)vr| FY CP) Official Ans. by NTA (248)
+=>
+(pAq)vr . Ans. (248)
+reilly:
+ee eee
+(4) = 16f'(2) + 121n2 (i)
+fly +2) = 4fly) + 3-4
+JEE Exam Solution www.esaral.com 7
+NU
+; eC Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP B
+f'(4) = 4f(y) + 3.4 Ind i 2
+3. Ifz+z+1=0,z€ C, then dz +7]
+f'(4) = 4f'(2) + 96 In2 (di) . =", Cc; & z
+solving eq. (i) and (11), we get is equal to
+f'(2) =7 In2
+a Official Ans. by NTA (2)
+from equation (1), we get
+f'(4) = 124 In2 sind?)
+Now, 14,0 Sok z+z+1=0>5z=w.w
+f1(2) 15 1 2 15 I
+14 x 12s ine DG +(1)5) -( ery]
+7 ln2 n=l n=l
+= 248. 15 1
+-|Srw E20
+2. Let p and q be two real numbers such that p + q = n=l We
+eo wd 11), 1 1
+3 and p + q = 369. Then Gr is equal to w?(1-w”) = (1-5
+pq = —>_ +42 Ss 9(-1)
+l-w? y-
+a w-
+Official Ans. by NTA (4) 1
+(1-1) <2}
+Ans. (4) _|* Cai
+l-w’ pe
+Sol. p+q=3  p'+q' =369 w.
+(2 a =10+0-21=2
+—+—
+Pp 4 010
+@+gted 4. Let X=|0 0 1|,Y=al+PX+yX? and
+%. 8 0 0 0
+p +q =9-2pq
+, . Z=07l-aBX +(B° —ay)X’,a,B,yeR If vy! =
+1 _ (ap) __ (ap) ~
+1,1) (a+p) 9 121
+pq 5 5 5
+4 2 w2 22 1 —2 2»
+p+q=(p+q)-—2pq 0 3 5 |- then (a—f +) is equal to :
+369 = (9 — 2pq)’ - 2(pqy oo Lt
+369 = 81 + 4p’q’ — 36pq — 2p’q’ 5
+288 = 2p'q — 36pq Official Ans. by NTA (100)
+M4opq — ling Ans. (100)
+(pq’ -2x9 x pqt+ 9 = 14449 . oh
+(pq — 9) = 225 X=|0 0 1],X°=/0 0 0
+pqg-9=4+15 Sol. 0 0 0 000
+PES cenne a Br] [at -ap pt-ay
+pq = 24,-6 Y=|0 a B|,Z=|0 o@& -ap
+(24 is rejected because p’ + q' = 9 — 2pq is negative) 00a 0 0 a?
+(ap) _ 16x16 _ Y-Y'=I
+9 9
+JEE Exam Solution www.esaral.com 8
+NW
+~e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP B
+12 1 BAN digs thecsacs
+a p y 5.5 5 1 0 0 al
+0 a Blo : =|=|0 1 0 Similarly :
+00a ,| (0 01 20+41
+0 O 5 41
+=>m=61;n=41
+% i) Saas m+n= 102
+5
+7. Ifa(>0),a,, a,, a, a, areinaG.P.,a,+a,=2a,+ 1
+ge B ug => B=10 and 3a, + a, = 2a,, then a,+ a, + 2a, is equal to
+5 5 ° ; ° ;
+a 2
+£- 44-0 => y=15 Official Ans. by NTA (40)
+=> (a—B+y) = (5-104 15) = 100 Ans. (i
+Sol. a, >0,a,,a,, a,, a, > GP.
+5. The total number of 3-digit numbers, whose _aA :
+3a, +a, = 2a,
+greatest common divisor with 36 is 2, is , 3ar + ar’ = 2ar’
+Official Ans. by NTA (150) 34+1r=2r
+2r —-r—3=0
+Ans. (150) 3
+r=-1&r=-
+Sol 36=2x2x3x3 2
+s a, +a, =2a,+ 1
+Number should be odd multiple of 2 and does not ° | Aa
+ar +ar = 2ar + 1
+having factor 3 and 9 peer B22) =1
+Odd multiple of 2 are s (2 a ~ _ =) ba
+102, 106, 110, 114 ......998 (225 no.) 5
+No. of multiples of 3 are ae3
+102, 114, 126 ....... 990 (75 no.) When r=-1, a= = (rejected, a, > 0)
+Which are also included multiple of 9
+=*,a=3 (selected
+Henve, aaa (selected)
+Required = 225 — 75 = 150 Now
+m %¢C a, + a, + 2a,
+6. If %¢, 1G. "2G, )tha "ce =— 20 |
+("cy)+(“c)+(*G)+.+(*ca)em n,m) Tas or ao os
+3°2'°3° 8 3° 16
+and n are coprime, then m + n is equal to : =4494+27=40
+Official Ans. by NTA (102) m4 ° (2 3! )dx
+Ans. (102) 8. The integral | (2 4 x) laa xt isequalto___.
+sy, | Set FG, tum Cyt” Cy
+Official Ans. by NTA (3)
+I 41 42
+Gao Cy) + °C, tscees Ans. (3)
+(2 }«1]ec + °C, 4 24 (2-x’) ds
+5 y tose a [_—_ —_#
+aa Sol, 3 (x? +2)V4aex®
+(Z+1}Pe. + °C, +... 2
+41 e 7 fe x? (3 -1 as
+24 j x”
+45 3 ala ce % — I>
+(B34) Cyt Ey Feswosee ™ a{x+2 ex) S47
+xX xX
+JEE Exam Solution www.esaral.com 9
+NW
+~e Sa fa JEE | NEET | Class 8 - 10 Download eSaral APP B
+9 k secO
+ne |
+may (2 i} h 2tan0
+T 2
+° [x+2} [x+2] -4 _- =-1
+x \ x 2h sin 0
+2 i / 2_ 42
+St sind =—= eoe6
+x 2h 2h
+dt (1-3 a also
+* h sec ktan® _|
+i= _24 f dt 4 2
+yt h 2h “( -k ) |
+5\ 4Jan—K2 2\ Van?-? )
+_ 241. | **x 2 442 loan? —2
+Se ee 5 ho +k° =2V4h° —k~
+7
+(+ yf =4(4x'-y')
+= ai sec | 2v2 —sec” (x) a
+ol 2 : a=16,pB=—-4
+= 2/228). 2/2 a+Pp=16-4=12
+mL4 2x2 mL 4 10. If the probability that a randomly chosen 6-digit
+=3 number formed by using digits 1 and 8 only is a
+9. Let a line L, be tangent to the hyperbola multiple of 21 is p, then 96 p is equal to__.
+roy ni Official Ans. by NTA (33)
+16 4 and let L, be the line passing through Ans. (33)
+the origin and perpendicular to L,. If the locus of | gg) ay 2%2x%2x2x2=64
+the point of intersection of L, and L, is (x+y) = Divisible by 21 when divided by 3.
+ax’ + By’, then a + B is equal to ; @use—T: All 1 (1)
+Official Ans. by NTA (12) Case —II: All8 > (1)
+Ans. (12) Case — III : 3 ones & 3 eights
+A / 6!
+‘) Zz —— =20
+~~ » | ye ass}
+\ \ /
+\ AI
+Sol. < \ \J / | (4,0) Required probability ~.p =3
+FOO n/ |
+/ | Suk) \ 22
+VN \ 96p = 96x = = 33
+at / | \ a aa
+1 L,
+xsecO ytanO =]
+4 2
+secOx2  secO
+n=
+4(tan®) 2tanO
+k
+m, =—
+“ oh
+m,m, = <i
+JEE Exam Solution www.esaral.com 10
+

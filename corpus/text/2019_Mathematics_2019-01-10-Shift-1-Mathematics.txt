@@ -1,0 +1,429 @@
+\ pom
+wSa ral JEE | NEET | Class 8 - 10 Download eSaral APP-_ BP EY
+FINAL JEE-MAIN EXAMINATION — JANUARY, 2019
+Held On Thursday 10th JANUARY, 2019
+TIME: 9:30 AM To 12:30 PM
+1. Consider a triangular plot ABC with sides put x = 3 in equation (3) :
+AB=7m, BC=5m and CA=6m. A vertical f"GB) = 6
+. . w. f(x) = x3 — 5x2 + 2x +6
+lamp-post at th d t D of AC subtend
+amp posta the mid point DoF AC subtends | ay lg 29 444 6 = 2
+an angie at B. The height (in m) of the 3. If a circle C passing through the point (4,0)
+lamp-post is: touches the circle x2 + y2 + 4x — 6y = 12
+2 3 externally at the point (1, —1), then the radius
+1 2) =V21 (3) =V21 4
+(1) W3  @) 3V21 (3) 5V21 @) aVat of C is
+Ans. (2) (1) /57. (2) 4 (3) 2/5 (4) 5
+Sol. Be Ans. (4)
+7 Sol. x2 + y2 + 4x —- 6y —- 12 =0
+Equation of tangent at (1, —1)
+a a 3 Cc x-y +2(x+1)-3(y-1)-12=0
+3x —-4y -7=0
+BD = hcot30° = hV3 .. Equation of circle is
+(x2 + y? + 4x — 6y — 12) + AGx — 4y — 7) =0
+2 2— 2 2
+So, 7 +5 =2¢hv3) +3) It passes through (4, 0) :
+=> 37 = 3h2+9, (16 + 16 — 12) + A(12 - 7) = 0
+=> 3h? = 28 => 20+ A(6) =0
+A=-4
+[28 2 >
+=> h= 5 7382! “(x2 +y2 + 4x —6y — 12)—4(3x — 4y —7) =0
+or x2 + y? — 8x + 10y + 16=0
+2. Let f : R->R be a function such that Radius = -4/16405—16 <5
+f(x) = x3+x2f'(1) + xf"(2)+f'"(3), xeER.
+Then £(2) equal : 4. In a class of 140 students numbered 1 to 140,
+(1) 8 (2) 5 (3) —4 (4) 30 all even numbered students opted mathematics
+Ans. (2) course, those whose number is divisible by 3
+Sol. f(x) = x3 + x2f'(1) + xf"(2) + f'"G) opted Physics course and theose whose
+=> f'(x) = 3x2 + 2xf\(1) + f(x) .....(1) number is divisible by 5 opted Chemistry
+=> f"(x) = 6x + 2f'd) weee(2) course. Then the number of students who did
+=> f"(x) = 6 +13) not opt for any of the three courses is :
+rye 4 opine py a (1) 102. (2) 42,—s BY (4) 38
+a. . ~~ Ans. (4)
+put x = 2 in equation (2) :
+f"Q) = 12 + 2f') (5) Sol. Let n(A) = number of students opted
+. —_ Mathematics = 70,
+from equation (4) & (5) : ;
+3 — fl) = 12 + 2F'(1) n(B) = number of students opted Physics = 46,
+> 3/1) = -15 n(C) = number of students opted Chemistry
+= 28
+>f@M=5 > f'Q=2 ..2 ,
+FO) f"@Q) (2) nA AB) = 23,
+JEE Exam Solution www.esaral.com 1
+\ a
+wSa fa | JEE | NEET | Class 8 - 10 Download eSaral APP BP EY
+n(B OC) =9, Ans. (3)
+n(A A C) = 14, x? y -1
+nA ABAC =4, Sol. Hyperbola 5 4.
+Now n(A UB UC) slope of tangent = 1
+= n(A) + n(B) + n(C) — n(A 4 B)- n(BOC) equation of tangent y=x+V5-4
+-n(ANC)+n(ANBOC) >y=xeil
+= 70+ 46 + 28 -23-9-14+4 = 102 > y=x+lory=x-l
+8. If the area enclosed between the curves y=kx?
+f fe
+So number of students not opted for any course and x=ky?, (k>0), is 1 square unit. Then k is:
+= Total -n(A UB UC) 1 5 B
+= = 3
+= 140 — 102 = 38 OR AR BOB > @WB
+oe wos . 2
+5. The sum of all two digit positive numbers which Ans. (1)
+when divided by 7 yield 2 or 5 as remainder | Sol. Area bounded by y? = 4ax & x? = 4by, a, b# 0
+is: . pee
+is |—,—
+(1) 1365 =(2) 1256) (3) 1465 ~—s (4) 1356 3
+1
+Ans. (4) by using formula : 4a =a =4b,k >0
+13
+= 2+1 1 1
+Sol. >) (7r+2)= 7.223 6 42x12 16.—.—
+T=2 2 Area =|_—4k 4K) =
+3
+= 7x 90 + 24 = 654 1
+=> k=
+2 14+1
+Scr 5)=7[ 2 1345513 =702 °
+° = FG
+Total = 654 + 702 = 1356
+A A A A A A 2
+6. Let 4=2i1+4,j+3k, b=414+(3-A,)j+6k and |] 9, Let f(x)= max{|x|,x"}, [x|s2
+é =3146]+(,—Dk be th hth 8-2 1x 2<\x\s4
+C= 31+6)+(A;—Dk be three vectors such that Let S be the set of points in the interval (-4,4)
+b=2a and 4 is perpendicular to ¢. Then a at which f is not differentiable. Then S:
+possible value of (A,,A7,A3) is :- (1) is an empty set
+1 1 (2) equals {—2, -1, 1, 2}
+(1) G42) (2) [5.40] (3) equals {—2, -1, 0, 1, 2}
+2 2 (4) equals {—2, 2}
+(3) 13,1) (4) (1,5,1) Ans. (3)
+Ans. (2) 8+2x, -4<x<-2
+Sol. 41+(3-A,)j+6k =41+2A,j+ 6k x’,  -2<x<-l
+=> 3-Ay= 20, > 204, +4,=3_ ...(1) Sol. f(x)=)|x|,  -1<x<l
+Given 4¢=0 x’, 1<x<2
+=> 6+ 6A, + 3(A3 - 1) = 0 8-2x, 2<x<4
+=> 22, +24, =-1 ..(2)
+RSS. vt,
+Now (A, Aas A3) = (Ay, 3 _ 2X1, —l _ 244) I *Qy a I
+Now check the options, option (2) is correct %
+7. The equation of a tangent to the hyperbola y=x° y=x°
+4x2_5y? = 20 parallel to the line x-y = 2 is : b \
+(1) x-y+9 = 0 PRY |
+(2) x-y+7 = 0 4 2 -l 1 2 4
+(3) xy+l = 0 diff iabl 2,-1,0,1,2
+(4) x-y-3 = 0 f(x) is not differentiable at x = {—2,—1,0,1,2}
+=> S = {-2, -1, 0, 1, 2}
+JEE Exam Solution www.esaral.com 2
+\ on
+wSa fa | JEE | NEET | Class 8 - 10 Download eSaral APP-_ BP EG
+10. If the parabolas y2=4b(x—c) and y?=8ax have T
+a common normal, then which one of the => 20=nr+ 7, nel
+following is a valid choice for the ordered triad no
+§@=—+—
+(a,b,c) => 1-8
+1 rnt
+—,2,3 0=—,—--—
+(1) CL, 1, 0) (2) | ) = 0-0-8
+T
+1 Sum of solutions >
+(3) (52.0) (4) CL, 1, 3) 2
+12. Let z, and z, be any two non-zero complex
+Ans. (1,2,3,4) numbers such that 3|z,| = 4 |z,].
+Sol. Normal to these two curves are 3
+Z, 22, ;
+y = m(x — c) — 2bm — bm, If 2 3n then :
+Z, 32,
+y = mx — 4am — 2am3
+If they have a common normal (1) |z -4 iz (2) Re(z) = 0
+(c + 2b) m + bm? = 4am + 2am3 2\ 2
+Now (4a — c — 2b) m = (b — 2a)m3 3 _ 15 (4) Im(z) = 0
+We get all options are correct for m = 0 (3) [ZF 2 ma) =
+(common normal x-axis) Ans. (Bonus)
+Ans. (1), (2), (3), (4) Sol. 3|z,| = 4|z,|
+Remark :
+. ; |z,| 4
+If we consider question as > “=
+If the parabolas y? = 4b(x — c) and y2 = 8ax IZ. |
+have a common normal other than x-axis, then | 3z, | =)
+which one of the following is a valid choice for = |2z, |
+the ordered triad (a, b, c) ? 37
+. _ 2 — =a=2co0s0+2isinO
+When m # 0: (4a —c — 2b) = (b — 2a)m Let 7
+2
+m? =—“—-2>0>—*— 32 3z, 22, 1
+2a—b 2a—b - 7 an a
+Now according to options, option 4 is correct 2 9% a
+T 5 3...
+11. The sum of all values of 9€ 05 satisfying = 75 0080 +5 isin@
+sin? 20 +cos* 19 => ig: Now all options are incorrect
+4 Remark :
+1 3n Sn There is a misprint in the problem actual
+(1) 2 (2) m (3) 8 (4) 4 problem should be :
+Ans. (1) "Let z,; and z, be any non-zero complex
+number such that 3|z,| = 2|z,|.
+Sol. sin220 + cos!20 =~ 90.4]
+ol. sin220 + cos =4° 5 If p= 3% 42%. then"
+2z, 32,
+3
+=> 1 — cos220 + cos420 =4 Given
+3 _ 3|z,| = 2|z5|
+=> 4cos420 — 4cos220 + 1 = 0
+=> (2cos220 — 1)? = 0 3z,
+Now |5,_ =1
+2 1 27 72
+cos 280 =— =cos’ —
+7 2 4
+JEE Exam Solution www.esaral.com 3
+\ ee
+wSa ral JEE | NEET | Class 8 - 10 Download eSaral APP. BP EG
+32, .. 2
+an 3
+Let 22, a=cos0+isin0 Distance =,|t2 aG -3)
+3z, 22, 9 Oe
+Z=— +—— 4 2 9 2 2 5
+2Z, 32, = t —2t 7s (t —-1) +7
+=a++=2c080 So mini . . pe
+a oO minimum distance is =
+4 2
+-. Im(z) = 0
+Now option (4) is correct. 15. Consider the quadratic equation
+13. If the system of equations (c—5)x2—2cx + (c-4) = 0, c#5. Let S be the set
+avez =5 of all integral values of c for which one root of
+Xryre = the equation lies in the interval (0,2) and its
+x+2y+3z = 9 other root lies in the interval (2,3). Then the
+x4+3y+az = B number of elements in S is :
+yen = ()1l (2) 18 ~=3=0 3) 10s (4) 12
+has infinitely many solutions, then B—a equals: | Ans. (1)
+(1) 5 (2) 18 (3) 21 (4) 8
+Ans. (4) Sol. 0 3
+Plaid Let f(x) = (c — 5)x? - 2cx + - 4
+Sol D=|1 2 3/=/0 1 2 |=(a-l)-4=(a-5) “. f(O)F(2) <0 we (1)
+13 a l0 2 a-1 & f(2)fB) <0 weee(2)
+from (1) & (2)
+for infinite solutions D = 0 > a =5 (c — 4)(c — 24) < 0
+& (c — 24)(4c — 49) < 0
+5 1 1 49
+D,=0=/9 2 3/=0 ae <4
+rn) “. S = {13, 14, 15, ..... 23}
+Number of elements in set S = 11
+0 ol 20 ( 20 \
+_ Cc, k
++ |! -l 3=0 16. | mE + 0G Jo then k equals :
+B-15 2 5 i=l i i-l
+(1) 200 (2) 50 (3) 100 (4) 400
+=> 24+B-15=0>B8-13=0 Ans. (3)
+on B = 13 we get D, = D, = 0 20 ~C yk
+a= 5, B = 13 Sol. Slax 4.20 —| OL
+3
+14. The shortest distance between the point (3.0 20 (2 C 3 k
+in} _ *
+and the curve y =Vx,(x >0) is : ~ | 1C, 21
+V5 5 3 V3 | i ) k
+1) — 2) — 3) = 4) — — | =—
+() 2) 7 GO) 5 4) = 23; 1
+> Dal | =z
+Sol. Let points (2.0), (t?7, t), t>0 (21) 71
+2 => 100=k
+JEE Exam Solution www.esaral.com 4
+\ a
+wSa fra | JEE | NEET | Class 8 - 10 Download eSaral APP-_ BP EY
+17. Let deR, and 19. If the line 3x + 4y — 24 = 0 intersects the x-axis
+2 Add (sin®@)—2 at the point A and the y-axis at the point B, then
+A=l1 (sin) +2 d the incentre of the triangle OAB, where O is the
+5  (2sin@)-d (-sin0)+2+2d]_ onsets IS
+Q¢[0,2n]. If the minimum value of det(A) is 8, O6B9D O22 OGD) OG, 3)
+then a value of d is : Ans. (2)
+(7 (2)2(V2.+2) Sol
+(0,6)
+(3) -5 (4) 2(v2 +1) =
+3x+4y=24
+Ans. (3)
+2 4+d sin 0 —2 NS
+Sol. detA =|1 sin0+2 d (0,0) (8,0)
+5 2sinO-d -sin0+2+2d 3r+4r—24
+(R; > R, + R; - 2R,) _s>s =.
+1 0 0 Tr — 24 = 454
+=|1 sin@+2 d 2r = 24 or 12r + 24
+5 2sinO-d 2+2d-sin®@ r= 14, r=2
+=(2 + sin)(2 + 2d —sin 0) —d(2sin0 —d) then incentre is (2, 2)
+=4 + 4d —2sinO + 2sinO+2dsinO — sin2@-2dsind+d2 | 20. The mean of five observations is 5 and their
+=d2 + 4d + 4 — sin20 variance is 9.20. If three of the given five
+=(d + 2)2 — sin20 observations are 1, 3 and 8, then a ratio of other
+For a given d, minimum value of two observations is :
+det(A) = (d+ 2)?-1=8 (1) 4:9 (2)6:7
+=> d=lor-5
+. ; ; ; (3)5:8 (4) 10: 3
+18. If the third term in the binomial expansion of
+5 Ans. (1)
+log, x .
+(1+x ) equals 2560, then a possible value | gqy yet two observations are x, & X
+of x is: yx
+1 1 mean = “S=5 SL +3 +8 +x, +x, = 25
+(1) 2/2 (2) 8 (3) 4/2 (4) 4
+> Xy + X) = 13 (1)
+Ans. (4) Sx
+i 2) —~ ai 95,
+Sol. (14 x!82*)8 variance (07) 5 25 =9.20
+T, =°C,.(x°®*)’ = 2560 => x =171
+=> 10. x2!2* — 2560 => x +x? =97 veeee(2)
+> x72" — 956 by (1) & (2)
+=> 2(log,x)? = log,256 (K1 + X9)? — 2x1X, = 97
+=> 2(logx)? = 8 OF XjX, = 36
+=> (log,x)? = 4 => log)x = 2 or -2 “Xp tk =4:9
+x =4 or i
+4
+JEE Exam Solution www.esaral.com 5
+N Sa
+wSa fa | JEE | NEET | Class 8 - 10 Download eSaral APP-_ BP EG
+21. A point P moves on the line 2x -3y +4 =0. nt
+IfQ(1,4) and R(3,—2) are fixed points, then the Now put x = —] in equation (1)
+locus of the centroid of APQR is a line : 1
+2 oye? =e? +e
+(1) parallel to x-axis (2) with slope 3 3
+3 Ig
+. 5 . “ y=-—te
+(3) with slope 5 (4) parallel to y-axis 3
+Ans. (2) ; tt lias
+Sol. Let the centroid of APQR is (h, k) & P is YT IR3
+(a, B), then 23. The plane passing through the point (4, —1, 2)
+a+1+3 +4-2 x+2 —-2 z+l
+3 =h and a =k and parallel to the lines 3 = —
+a = (3h - 4) B = 3k - 4) x-2_y-3_ 2-4
+Point P(a, B) lies on line 2x — 3y +4 = 0 and | =" 5 =~ q_ also passes through
+o. 23h _ 4) _ 3(3k _ 2) +4=0 the point 0
+= locus is 6x -9y +2 =0 (1) (1, -1, -1) (2) (1, -1, 1)
+d 3 1 (3) G, 1, -1) (4) G, 1, 1)
+—1 1
+22. If <Y }—=_y=——,x (=.4), and ae)
+dx cos"x” cos” x 33 Sol. Let n be the normal vector to the plane passing
+through (4, —1, 2) and parallel to the lines L, & L,
+nm) 4 T
+»(2)- 3° then »( "| equals : i j k
+then n=|3 -1 2
+1 os 1 12 3
+1) =te 2) =
+(1) 3 (2) 3
+“ f=-7i-7j+7k
+(3) _4 (4) lies .. Equation of plane is
+3 3 -l(x — 4) - l(y + 1) + 1-2) =0
+Ans. (1) “k&+ty-z—-1=0
+Now check options
+Sol OY 3500? x-y =sec? x b
+* dx 24. Let I=] (x* —2x*)dx | If I is minimum then
+3fsec?xdx the ordered pair (a, b) is :
+LF.=e =e
+(1) (-V2.0) (2) (-V2,V2)
+or yeu" _ [sec? x.eo dx
+(3) (0,V2) (4) (v2,-v2}
+1
+or ye"* =3e 4 wl) Ans. (2)
+Sol. Let f(x) = x2(x2 — 2)
+Given
+G5 wu
+y|— => 2
+4) 3
+As long as f(x) lie below the x-axis, definite
+. 43 = +C integral will remain negative,
+“3 3
+; so correct value of (a, b) is (—/2,V2) for
+“ Cae minimum of I
+JEE Exam Solution www.esaral.com 6
+\ on
+wSa fa | JEE | NEET | Class 8 - 10 Download eSaral APP-_ BP EG
+25. If 5, 5r, Sr? are the lengths of the sides of a | 27. Let A be a point on the line
+triangle, then r cannot be equal to : A A A
+f =(1-3p)i+(u—lj+(2+5y)k and BG, 2, 6)
+3 3 5 7
+(1) 5 (2) 4 (3) 4 (4) 4 be a point in the space. Then the value of u for
+Ans. (4) which the vector ap is parallel to the plane
+Sol. r= 1 is obviously true. x—-4y+3z=Lis:
+LetO<r<l
+1 1 1 1
+> rere O> QO 7 @7Z @s
+> rt+r—-1>0 2 4 4 8
+Ans. (3
+-1- 5 -145 o
+r-———__ ]] t-| ——_ Sol. Let point A is
+2 2
+(1—3u)i +(u-Dj+(2+ 5k
+-1-V5 -14+5 - i 7
+=> r- 7 or r> 7 and point B is (3, 2, 6)
+5-1 then AB=(2+3u)i+(-p)j+(4—-Swk
+—,l
+ms 2° which is parallel to the plane x — 4y + 3z = 1
+“24+ 3-124 44+ 12- 15u=0
+V5-1 _
+— <r<l 8 = 2
+2
+When r > 1 _l
+m4
+VJ54+1_1
+> 37 >->1 28. For each teR, let [t] be the greatest integer less
+r
+than or equal to t. Then,
+, eo V+) {|x} +sin|1=xpsin{ $11 x1]
+2 2 lim ———— es
+Now check opti ve [1-x|—x]
+ow & eck oprrons ; (1) equals —1 (2) equals 1
+26. Consider the statement : "P(n): n2—n + 41 is (3) does not exist (4) equals 0
+prime." Then which one of the following is | Ang. (4)
+true?
+(1) P(5) is false but P(3) is true (-|x|+sin|1-x psin{ 11x)
+Sok. ling ———_ +4 *
+(2) Both P(3) and P(5) are false ort j1—x|[1—x]
+(3) P(3) is false but P(5) is true
+4) Both P(3) and P(5 t - in(x —
+(4) Bo (3) and P(5) are true _lim (1-x) +sin(x Dsin{ Zn)
+Ans. (4) xt (x -1)(-1) 2
+Sol. P(n) : n?—n+ 41 is prime
+P(5) = 61 which is prime = lim [1 (1 — 1)-1) =0
+P(3) = 47 which is also prime xt (x-1)
+JEE Exam Solution www.esaral.com 7
+\ ar
+wSa fa JEE | NEET | Class 8 - 10 Download eSaral APP-_ BP EY
+29. An unbiased coin is tossed. If the outcome is | Ans. (3)
+a head then a pair of unbiased dice is rolled and (sin" @ —sin@)!”" cos6
+the sum of the numbers obtained on them is | Sol. jay 8
+noted. If the toss of the coin results in tail then sim
+a card from a well-shuffled pack of nine cards \ Ln
+numbered 1,2,3,...,9 is randomly picked and the sin 1]
+number on the card is noted. The probability =| ng 8
+sin
+that the noted number is either 7 or 8 is :
+13 19 19 15 1
+y= 2) — — 4) — Put 1-4 =t
+(1) 36 (2) 36 (3) 72 (4) 72 sin" '0
+Ans. (3) —l
+So a=) 5 ) cosed0 = dt
+sin" 0
+H> Sum 7or8 > 14 N + fcyat
+1/2 36 ow n-1
+Sol .
+1/2 2 1 (t)"
+T > Number is 7 or 8 =— = —_-— +€
+9 (n—1) 1
+—+1
+n
+1 1112 1
+pA) atx ttt, 2 2 1 1 oY"
+2 36 2 9 72 - {1-1 +C
+30. Let n>2 be a natural number and 0<0<n/2. (n-1) sin" “0
+1
+Then { Gin 8 sin)" cos? Gg is equal to :
+sin" @
+(Where C is a constant of integration)
+n+l
+n 1 n
+1) ——| 1-——— +C
+() sal =n
+n+l
+n 1 n
+2) ——| 1-——— +C
+(2) sal =a
+n+l
+n 1 n
+3) ——) 1-———— +C
+@) sal =a
+n+l
+n 1 n
+4) ——]| 1+——_— +C
+sal =a
+JEE Exam Solution www.esaral.com 8
+

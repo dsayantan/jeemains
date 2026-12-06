@@ -1,0 +1,497 @@
+Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP» acd
+FINAL JEE—-MAIN EXAMINATION — FEBRUARY, 2021
+Held On Thursday 25th February, 2021
+TIME: 9:00 AM to 12:00 NOON
+SECTION-A 3. Two satellites A and B of masses 200kg and
+1. Given below are two statement : one is labelled 400kg are revolving round the earth at height
+as Assertion A and the other is labelled as of 600 km and 1600 km respectively. If Ty and
+Reason R. Tp are the time periods of A and B respectively
+Assertion A : When a rod lying freely is heated,
+j ; then the value of T, — T,:
+no thermal stress is developed in
+it.
+Reason R: On heating the length of the rod B
+increases. (2s
+In the light of the above statements, choose the
+correct answer from the options given below:
+(1) Both A and R are true but R is NOT the [Given : radius of earth = 6400km,
+correct explanation of A mass of earth = 6 x 10% kg]
+(2) A is false but R is true
+(3) A is true but R is false (1) 1.33 x 10° s (2) 3.33 x 10° s
+(4) Both A and R are true and R is the correct (3) 4.24 x 103 s (4) 4.24 x 102 s
+explanation of A Official Ans. by NTA (1)
+Official Ans. by NTA (1)
+Sol. A and R are true but R is not the correct ;
+explanation of A. Sol. T=2n (ee
+2. A student is performing the experiment of GM
+resonance column. The diameter of the column
+tube is 6 cm. The frequency of the tuning fork T. <2n |(6400 +600) x 10°
+is 504 Hz. Speed of the sound at the given “ GM
+temperature is 336 m/s. The zero of the meter
+scale coincides with the top end of the 3
+resonance column tube. The reading of the T, = 2n x 10° {EZ
+water level in the column when the first
+resonance occurs is:
+(1) 13 cm (2) 16.6 cm Ty = 2n x 10° je
+(3) 18.4 cm (4) 14.8 cm GM
+Official Ans. by NTA (4)
+Sol. d= 6cm, f = 504, v = 336 m/s °
+e = 0.3d Ty ~ Ta = 4 | sv8—77 |
+rn WV
+f+e= 7 =], = 314 x 4.107
+= 1289.64
+l= 16.66 — 0.3 x 6
+1 = 14.866 cm = 1.289 x 103 s
+l= 14.8 cm
+JEE Exam Solution www.esaral.com {
+Aw a
+© Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP» acd
+4. The angular frequency of alternating current in | 5. A proton, a deuteron and an oa particle are
+a L-C-R circuit is 100 rad/s. The components moving with same momentum in a uniform
+connected are shown in the figure. Find the magnetic field. The ratio of magnetic forces
+value of inductance of the coil and capacity of acting on them is and their speed is
+condenser. in the ratio.
+(1)1:2:4and2:1:1
+R=60Q0
+(2)2:1:land4:2:1
+15V
+C+ 19y R'=40 L320V (3)4:2:land2:1:1
+(4)1:2:4and1:1:2
+Official Ans. by NTA (2)
+(1) 0.8 H and 150 uF q
+(2) 0.8 H and 250 uF Sol. F=q(vxB) = — (PxB)
+(3) 1.33 H and 250 uF
+(4) 1.33 H and 150 uF q
+Official Ans. by NTA (2) > Eee
+: 15 1
+Sol. Current through 600 resistance =—~=— A
+co 4 ee oS Os
+thus Fish: Fs= i ¢ m, * m,
+thus capacitor current = 4 A
+e@ ee | 2e
+“ Vo= I Xc =m, 2m, 4m
+Pp Pp P
+10 1 1
+— a
+4 aC 1 1 2
+=7°2°4
+~C a 250 UF
+“= 400 ~ 4000 ~ =2:1:1
+Now, Now for speed calculation
+. 20 1
+current through 40Q resistance = —~ = 7 A 1
+40 2 P =constant > vx—
+m
+h t th h induct it ts
+thus current throug inductor = —7 =] toi
+thus V)?V2:V3= om “4m
+1 P P P
+V, =X, = 4 x oL
+1iilol
+1 ~1'°2°4
+20 = 4 x 100 x L
+=4:2:1
+>L=0.8H
+JEE Exam Solution www.esaral.com 2
+wy =
+© Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP» Ga
+6. Given below are two statement : 8. The pitch of the screw gauge is Imm and there
+Statement-I: A speech signal of 2 kHz is used are 100 divisions on the circular scale. When
+to modulate a carrier signal of nothing is put in between the jaws, the zero of
+1 MHz. The band width the circular scale lies 8 divisions below the
+requirement for the signal is reference line. When a wire is placed between
+4 kHz the jaws, the first linear scale division is clearly
+visible while 72™4 division on circular scale
+Statement-II : The side band frequencies are , ; . .
+coincides with the reference line. The radius of
+1002 kHz. and 998 kHz.
+the wire is
+In the light of the above statements, choose the (1) 1.64 mm (2) 0.82 mm
+correct answer from the options given below: (3) 1.80 mm (4) 0.90 mm
+(1) Statement I is true but Statement II is false Official Ans. by NTA (2)
+(2) Statement I is false but Statement II is true
+(3) Both Statement I and Statement II are true | go) [east count = Imm ~ 0.01mm
+(4) Both Statement I and Statement II are false 100
+Official Ans. by NTA (3) zero error = + 8 x LC = + 0.08 mm
+Sol. £,, = 2kHz True reading (Diameter)
+= (1 mm + 72 x LC) - (Zero error)
+f, = IMHz = 1000 kHz
+= (Imm+72x0.01mm) — 0.08 mm
+Band width = 2f,, = 4kHz
+= 1.72 mm — 0.08 mm
+“. Side frequencies will be
+= 1.64 mm
+=f,+f,
+. 1.64
+= (1000 + 2) kHz therefore, radius = > = 0.82 mm.
+= 998 kHz & 1002 kHz 9. A 5V battery is connected across the points X
+So statement-I & statement-II both are correct. and Y. Assume D, and D, to be normal silicon
+7. If the time period of a two meter long simple diodes. Find the current supplied by the battery
+pendulum is 2s, the acceleration due to gravity if the +ve terminal of the battery is connected
+at the place where pendulum is executing to point X.
+S.H.M. is :
+(1) n2ms~2 (2) 9.8 ms~? D, 10Q
+>
+(3) 2n2ms~2 (4) 16 m/s?
+. D, 50
+Official Ans. by NTA (3) <J
+] xX Y
+Sol. T= 22 4/—
+g
+2 )~O5A (2~15A
+2 = 2n4|_
+g (3) ~ 0.86 A (4) ~ 043 A
+=> g = 2n? Official Ans. by NTA (4)
+JEE Exam Solution www.esaral.com 3
+Aw coy
+© Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP» es
+Sol. dU = nC,dT
+D, 10Q dQ = nC,dT
+>
+dW = PdV = nRdT (isobaric process)
+Sol. |__2 ani dU: dQ: dW : C,:C,:R
+5R 7R
+=—:—:R =5:7:2
+x Y 2 2
+5V
+12. An engine of a train, moving with uniform
+Here only D, will work and we know acceleration, passes the signal-post with
+for silicon diode, potential drop on D, will be velocity u and the last compartment with
+0.7V velocity v. The velocity with which middle
+5_-0.7 point of the train passes the signal post is:
+I= —— =043 A
+10
+2 2 —
+10. Anco particle and a proton are accelerated from (1) fs (2) >
+rest by a potential difference of 200 V. After
+this, their de Broglie wavelengths are ,, and
+ut+v v-w
+| Ok 3) (4) | =
+A, tespectively. The ratio h. is :
+(1) 3.8 (2) 8 (3) 7.8 (4) 2.8 Official Ans. by NTA (1)
+Official Ans. by NTA (4) Sol (Wi) =ur+2ad ee
+2- ")2 Jad —____+_—_____-
+h h Vv (v')? + 2a A C 3
+Sol. a J2mqv solving, we get Te
+iad [v? +u
+x m, x2e Vay 4
+Pp _ m, qa _ P =J/8 =2/2 2
+ro m,4, m,xe
+13. Match List-I with List-II :
+= 2/2 List-I List-II
+x (a) h (Planck's constant) dG) [ML TT]
+a =2x14=28 (b) E (kinetic energy) (ii) [M L2 T-1]
+(c) V (electric potential) (iii) [M L?2 T-2]
+(d) P (linear momentum) (iv)[M L2 !T-3]
+7 .
+11. A diatomic gas, having C,=~R and Choose the correct answer from the options
+2 given below :
+c up (1) (a) Gi), (b)> Gv), (>), MG)
+vag, is heated at constant pressure. The (2) (a)->(ii), (b) (iii), (c) >(iv), (>)
+ratio dU: dQ: dW: (3) (> @, (b)>Gi), (©) >Cv), (d)>Gii)
+)5:7:3 (2)5:7:2 (4) (a) (iil), (b) >i), (C) > Gv), (d))
+(3)3:7:2 (4)3:5:2 Official Ans. by NTA (2)
+Official Ans. by NTA (2) Sol. By dimensional analysis.
+JEE Exam Solution www.esaral.com A
+Aw —
+e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP [> ES
+14. Magnetic fields at two points on the axis of a | Sol. Let initial mass of sphere is m'. Hence mass of
+circular coil at a distance of 0.05m and 0.2 m removed portion will be m'/8
+from the centre are in the ratio 8 : 1. The radius
+of coil is F, = 5 - 2m
+___- 1= mE. = ~op2
+(1) 0.2 m (2) 0.1 m
+(3) 0.15 m (4) 1.0 m
+nx
+Official Ans. by NTA (2) /j i BN A
+Sol. We know, the magnetic field on the axis of a \ 2R>m
+current carrying circular ring is given by Wy
+u, 2NIA
+Be7 oan
+4m (R? +x’) pe m| Gm __G.m'/8
+* Q@RY  GR/2)?
+2 2 Pp! , '
+B, 8 | Ri +(0.2) Gm'_Gm'x4
+“ BL 1 | R?+(0.05) ~ OR? 8x25
+4[R2 + (0.05)2] = [R? + (0.2)7] ( 1 |=
+=|9 «|p?
+AR? — R2 = (0.2)2 — 4 x (0.05)? an
+3R2 = 0.3 x 0.1 > 50x9° R?
+R2= (0.12? >R=0.1
+KF 1_50x9 50
+15. A solid sphere of radius R gravitationally Ro. Al Al
+attracts a particle placed at 3R form its centre
+with a force F,. Now a spherical cavity of | 16. Two radioactive substances X and Y originally
+R have N, and N, nuclei respectively. Half life
+radius (4) is made in the sphere of X is half of the half life of Y. After three half
+(as shown in figure) and the force becomes F,). lives of Y, number of nuclei of both are equal.
+The value of F, : F, is : N,
+The ratio N. will be equal to :
+2
+1 3
+nx () 5 2) 4
+(irs
+2R> m 8 1
+3) = 4) =
+Nao @! wy
+Official Ans. by NTA (3)
+Sol. T,=t; Ty = 2t
+(1) 25 : 36 (2) 36 : 25 3T, = 6t,
+(3) 50: 41 (4) 41 : 50 N,' =N,'
+Official Ans. by NTA (3) Nie * =Nje""
+JEE Exam Solution www.esaral.com 5
+Aw oily
+© Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP» es
+N 4 18. Given below are two statements : one is labelled
+woe simenae — el!n2x3 _ gin’ _g as Assertion A and the other is labelled as
+° Reason R.
+N 8 Assertion A : The escape velocities of planet
+N. = 7 A and B are same. But A and
+° B are of unequal mass.
+
+17. In an octagon ABCDEFGH of equal side, what Reason R: The product of their mass and
+is the sum of radius must be same,
+AB+AC +AD + AE +AF+AG +AH' MR; = M2R,
+
+In the light of the above statements, choose the
+if, AO=2i+3j—4k most appropriate answer from the options given
+A B below :
+C (1) Both A and R are correct but R is NOT the
+G D correct explanation of A
+FE (2) A is correct but R is not correct
+A A A (3) Both A and R are correct and R is the correct
+(1) -16i1-—24j+32k
+. . . explanation of A
+(2) 161+24j-32k (4) A is not correct but R is correct
+(3) 161+24j+32k Official Ans. by NTA (2)
+(4) 161-24}+32k 2GM
+Official Ans. by NTA (2) Sol. V. =|
+Sol. We know,
+‘° OA +OB+OC + OD + OE + OF +O0G + OH =0 aa
+By triangle law of vector addition, we can write RR,
+AB=AO+0B ; AG=A0+0C MiRo = MoRy
+Hence reason R is not correct.
+AD=AO+0OD ; AE=AO+OE 19. Thecurrent (i) at time t =0 and t = o respectively
+— for the given circuit is :
+AF=AO+OF ; AG=AO+0OG
+5Q 5Q
+AH = AO+OH i
+Now E
+AB+AC +AD +AE +AF+AG +AH
+= (7A0)+OB+O0C+OD tOEt+OFtOG+OH —
+= (7A0)+ 0-OA L
+7 AO)+ AO 1) Ze 9) ESE
+= (7A0)+ AO () 35°72 (2) 33-79
+= 8AO = 8(21+3j—-4k) 5E 18E 5E 10E
+(3) Tome (4) Fo
+. . . 18 55 18 33
+= 161+24j—-32k Official Ans. by NTA (4)
+JEE Exam Solution www.esaral.com 6
+Aw coy
+© Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP» es
+Sol. At t = 0, current through inductor is zero, Sol. 2% = 960 m
+18 = = 6
+hence Ry, = (541) || (+4) = 5 C = 2.56 uF = 2.56 x 10° F
+c= 3 x 108 m/s
+___B _SE Lo?
+‘18/5 18
+At t = 00, inductor becomes a simple wire and Now at resonance, @ = 1
+now the circuit will be as shown in figure VLC
+33
+hence R,, = (S||S) + (4|[1) = 10: (|| => parallel) [Resoant frequency]
+5/2
+ip= E _10E 2nf, =<——
+33/10 33 | ; E "VLC
+4/5
+20. Two coherent light sources having intensity in _ Cc c 1
+the ratio 2x produce an interference pattern. On substituting fy = 4? we have ane ~ JLC
+Tax TTain
+The ratio I, +1, will be : ce 1
+Squaring both sides : 4%° — =——
+LC
+2V 2x V2x
+(1) ——_- (2) -—_
+x+1 2x+1
+_ 4x10x(3x10°)’ 1
+V2x 22x (960) ~ Lx2.56x10°
+(3) —_ (4) ——_
+xt+l1 2x+1
+OMicial Ans. by NTA (4) 1 4x10x9x10!°x2,56x10~
+I, 7 1 960x960
+Sol. Given that, L = 2x
+2
+= -8
+We know, >L=10x10°H
+2 2 2. The electric field in a region is given
+Tax = (Vi, +1.) & Tin = (JI, - I, )
+B-(28,i+28,3 |S. The ratio of flux of
+Jn otnn Wh _ af, _ 2v2x 595 ME’ Tne Talo OF Mux 0
+Tax tT Livin I, +1, L, 1 2x+1
+lL reported field through the rectangular surface
+of area 0.2 m2 (parallel to y — z plane) to that
+SECTION-B of the surface of area 0.3 m? (parallel to
+1. A transmitting station releases waves of x —z plane) is a:b, wherea=_____.
+wavelength 960 m. A capacitor of 2.56 UF is a .
+. oo, . [Here i,j and k are unit vectors along x, y and
+used in the resonant circuit. The self inductance
+of coil necessary for resonance is Z-axes respectively]
+—— x 10° H. Official Ans. by NTA (1)
+Official Ans. by NTA (10)
+JEE Exam Solution www.esaral.com 7
+Aw —
+© Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP» ES
+_ (3E,> 4E,>)N 4. A small bob tied at one end of a thin string of
+Sol. E= “5 it 5 Jie length 1m is describing a vertical circle so that
+the maximum and minimum tension in the
+A, = 0.2 m? [parallel to y — z plane] ; ; ; ;
+string are in the ratio 5 : 1. The velocity of the
+-A - 2°
+= A, = 0.2 m?*j bob at the height position is ___—s m/s.
+A, = 0.3 m2 [parallel to x — z plane
+° IP plane] (Take g = 10 m/s?)
+A, =0.3m? j
+Official Ans. by NTA (5)
+3E,> 4E, + A 3x0.2 Sol. Let the speed of bob at lowest position be v
+Now 9, |i Ej] . [0.21 |= Oo" B, a . : P
+5 5 5 and at the highest position be vy».
+Maximum tension is at lowest position and
+3E,> 4E, + a 4x0.3 minimum tension is at the highest position.
+x -[eietZj], [asi] = M08, | © highest postio
+5 5 5 Now, using, conservation of mechanical
+energy,
+Now 2 06 _ 1a 1,
+ow bo, 12 °~«22~«O mv = Smv) + mg 21
+>a:b=1:2 >v?P=v,2+4gl_ ... (1)
+>a=l
+3. 1 tain thermodynamical th mvj Viamon,
+. n a certain thermodynamical process, the Now Tinax-Mg = 7 c rf
+pressure of a gas depends on its volume as kV°. i \
+The work done when the temperature changes mv-, ‘ T }
+. => Trax = Mg + —*> max
+from 100°C to 300°C will be ___ nR, where n l to. v,
+denotes number of moles of a gas. 5 mg
+mv
+& Twin + mg = —*
+Official Ans. by NTA (50) min Ee I
+Sol. P=kV? 2
+mv;
+T, = 100°C & T, = 300°C = Trin = mg
+AT = 300 — 100
+AT = 200°C Tox _ 5
+P = kV3 Tin 1
+now PV = nRT
+- kV4 = nRT mg + mv;
+now 4kV3 dV = nRdT = — ="
+“. PdV = nRdT/4 name
+nRdT nR
+*. Work = [PdV=[—— = —AT ; ;
+4 4 mv, | mv;
+= mee ms
+200
+= 4% nR =50nR
+mr. _ 5mv;
+=> mgt ; [v:+4g! |-— > —5mg
+JEE Exam Solution www.esaral.com 8
+wy _
+e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP» ES
+my? 5mv? 6. The same size images are formed by a convex
+=> mg+—~+4mg =—— -5mg . .
+l l lens when the object is placed at 20cm or at
+Amv. 10cm from the lens. The focal length of convex
+=> 10mg = — .
+l lens is scm.
+5 10x10x1 Official Ans. by NTA (15)
+v.27 =
+> 4
+=> v,?2 = 25 =>v,=5 m/s Sol m= f
+Thus, velocity of bob at highest position is ° ut+f
+5 m/s.
+5. In the given circuit of potentiometer, the f
+potential difference E across AB (10m length) +m= —104+f 7° (1)
+is larger than E, and E, as well. For key K,
+(closed), the jockey is adjusted to touch the wire
+at point J, so that there is no deflection in the _m- _f . 2)
+galvanometer. Now the first battery (E,) is —20+f
+replaced by second battery (E,) for working by (1) / 2)
+making K, open and K, closed. The
+galvanometer gives then null deflection at Jy. £20
+Ea -1=——
+The value of a is —, wherea=__. f—10
+2 b
+10-f=f- 20
+K =
+4s 1 30 = 2f
+E, f= 15 cm
+i Kt K, G 7. 512 identical drops of mercury are charged to
+E
+K A a potential of 2V each. The drops are joined to
+<20cm> J, form a single drop. The potential of this drop
+is_ sz
+Rh = 6ben> Official Ans. by NTA (128)
+ae ne ee neeneemeneeeneeeenmeemneee Sol. Q _ 512q
+B<1m—— Volume; = Volume;
+‘ 4 4
+Official Ans. by NTA (1) 512 x — 7 = mR?
+Sol. Length of AB = 10m 3 3
+For battery E,, balancing length is J,
+2973 = R3
+1, = 380 cm [from end A]
+For battery E,, balancing length is 1, R= 8r
+l, = 760 cm [from end A]
+kq
+E, l 2 =
+Now, we know that EL t
+2 2
+E, _380_1_a vy KQ _ kS124
+> E, 760 2 b R Br
+.a=1&b=2. V = 128.
+a=1
+JEE Exam Solution www.esaral.com 9
+Aw a
+© Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP» acd
+8. A coil of inductance 2H having negligible | 10. The potential energy (U) of a diatomic molecule
+resistance is connected to a source of supply is a function dependent on r (interatomic
+whose voltage is given by V = 3t volt. distance) as
+(where t is in second). If the voltage is applied a 8B
+when t = 0, then the energy stored in the coil U= a3
+after 4s is _sséid?CS
+Official Ans. by NTA (144) where, a and B are positive constants. The
+equilibrium distance between two atoms will be
+Sol eo idl
+- at 2a b
+(22) , Wherea=____.
+4 I € L B
+3[t dt =2] dl
+0 0 Official Ans. by NTA (1)
+Sol. For equilibrium
+3
+—x16=2I
+3 qo
+dr
+I= 12
+-10a 5
+Lp 1 2 ul mae =0
+V=—-LI = —x2(12)° = 144J r r
+2 2
+9. A monoatomic gas of mass 4.0 u is kept in an Sp 10a
+insulated container. Container is moving with ror!
+velocity 30 m/s. If container is suddenly
+stopped then change in temperature of the gas r= 28)
+B
+. xX .
+(R = gas constant) is ~~. Value of x is___..
+3R 1
+.. 2a \>
+Official Ans. by NTA (3600) r -(2)
+Sol. Given that mass of gas is 4u hence its molar
+mass M is 4g/mol a=l1
+1
+“. =mv =nC,AT
+2
+1 R
+—mx(30) _ mM BR AT
+2 M 2
+. AT= 3600
+3R
+JEE Exam Solution www.esaral.com 10
+

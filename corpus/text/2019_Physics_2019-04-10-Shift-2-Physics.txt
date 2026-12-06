@@ -1,0 +1,424 @@
+\ :
+wSa fa JEE | NEET | Class 8 - 10 Download eSaral APP B gs
+FINAL JEE—-MAIN EXAMINATION — APRIL, 2019
+Held On Wednesday 10th APRIL, 2019
+TIME: 02 : 30 PM To 05 : 30 PM
+1. A bullet of mass 20 g has an initial speed of y
+1 ms-!, just before it starts penetrating a mud l-m= +
+wall of thickness 20 cm. if the wall offers a
+mean resistance of 2.5 x 10-2 N, the speed of m=1- v
+the bullet after emerging from the other side of f
+the wall is close to : a
+(1) 0.4 ms~! (2) 0.1 ms~! Atv =a,m)= 1-5
+(3) 0.3 ms-! (4) 0.7 ms-! 7
+at
+Official Ans. by NTA (4) Atv =a+b, m =1—- ——
+Sol m=20¢,u=1 m/s, v=?
+1 a+b 12
+5 = 20 x 102 -2.5%x107 2 My—mp=C= |e | Le
+= — = — m/s
+com a= "200x107
+b
+v2 = u2 + 2as c= 5
+2
+ya | 2x 25x07, 20 b
+20x10 100 f=—
+l 3. The magnitude of the magnetic field at the
+v= fo =0.7 m/s center of an equilateral triangular loop of side
+oo, 1m which is carrying a current of 10 A is :
+2. The graph shows how the magnification m [Take py = 4m x 10-7 NA]
+produced by a thin lens varies with image 1) 18 ut >) 3 uT
+distance v. What is the focal length of the lens (1) 18h 2) 3H
+used ? (3) 1 pT (4) 9 pT
+Official Ans. by NTA (1)
+m Lol .
+Sol. B=3 ie in60°+-sin60>
+4ar
+t eT
+; 4 H at
+ere, r= 2/3 2/3
+y
+if |
+st ' a
+b’c b a b “G0
+GQ) = (2) (3) ~ (4) — oe
+a ac c c [-
+Official Ans. by NTA (4) ‘
+1 11 7
+Sol. —-— = B = 3) 4nx10 x10x2V3 v3 v3
+4nx1 2 2
+l Vv _ Vv
+ulflf B = 18 x 106 = 18 pT
+JEE Exam Solution www.esaral.com 1
+wSa fa | JEE | NEET | Class 8 - 10 Download eSaral APP-_ BP EY
+4. A submarine experiences a pressure of F
+5.05 x 10° Pa at a depth of d, in a sea. When Sol. A = Stress
+it goes further to a depth of d,, it experiences 400 x 4
+a pressure of 8.08 x 10° Pa. ,Then d, — d, is p= 379% 10°
+approximately (density of water = 103 kg/m?
+and acceleration due to gravity = 10 ms~2) d2 = 1000 1 34x 10°
+(1) 500 m (2) 400 m mxS79%10
+(3) 300 m (4) 600 m d= V1.34 x10 =1.15x10° m
+Official Ans. by NTA (3) 7. A spaceship orbits around a planet at a height
+Sol. P,.+ pgd, = P, of 20 km from its surface. Assuming that only
+Py + pgd, = P, gravitational field of the planet acts on the
+pg(d, — d,) = P, — P, spaceship, what will be the number of complete
+103 x 10 (d, — d,) = 3.03 x 10° revolutions made by the spaceship in 24 hours
+d, — d, = 303 m around the planet ?
+= 300 m [Given : Mass of planet = 8 x 1022 kg ;
+5. A square loop is carrying a steady current I and Radius of planet = 2 x 10° m,
+the magnitude of its magnetic dipole moment Gravitational constant G = 6.67 x 10-!! Nm?/kg?]
+is m. If this square loop is changed to a circular (1) 9 (2) 11
+loop and it carries the same current, the (3) 13 (4) 17
+magnitude of the magnetic dipole moment of Official Ans. by NTA (2)
+1 1 . 2
+circular loop will be : Sol. F, = me
+3m 4m
+Oy Q GMm _ mv!
+r r
+2 a® y= [ooo
+n n “Ver 2.02 x 10°
+Official Ans. by NTA (2) V = 1.625 x 103
+Sol. m=NIA =1xIx a
+here a = side of square T= =
+Now,
+da = 2nr n x T = 24 x 60 x 60
+2a n [Paco | = 24 x 3600
+r= a 1.625x10°
+For circular loop n= 24 x 3600 x 1.62510"
+m=1xI1x 7 ~ 2n(2.02 x 10°)
+2a 2 n=11
+=1xIxax (=) 8. A source of sound S is moving with a velocity
+4m of 50 m/s towards a stationary observer. The
+m' = _ observer measures the frequency of the source
+6. The elastic limit of brass is 379 MPa. What as 1000 Hz. What will be the apparent
+should be the minimum diameter of a brass rod frequency of the source when it is moving away
+if it is to support a 400 N load without from the observer after crossing him ? (Take
+exceeding its elastic limit ? velocity of sound in air is 350 m/s)
+(1) 1.16 mm (2) 0.90 mm (1) 857 Hz (2) 807 Hz
+(3) 1.36 mm (4) 1.00 mm (3) 750 Hz (4) 1143 Hz
+Official Ans. by NTA (1) Official Ans. by NTA (3)
+JEE Exam Solution www.esaral.com 2
+\ ann
+wSa fa JEE | NEET | Class 8 - 10 Download eSaral APP-_ BP EY
+50 m/s 10. Light is incident normally on a completely
+Sol. 0 < S absorbing surface with an energy flux of
+V-0 25 Wcm~. if the surface has an area of
+fapp = [oS a 25 cm~*, the momentum transferred to the
+350 surface in 40 min time duration will be :
+(3) 1.4 x 10° Ns (4) 6.3 x 10+ Ns
+fp = 1000% 300 Official Ans. by NTA (1)
+source 350 I
+50 m/s Sol. Pressure = —
+<< e Cc
+SO I
+( Vv Force = Pressure x Area = c Area
+f = \7. En » Lource
+“PP V +50 Momentum transferred = Force . At
+350 300 I
+= — x1000x— _ —
+400 x x 350 =o Area .At
+= 750 Hz 25x10* 4
+9. A simple pendulum of length L is placed = oh 10 x 40x60
+between the plates of a parallel plate capacitor =5~x 103N-s
+having electric field E, as shown in figure. Its | 11. Space between two concentric conducting
+bob has mass m and charge q. The time period spheres of radii a and b (b > a) is filled with a
+of the pendulum is given by : medium of resistivity p. The resistance between
++ = the two spheres will be :
++ —
+1 =
+Lo 11 1 1
++ = Pls_t oe
+| m = (1) Pt: 3 (2) ef: 3
++ —
+t 4
+a = p(l 1 p(l 1
+_— —_— |} — —_— — —+—
+t = ¥ (3) P (tat) (4) P: b
+—————->
+E Official Ans. by NTA (1)
+L L
+_ d
+(1) 2n 2 (2) 2m gE Sol. dR =p. =
+g{% | [e+ 4mx
+m m
+jor =. fo
+dR =p. (——
+L L 2 \
+(3) 22 |- (4) 2x -—+— y Amex J
+ee) OS YY
+m g 2 b
+m py} it
+Official Ans. by NTA (1) R= al ‘|
+qE) o(1 1
+2 { —_— — |]—-——
+Sol. gett = g& (2) R= An ( 3
+12. <A coil of self inductance 10 mH and resistance
+T= 2n fe 0.1 Q is connected through a switch to a battery
+7 ett of internal resistance 0.9 Q. After the switch is
+closed, the time taken for the current to attain
+> L 80% of the saturation value is : (Take /n5 = 1.6)
+= 2x |/-———
+» (qEY (1) 0.103 s (2) 0.016 s
+8 (*) (3) 0.002 s (4) 0.324 s
+Official Ans. by NTA (2)
+JEE Exam Solution www.esaral.com 3
+wSa fa | JEE | NEET | Class 8 - 10 Download eSaral APP-_ BP EG
+L=10mH R=0.10 v, =v, +2gh
+v= vi +2¢h
+= ¥1+2x10x0.15
+Sol. 107
+A 2
+=0.9Q S
+i = ig ( — eS) A, =5 x 105 m?
+14. In the formula X = 5YZ?, X and Z have
+80 =i,(l-e") dimensions of capacitance and magnetic field,
+100 respectively. What are the dimensions of Y in
+0.8 =1-e%" SI units ?
+e994 (1) (M2L2 Ts a3] (2) [M1 L2 T4 A2]
+5 (3) [M-3 L-2 T8 A4] (4) [M2 L° T+ A-2]
+tL ne Official Ans. by NTA (3)
+7 Sol. X=5 YZ?
+t
+Ts —In(5) Y= 3
+t = t.1n(5)
+L LY] = iA
+— — .1n(5) [Z"]
+R,,
+2 -ly -2 4
+= 1x0 16 = we
+(0.1+0.9)
+t= 16x 10 =M?3.L~.T®. A‘
+t= 0.016 s 15. A 2 mW laser operates at a wavelength of
+13. Water from a tap emerges vertically downwards 500 nm. The number of photons that will be
+with an initial speed of 1.0 ms~!. The cross- emitted per second is :
+sectional area of the tap is 10+ m2. Assume that [Given Planck's constant h = 6.6 x 10-34 Js,
+the pressure is constant throughout the stream speed of light c = 3.0 x 108 m/s]
+of water and that the flow is streamlined. The (1) 2 x 1016 (2) 1.5 x 1016
+cross-sectional area of the stream, 0.15 m (3) 5 x 1015 (4) 1 x 1016
+below the tap would be : Official Ans. by NTA (3)
+(Take g = 10 ms~?) n. hc
+(1) 1 x 10-5 m2 (2) 5 x 10-3 m2 Sol. P= —
+(3) 2 x 10> m2 (4) 5 x 104 m2 PA
+Official Ans. by NTA (2) n= he
+P 2x10? x500x10°
+veepernpeneedeneree A 10 mn = 6x10 3x10"
+v,=lm/s = 1.5 x 1016
+Sol. h 16. When heat Q is supplied to a diatomic gas of
+rigid molecules, at constant volume its
+wenee teen nnn enen “t- oo A, temperature increases by AT. The heat required
+Vy to produce the same change in temperature, at
+AyV, = Agvo a constant pressure is :
+104x1 = A,v,
+7 3 5 2
+Ajv, = 10+ wee Cl) (1) 52 (2) 58 (3) 32 (4) 32
+P+ p(v? —v2)+pgh = P Official Ans. by NTA (1)
+JEE Exam Solution www.esaral.com 4
+\ on
+wSa fa | JEE | NEET | Class 8 - 10 Download eSaral APP-_ BP EG
+Sol. Q=nC, AT Sol. At Vz = 8V
+Oe near ; = 6x10" 5x10 A
+_ ge LG
+Oe
+C 7 ; 8-6x10° 4
+G7 ip = —————_ = 2x 10° A
+For diatomic gas : C, Y=s R I
+, 7 ". ijener diode = ip —i
+Q'= 52 ++ tzener diode R ~ Hoad
+17. A metal coin of mass 5 g and radius 1 cm is = 0.5 x10° A
+fixed to a thin stick AB of negligible mass as At Vp = 16 V
+shown in the figure. The system is initially at i =15x 103A
+rest. The constant torque, that will make the 43
+j . (16 -6)x10 3
+system rotate about AB at 25 rotations per IR= Ox 10 A
+second in 5 s, is close to : a
+A “+ Tzener diode = 1p 7h,
+=85xl03A
+19. In Li*, electron in first Bohr orbit is excited to
+a level by a radiation of wavelength 1. when
+the ion gets deexcited to the ground state in all
+5 possible ways (including intermediate
+(1) 4.0 x 10-6 Nm (2) 2.0 x 10-5 Nm emissions), a total of six spectral lines are
+(3) 1.6x 1055 Nm (4) 79x 10-6 Nm observed. What is the value of iN ?
+Official Ans. by NTA (2) (Given : h = 6.63 x 104 Js ;
+= 8 ms-!
+Ao 25x2n_ : c = 3 x 10° ms“)
+Sol, a= p= 5 = 10m rad/sec (1) 9.4 nm (2) 12.3 nm
+_ (3 MR’ (3) 10.8 nm (4) 11.4 nm
+4 Official Ans. by NTA (3)
+= 2x5x10°«(102)? x10n
+4 n=4 —0.85 x 9eV
+= 1.9625 x 105 Nm
+= 2.0 x 105 Nm n=3
+18. The figure represents a voltage regulator circuit Sol. n=2
+using a Zener diode. The breakdown voltage of
+the Zener diode is 6V and the load resistance is n=1 —13.6 x 9eV
+R,, = 4 kQ. The series resistance of the circuit is
+R; = 1 kQ. If the battery voltage V, varies from he
+8V to 16V, what are the minimum and maximum AE = ow
+values of the current through Zener diode ?
+h
+R, 13.6 x 9 - 0.85 x 9 = =
+he
+! ; N= Rec
+V, L 9x (13.6 —0.85)eV
+1240eV.nm
+(1) 0.5 mA ;6mA (2) 0.5 mA ; 8.5 mA = Ould 75eV
+(3)15mA;8.5mA (4) 1mA;8.5 mA
+Official Ans. by NTA (2) A= 10.8 nm
+JEE Exam Solution www.esaral.com 5
+N ara
+wSa fa | JEE | NEET | Class 8 - 10 Download eSaral APP-_ BP EG
+20. A plane is inclined at an angle a = 30° with a | 22. A cubical block of side 0.5 m floats on water
+respect to the horizontal. A particle is projected with 30% of its volume under water. What is
+with a speed u = 2 ms! from the base of the the maximum weight that can be put on the
+plane, making an angle 0 = 15° with respect to block without fully submerging it under water?
+
+the plane as shown in the figure. The distance (Take density of water = 103 kg/m3)
+from the base, at which the particle hits the (1) 65.4 kg
+plane is close to : (2) 87.5 kg
+(Take g= 10 ms~2) (3) 30.1 kg
+(4) 46.3 kg
+Official Ans. by NTA (2)
+As rat]
+KS M
+wy { (0.7*0.5) m
+Sol... \
+(1) 14 cm (2) 20 cm
+(3) 18 cm (4) 26 cm 0.5m
+Official Ans. by NTA (2) M = p, [0.5 x 0.5 x 0.35]
+2x2x«sin15° = 10° [0.0875]
+Sol. t= gcos30° M = 87.5 kg
+23. The time dependence of the position of a
+S =2 cosl5° xt — 5 esin30°e particle of mass m = 2 is given by
+T(t) =2ti—3t?7]. Its angular momentum, with
+Put values and solve MD= 213 . “ ome
+S = 20cm respect to the origin, at time t = 2 is :
+21. In free space, a particle A of charge 1 uC is held (1) 36k
+fixed at a point P. Another particle B of the same (2) 34k}
+charge and mass 4 ug is kept at a distance of SAK-1)
+1 mm from P. if B is released, then its velocity (3) 48(+))
+at a distance of 9 mm from P is : .
+(4) -48k
+1
+ra hen 9x10°Nm? | Official Ans. by NTA (4)
+0
+Sol. L=m[txv¥
+(1) 2.0 x 103 m/s minx]
+(2) 3.0 x 104 m/s m = 2 kg
+(3) 1.5 x 102 m/s F=2ti-3t?j
+(4) 1.0 m/s . .
+Official Ans. by NTA (1) = 41-12j (Att = 2 sec)
+1, . dr.» x nd n
+Sol. We, = -[AU] = U; — Up = amv Var =21—6tj= 21-12)
+y = Kade Ex ¥ =(4i -12j)x(2i-12})
+Tr
+(9x10°)x102 (9x10°)x10™ 1 = 24k
+a = «(4x10 8 Dv =
+10° 9x10" 2 L=m(ftxVv)
+v2 =4 x 106 A
+v=2 x 103 m/s = 48k
+JEE Exam Solution www.esaral.com 6
+wSa fa | JEE | NEET | Class 8 - 10 Download eSaral APP-_ BP EG
+24. In an experiment, bras and steel wires of length u=0.2
+lm each with areas of cross section 1 mm? are u=0.2 ,
+used. teh wires are connected in series and one | gg).
+end of the combined wire is connected to a
+rigid support and other end is subjected to
+elongation. The stress required to produce a net Aamax = UE = 2 m/s?
+elongation of 0.2 mm is : preneneeecscsosonnens
+(Given, the Young's Modulus for steel and
+brass are respectively, 120 x 109 N/m? and (0.2)4g F
+60 x 109 N/m2) =8N
+(1) 0.2 x 106 N/m? (2) 4.0 x 10° N/m?
+(3) 1.8 x 10° N/m? — (4) 1.2 x 106 N/m? F-8=4x2
+Official Ans. by NTA (2) F=16N
+Allen Answer is BONUS 26. Ina Young's doubble slit experiment, the ratio
+of the slit's width is 4: 1. The ratio of the
+5 a intensity of maxima to minima, close to the
+ol. . :
+Brass Steel central fringe on the screen, will be :
+k y,A, _ 120x10°x A (1) (V3 41)* :16 (2)9:1
+mG 1 (3) 4:1 (4) 25:9
+ky = Hb, = OxlxA Official Ans. by NTA (2)
+kk 12060 Sol, T= 4
+1“2 9
+k= kxk 180 xA L=|
+keg = 40 x 109 x A Tmax = JI, +L)’
+F=k,, (x)
+F = (40 x 10°)A . (0.2 x 10°) = (2/1, + 1p)” =,
+> = 8 x 106 N/m? Inin = 1, -VLY
+No option is matching. Hence question must -(@ Jn - iy “1,
+25. Two blocks A and B of masses my, = | kg and ! 9
+Mp = 3 kg are kept on the table as shown in an TY
+figure. The coefficient of friction between A and ™
+B is 0.2 and between B and the surface of the | 27. A solid sphere of mass M and radius R is
+table is also 0.2. The maximum force F that can divided into two unequal parts. The first part
+be applied on B horizontally, so that the block ™
+A does not slide over the block B is : has a mass of 3 and is converted into a
+(Take g = 10 m/s’) uniform disc of radius 2R. The second part is
+converted into a uniform solid sphere. Let I, be
+| BL F the moment of inertia of the disc about its axis
+a and I, be the moment of inertia of the new
+sphere about its axis. The ratio I,/I, is given
+by:
+(I)16N (2)40N (3)12N (4)8N GQ) 185 @) 65 (3) 285 (4) 140
+Official Ans. by NTA (1) Official Ans. by NTA (4)
+JEE Exam Solution www.esaral.com 7
+\ a
+wSa fa | JEE | NEET | Class 8 - 10 Download eSaral APP-_ BP EG
+29. Two radioactive substances A and B have
+[™ Jeary 1 1 decay constants 5A and A respectively. At t =
+Sol. I, = SI =[ Foca ar’ = 7 MR’ 0, a sample has the same number of the two
+nuclei. The time taken for the ratio of the
+2
+2 2 1
+L- 2(M R? _2(M)R’_MR™ number of nuclei to become 4) will be :
+2~ 51.8 5\ 8) 4 80 e
+(1) 1/44 Q)1/X
+1/2 4) 2
+4 aR =8 4 ER! (3) / i (4) 274
+3 3 Official Ans. by NTA (3)
+R3 _ 8 R Sol. Na = No e-5At
+Np = No et
+N, el
+2 Sy ra
+C p= 2x80 =140 N, ee” e@
+2 4a = e-2
+80 >etwti=e
+=> 4t=2
+28. The correct figure that shows, schematically, the 1
+wave pattern produced by superposition of two > t=57
+waves of frequencies 9 Hz and 11 Hz is: .
+y 30. One mole of an ideal gas passes through a
+process where pressure and volume obey the
+(1) 9 cae t(s) relation P = P 1-334) Here P, and V, are
+y 1 2 constants. Calculate the change in the
+temperature of the gas if its volume changes
+IA INIA from V, to 2V,.
+3P.V,
+(2) 0 t(s) iP. 3 Pe
+IN LAIK OR OER
+1 2 G3 SPV, (4) 1B,
+y ) 4 R 4 R
+Official Ans. by NTA (3)
+aw (s) 1(V,)
+(3) 0 t(s Sol. P=P -3(%4) |
+pt | of aly
+1 2 1) P,
+y Pressure at Vy = BL 1-3]-2
+1 1)_7
+(4) 0 IVE VV KN t(s) Pressure at 2V, = [1-4 ZR
+JIALATAL Poy
+1 2 2° _ PiVo
+Official Ans. by NTA (4) Temperature at Vo = “1p onR
+Sol. fheat = 11 — 9 = 2 Hz Tp ov.) 7
+.. Time period of oscillation of amplitude sg ° ° 4 bo¥%o
+Temperature at 2V) = ——_ =.
+I I nR nR
+= 75h 7_1\PV,
+beat Change in temperature = 4.2) oR
+Although the graph of oscillation is not given, _ 5 PV, _ 5P,Vy
+the equation of envelope is given by option (4) ~ 4 nR AR
+JEE Exam Solution www.esaral.com 8
+

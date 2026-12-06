@@ -1,0 +1,416 @@
+wSaral
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP B acd
+FINAL JEE-MAIN EXAMINATION - JULY, 2022
+Held On Friday 29 July,2022
+TIME :3:00 PM to 06:00 PM
+SECTION-A Choose the correct answer from the options given
+1. Two identical metallic spheres A and B when below:
+placed at certain distance in air repel each other
+with a force of F. Another identical uncharged (A) A-HI, BAI, C-I, D-IV
+sphere C is first placed in contact with A and then (B) A-III, B-IV, C-I, D-I
+in contact with B and finally placed at midpoint (C) A-IV, B-I, C-III, D-II
+between spheres A and B. The force experienced a.
+by sphere C will be : (D) ACI, BAM, C-1, D-IV
+(A) 3F/2 (B) 3F/4 Official Ans. by NTA (B)
+(C) F (D) 2F Ans. (B)
+Official Ans. by NTA (B)
+Ans. (B) Sol. Torque = Fxr, Nm
+Sol. Let qa =qp=q
+r 2 Stress = Force N/m’
+2
+r
+Ener! -
+When C is placed in contact with A, charge on A Latent heat = Te JKg"
+‘ q
+& C will be = =
+2 Power = Work N ms!
+Now C is placed in contact with B, charge on B & Time
+q A-III, B-IV, C-II, D-I
+. _ q+ 2  3q . . .
+C will be = > 3. Two identical thin metal plates has charge q,and qz
+Now, respectively such that q; > qo. The plates were
+34 brought close to each other to form a parallel plate
+4
+1_........! © 2B) 3q capacitor of capacitance C. The potential
+2 ® © 4 . .
+r r difference between them is :
+2 2
+(q, +q)) (qi —q,)
+K°*4_K4 Oo OC
+' 4 2) 3q
+a! (4-2) 2(41 4s)
+r qi -4 qi; —4
+a (Cc) (D) —+—4
+4 2C C
+_ 3Kq’ _3F (B) Official Ans. by NTA (C)
+2
+a4 Ans. (C)
+2. Match List I with List I.
+Sol. Electric field between plates E= Si 7 42
+ra. [sess [sig vars= tng
+Latent 2A €
+C. | Heat I. | Nm
+Power | IV. | Nm? CC
+| D. | Power IV. | Nm Vv aC
+JEE Exam Solution www.esaral.com 1
+Vw
+“e S a ra | JEE | NEET | Clas 8 - 10 Download eSaral APP [B acd
+4. Given below are two statements: one is labelled as | 6. =A wire X of length 50 cm carrying a current of 2 A
+Assertion A and the other is labelled as Reason R. is placed parallel to a long wire Y of length 5 m.
+Assertion A: Alloys such as constantan and The wire Y carries a current of 3 A. The distance
+manganin are used in making standard resistance between two wires is 5 cm and currents flow in the
+coils. same direction. The force acting on the wire Y is :
+Reason R: Constantan and manganin have very x Y
+small value of temperature coefficient of
+resistance. 2A 3A
+In the light of the above statements, choose the
+correct answer from the options given below. —S5cm —>
+(A) Both A and R are true and R is the correct (A) 1.2 x 10°N directed towards wire X.
+explanation of A. (B) 1.2 x 10* N directed away from wire X.
+(B) Both A and R are true but R is NOT the correct (C) 1.2 x 104 N directed towards wire X.
+explanation of A. (D) 2.4 x 10° N directed towards wire X.
+(C) A is true but R is false. Official Ans. by NTA (A)
+(D) A is false but R is true. Ans. (A)
+Official Ans. by NTA (A) Sol. Force of interaction =I, @, By
+Ans. (A)
+Sol. Theory based = Holle f
+2nr
+5. A 1 m long wire is broken into two unequal parts Anx10-7 x6x0.5
+X and Y The X part of the wire is streched into ~ Onx 5x10
+another wire W. Length of W is twice the length of = 12x 10° towards X
+X and the resistance of W is twice that of Y. Find | 7, A juggler throws balls vertically upwards with
+the ratio of length of X and Y. same initial velocity in air. When the first ball
+(A)1:4 (B) 1:2 reaches its highest position, he throws the next
+(C) 4:1 (D) 2:1 ball. Assuming the juggler throws n balls per
+Official Ans. by NTA (B) second, the maximum height the balls can reach is
+Ans. (B) (A) g/2n (B) g/n
+U 1-4 (C) 2gn (D) g/2n’
+Sol gq ___0 Official Ans. by NTA (D)
+a Ans. (D)
+— Sol. Time taken by ball to reach highest point = "
+Ry _ fx .
+Ry ot Y Frequency of throw = Sin
+When wire is stretched to double of its length, then g .
+resistance becomes 4 times wus n
+Rw = 4Rx = 2Ry g\
+Ry 1 H wl)
+Ry 2 ™ 2g 2g
+So. fx = i ant
+l, 2
+JEE Exam Solution www.esaral.com 2
+wSaral
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP [B acd
+8. A circuit element X when connected to an ac. | 10. An a particle and a proton are accelerated from
+supply of peak voltage 100 V gives a peak current rest through the same potential difference. The
+of 5 A which is in phase with the voltage. A ratio of linear momenta acquired by above two
+second element Y when connected to the same a.c. . ;
+. particals will be :
+supply also gives the same value of peak current
+n (A) 2:1 (B) 2V2 :1
+which lags behind the voltage by —. If X and Y
+2 (C) 4V2 +1 (D) 8:1
+are connected in series to the same supply, what
+Official Ans. by NTA (B
+will be the rms value of the current in ampere ? renal AMS. OY (B)
+Ans. (B)
+10 5 5
+A= B= Os2 O-=
+V2 V2 2 Sol. p=V2mE =./2mqV
+Official Ans. by NTA (D) Pa. — ima _ fix?
+Ans. (D) P> m,q, 1 1
+Sol. Element X should be resistive with R = 20Q
+oe 22
+Element Y should be inductive with X, = 20 Q = a
+When X and Y tor 1
+cee eG BES COMME ION AD SEINES 11. Read the following statements:
+_ | 2 2 _
+Z=\X_ +R = 20V2 (A) Volume of the nucleus is directly proportional
+I _E, 100 5 A to the mass number.
+o=—= =
+Z 20V2 v2 (B) Volume of the nucleus is independent of mass
+I = Ay = 5 A number.
+m V2 2 4
+(C) Density of the nucleus is directly proportional
+9. An unpolarised light beam of intensity 2Ip is
+to the mass number.
+passed through a polaroid P and then through .
+; oo (D) Density of the nucleus is directly proportional
+another polaroid Q which is oriented in such a way
+. . . ; to the cube root of the mass number.
+that its passing axis makes an angle of 30° relative
+. ; aa: E) Density of th leus is i f th
+to that of P. The intensity of the emergent light is (E) Density of the nucleus is independent of the
+mass number.
+I, I, 31, 31,
+(A) 4 (B) 2 (©) A (D) 2 Choose the correct option from the following
+Official Ans. by NTA (C) options.
+Ans. (C) (A) (A) and (D) only. —_(B) (A) and (E) only.
+(C) (B) and (E) only. — (D) (A) and (C) only
+Sol I, M i, Official Ans. by NTA (B)
+1 Ans. (B)
+h=5(2ho)=h Sol. Ro Al
+I, = I; cos"30°
+pees Vat RR? oc A
+_1 33 ;
+4 4 Mass x A
+So density is independent of A.
+JEE Exam Solution www.esaral.com 3
+wSaral
+JEE | NEET | Clas 8 - 10 Download eSaral APP > acd
+12. An object of mass 1 kg is taken to a height from | 14. Two bodies of masses m, = 5 kg and m, = 3 kg are
+the surface of earth which is equal to three times connected by a light string going over a smooth
+the radius of earth. The gain in potential energy of light pulley on a smooth inclined plane as shown in
+the object will be the f; Th tem is at rest. The f ted
+; e figure. The system is at rest. The force exerte
+[If, g=10ms” and radius of earth = 6400 km] e y
+(A) 48 MJ (B) 24 MJ by the inclined plane on the body of mass m, will
+(C) 36 MJ (D) 12 MJ be :[Take g = 10 ms *]
+Official Ans. by NTA (A) I
+—-GMm ‘
+Sol. U, =———
+i R — )
+Ue GMm (A)30N (B) 40 N
+f AR (C)50N (D) 60 N
+AU =U, -U, = 3GMm Official Ans. by NTA (B)
+aR Ans. (B)
+3
+= qmeR Sol. For equilibrium mg = m,g sinO
+m, 3
+3 sin@=—4 =—
+= 7% 110% 6410" m, 5
+= 48 MJ 4
+. ; cos§=—
+13. A ball is released from a height h. If t; and t, be the 5
+time required to complete first half and second half Normal force on m, = 5g cos0
+of the distance respectively. Then, choose the
+/ 4
+correct relation between t, and tp. =5x10x 5 =40N
+(A) t= (V2)t, (B) t, =(V2-Dt, 15. If momentum of a body is increased by 20%, then
+(C) t, = (/2 + Dt, (D) t, = (/2 - It, its kinetic energy increases by :
+Official Ans. by NTA (D) (A) 36% (B) 40%
+Ans. (D) (C) 44% (D) 48%
+Sol. For first h Official Ans. by NTA (C)
+2
+Ans. (C
+h 1 at? (©
+— =—gt"
+22 Sol. P'=P+22 p=1.2P
+For total height h 100
+1 2 ° ; _K'-K
+h=Fa(t +t) % change in KE Xx x100
+1 _ t, p” p2
+V2 t,+t _| 2m 2m
+itl = x 100
+t —
+1+ + = 2 2m
+1
+t 1 = [(1.2)° — 1] x 100
+i ey —
+t, J2-1 =44%
+ty =(V2-1)t,
+JEE Exam Solution www.esaral.com 4
+wSaral "
+JEE | NEET | Clas 8 - 10 Download eSaral APP [B acd
+16. The torque of a force 5i+3j—7k about the origin | 18. The vertical component of the earth's magnetic
+field i 10° T at 1 here th le of
+is t. If the force acts on a particle whose position ield is 6 x 10 ay any Place winene tae angle ©
+oe dip is 37°. The earth's resultant magnetic field at
+vector is 2i+2j+k, then the value of t will be : 3
+. no. a - that place will be (Given tan 37° = — )
+(A) 11i+19j—4k (B) -11i+9j—-16k 4
+sn a Aa (A)8 x 10° T (B)6x10°T
+(C) -171+19j-—4k (D) 171 +9j+16k
+(C)5 x 10*T (D) 1x 10*T
+Official Ans. by NTA (C) Official Ans. by NTA (D)
+Ans. (C) Ans. (D)
+i j k B
+Sol t=fxF=|2 2 1 , am
+5 3 7 SOD, cece ee de Quacretssenneesistenasetn
+. (5 = 37°)
+=i(-14—3)—j(-14-5)+k(6-10) By <B sin 8
+=-171+19j—4k
+a 6x 10°=B>
+17. A thermodynamic system is taken from an original >
+; . . B=10x10°T
+state D to an intermediate state E by the linear
+=10°T
+process shown in the figure. Its volume is then
+19. The root mean square speed of smoke particles of
+reduced to the original volume from E to F by an a. ; ; oo
+mass 5 x 10 “ kg in their Brownian motion in air at
+isobari . The total k done by th
+eee eS NE NE Saag FS NTP is approximately. [Given k = 1.38 x 10° JK™]
+from D to E to F will be Gorm (B) 12 mms"
+i «00 D (C)15mms! (D) 36 mm s'
+| Official Ans. by NTA (C)
+Zz
+= Ans. (C)
+2 300-------
+3 IF IE 3kT _ [3x1.38x10° x 293
+wa Sok, Vins =4/— =4| 7)
+a ! m 5x10
+0 2.0 5.0 ~15mm/s
+3
+Volume V,(m ) 20. Light enters from air into a given medium at an
+(A)~450 J (B) 4505 angle of 45° with interface of the air-medium
+C) 900 J D) 1350 J ; ; . ;
+© (D) surface. After refraction, the light ray is deviated
+Official Ans. by NTA (B) . _. oo,
+through an angle of 15° from its original direction.
+Ans. (B)
+The refractive index of the medium is :
+1
+Sol. Wo, = (600 + 300)3 J (A) 1.732 (B) 1.333
+= 1350] (C) 1.414 (D) 2.732
+W,; =—300x3 =-900J Official Ans. by NTA (C)
+Wop = 450J Ans. (C)
+JEE Exam Solution www.esaral.com 5
+wSaral
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP > gs
+air 2. Nearly 10% of the power of a 110 W light bulb is
+1
+Sol. 45° () converted to visible radiation. The change in
+t med average intensities of visible radiation, at a
+distance of 1 m from the bulb to a distance of 5 m
+i= 45°
+D=i-t is a x 10° W/m”. The value of 'a' will be
+15° = 45 —1r > r= 30° Official Ans. by NTA (84)
+nN; Sin i= ny sinr
+1 sin45° = p sin30° Ans. (84)
+1 1 Sol. P'=10% of 110 W
+—— yu
+V2 © 2 10
+=— x110W
+w= /2 =1.414 100
+SECTION-B =11W
+1. A tube of length 50 cm is filled completely with an a P' P'
+incompressible liquid of mass 250 g and closed at Za Arr? 7 Ann?
+both ends. The tube is then rotated in horizontal
+plane about one of its ends with a uniform angular — uy -3|
+. 4 4nLl 25
+velocity xVF rad s/. If F be the force exerted by
+the liquid at the other end then the value of x will _ 35 x 24
+be ; 4x 25
+Official Ans. by NTA (4) _ 264 «102 =84«102 W/m?
+Ans. (4) m
+3. A metal wire of length 0.5 m and cross-sectional
+area 10° m’ has breaking stress 5 x 10° Nm”. A
+Sol block of 10 kg is attached at one end of the string
+ol.
+5 and is rotating in a horizontal circle. The maximum
+F= [(am)oo xX
+linear velocity of block will be ms‘.
+_ Fi m d 2
+=| L x JQ X Official Ans. by NTA (50)
+0
+_m » v Ans. (50)
+iL 2 2 2
+; sol T= MV = 1OXV Lay
+_ mo L £ 0.5
+2 Tinax = Breaking stress x Area
+2
+o=,|—VF =5x 10°x 104=5 x 10°
+mL
+5 20V’ =5 x 10°
+= — VF
+0.25x 0.5 ly
+V=,/—10° =50m/s
+_Jié JE 4
+=4J/F
+JEE Exam Solution www.esaral.com 6
+wSaral
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP [B acd
+4. The velocity of a small ball of mass 0.3g and | 6. The speed of a transverse wave passing through a
+. . ; string of length 50 cm and mass 10 g is 60 ms‘.
+density 8g/cc when dropped in a container filled The area of cross-section of the wire is 2.0 mm” and its
+with glycerine becomes constant after some time. Young's modulus is 1.2 x 10'' Nm™. The extension of
+. . the wire over its natural length due to its tension will be
+If the density of glycerine is 1.3 g/cc, then the xx 10° m. The value of x is
+value of viscous force acting on the ball will be Official Ans. by NTA (15)
+x x 10°N, the value of x is . [use g = 10m/s”] Ans. (15)
+T
+Official Ans. by NTA (25) Sol. V, = [
+Ans. (25) T
+60 = ap x 0.5
+Sol. Fy + Fg = mg (v= constant) 10x10
+2 2
+Fy =mg-—F, r= x10 _N
+= V _ V .
+PaVS—-PLVS ape Fhe 72.x0.5
+=(pz —P,) Vg AY 2x10%x1.2x10"!
+0.3102 = 2 19 5= 15 « 10°
+=(8-1.3)x10" x ——_ x 10 24
+8x10 Ans. 15
+6.7x0.3 5 7. The metallic bob of simple pendulum has the
+= a x10 (g = 10) relative density 5. The time period of this
+pendulum is 10 s. If the metallic bob is immersed
+_ §7x3 «10-4 =25.125« 104 in water, then the new time period becomes 5x s.
+8 The value of x will be .
+Ans. 25.125 Official Ans. by NTA (5)
+Ans. (5) Sol.
+5. A modulating signal 2sin(6.28 x 10°)t is added to mg' = mg — Fy
+the carrier signal 4sin (12.56 x 10”)t for amplitude F
+B
+modulation. The combined signal is passed reece ed Meee
+through a non-linear square law device. The output "a
+is then passed through a band pass filter. The meg
+bandwidth of the output signal of band pass filter , mg-F,
+g=—__
+willbe | MHz. m
+_ PaVE—Py VE
+Official Ans. by NTA (2) ~
+PaV
+Ans. (2 -
+(2) -{% rae r=an
+Sol. Frequencies present in output of square law device Pp &
+2f., f, + fn fo, f, ~~ fn 2fm, fn = = x g
+After passing through band bass filte. 4
+fo + fms fe, fe — fin “58
+Band width = 2f,, r-|- g -£
+=(5= [go=V7
+_2@, _ 6.28108 TNs 52 ‘
+2n 3.14 S10
+_ T'=T,/—=—/5
+2 MHz i 2
+T'=5y/5
+JEE Exam Solution www.esaral.com 7
+’Saral
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP > gs
+8. A 8 V Zener diode along with a series resistanceR | 49 A capacitor of capacitance 500 pF is charged
+is connected across a 20 V supply (as shown in the
+figure). If the maximum Zener current is 25 mA, completely using a de supply of 100 V. It is now
+then the minimum value of R willbe. connected to an inductor of inductance 50 mH to
+R form an LC circuit. The maximum current in LC
+R,
+circuit will be A.
+20V Official Ans. by NTA (10)
+Official Ans. by NTA (480)
+Ans. (10)
+Ans. (480)
+Sol. e—IR-—V,=0 Sol. Energy stored in capacitor
+20 -IR-6=0 ' i
+IR= 12 = FEV" =5500x10* x10"
+25x 10° R=12
+5
+R-—? 7 = 4800 =—J
+25x10" 2
+9. Two radioactive materials A and B have decay Current will be maximum when whole energy of
+constants 25A and 16A respectively. If initially they _ Find
+t tor.
+have the same number of nuclei, then the ratio of aa OF neuer
+the number of nuclei of B to that of A will be "e" 1 IP= 5
+1 . 2° 2
+after a time TA" The value of a is .
+a
+Official Ans. by NTA (9 1-5 = 5-10
+icial Ans. by (9) L 50x10° .
+Ans. (9)
+Sol. 'N=N,e~
+Ng 7 iat git
+N, e
+e! _ eli a)t
+(%4 —Ay jt =1
+te Lo 1 1
+A, -A, 25A-16A 9A
+JEE Exam Solution www.esaral.com 8
+

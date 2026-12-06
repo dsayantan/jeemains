@@ -1,0 +1,472 @@
+N =
+wSa fa | JEE | NEET | Class 8 - 10 Download eSaral APP B gs
+FINAL JEE-MAIN EXAMINATION — JANUARY, 2019
+Held On Thursday 10th JANUARY, 2019
+TIME: 2:30 PM To 5:30 PM
+-\3 \3 3. The positive value of A for which the
+1. Letz= [B+ (2-4) If R(z) and I[z] co-efficient of x? in the expression
+1 10
+respectively denote the real and imaginary parts x [vx 4) is 720, is:
+of z, then :
+(1) R(z) > O and I(z) > 0 (1) V5 (2) 4
+(2) R(z) < 0 and I(z) > 0
+3) Riz) <3 (3) 22 (4) 3
+(4) I(z) = 0 Ans. (2)
+Ans. (4) 1)
+2} 10 orth
+Bai¥ (ay Sol. “| C, (vx) (2)
+— | ——| +) —
+ca oe (SH) (4)
+10-1
+( 16)" 4 ( wey? |e) > Aa) «|
+z=le e
+= e/6 4g i57/6 10-5r
+“Pe a x D} |
+PE 41 SAF +cos{ | isin
+= cos~7 t1—___ a a
+6 6 6 6 a)
+5 Hence, 19°C, A2 = 720
+=2cos <0 A2 = 16
+A= +4
+I(z) = 0 and Re(z) <0 5 aon 0)
+Option (4) P
+2. Let aj,a9,a3, ...., ajg be in G.P. with a; > O for ne wm
+i = 1,2,...., 10 and S be the set of pairs (r,k), 4. The value of COS Ty COST y+ COST ig SIN ig
+r keEN (the set of natural numbers) for which is:
+log. ajay log, ayay log, aya, 1 1
+log,ajas log, ata’ log, a,as|=0 (1) 356 5
+log, aras log, aay log, ajay
+1 1
+Then the number of elements in S, is : (3) 512 (4) 1024
+(1) Infinitely many (2) 4 Ans. (3)
+(3) 10 (4) 2
+Ans. (1) Sol. 2sin Fp COS iy -COSSS
+Sol. Apply
+C, 7 C,-C, yp nn = 512
+We get D=0
+Option (1) Option (3)
+JEE Exam Solution www.esaral.com 1
+\ a
+wSa ral JEE | NEET | Class 8 - 10 Download eSaral APP BP EY
+6. If the probability of hitting a target by a shooter,
+*e dx in any shot, is 1/3, then the minimum number
+. —————,, wh ; ;
+° The value of J [x]+[sinx]+4 where [t] of independent shots at the target required by
+him so that the probability of hitting the target
+denotes the greatest integer less than or equal 5
+to t, is: at least once is greater than 6° is :
+1 3 (1) 6 (2) 5
+1) —(7n+5 2) —(4n-3
+(1) 75 (7"+5) (2) 75 (4-3) (3) 4 (4) 3
+Ans. (2)
+@) S(In-5) (4) = (40-3) 1y(2)_ 5
+12 20 Sol. 1-"C,/=| |=] >=
+3) \3 6
+Ans. (4)
++, 4 0.1666 2
+: 6°13] > 2% > 13
+2 dx :
+Sol. I= |————— Dmin => = Option (2)
+ca[x]+ [sin x]+4 7. If mean and_ standard deviation of
+5 observations x1, Xz, X3,X4,X5 are 10 and 3,
+respectively, then the variance of 6
+a odx o dx observations Xj,X, .....X5 and —50 is equal to :
+= | —— + | ———
+Jann lee (1) 582.5 (2) 507.5
+(3) 586.5 (4) 509.5
+Ans. (2)
+2
+dx dx 2
++ | ————- +-_ | —_- Sol. x=10 = = 50
+\oyon4 Sona “<a 2
+5
+x as
+-l 0 1 2 i= —=\2
+dx pdx fpdx ¢fdx S.D. =\/=—- (x) =8
+jS-[S-[%-]S ne
+—n 1 -1 2 0 4 1 5
+2 5
+=> >)’ = 109
+i=l
+[-1+2) +5 04n+5+2( 2-1] :
+(x, +50),
+: icl [ XT =)
+variance =—=——____ -— yi
+114134 ft 6 a 6
+—1+=+—-7+7—4+—
+2 4 5 2 10 = 507.5
+Option (2)
+720 +10+5-4 , on 8. The length of the chord of the parabola x2 = 4y
+20 10 . .
+having equation x —V2y + 4/2 =O is:
+-9 3m (1) 211 (2) 32
+20 5 B 5
+(3) 6V3 (4) 8V2
+Option (4)
+Ans. (3)
+JEE Exam Solution www.esaral.com 2
+N ae
+wSa fra | JEE | NEET | Class 8 - 10 Download eSaral APP-_ BP EY
+Sol. x? = 4y
+2 »b 1
+x—V2y +42 =0 So. A= |b b?4+1 b| (b>0)
+Solving together we get 1 b 2
+3 x+4/2 A] = 2(2b2 + 2 — b?) — b(2b — b) +_ 1 (b2 — b? - 1)
+x” =4| ——=—
+V2 |A| = 2(b? + 2) — b2 - 1
+|A] = b2 + 3
+V2x? +4x+ 16V2 3
+; |A| 3 b+
+J2x? —4x-16V2 =0 ebt= = —b3s
+b b 2
+16/2
+Similarly, Option (4)
+(v2y-4V2). = dy 10. The tangent to the curve, y= xe passing
+through the point (1,e) also passes through the
+2y? + 32 — lOoy = 4y point :
+yi + y2— 10 4
+2y2 — 20 #32=0<0 = 2e
+y? ~ 20y y.y,<16 (1) c (2) (2,3e)
+5
+\ / (3) | 37° (4) (3,6¢)
+A BCX, Yo) .
+(x.y) Ans. (1)
+Sol. y= xe™
+Lap = (x, —x,) +(y, -y,)°
+dy x2 x2
+*| =(e-e ‘2x+e | =2-e+e=3e0e
+2 5 (le) (1, e)
+= |(2V2) +64+(0)’ -406)
+T:y—-—e=3e (Xx- 1)
+JRx642100—64 y = 3ex —- 3e +e
+=V8+64+100-—64 y = (3e)x — 2e
+= /108 = 63 (: 28) es on j
+= t
+Option (3) 3 ies on i
+Option (1)
+2 - i 11. The number of values of 8€(0,7) for which the
+9. Let A= b ft 5 where b > 0. Then the system of linear equations
+x + 3y+7z=0
+-x + 4y + 7z=0
+. det(A) ,
+minimum value of 4 is : (sin 30)x + (cos 20) y + 2z =0
+has a non-trivial solution, is :
+(1) V3 (2) 3 (1) One (2) Three
+(3) Four (4) Two
+_ 2
+(3) 2V3 (4) v3 Ans. (4)
+Ans. (4)
+JEE Exam Solution www.esaral.com 3
+\ a
+wSa fa | JEE | NEET | Class 8 - 10 Download eSaral APP-_ BP EG
+13. Let f : (-1,1)-R be a function defined by
+1 3 7
+Sol. -1 4 7|=0 f(x) = max{—|x|,—/1-x°} If K be the set of
+sin38 cos20 2 ; ; ;
+all points at which f is not differentiable, then
+(8 — 7 cos 20) — 3(-2 — 7 sin 30) K has exactly :
++7 cos 20 — 4 sin 30) = 0 (1) Three elements (2) One element
+14 — 7 cos 20 + 21 sin 30 — 7 cos 20
+— 28 sin 30 = 0 (3) Five elements (4) Two elements
+14-7 @ sin 0 — 4 sin? 8) — 14 (1 —2 sin? 0) = 0
+—21 sin 0 + 28 sin3 0 + 28 sin? 6 = 0 Sol f:ClI>R
+7 sin 8 [-3 + 4 sin? 6 + 4 sin 0] = 0
+sin 0 f(x) = max {-Ix|, —vi-x'|
+4 sin? 0+ 6 sin®-—2 sinOd-3 =0
+2 sin 0(2 sin 8 + 3) - 1 (2 sin8 + 3) =0
+no- 23; singe of
+sin 0 = >; sin®= 7% e “.
+Hence, 2 solutions in (0, 7) C1, 0) Qo 3C, 0)
+Option (4)
+x 1
+12. If [f(t)dt=x?+/t?F(t)dt, then £(1/2) is :
+0 x
+6 24 Non-derivable at 3 points in (-1, 1)
+(1) 55 (2) 5 Option (1)
+(3) 18 (4) 4 14. Let S=4(x,y)eR’ YX Ly , Where
+5 5 l+r l-r
+Ans. (2) r # +1. Then S represents :
+x 1
+1
+Sol. fra@at =x + [erat (5) =? 1) A hyperbola whose eccentricit is ——
+‘ . 2 ( yp y Jrel ,
+Differentiate w.r.t. 'x' where O<re<l.
+f(x) = 2x + 0 — x2 f(x)
+1
+2x (1+x?)2—2x(2x) (2) An ellipse whose eccentricity is ——,
+=O, — ea 1
+f(x) 14+x? => f(x) (l+x’*) r+
+where r > 1
+2x? —4x? +2
+POX) = (1+x’) (3) A hyperbola whose eccentricity is 4,
+vl-r
+5_o(1 3 when 0 <r< l.
+r(t)_\4J_\2J_ 48 _ 24 7
+2 1) 25 50 25 (4) An ellipse whose eccentricity is ,/——,
+1+— Ve r+1
+4 16
+when r > 1
+Option (2)
+JEE Exam Solution www.esaral.com 4
+\ a
+wSa fa | JEE | NEET | Class 8 - 10 Download eSaral APP-_ BP EG
+Ans. (4)
+2 2 n+l nis odd
+Sol. y xX _4 Sol. f(x) = 2
+l+r 1-r n/2 niseven
+y x?
+forr>1, —+——=1
+l+r r-l n+l; nis odd
+g(x) =n (1 n-1; niseven
+r-1
+e= fi- —
+(S)
+n .
+— {@t+)-@-l) 5: n is even
+VY +b f(gin)) =)"
+——; nisodd
+_ 2 | 2 2
+r+l r+l
+Option (4) .. many one but onto
+< 50 50— 50 Option (4)
+15. If dt C,: Cos} =K( Crs). then K is 17. The values of 7 such that sum of the squares
+equal to : of the roots of the quadratic equation,
+(1) 225-1 (2) (25)? (3) 225 (4) 224 x2 + (3 —A)x +2 =A has the least value is :
+Ans. (3) 4
+so (1) 2 25
+Sol. S0°C,-°"C,,.,
+r=0
+3 » 4) 1
+_$_50!__ (60-0! Og 4)
+~4¥r!(SO-4r)! (25)! (25-1)!
+=o t! ( ye (25)! ) Ans. (1)
+y 50! “ 25! Sok a+B=A-3
+~ 4495125! (25—r)! (r!) ap =2-A
+0s o2 + B2 = (a + B)? — 2a8 = (A — 3)2 — 222 - A)
+= °C,,°5C, = (2”) °C. =A2+9-64-442A
+r=0 =A2-4245
+o K= 225 =(1-2)24+1
+Option (3) -=2
+16. Let N be the set of natural numbers and two oo
+functions f and g be defined as f,g : NON Option (1)
+n+l if nisodd 18. Two vertices of a triangle are (0,2) and (4,3).
+such that : f(n) =| 2 If its orthocentre is at the origin, then its third
+5 if n is even vertex lies in which quadrant ?
+and g(n) = n—(-1)". The fog is : (1) Fourth
+(1) Both one-one and onto (2) Second
+(2) One-one but not onto (3) Third
+(3) Neither one-one nor onto 4) F;
+(4) onto but not one-one (4) First
+Ans. (4) Ans. (2)
+JEE Exam Solution www.esaral.com 5
+\ a
+wSa ral JEE | NEET | Class 8 - 10 Download eSaral APP-_ BP EG
+- _ 20. Let @=(A—-2)i+bandB=(41—2)i+3b be
+Sol mgy X Map=—1 => (322 )x(P=) 4 E=(-2)8+ band B=(4.—2)8
+4-0 a-0 . ~ =
+two given vectors where vectors aandb are
+=> b+4a=0 ......@) non-collinear. The value of 4 for which vectors
+Aa, b) q and are collinear, is :
+E iN: (1) -3 (2) 4
+“2&0, 0) (3) 3 (4) 4
+a os Ans. (4)
+B [° t “ee C _ a =>
+D Sol. G@=(A-2)a+b
+(0,2) (4,3) aa
+B= (44 —2)44 3b
+(b—2) 3
+MapX Mcop=—-l > | ~— |x|}— |=-1 4-2 021
+a-0 4 a“
+4,-2 3
+=> 3b-6=—4a > 4a+ 3b=6 .......(li) 3.-6=4.-2
+From (i) and (ii)
+az =, b=3 -. Option (4)
+19 n
+“. T[n¢ quadrant. 21. The value of cat Ss >) is :
+Option (2) n=l p=l
+19. Two sides of a parallelogram are along the 22 23 21 19
+lines, x +y =3 andx—y +3 =0. If its diagonals (1) 23 (2) 2 (3) 19 (4) 21
+intersect at (2,4), then one of its vertex is : Ans. (3)
+(1) (2.6) (2) (2,1) ,
+(3) (3,5) (4) (3,6) Sol. cor{ Yreot + nla
+Ans. (4) ™
+19 j , 19 1 1
+t t 1) | = cot] > tan '—————
+D (x;, X;) C(x,, x,) °° [Yeo (nent | = 0 [x a 1+n(n =
+ey 19
+Sol. xty=-3 >) (tan “(n +1) - tan‘ n)
+a> n=l
+A xty=3  B(%,x,) : : cotAcotB +1
+cot (tan-120 — tan-! 1) = “cotB—cot A
+Solving x+y=3 > A(O, 3) ; 1 al
+and -y=- 20) 21
+x, +0 (Where tanA=20 , tanB=1) 1 49
+oS = 2: x =4 similarly y, = 5 I~
+C = (4, 5) “ . Option (3) . . .
+Now equation of BC is x - y = -1 22. With the usual notation, in AABC, if
+and equation of CD is x + y = 9 ZA+ZB=120°, a=J3+4+1 and b=V3-1,
+Solving x +y=9 andx-y=—3 then the ratio ZA:ZB, is :
+Point D is (3, 6) 7:1 2) 5-4
+Option (4) (7: (2) 5:
+(3)9:7 (4)3:1
+JEE Exam Solution www.esaral.com 6
+N are
+wSa fa | JEE | NEET | Class 8 - 10 Download eSaral APP-_ BP EY
+Ans. (1) 24. Consider the following three statements :
+Sol. A+B = 120° P : 5 is a prime number.
+Q : 7 is a factor of 192.
+A R: L.C.M. of 5 and 7 is 35.
+Then the truth value of which one of the
+3-1 following statements is true ?
+(1) (P * Q)v (-R)
+BE (2) (~P)* (-Q*R)
+(3) (~P)v (Q* R)
+A_B » (Cc (4) Pv (~Q* R)
+tan =" cot| = Ans. (4)
+2 a+b 2
+Sol. It is obvious
+V¥3+1-V3+41 130°) . ee -. Option (4)
+=~ 903) = 3° 25. On which of the following lines lies the point
+A-B of intersection of the line, X—* _y=5 _2-3
+> 45° = A-B=90° 2 2 1
+g+B=120 and the plane, x +y+z=2?
+2A = 210° 1) Xo2_ya3 243
+A = 105° Oa 3
+B = 15°
+*. Option (1) (2) Xat#-¥=5 255
+23. The plane which bisects the line segment 1 1 -1
+joining the points (-3,-3,4) and (3,7,6) at right
+angles, passes through which one of the (3) xol_yo3_z+4
+following points ? 1 2 5
+x+ -y Zt
+(3) (-2,3,5) (4) (21,3) (4) Hae
+Ans. (2)
+Ans. (3)
+AC-3,-3,4) Sol. General point on the given line is
+x=2A +4
+y=2A+5
+(0,2,5) na z=A4+3
+Sol. =
+° n=3i+5j+k Solving with plane,
+B(3,7,6) 2.+44+214+54+A4+3=2
+5A +12 =2
+p:3(x-0)+5(y-2)+1(@-5)=0 a = 10
+3x + Sy +z=15
+“. Option (2) “. Option (3)
+JEE Exam Solution www.esaral.com 7
+N ar
+wSa fa | JEE | NEET | Class 8 - 10 Download eSaral APP-_ BP EY
+26. Let f be a differentiable function such that 27. A helicopter is flying along the curve given by
+y — x32 = 7, (x = 0). A soldier positioned at the
+f
+r(x)=7 31) ( >0) and f(1) # 4. (1
+4 x point 57! wants to shoot down the helicopter
+I when it is nearest to him. Then this nearest
+Then lim xt{ = distance is :
+x>0* x
+1 1 {7
+(1) Exists and equals 4 (1) 2 (2) 3 3
+(2) Does not exist
+(3) Exist and equals 0 17 v5
+q (3) Fy (4)
+6\3 6
+4
+(4) Exists and equals — Ans. (3)
+7 Sol. y — x372=7 (x 20)
+Ans. (1) dy 3 ir
+dx 2
+3 f(x
+So. f()=7-2-%  (K>0)
++ x 3 7- B
+(ve) a =-] (x, y)
+I 2” 17
+Given fl) #4 lim xf|—] = 9 Ala
+3 x3?
+dy 3y a Gib =—l
+—+—+=7 (This is LDE) 2, =
+dx 4x 2
+3 3 3 3, 1
+IF = ola” -ea" x4 > * ~5
+3x2 = 1 — 2x
+3 3
+; ; 3x2 + 2x -1=0
+4_ 4
+yx =J7x dx 3x2 + 3x -x-1=0
+(x + 1) 6x —1)=0
+1 “. xk =—l (rejected)
+3 ya 1
+4740
+y.x*=7. 7 +C x=-
+— 3
+4
+1 3/2
+= 3/2 = =
+4 y=7+x =7+(2)
+f(x) = 4x+Cx 4
+/ (: ty +(4) = [a 1
+2 AB> 41/5. 2 a] ~Alagt 54
+‘(t)-4+ex" 2 3 3 36 27
+x xX
+_ [3+4
+~V9x12
+im xf 1). li i =4
+fim xf <= lim | 44C.x4 J= = ft
+~ 108 6 V3
+“. Option (1) Option (3)
+JEE Exam Solution www.esaral.com 8
+\ a
+wSa fa | JEE | NEET | Class 8 - 10 Download eSaral APP DP EQ
+1 29. The curve amongst the family of curves,
+28. If [xe* dx=7oe E(x) +C, where C is a represented by the differential equation,
+(x2 — y2)dx + 2xy dy = 0 which passes through
+y y dy
+constant of integration, then f(x) is equal to : (1,1) is:
+4x3 — 2) 4x3 + 1
+(1) 4x I (2) 4x° + (1) A circle with centre on the y-axis
+(3) -2x3- 1 (4) -2x3+ 1 ; ; ;
+(2) A circle with centre on the x-axis
+Ans. (1)
+(3) An ellipse with major axis along the y-axis
+Sol. J xe dx = 1 GQ) 46 (4) A hyperbola with transverse axis along the
+48 X-axis
+Put x3 =t Ans. (2)
+3x? dx = dt Sol. (x2 — y2) dx + 2xy dy = 0
+344x722
+[x e x°dx dy _ ye —x?
+dx 2xy
+1
+afte" dt
+Put = dy =vt+ xv
+ut y=vx> dx dx
+1 et et
+ei Sa| Solving we get,
+2 d
+: Rael
+——[4t+l]+c
+48
+In(v2 + 1) =-Inx+C
+eA 2 2) =
+ax at}ic (y" + x) = Cx
+48
+1+1=C>C=2
+.. f(x) = -1 - 4x3
+Option (1)
+(From the given options (1) is most suitable) “. Option (2)
+JEE Exam Solution www.esaral.com 9
+\ —
+wSa fa | JEE | NEET | Class 8 - 10 Download eSaral APP B
+30. If the area of an equilateral triangle inscribed
+in the circle, x2 + y2 + 10x + 12y +c =O is
+27V3 Sq. units then c is equal to :
+(1) 20 (2) 25
+(3) 13 (4) -25
+Ans. (2)
+Sol. (5 F sin120°] = 273
+2 Ds.
+108
+2 = = 36
+n> 3
+Radius = /25+36—C = 36
+“. Option (2)
+JEE Exam Solution www.esaral.com 10
+

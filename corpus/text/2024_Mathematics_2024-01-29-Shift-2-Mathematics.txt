@@ -1,0 +1,217 @@
+wSa fa | JEE | NEET | Class 8 - 10 Download eSaral App > EY
+JEE-Main-29-01-2024 (Memory Based)
+[EVENING SHIFT]
+Maths
+Question: [2 Vl=sin2x dx =a + BV2 +73
+6
+Find r - 36; find aBy
+Solution:
+[: v1—sin 2xdx
+6
+= J? leosx—sin.x dx + [3 (Gin x cos) | dx
+6 6
+= +sinx+cos x|4 +-cosx —sin x|3
+6 4
+{toi 1 3) fsbo td
+\y2 2 V2 2 J2 2 2 2
+= 2/2 - 3-1
+Question: If P(3, 2, 3) Q(4, 6, 2) R(7, 3, 2) are the vertices of A PQR, then find ZQPR =
+P
+Q R
+Options:
+1
+-1 4
+(a) cos 8
+1
+b) —
+(b) 6
+1
+(c) 3
+7
+d Tt
+(d) cos 8
+Solution:
+JEE-Main-29-01-2024 EVENING SHIFT www.esaral.com 1
+WS alfa JEE | NEET | Class 8 - 10 Download eSaral App DB
+PQ =(1,4,-1)
+PR=(4,1,-1)
+4+4+1
+cos x = ——_——
+18
+
+1
+x=
+
+3
+Question: Area bounded by 0 < y < min{x2 + 2, 2x + 2}, x € [0, 3], then 12A is
+Solution:
+2 3 x?
+[x +2+4[2x+2—-+2x
+0 0 3
+0? +x" +2292 444946—-(444)
+4=—
+
+2
+124 =164
+Question: The remainder when 64° is divided by 9 is ;
+Solution:
+64" 9
+64 = 1(mod 9)
+64° = 1(mod 9)
+64°" = 1(mod 9)
+Question: cos(2sin”| x) = ; holds for x=" and @f are the roots of the equation mx? - nx -
+
+n
+m+n= O(a > f) then a, f lies on the line
+Options:
+(a) 5x - 8y =9
+(b) 5x + 8y =9
+(c) 8x +5y =9
+(d) 8x - 5y =9
+Solution:
+JEE-Main-29-01-2024 EVENING SHIFT www.esaral.com 2
+\ =
+wSa fa | JEE | NEET | Class 8 - 10 Download eSaral App DB
+cos(sin™ x) _l
+9
+(8 -d 1
+1—2sin (sin x) =—
+9
+2x? ~§ _, 242-2
+9 3 3
+2 ox? 3x 4129
+3
+1
+a=1,p= —
+p 2
+5x+8y=9
+Question: If a & B are roots of the equation x* —J6x+3 and where Im(f) < 0 if
+99
+Ft B* =3" (a+ib) then find a, b, n.
+Solution:
+x? —/6x+3=0
+Vo+v6 _V6 +i) B84
+a =~ = ~_ + = Ve 4
+pa 5 Bb pb Be
+a=V3 GF iap =3
+e B 1
+a” 98 98. 98
+—+BP°=avi+p
+B 1
+= 3° [i-i+(—/)B° (-1-J)
+n=49,a=-1,B=-1
+99 99 100
+Other method oe = > B® =3°(-1)+3(-i)
+Question: Distance of (2,4) from the line 2x + y +2 =0 measured parallel to the line
+V3x+ yt2=0:
+Solution:
+23" 4 42
+2 2
+o(2-¥3" |, 4442-0
+2 2
+10-\3r+—=0
+2
+1
+10= ee -$| r
+2
+20
+r=—=—
+2/3 -1
+JEE-Main-29-01-2024 EVENING SHIFT www.esaral.com 3
+\ =
+WS alfa | JEE | NEET | Class 8 - 10 Download eSaral App DB
+Question: a1, a2 .....are in G.P. such that a,
+1
+=—,a,#a
+8 1 2
+and every term is equal to arithmetic mean of it’s two successive terms. Find S20 - Sis.
+Solution:
+a, = a, +a,
+2
+ar+ar°
+qa =———_
+2
+r+r=2
+r=-2
+Soo ~ Sis
+alr” -1] —a [7° -1]
+r-l
+a 20 18
+—|r° -r
+yl |
+1
+970 _ 218
+eae
+215 is
+Gb] =—2
+2
+Question: f(x) =2x+3(x)3. xER.
++ - +
+-| 0
+M m
+Options:
+(a) it has one maxima no minima
+(b) it has one minima no maxima
+(c) it has 2 maxima and 1 minima
+(d) it has 1 maxima and | minima
+Solution:
+2
+f (x) =2x+3(x)3
+1/3
+x +1
+f'(x) =24+2x'? =0= C+) a
+x
+x=-l
+x =—] Maxima
+x =0 Minima
+JEE-Main-29-01-2024 EVENING SHIFT www.esaral.com 4
+wSa fa JEE | NEET | Class 8 - 10 Download eSaral App > EY
+
+Question: R: {1, 2,3, 4} — {1, 2,3, 4} if, 4), 1,2) ER
+Find the number of possible equivalence relations.
+Solution: R = {(1, 1), (2, 2), (3, 3), (4, 4), C, 4), (4, 1), C1, 2), (2, 1), (4, 2), (2, 4)}
+Other {(1, 2), (3, 1), (2, 3), (3, 2), (4, 3), GB, 4)}
+Either they all will come on not so 2.
+Question: There are 8 identical book and 4 identical shelfs Find the number of ways to
+arrange the book such that any shelf may be empty, every shelf can accommodate all the
+books
+Options:
+(a) 13
+(b) 14
+(c) 15
+(d) 16
+Solution:
+(8, 0, 0, 0) (5, 3, 0, 0) (4, 3, 1, 0)
+(7, 1, 0, 0) (5, 2, 1, 0) (4, 2, 2, 0)
+(6, 2, 0, 0) (5, 2, 1, 0) (4, 2, 2, 0)
+(6, 1, 1, 0) (4, 4, 0, 0) (3, 3, 1, 1)
+(2,2,2,2) (3,3, 2,0) (3, 2, 2, 1)
+Total 15 ways.
+Question: Find the probability that number selected from 1 to 50 such that number is
+divisible by at least one out of 4, 6 or by 7
+Options:
+
+21
+a —
+(a) 35
+
+18
+b) —
+(b) 50
+
+8
+Cc —
+(c) 95
+
+21
+d) =
+(d) 35
+Solution: n (A U B u C)
+=12+8+7-4 -1-1+40
+=21
+Probability = al
+
+25
+Question: A.B point of Li, & Lz of shortest distance points from origin OA.OB
+JEE-Main-29-01-2024 EVENING SHIFT www.esaral.com 5
+

@@ -1,0 +1,451 @@
+’Saral
+~, .
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP_ B
+FINAL JEE-MAIN EXAMINATION - SEPTEMBER, 2020
+Held On Wednesday, 2 September 2020
+TIME : 3: 00 PM to 6 : 00 PM
+1. The area (in sq. units) of an equilateral triangle l
+inscribed in the parabola y? = 8x, with one of =
+. wer 2
+its vertices on the vertex of this parabola, is : ry OY
+(1) 64V3 (2) 256V3 ey
+Sol. a .
+(3) 1923 (4) 1283 fi :
+Official Ans. by NTA (3) 4 Lo
+(2t 41) 4
+Pa
+y =8x Number of blue lines = Number of sides = n
+oo Number of red lines = number of diagonals
+O ~) =1C, —
+Sol. (0,0) 270
+n(n-1)
+C,-n=99n>— 1 = 990
+2
+B
+At emo n-l
+“ oa _ —-1=99=> n= 201
+tan 30° = ne = Gy > t=2V3 9
+AB = 8t= 163 3. If ii equation cosO-+sin*O +H = 0 has real
+solutions for 8, then 4 lies in the interval :
+v3 35 Lo
+Area = 256.3-— = 192/3 — A
+4 a4 O94
+2. Let n > 2 be an integer. Suppose that there are
+4 ‘ : i) 1
+n Metro stations in a city located along a (3) (-3.-1) (4) 1-3)
+circular path. Each pair of stations is connected
+by a straight track only. Further, each pair of Official Ans. by NTA (4)
+nearest stations is connected by blue line, | Sol. A’ =— (sin*O + cos‘)
+whereas all remaining pairs of stations are i. = — (sin?0 + cos?0)? — 2sin*@cos?0
+connected by red line. If the number of red lines ;
+is 99 times the number of blue lines, then the i _sin’20 |
+value of n is :- 4
+1) 199 2) 101
+” _ sin* 20 9 J
+(3) 201 (4) 200 9g =o
+Official Ans. by NTA (3)
+= 1 +
+2
+. 1
+JEE Exam Solution www.esaral.com
+’Saral
+&,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss
+4. Let f(x) be a quadratic polynomial such that | 6. Let a, b, cER be all non-zero and satisfy
+f(-1) + f(2) = 0. If one of the roots of f(x) = 0 a3 + b3 + c3 = 2. If the matrix
+is 3, then its other root lies in :
+(1) C3, -1) (2) (1, 3) abe
+A=|b c a
+(3) C1, 0) (4) ©, 1) cab
+Official Ans. by NTA (3)
+Sol. f(x) = a(x — 3) (x—@) satisfies ATA = I, then a value of abe can be :
+2 1
+f(2) = a(a — 2) n= —
+() 3 Q) -3
+f(-1) = 4a(1 + a)
+1
+f(-1) + f2)=0 > ala-2+4+4+ 4a) =0 (3) 3 43
+a#0 > 5a=-2 Official Ans. by NTA (4)
+Sol. ATA=I
+a= -5=-04 >at+b+c2=1
+and ab + be + ca = 0
+ae (-1, 0
+( ) Now, (a+b+c)? = 1
+5. Let f : R > R be a function which satisfies
+> at+btec=itl
+f(x + y) = f(x) + f(y)Vx,yeR. If f(1) = 2 and
+So, a3 + b3 + c3 — 3abc
+(n=l)
+g(n) = 2 f(k),néN then the value of n, for = (adh + OUP + B24 @—ab — bo ea)
+which g(n) = 20, is : =+1d-0O)=2+1
+(1) 5 (2) 9 => 3abe=224+1=3,1
+(3) 20 (4) 4 1
+=> abe =1, -
+Official Ans. by NTA (1) 3
+Sol. f(x + y) = f(x) + fy) 7. Let f£: (-1, ©) > R be defined by f(0) = 1 and
+=> f(n) = nfl 1
+in) a) f(x) = 5 Bel +x),x #0. Then the function f:
+f(n) = 2n
+(1) decreases in (-1, ~)
+n-l
+g(n) = 5. 2n= (e 3) = ati — 1 (2) decreases in (—1, 0) and increases in (0, 0)
+= 2
+- (3) increases in (—1, «)
+g(n) =20 > n(fn—1) = 20 (4) increases in (—1, 0) and decreases in (0, 0)
+nes Official Ans. by NTA (1)
+. 2
+JEE Exam Solution www.esaral.com
+wSaral
+&,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP_ B
+x ~fn(1+x) 9. The imaginary part of
+Sol. f'(x)=1+*_____
+x 1/2 1/2
+Serene (3+2V-s4) - (3-254) can be :
+~ x°(1+x)
+(1) 2/6 (2) 6
+Suppose h(x) = x — (1 + x) ¢n(1+x)
+(3) (4) _
+=> h(x)=1- M(+x) - 1 =—-fn(1+x) ve No
+Official Ans. by NTA (1)
+h(x) > 0, V x € (-1, 0)
+eh <0, Vx 80, x Sol. (3+2V-54)=3+2x3xV6 i
+h(0)=O0>h(x)<0VxeC€Il, 0 2
+oe = (3+ v6)
+=> f(x) <0 V xe(-l, w)
+=> f(x) is a decreasing function for all xe(-1, 2
+(3-2V54 }=(3-Vo i)
+0)
+8. If the sum of first 11 terms of an A.P., a; a5, a3...
+1/2. 1/2
+is 0 (a, ¥ 0), then the sum of the A.P., (3+2V-54 | +(3-2V-54)
+A), 43, As,...,23 1S ka,, where k is equal to :
+pee » 2 = +(3+V6 i )+(3-V6 i}
+Oi oa )-
+= 6, -6, 26i,-2V6i,
+» 2 » 21
+8) = 4) -G | _ ye
+10. lim tan z= is equal to :
+Official Ans. by NTA (2)
+Sol. a; + a) + agt.....ta,, = 0 (1) 2 (2) e€
+11 2
+= (a, +a) x 5 =0 ey es
+Official Ans. by NTA (4)
+>a, +a) = 0 Ix
+=> a, +a, + 10d =0 Sol. im an +x]
+where d is common difference
+3. il T
+= = tatfels-}}
+ay + az + as F...... F893
+= tat ican
+= (a, tay) x= (a +a, +224) x6 . “m }
+iis 2tanx
+a = x90 x(I-tan x)
+= (2, +29( 2) :
+5
+= e2
+a —
+= iy >K is
+5 5
+. 3
+JEE Exam Solution www.esaral.com
+’Saral
+&,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss
+11. The equation of the normal to the curve iz, F m) seth i P th
+¢ = (exh + cotishr's) ate = 04s | . or some oc(0.2), if the eccentricity of the
+()y =4x +2 (2)x + 4y =8 hyperbola, x2-y2sec20 = 10 is V5 times the
+B)y+4x=2 (4) 2y+x=4 eccentricity of the ellipse, x2sec?0 + y? = 5, then
+Official Ans. by NTA (2) the length of the latus rectum of the ellipse, is:
+Sol. Given equation of curve Js
+y = (1 + x)*¥ + cos*(sin-!x) (1) 30 (2) -s
+a
+25
+y = (1 + 0)¥ + cos*(sin-!0) 3 4) ——
+(3) 2/6 her
+y=1+1
+Official Ans. by NTA (2)
+Sol. Given 0<(0.2)
+So we have to find the normal at (0, 2) Z
+equation of hyperbola => x? — y?sec20 = 10
+Now y=e2™™ + cos? (cos V1-x?
+2 2
+_, aT ff
+y= e2yintl+x) +( fi-x*} 10 10cos 0
+Hence eccentricity of hyperbola
+y = e?yln(i+x) + (1-x?2) (1)
+Now differentiate w.r.t. x 10cos? 0
+(= JIS =
+' 10
+y' =m] ay (1) sina rso.ay'|-2x
+1+x
+b?
+Putx=O&y=2 e= lt
+1 2x2/n1 1 '
+ye axaf tng +O) eee Now equation of ellipse = xsec?0 + y2 = 5
+y' = e%4 + 0] -0 5 , 5
+"= 4 = slope of tangent to the curve = +221 e= fl
+yun = stop 8 5cos’0 5 b°
+1
+so slope of normal to the curve = “4 {m;m,=—1} Hence eccenticity of ellipse
+Hence equation of normal at (0, 2) is
+Scos’ 8
+1 (ee) eyo
+—-2=-—(x-0
+y a! )
+=> 4y -8 =-x (e,)=V1-cos’@ =IsinOl=sin@ — ---(2)
+= .
+Oe] 0,—
+2
+. 4
+JEE Exam Solution www.esaral.com
+’Saral
+&,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss
+. Sol. Hence normal is |" to both the lines so normal
+given > eg = V5e :
+. vector to the plane is
+Hence | + cos?0 = 5sin?0 fi =(i-2}+2k) x(21+3j-k)
+1 + cos2@ = 5(1 — cos?0)
+1 + cos2@ = 5 — 5cos?0 i 7k
+6cos20 = 4 fi=|1 -2 2)=i(2-6)—j(-1-4)+k(+4)
+2 3 -!
+925 3)
+cos’ = nm
+fi =—41+5}+7k
+Now length of latus rectum of ellipse
+Now equation of plane passing through
+2a” 10cos’® 20 4v5 (3,1,1) is
+bo v5 3¥5 3 > -A(x-3) + 5(y — 1) + 72-1) = 0
+13. Which of the following is a tautology ? = -dg 12 + Sy -3+72-7=0
+(1) (p) A (Pva)>q 2) (G>p)v~(P>q) = heey + 72 — 0 vf)
+(3) (poq)a(q>p) (4) (~q)v(paq)>q Plane is also passing through (a, —3, 5) so this
+Official Ans. by NTA (1) point satisfies the equation of plane so put in
+Sol. Option (1) is equation (1)
+~PA(pyq) > 4 4a +5 x (-3)+7x (5) =0
+= (~pap)v(~prgq) > q => -4a -15 + 35 =0
+= Cv(~paq) >
+o> =
+= (~paq)>q
+15. Let E© denote the complement of an event E.
+= ~(~paq)vq Lo,
+Let E,, E, and E; be any pairwise independent
+= (pv~q)vq events with P(E,) > 0 and P(E,QE,E;) = 0.
+= (pvq)v(~qvq) € my;
+Then P(E ME; /E,) is equal to :
+= (pvq) vt
+so ~pA(pvq) > q is a tautology (1) P( ES ) — P(E) (2) P( ES) + P(E;)
+14. A plane passing through the point (3, 1,1) a c c
+contains two lines whose direction ratios are 1, (3) PCE; ) — PCE; ) (4) PCBs) — PCE; )
+—2, 2 and 2, 3, —1 respectively. If this plane also Official Ans. by NTA (1)
+passes through the point (a, —3, 5), then a is | Sol. Given Ej, E,, E, are pairwise indepedent events
+equal to: so P(E,AE) = P(E,).P(E,)
+and P(E, AE;) = P(E,).P(E
+at me (E,OE;) = P(E,).P(E;)
+d P(E,7E,) = P(E;).P(E
+(3) 10 (4) -5 and P(E3~E,) (E;).P(E;)
+Official Ans. by NTA (2) i FUR OESME,) = 0
+; 5
+JEE Exam Solution www.esaral.com
+’Saral
+~,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss
+8 oe By solving these equation
+E,E,) PLE, A, 4£,)]
+Now P| ~~ |= >>
+E, P(E, ) tx ectheyy.,-
+we ge a y=; 5
+P(E, )—[PCE, ME,) +P, ME,)—P(E, ME, ME,)] Also given, x2 + y2 + 22 = |
+- P(E)
+“11 5 , 2
+--B)-onah
+_ P(E, ) — P(E, ).P(E,) — P(E, )P(E,) —0
+P(E,)
+= 1 ~ P(E) ~ P(E) = k=
+- : Ee +1+ =
+= [1 - P(E;)] - P(E) 4 4
+_ c
+= P(E; )— P(E) so, there are 2 values of A.
+16. LetA={X =, y, z)™: PX = 0 and .. SO, there are 2 solution set of (x,y,z).
+17. Consider a region R = {(x, y) ER? : x2<y <2x}.
+12 1 If a line y = @ divides the area of region R into
+x2 + y2+ 22 = 1} where P=|-2 3 —4 two equal parts, then which of the following is
+true?
+1 9 -I
+(1) o3-602+16=0 (2) 302-8a0+8=0
+then the set A: (3) a3 — 6032-16 =0 (4) 302 -8032+8 = 0
+(1) is a singleton Official Ans. by NTA (4)
+(2) contains exactly two elements
+=x" y=2x
+(3) contains more than two elements Sol. .
+(4) is an empty set aL 24)
+Official Ans. by NTA (2) / 8
+Qa Cc y y=o.
+1 2 1
+Sol. Given p=|-2 3 -4}], Here IPI = 0 & also 0(0,0)
+1 9 1
+given PX = 0
+* y > x2 => upper region of y = x?
+1 2 #1 |ix .
+y < 2x => lower region of y = 2x
+=> |/-2 3 -4/}/y}/=0
+19 illz According to ques, area of OABC = 2 area of
+OAC
+X+2y+z=0
+4 a
+=> -2x+3y-4z=0 D=0, so system have —, [9 -%}av=2 | v-2) ey
+x+9y-z=0 0 0
+infinite many solutions,
+; 6
+JEE Exam Solution www.esaral.com
+’Saral
+&,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP_ B
+4 2 1 Putx=l&y=2
+= $a 2| F010" =» 7% -gnxec 1 * ,
+3 3 4 y then we get C=-1
+=> [30° -80°" +8=0 4
+-% =x = (n(x)-1
+18. If acurve y = f(x), passing through the point y
+(1,2), is the solution of the differential equation,
+, =, poe
+2x2dy= (2xy + y2)dx, then (3) is equal to : 1h
+=> f(x) _ 2x
+1 1 1-log, x
+(1) {— hog, 2 (2) 14log,2
+1 1
+al a (5 )-; log, 2
+(3) 1+ log, 2 (4) 1+ log.2 + log,
+Official Ans. by NTA (2) 19. Let S be the sum of the first 9 terms of the series:
+Sol. 2x°dy = (2xy + y*) dx {x + ka} + {x2 + (k + 2)a} + (34(k44)a}4
+dy 2xy+y’ {x4+(k + 6)a}+..... where a # O and x # I. If
+=> —=——,— {Homogeneous D.E.}
+dx 2k 10
+x —x+45a(x-1) :
+S =————_ , then k is equal to :
+x-l
+let y = xt 5 4
+aM ety OF .
+dx dx 3 (4) 3
+Official Ans. by NTA (3)
+= 2 3
+dt 2x2t+x2t2 Sol. S = [x +ka+ 0] + [x?+ ka + 2a] + [x3 4+ ka +
+=> ie =n 4a] + [x4 + ka + 6a] +......9 terms
+x x
+>S=(k+x24+x3 4+ x44+.....9 terms) + (ka + ka
+ar 2 +ka+ka +.......9 terms) + (0 + 2a + 4a + 6a +
+=> ive StS wee. terms)
+> -1
+dt v => S= et +9ka+72a
+xy ——_—S x
+> dx 2
+dt dx (x'® —x)+(9k + 72)a(x —1)
+= a-ly Ss (x
+1 Compare with given sum, then we get, (9k +
+= of} = 0n(x)+C {Pu \ -| 72) = 45
+X
+=
+. 7
+JEE Exam Solution www.esaral.com
+’Saral
+&,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP_ B
+20. The set of all possible values of 0 in the interval | Sol. Let a be the first term and d be the common
+(0, =) for which the points (1, 2) and (sin 0, difference of the given A.P. Where d > 0
+cosO) lie on the same side of the line x + y = _ O+d+2d+...+10d
+lis: xX =a+——
+: 11
+1 3n =a+5d
+0,— 0,—
+(1) 4 (2) ( =)
+‘ X(X 7 x.)
+=> varience = —————
+T 30 T 11
+@ (oa (4) | 5
+=> 90 x 11 = (25d? + 16d? + 9d? + 4d?) x 2
+Official Ans. by NTA (4) >pd=23>5>d=3
+Sol. Given that both points (1, 2) & (sin®, cos@) lie
+5 ' _ 6
+on same side of the sa +y-1=0 22. If y =) kcos™ {Zeoskx sink}
+é 0 =
+Cae xty-1=0 _
+e
+Dy d
+ee then = atx =Ois.
+dx
+Official Ans. by NTA (91)
+: ; : 4
+So, Put (1,2) in ) ( Put (sin 0, cos@ in 7 Sol, Put cosa = 2 i SS penn
+given line given line 5 5 2
+-_ 3 4.
+> (142-1) (sin 8+ cos 0-1)>0 Now i
+=> sin 0+ cos @> 1 {+byv2} = cos a. cos kx — sina. sin kx
+= cos(a + kx)
+-. ysind + Fe c088> As we have to find derivate at x = 0
+We have cos~! (cos(a + kx))
+= (a + kx)
+sin| 0+— |> =
+~ 4 V2 3a :
+7 + => y=))(a+kx)
+k=l
+T um 3m
+ge d 6 6x7x13
+¥ x/ Xx
+= =) k=—— =91
+~ a x=0 2 6
+1
+=> [0<0< 2 23. Let the position vectors of points 'A' and 'B' be
+it+j+k and 21+3+3k, respectively. A point
+21. = Ifthe variance of ts terms in an increasing A.P., ‘h dteidew the ling seament AB intemially ta the
+hg hy Bigs cag OH AD, Mle, Sli emetic ratio 7: 1 (A > 0). If O is the origin and
+difference of this A.P. is______. So .
+Official Ans. by NTA (3.00) OB-OP-3IOAxOPI=6, then A is equal
+to___ ts
+Official Ans. by NTA (0.8)
+. 8
+JEE Exam Solution www.esaral.com
+’Saral
+“ —
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss
+nr 1 iY
+o>—____o—______6
+Sol. aGep+h Bo+) 43h) 24. For a positive integer n, (1 3) is expanded
+Using section formula we get in increasing powers of x. If three consecutive
+coefficients in this expansion are in the ratio,
+opty Ale sate 2:5:12,thennisequalto____—_..
+A+E  A+T AFI Official Ans. by NTA (118)
+Sol, 9C,, : »C,: 9,4 = 2:35:12
+Now OB-op -AAt2+A+1+9A+3 5
+Xn +1 N ml
+OW a 5
+14. +6
+= G1 => Tr = 2n +2 (1)
+"C, _S
+"Cea 12
+ij ok
+OAxoP=| 1 1 1 => 17r=5n- 12 e.(2)
+2041 : 3A +1 On solving (1) & (2)
+At+1 A+1 >n=118
+25. Let [t] denote the greatest integer less than or
+- 24+1 fo “A i+ ma k equal to t. Then the value of [i 2x —[3x]ldx
+At] AFL A+ '
+is.
+— ang taren? Official Ans. by NTA (1.0)
+lOAx OP ea Sol. 3 < 3x <6
+Take cases when 3 < 3x < 4, 4 < 3x < 5,
+5<3x <6;
+_ 67 +1
+(A+1)° 2
+Now fi2x—[3x]l dx
+1
+, 142A +6, (A +) -6
+A+1 (A +1) 4/3 5/3 9
+- [(G-2x)dx+ f4-2x) dx + J-2x)dx
+=> 10A2- 8A = 0 I 4/3 5/3
+8 og 2.3.4
+= A =, 75 = =+i4+-—=1
+9 9 9
+>A=0.8
+; 9
+JEE Exam Solution www.esaral.com
+

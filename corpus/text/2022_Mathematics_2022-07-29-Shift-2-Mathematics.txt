@@ -1,0 +1,551 @@
+wSaral
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP_ B
+FINAL JEE-MAIN EXAMINATION - JULY, 2022
+Held On Friday 29 July,2022
+TIME :3:00 PM to 06:00 PM
+SECTION-A -1 2
+So. A= 1 1
+1. If z # 0 be a complex number such that |z _i =2,
+Z
+0 1
+then the maximum value of Izl is: (1) R, +R, +R; | 4 possible
+(A) V2 (B) | 1 4
+2) R, OR,; ossible
+(©) V2-1 (D) J2 +1 QR af ae
+Official Ans. by NTA (D) (3) Option is not possible
+Ans: (D) (4) R, >R,42R:| | 7 |possibl
+>R,+2R,; ossible
+Sol. Iz—1/zl=2 zee og |P
+| z\ 4 ch _ 1 <Iz| , Let Izl =r 3. If the system of equations
+Iz| Z Iz| x+y+z=6
+j-sasr+2 2x+5y+az=8
+r r x + 2y+3z=14
+; -7 <2 &r ii >2 always true has infinitely many solutions, then a + B is equal
+r r .
+to:
+r-t>-2e@r-l <2 (A)8 (B) 36
+r r (C) 44 (D) 48
+r-1<2r Official Ans. by NTA (C)
+r-2r<l Ans. (C)
+(r-1) <2 Sok x+y+z=6__(l)
+r-1<J2 2x+5y+az=f__ (2)
+JZ lag = 1+ V2 X+2y+3z=14_ (3)
+. . . x+y=6-zZ
+2. Which of the following matrices can NOT be
+X+2y = 14-32
+-1 2
+obtained from the matrix 1 1 by a single On solving
+X=z-2 >y=8-2zin(2)
+elementary row operation?
+2(z —2)+5 (8—-2z)+az=B
+0 1 1 -l
+(A) 1-1 (B) 12 (a — 8) z= 8 — 36 For having infinite solutions
+a-8=0 & B-36=0
+© -1 2 (D) -1 2
+37 1 3 a= 8, B =36 (a + B = 44)
+Official Ans. by NTA (C)
+Ans. (C)
+JEE Exam Solution www.esaral.com 1
+“Saral
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP_ B
+4. Let the function y =-3x7 + 7x —2
+so ft) iro 43 fener
+x sifx =0
+10 q 13 2
+; O "BB
+be continuous at x = 0. —l
+The o is equal to : 5 9137 p-7-V3
+(A) 10 (B) -10 6” 6
+(C)5 (D) -5 o 13 B 2/3
+Official Ans. by NTA (D) J (—2)dx + | (-1)dx + J Odx + J L.dx
+Ans.
+) ng (1g) 4 2-6-0842
+In(1+5x)—In(1 + ax) x20 =—20. =| Ba |e B=-a B+.
+Sol. f(x)= Xx
+10 ‘x=0 y =3x?-3x +2
+lim In(1+5x)-In(+ox) _,, DN ecrecccsssssssttettenneneneeeeeny
+x>0 X 7 ee
+4/3 [0 SS i
+Using expension
+a ' 1
+lim (5x +......)—(OxX+......) -10 2/3 l
+x>0 x 7
+5-a=10>a=-5 When x e( 2.1]
+5. If [t] denotes the greatest integer < t, then the value 4
+1 ax? —3x+2e( $.2]
+of | [ 2x-13x? — 5x +2141 ] dx is: 3
+0
+[3x’-3x+2]=1
+37+13-4 37-13 -4
+(A) +. (B) ——_— Pro 2) 1
+6 6 -. | [3x 3x +2 fix =1] 1-=]==
+2/3 3 3
+(©) —V37-J13 +4 (D) —/37+V13 +4
+6 6 Hence 1=(5—(a+B)}»( 3} +4
+Official Ans. by NTA (A)
+Ans. (A) a 1-v37_, 7-Vi3
+; 3 6 6
+Sol. I= {[ 2x—13x* —3x -2x +2141 ]dx
+2 a7+VB
+1 1 3 6
+T= | | 2x-—1(3x -—2)(x-1)| ]dx + | 1dx
+J [2-1(3x-2)(x—1) tax | _ViB-4
+2/3 1 6
+1=[ | (2x-(3x? -5x+2)) Jax+ f (2x-+ (3x? -Sx-+2) dx +1
+2p .
+I= [ [-3x? +7x-2 Jdx+ [ (3x? -3x+2)dx +1
+0 2/3
+JEE Exam Solution www.esaral.com 2
+“Saral
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss acd
+oo _ _ 2 _
+6. Let {a, 0 be a sequence such that a, = a, = 0 and 8. For I(x)= f sec | x— 2022 dx, if (=| 9!) then
+sin” ~~ Xx
+a, = 34,,, —2an+1, Vn 2 0.
+Th -2 -2 4 is equal (A) 3°] = |-1) = |=0
+en a,. a,, a,. a,, a,, a,, + a,, a,, 1S equ 3 6 ~
+to:
+B) 37) = |_1) Z |=0
+(A) 483 (B) 528 (C) 575 (D) 624 (B) 6 3/7
+Official Ans. by NTA (B)
+(c) 3°"'y = |-1] = }=0
+Ans. (B) 3 6
+Sol a,=90,a,=0 (D) (2) £)-0
+a,.=34,,,-24,,:n20 6 3
+a.-a.,=2(a.,-a) +1 Official Ans. by NTA (A)
+Ans. (A)
+n=0 a,—a,=2(a,—a,) + | Sok. I(x)= [sec? x.sin” x dx — 2022 sin” x dx
+n=1 a,—a,=2(a,-a,)+1 Il I
+n=2 a,—a,=2(a,—a,)+1 = tanx.(sin x)" + {(2022) tan x.(sinx) cos xdx
+n=n Gay ~ Gat = 2 (4,4 ~ a,) + 1
+. —2022
+(a,,,- 4, -2 (a,,-a,)-(n+ 1) =0 —2022 (sin x) ~~ dx
+G4. = 24,,, + (n +1) I(x) = (tanx) (sinx) + ©
+n>n-2 At X = 7/4, 2*'=(+] +C..C=0
+2
+a,—2a_,=n-1 tanx
+Now a..a,, —2a,.a,, — 2a,,a,+4a,a Hence I(x) = : 2022
+2523 254, a,, 24 2224 (sin x)
+= (a,,-2a,,) (d,-2a,,) = (24) (22) = 528 i 3202
+20 I(2/6)= 1 = 3
+7. r’ +1)(r!) is equal to: 55]
+(0 slr) eg
+2022
+(A) 22! -21! (B) 22! — 2 (21!) (n/3)--3_- 2 m
+2022 2021 31010 6
+(C) 21! -2 (20!) (D) 21! = 20! 2) (V3)
+Official Ans. by NTA (B) 2
+1010
+Ans. (B) 3°" I(/3) =1(2/6)
+40 9. If the solution curve of the differential equation
+2 _—
+Sol. dt +1)r! dy _X+Y~? vasses through the point (2,1) and
+x=l dx X-y
+20 k + 1,2), k >0, then
+di ((r +1) -2r)e! Kah) '
+xl (A) 2tan? G =log, (k* +1)
+20 20 k
+L(+ + I)(r + 1)!- rr!) - 2! (B) tan” (+ = log, (x + 1)
+20 20 k
+lerr!)— I_y!
+L(+) +1)! rr!) D((« +1)! r!) (Cc) aan {5} =tog,(k? +2k +2)
+- (2121-1) -((21-1) hae
+4 _ +
+=20.21!=22!-2.21! (D) 2tan (=| -1e,[ Ke
+Official Ans. by NTA (A)
+Ans. (A)
+JEE Exam Solution www.esaral.com 3
+wSaral
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP |B acd
+_ -1 -] 2
+Sol. dy x+y 2_(x )+(y-1) Sol. dy | 2x thx +18 y= 33
+dx X-y (x-1)-(y-1) dx |x +6x°+11x+6 x+1
+Ro TS% yo bey [p(dx LF. =e°™
+dy _X+Y 1 (2x? +11x+13)dx
+_ x)dx = | ~————____1—_
+dx xX-¥ Jp Gana)
+Y=-Vvx dY ~Vix dv Using partial fraction
+dx dx 2x° +11x +13 A B C
+dV 1+V dV V241 (x +1)(x+2)(x+3) xt+] x4+2 x+3
+V+X— =—— x— =——_ 4
+dx 1-V dx 1-V A=5=2
+{——vav _ (<= B=1
+1+V Xx C=-1
+j dv | j2VdV ie “« [p(x)dx = AIn(x +1) + Bln(x +2) +cln(x +3)
+Tow o47.y2 Jy
+14V 2°14+V xX [ere
+1 = In} +
+tan! V—~In(1+V")=InX +c x+3
+2
+x)dx +1 +2
+Y) 1 Y? LE. = loos tl) (x +2)
+tan” [= )-2im 45a =In(X)+c (x +3)
+Solution y(IF) = [Q.(IF)dx
+1) 1 (y-1)
+afyr- ~
+tan!) ~— ]-—In| 1+*~—— ]=In(x-1) +e
+y| | = | | —S [A x
+x+3 1
+Passes through (2,1) xT (x+3)
+2
+1 (x+1) (x+2) x? 3x?
+—= = “c= $+ }=— + 4+2xte
+0 5 Inl=Inl+c-.c=0 x43 aa)
+Passes through (k + 1, 2) Passes through (0, 1) C =>
+“tan”! 1 lin 14 =Ink Now put x = 1
+k) 2 k 3
+=> yD=5
+afl 1+k?
+2tan k = In} —— |+2Ink 11. Let m,, m, be the slopes of two adjacent sides of a
+k square of side a such that
+1 a +11a+3(m} +m3)=220. If one vertex of the
+2tan | — |=In(1+k’) . ; ;
+k square is (10(cosa — sina), 10 (sina + cosa)),
+10. Let y = y (x) be the solution curve of the where a <(0.5| and the equation of one diagonal
+, dy 2x? +11x+13
+differential equation —+) =——,————_ is (cosa — sina) x + (sina + cosa) y = 10, then 72
+dx (x + 6x" +1Ix+6 (sin’a + cos’a) + a — 3a + 13 is equal to:
+(x +3) . (A) 119 (B) 128
+y= Kal” x >-1, which passes through the point
+X+
+(0,1). Then y (1) is equal to: (C) 145 (D) 155
+(A) : (B) : (C) : (D) ; Official Ans. by NTA (B)
+Official Ans. by NTA (B) Ans. (B)
+Ans. (B)
+JEE Exam Solution www.esaral.com 4
+wSaral
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP > acd
+Sol. mm, =-1l 12. The number of elements’ in the _ set
+1
+*+11a+3 | m?+— |= °
+over me 220 S=4x eR: 2cos x =4* +4 > is:
+D C
+KF (A) 1 (B) 3
+m, (C) 0 (D) infinite
+J~ Official Ans. by NTA (A)
+A B Ans. (A)
+Eq. of AC
+i Sol. 2cos| X 7% Jaa" 44>
+AC = (cosa — sina) + (sina + cosa) y = 10 0” COs 6 =a +
+BD = (sina — cosa) x + (sina — cosa) y = 0 LHS <2.&RHS.>2
+(10 (cosa — sina), 10 (sina — cosa)) Hence LHS =2&RHS=2
+sina, — cosa 2
+Slope of AC = | —————— _|=tan0=M xX" +X x 4x
+P [sean eoee reos{ S29 4°+4°=2
+Eq. of line making an angle x, with AC Check x = 0 Possible hence only one solution.
+mt tan = a
+~ 4 13. Let A (a, —-2), B (a, 6) and C} —,-2 | be vertices
+m,,m, = at 4
+1+m tan 4
+of a AABC. If Gy is the circumcentre of
+m+1l m-1 4
+= ——or ——
+I-m I+m AABC, then which of the following is NOT correct
+sin@—cosa |, sSiNa-cosa _, about AABC:
+sin & + COSO sin @& + COSO ;
+1 (se O&—cos =) ° 1 sina — cosa (A) ares is 24 (B) perimeter is 25
+a + rT
+sina + cosa sin & + COS a (C) circumradius is 5 (D) inradius is 2
+m,, m, = tana ; cota Official Ans. by NTA (B)
+mid point of AC & BD Ans. (B)
+=M (5(cosa-sina), 5(cosatsina)) Sol. A (a,-2):B(a,6):C a 2
+B (10(cosa-sina), 10(cosa+sina)) 4
+a= AB=2BM= V2 (52) =10 since AC is perpendicular to AB.
+a= 10 So, AABC is right angled at A.
+a 41ae3{ mf +1) 220 50,
+m2 Circumcentre = mid point of BC. = (=, 2]
+100 + 110 + 3 (tan’a + cot’a) = 220 8
+Hence tan’o = 3, tan’a = i => a= ore 4 _ 5g A _y
+3 3 6 8 4
+Now 72 (sin’a + cos’a) + a —3a+ 13 3
+a=
+=72 944 +100-30+13 8.6
+16 16 (8.6),
+= 2) +85=45.-83-128 *
+8 8
+A
+(8,-2) 6 C(2,-2)
+JEE Exam Solution www.esaral.com 5
+wSaral
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP_ B acd
+Area = 5 (ON8) 94 Sol. A(, 3,9); BOS, 2, 1); Cd, A, 8); DA, 2, 3)
+[ AB AC AD | =0
+Perimeter = 24
+Circumradius = 5 3 -1 -8
+Inradius = 4 =24 9 “TE A-3-1=0
+s 12 A-2 -1 -6
+14. Let Q be the foot of perpendicular drawn from the
+point P (1, 2, 3) to the plane x + 2y+z=14. If Ris Neo — 3) HBA (A= 3) A= 2) +6 +O
+a point on the plane such that ZPRQ = 60°, then
+2 =
+the area of APQR is equal to: BCE AFIT — BATH SA— STATA 8B
+3 82°-57A+95=0
+(A) — (B) V3
+2
+Ai A2= 2
+(C) 23 (D) 3 we 8
+Official Ans. by NTA (B) 16. Bag I contains 3 red, 4 black and 3 white balls and
+Ans. (B) Bag II contains 2 red, 5 black and 2 white balls.
+PI, 2,3) One ball is transferred from Bag I to Bag II and
+then a ball is draw from Bag II. The ball so drawn
+is found to be black in colour. Then the
+f dies. | probability, that the transferred ball is red, is:
+(\
+4 5 1 3
+(A) = (B) | (C) ~ })—
+Sol. x+2y+z=14 9 18 6 10
+Length of perpendicular Official Ans. by NTA (B)
+Ans. (B)
+1+4+3-14
+PQ =| = —]= V6
+| V6 | 3R | |2R
+Sol. |4B] |5B
+QR = (PQ) cot 60° = /2 3W| |2W
+1 A : Drown ball from boy II is black
+-. Area of APQR = —(PQ)(QR) = V3
+2 B : Red ball transferred
+15. If (2, 3, 9), (6, 2, 1), C1, A, 8) and (A, 2, 3) are B) P(AAB)
+P| — |=————
+coplanar, then the product of all possible values of (2) P(A)
+A is:
+3 x 5
+21 59 9° 10
+(A) = (B) — =~ 2 10
+2 8 3.5 4 6 3.5
+9°10. 9°10 9 10
+57 95
+(C) ry (D) 7
+ee ee
+Official Ans. by NTA (D) 15+244+15 54 18
+Ans. (D)
+JEE Exam Solution www.esaral.com 6
+’Saral
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss gs
+17. LetS={z=x+tiy:lz-1+il21!zl,lzl<2,lz+il= | 18. Let 4,b,¢ be three coplanar concurrent vectors
+lz —1l}. Then the set of all values of x, for which ;
+w =2x+iy €S forsomey € R, is such that angles between any two of them is same.
+1 1 1 If the product of their magnitudes is 14 and
+org] ® [Ea] ;
+(4x b).(bx)+(bxz).(Exa) + (Exa).(axb) =168
+1 1 1 _
+(C) [2.3 (D) Gard then |al+!lblI+I¢l is equal to:
+Official Ans. by NTA (B) (A) 10 (B) 14
+Ans. (B)
+1 D)1
+Sol. Iz—1+4+il2Iz2l ; Izl<2 3lz+il=lz—-I| (©) 16 (D) 18
+Official Ans. by NTA (C)
+(o Ans. (C)
+°O) —
+Y Sol. lallbllcl=14
+SS Se 2m
+POOLS a*b=bAE=E4 4 =0=—
+‘Z," 3
+Y
+A So, ib-—_ab, be=—l be, i¢.-—lac
+2 2 2
+(let)
+(ax b).(b x @) = (4.b)(b.6) - (4.¢)(b.b)
+= ne oo 1 bc = 3 ab c
+4 2 4
+Similarly
+S (bx).(E xa) = 3 abe?
+w 4
+> = =... 3 2
+c xa).(a x b) =—a“be
+(1/2, -1/2) ae) —
+» 168 3 be(a+b+c)
+. = —abc(a c
+© 4
+So, (a+b+c)=16
+19. The domain of the function
+| > xt+ty=0 5
+24.2 f(x) =sin' XUT3x +2 is:
+(< xty=0 xX’? +2x4+7
+(A) [1, 2%) (B) (-1, 2]
+(C) [-1, «) (D) (—<0,2]
+Official Ans. by NTA (C)
+Ans. (C)
+Hence 5
+_ . —3x+2
+w=2xtiyeS Sol. f(x)=sin! [22] Domain
+ox<t ax<t x4 2x 47
+2 4 5 5
+Now , XT3K42 Sy ang 3X *2 c}
+(2x) + (2x) <4 x’ +2x+7 x’ +2x+7
+1 -1 1
+<= >xel—,— 2x°-x+9>Oand5x>-5>x>-1
+2 V2°V2
+1] xeER
+“xe; —,— .
+= | Hence Domain x ¢€ [-1, 2)
+JEE Exam Solution www.esaral.com 7
+’Saral
+e a fa JEE | NEET | Clas 8 - 10 Download eSaral APP |B acd
+20. The — statement (p > q) Vv (p > r) is NOT | Sok Pn=a'-p* x'-x-4=0
+equivalent to: PisPis — PusPis — Bis + PuPis (1)
+P,P a
+(A) (pa(~r))>4 (B) (~q)=>((~r)vp) oa
+(avr) (ps(~4)) As P,-P,,=(a"-B")- ("=")
+(C) p>(qvr (D) (PAt~q))>r
+= a" *(a' a.) — B® (BB)
+Official Ans. by NTA (B) = A(o"_-B"?)
+Ans. (B) P. ~ PL = 4 P.,
+Sol. (p>q) V(p >?) Hence Expression (1)
+(~pv q) Vv (~pv 1) Pis(Pis — Pus) -Pis (Ps — Pia)
+=~pv(qvr) PsP
+=P > (qv r) = (3) is true. _(Pis—Ps)(Pro-Pis) _ (4Pis)(4Pia) _ 6
+Now (1) (pAa~n>q PisPi4 PP
+“pA~nvq=(-pynvaq ' a, 3
+=~pv(@vq)=p> (vr) 3. Let x=/lland A=|0 1 6]. Forke N, if
+(4)(pa~ q)>r=p>(qvn 1 0 0 -1l
+SECTION-B X' A‘ X = 33, then k is equal to:
+1. The sum and product of the mean and variance of a Official Ans. by NTA (10)
+binomial distribution are 82.5 and 1350 Ans. (Dropped or 10)
+respectively. They the number of trials in the 1 123
+binomial distribution is: So. X=|1);A=|01 6
+Official Ans. by NTA (96) 1 0 0-1
+Ans. (96) X'A‘X = 33
+Sol. Let, mean =m =np 12 3%
+& variance = v= npq, p+q= 1 fi 1 1/0 1 6} |1f=33
+165 0 O -1]/1
+Sum=m+v= >
+-1 2 34/1
+Product = mv = 1350 [1 1 1] 0 1 6) 1)/=33
+On solving, 0 0 -1111
+45 3 5
+m=np=60&v=npqg=—— -.qae - Paw -12 3 |}-12 3 106
+As A*7=/016 || 016 |=|010
+Hence n= 96 00-1] 00-1] |oo1
+2. Let a, B (a> 8B) be the roots of the quadratic
+106]|/106 1012
+equation x. - x -4=0. If P =a'-f’,n EN, then A‘¢=|010/1010/=|01 0
+PisPi6 a Pis + PiaPis is equal to 001)/001 00 1
+ren 1024
+Official Ans. by NTA (16) A®=|01 0
+Ans. (16) 001
+JEE Exam Solution www.esaral.com 8
+’Saral
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP |B acd
+106|[/1024] |1030 at+c=b+5
+A’ =|010]/01 0 |=|/01 0 forb=1 a=2, c=4
+001/00 1 00 1 a=4, c=2
+103K forb=2 a= 3, c=4
+for K > Even AX =/01 0 a=4, c=3
+00 1 for b =3 a=6, c=2
+X'A*X = 33 (This is not correct) a=2, c=6
+103K1I1 .. 6 possible four digit no.s are div. by 55
+f111]/01 0 |]1 (I) 5 digit number is not possible
+001 | PCT
+I (Not possible)
+10
+= [1 13K+1] : = [3K+3] 5. If )°K7(10,, ) = 22000L, then L is equal to___.
+1 k=1
+Official Ans. by NTA (221)
+“ 3K4+3=33..K=10 Ans. (221)
+But it should be dropped as 33 is not matrix 10 2
+PP Sol. K?(Cx)
+If K is odd Kal
+XAKX = 33 . 2 -y 2
+> (K-°Cx) = 3 (10°Cx)
+X'AA"'X = 33 K=l Kal
+10
+-1 2 3][1 0 3k-3]/1 =100 ))°Cx 4? Cio x
+[1 1 1/0 1 6/0 1 O | 1}=33 Kl
+18 18!
+0 0-1/0 0 1 fil =100('*C,)=100] —~
+9!9!
+3k—2 = 4862000 = 22000L
+[-1 3 8] 1 —[33] Hence L = 221
+1 6. If [t] denotes the greatest integer < t, then number
+of points, at which the function f(x) = 4 | 2x + 31 +
+[-3k + 13] = [33] 1 ; , ; ;
+9 | x+—]|-12 [x + 20] is not differentiable in the
+k = 20/3 (not possible) 2
+open interval (—20, 20), is___.
+Official Ans. by NTA (79)
+. Ans. (79)
+4. The number of natural numbers lying between
+1012 and 23421 that can be formed using the digits | Sol f(x) = 4I2x + 31+ ox + A —12[x + 20]
+2, 3, 4, 5, 6 (repetition of digits is not allowed) and
+divisible by 55 is__, x € (20, 20)
+Official Ans. by NTA (6) f(x) is not Diff. at x = le {-19, -18, ....0,...19} = 39
+Ans. (6) Sol. 4 atx =I+ > f(x) Non diff. at 39 points
+digit numbers For 3 3
+divisibility by 55, no. should be Check at x = — Discount at x= — .. N. RQ)
+div. by 5 and 11 both _| | Is No. of point of non-differentiabilty
+Also, for divisibility by11 “ > © d 3943941 =79
+JEE Exam Solution www.esaral.com 9
+wSaral
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP > gs
+7. If the tangent to the curve y = x’ — x + x at the | 8. Let AB be a chord of length 12 of the circle
+point (a , b) is also tangent to the curve y = 5x” + (x27 +(y +1 = 2.
+2x — 25 at the point (2, —1), then I2a + 9bl is equal
+to If tangents drawn to the circle at points A and B
+, intersect at the point P, then five times the distance
+Official Ans. by NTA (195)
+of point P from chord AB is equal to___.
+Ans. (195)
+5 Official Ans. by NTA (72)
+Sol. y=5x + 2x-25 PQ, -1)
+y'= 10x +2 Ans. (72)
+A
+Yp = 22 1)
+so. perk
+.. tangent to curve at P oH
+B
+y+1=22 (x-2)
+cos0 = 6 14
+y = 22x —45 1313
+3.2 2
+y=x-x+x 5
+sin 8 =—
+13
+Q (a,b) PM = AM cot
+12
+dy PM =6| — | ... 5(PM) = 72
+* =3x? -2x4+1 5
+dx C,
+9. Let dand b be two vectors such that
+d a _ es ——
+* =3a? —2a+1 |a+6Ps1aP 421bP,a6=3 and laxbP=75.
+dx|g
+Then |4/° is equal to .
+Hence 3a’ — 2a + 1 = 22
+Official Ans. by NTA (14)
+“. 3a’-2a-21=0
+Ans. (14)
+3a’ -9a+7a—21=0
+=|2 2 > |2 >
+=i Sol. ja+b) =ja) +2\b) ; a.b=3
+- -~-O— 8 | | ?
+(3a + 7) (a—3) OS 6-713 | | | |
+_— a 2 . . .
+from curve b=a—a +a As lat +16 P 424.6 = lat +2167
+a=3 . -
+IbP=2a.b=6
+b=21 [2a + 9bl = 195
+= OL 2
+at a = —7/3 tangent will be parallel laxbl'=75
+Hence it is rejected laPlbe? -(ab) -75
+61a? -9=75 => laP=14
+JEE Exam Solution www.esaral.com 10
+“Saral
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP_ B
+10. Let T:(x-4) +y <36 ; ye {-3,-2,-1,0,.......}
+S=|(x,y)eNxN:9(x-3)' +16(y-4) < 144} (0.25)
+Z|
+and T={(x,y)eRxR:(x-7) +(y-4) <36}. {1
+The n(ST)is equal to . KEV EY (10,0)
+Official Ans. by NTA (27) \
+(2,0)
+Ans. (27) (0,-2V5)
+3) _ay
+Sol. S: Go) OY sxyy e {123,20} SAT =(-2, 0), 1, 0), «...(4,0) (7)
+T: (7) 4(y-47<36xy eR (-1, 1), (0, 1), ........G, 1) > (5)
+Letx-3=x:y-4=y (-1, -1), (0, —1), ........8, -1) > (6)
+ey? 1, 2), ©, 2), CL, 2), (2,2) — (4)
+§:% 4% <1: xe {-2,-1,0, 1.0.)
+16 9 (-1, -2), (0, —2), qd, mea (2, —2) > (4)
+(0, 3) (0, -3) — (2)
+JEE Exam Solution www.esaral.com 11
+

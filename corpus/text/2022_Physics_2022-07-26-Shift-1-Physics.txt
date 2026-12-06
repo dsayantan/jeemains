@@ -1,0 +1,499 @@
+’Saral
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP > gs
+FINAL JEE-MAIN EXAMINATION - JULY, 2022
+Held On Tuesday 26 July,2022
+TIME :9:00 AM to 12:00 NOON
+SECTION-A T — 20g = 20(2)
+1. Three masses M = 100 kg, m; = 10 kg and T=240 _..... (ii)
+m,=20 kg are arranged in a system as shown in N; = 20a, ..... (iii)
+figure. All the surfaces are frictionless and FBD of 10 kg block wrt 100 kg
+strings are inextensible and weightless. The <—om/e?
+Ss
+pulleys are also weightless and frictionless. A -—_|--++—-
+. . 10a, T
+force F is applied on the system so that the
+mass m2 moves upward with an acceleration of 10a, —240 =10(2)
+2 .
+2 ms~. The value of F is: a, =26m/s?
+_ 2
+(Take g = 10 ms~) F —240—20(26) =100x 26
+=> F =3360N
+| Ex,
+F 2. A radio can tune to any station in 6 MHz to
+M=100kg | L_|m)=20kg 10 MHz band. The value of corresponding
+wavelength bandwidth will be :
+(A) 3360 N (B) 3380 N (A)4m (B) 20m
+(C) 3120 N (D) 3240 N (C) 30m (D) 50m
+Official Ans. by NTA (C) Official Ans, by NTA (B )
+Ans. (A) Ans. (B )
+Sol. Let acceleration of 100 kg block = a, Sol. Given: Frequency f= 6MHz
+FBD of 100 kg block w.r.t ground Frequency f)= 10MHz
+T r= £
+f,
+T
+——> d, = <
+F ‘N, * t
+Wavelength bandwidth = 2,-A, = 20m
+3. The disintegration rate of a certain radioactive
+FOTN: = 100 ay .......) sample at any instant is 4250 disintegrations
+FBD of 20 block wrt 100kg per minute. 10 minutes later, the rate becomes
+T 2250 disintegrations per minute. The
+approximate decay constant is :
+2m/s”
+(Take logi91.88 = 0.274)
+20a, N, (A)0.02 min | (B) 2.7 min!
+(C) 0.063 min ~ (D) 6.3 min!
+20 Official Ans. by NTA (C)
+Ans. (C)
+JEE Exam Solution www.esaral.com 1
+wSaral |
+JEE | NEET | Clas 8 - 10 Download eSaral APP |B ES
+Sol. Att=0 disintegration rate = 4250 dpm Sol. Fora given light wavelength corresponding a
+medium of refractive index p
+Att=10 disintegration rate = 2250 dpm z _ Avacuum
+med
+A=Ae* °
+° and we know that fringe width 6 = ”
+2250 =4250¢e *(")
+4250 Therefore, Bmeq = Peacuum = > =9mm
+= (10)=In| °
+2250 6. The magnetic field of a plane electromagnetic
+2, =0.063 min” wave is given by
+B=2x10*sin(0.5x10°x +1.5x10"'t)jT
+4. A parallel beam of light of wavelength 900 nm * ( mu * )i
+and intensity 100 Wm” is incident on a surface The amplizude of the electric field would be
+-1 .
+perpendicular to the beam. Tire number of (A) 6Vin" along x-axis
+photons crossing 1 cm” area perpendicular to won’ Aaa
+-l .
+the beam in one second is : (C) 6Vm “along z-axis
+(D)2 x10 °Vm ‘along z-axis
+(A) 3 x 10'° (B) 4.5 x 10'° Official Ans. by NTA (C)
+(C)4.5 x 107 (D) 4.5 x 10°° Ans. (C)
+Official Ans. by NTA (B) a ~ =F, =cB,
+Ans. (B ) Sol. °
+_ 8 -8
+Sol. | Wavelength of incident beam 4 = 900x107 m E,= (3 x10 )(2 x10 )
+E, =6Vm"'
+Intensity of incident beam =I= 100 W/m? .
+As, B = along y-axis
+No. of photons crossing per unit sec v =along negative x-axis
+ne E,., _ IAA hence E, = along z-axis
+Eingte photon “he 7. In a series LR circuit X, =R and power
+100)(1x10~ )(900x10° factor of the circuit is P,. When capacitor with
+= XN 2 5x19!
+6.62x10™ x3 x10° capacitance C such that X, =X, is put in
+5. In young’s double slit experiment, the fringe series, the power factor becomes P,. The ratio
+width is 12mm. If the entire arrangement is Pp.
+— is
+. . 4 P,
+placed in water of refractive index 5° then
+1 1
+; . . (A) = (B)—=
+the fringe width becomes (in mm) 2 2
+A) 16 B
+(A) (B)9 3 (D)2: 1
+(C)48 (D) 12 v2
+Official Ans. by NTA (B) Official Ans. by NTA (B )
+Ans. (B)
+Ans. (B)
+JEE Exam Solution www.esaral.com 2
+wSaral
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP > gs
+Sol. In case of L-R circuit 9. B, and B, are the magnetic field at the centre
+7-.)24R2 & fact of two coils of two coils X and Y respectively,
+t Power ae each carrying equal current. If coil X has 200
+R turns and 20 cm radius and coil Y has 400
+P, = cos = Zz turns and 20 cm radius, the ratio of B, and B,
+As X,=R is
+(A)1 : 1 (B) 1:2
+=> Z= J2R
+(C)2:1 (D) 4:1
+R 1 .
+=>Pe= J2R >P,= a Official Ans. by NTA (B )
+, Ans. (B )
+In case of L-C-R circuit
+- Hol
+Z= Ip? 4 (x, -X, y Sol. Atcentre B= n( Se)
+As xX, =X B =200 Hol
+. 2x20cm
+>Z=R :
+R B, = 200
+=> P, =coso=— =1 2x 20cm
+1 Bt
+=> P = i B, 2
+P, V2 hao
+10. The current I in the given circuit will be :
+8. A charge particle is moving in a uniform An
+magnetic field (21 + 3i)T _ If it has an ae se an
+acceleration of (ai -4j)m/ s’, then the value I pe tie] &
+of a will be + ay
+(A) 3 (B) 6 (C) 12 (D) 2 (A) 10A (B) 20 A
+fficial Ans. TA (B
+Official Ans. by NTA (B ) (C) 4A (D) 40A
+Ans. (B) Official Ans. by NTA (A )
+Sol. As F= q(¥xB) Ans. (A)
+4a
+«Wap Pw
+i= (oo mnilloyr ralial
+(os pm
+So, A&B are | to each other +>)
+Sol. ay
+Hence, a.B=0 Given circuit is balanced wheat stone bridge
+nA AA Hence 2Q can be neglected
+(ai-4j).(21 +33) =0
+Ric = 49
+(2) +(—4)(3) =0 ;-20
+4
+12
+JEE Exam Solution www.esaral.com 3
+wSaral
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP |B acd
+11. The total charge on the system of capacitance | 13. 7 mole of certain monoatomic ideal gas
+C, =luF, C, =2uF,C,=4uF and C,=3uF undergoes a temperature increase of 40K at
+connected in parallel is constant pressure. The increase in the internal
+(Assume a battery of 20V is connected to the energy of the gas in this process is
+combination) (Given R = 8.3 JK“'mol')
+(A) 200uC (B) 200C (A) 5810 J (B) 3486 J
+(C) 10uC (D) 10C (C)11620J (D) 6972 J
+Official Ans. by NTA (A) Official Ans. by NTA (B )
+Ans. (A) Sol. Ans. (B)
+Sol. For a quasi-static process the change in internal
+q. C= IBF energy of an ideal gas is
+q, C,= 2uF AU =nC,, AT
+q; C,= 4pF = nx Sx AT
+= 3uF
+4. 3H [molar heat capacity at constant volume for mono
+tomic gas aM ]
+atomic gas = ——
+“3
+20V 3
+_ AU =7x—=x8.3x 40 = 3486J
+Total charge = q, +q, +q,+q, 2
+=1x20+2x204+4x204+3x20 = 200uC 14. A monoatomic gas at pressure P and volume V
+12. When a particle executes simple Harmonic is suddenly compressed to one eighth of its
+motion, the nature of graph of velocity as original volume. The final pressure at constant
+function of displacement will be : entropy will be:
+(A)Circular (B)Ellipitical (A) P (B)8P (C)32P (D)64P
+(C) Sinusoidal (D) Straight line Official Ans. by NTA (C )
+Official Ans. by NTA (B ) Ans. (C)
+Ans. (B) Sol. Constant entropy means process is adiabatic
+Sol. For a particle in SHM, its speed depends on PV"= constant
+eae V,
+position as V, _ 2
+fA? 2
+v= OVA WX PV =P,Vz
+Where @ is angular frequency and A is amplitude 5/3
+PV =P M1
+Now v’ =@°A’?-@ x’ rr ?\ 8
+So, ——+—~=1 Pv =
+(@A) (A)
+P, = 32P,
+So graph between v and x is elliptical
+JEE Exam Solution www.esaral.com 4
+wSaral
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP_ B acd
+15. A water drop of radius lcm is broken into | 16. The percentage decrease in the weight of a
+. rocket, when taken to a height of 32 km above
+729 equal droplets. If surface tension of water the surface of earth will, be :
+is 75 dyne/cm, then the gain in surface energy (Radius of earth = 6400km)
+. . ; (A)1 % (B) 3%
+upto first decimal place will be : (C)4% (D) 0.5%
+[Given x = 3.14] Official Ans. by NTA (A)
+4 4 Ans. (A)
+(A)8.5x10°J (B)8.2x10°J Sol. Acceleration due to gravity at a height h<< R is
+4 —4 ' 2h
+(C) 7.5x10 “3 (D)5.3x10“J gi=g \-
+Official Ans. by NTA (C ) _ Ag 2h
+Ans. (C) “ g oR
+wa _ Ag 2h
+Sol. Initial surface energy = TA => 58,100 =-—x100
+Where T is surface tension and A is surface area 8 20) R
+“5 =2x— x100=1%
+U,= Bx N | 4n(1x107) | 6400
+10° m 17. As per the given figure, two blocks each of
+3 4 | mass 250g are connected to a spring of spring
+= 79x10" x4nx10" =942x10" J constant 2Nm”'. If both are given velocity v
+To get final radius of drops by volume in opposite directions, then maximum
+. elongation of the spring is :
+conservation
+sak! = 129{ $0"
+Vv Vv
+A)—= B)—
+R = Initial radius (4) 2/2 ®) 2
+r= final radius (C) v (D) ne
+R R 1 4 v2
+r=——_, =— =-cm Official Ans. by NTA (B)
+(729) 9 9 Ans. (B)
+Final surface energy
+Sol.
+U, =729[TA] OOTDD000000
+1, ;
+5 2 v=0 v=0
+= 729 Pi N x| 47 1 102
+10° m 9
+=125| 15x00 SEO a —
+using energy conservation
+=9[ 942x107 J] 4 nv? x2 =k?
+2 2
+Gain in surface energy 1, 1 >
+=> —V =—x2xx
+AU =9x 942x107 —942 x 1077 4 2
+v
+=8x942x107 J =7536x107 J ay
+=7.5x107J
+JEE Exam Solution www.esaral.com 5
+wSaral
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP [> acd
+18. A monkey of mass 50kg climbs on a rope | 19, Two projectile thrown at 30° and 45° with the
+which can withstand the tension (T) of 350N. horizontal respectively, reach the maximum
+If monkey initially climbs down with an height in same time. The ratio of their initial
+acceleration of 4m/s* and then climbs up velocities is
+with an acceleration of 5m/s’. Choose the (A) 1: 2 (B)2: 1
+correct option (g =10m/ s’) (C) J2:1 (D)1:2
+(A) T = 700N while climbing upward Official Ans. by NTA (C)
+(B)T = 350 N while going downward Ans. (C)
+(C) Rope will break while climbing upward Sol. Time taken to reach maximum height
+; . 7 in 8
+(D) Rope will break while going downward t="
+Official Ans. by NTA (C) 2
+Ans. (C) . usin 0, _u,sin®,
+Sol. F.B.D of monkey while moving downward e e
+T => u,sin30=u, sin45
+{ u, 1/2 1
+a;
+20. A screw gauge of pitch 0.5mm is used to
+measure the diameter of uniform wire of
+he length 6.8cm, the main scale reading is
+Using Newton’s second law 1.5 mm and circular scale reading is 7. The
+mg —T = ma, calculated curved surface area of wire to
+~  500—-T=50x4 = T=300N appropriate significant figures is :
+F.B.D of monkey while moving up [Screw gauge has 50 divisions on the circular
+T scale]
+(A) 6.8cm? (B)3.4cm?
+(oni) t a (C) 3.9cm? (D)2.4cm?
+Official Ans. by NTA (B)
+Ans. (B)
+me P 0.5mm
+Using Newton’s second law of motion Sol, LC. = N 5O 0.01 mm
+T— mg = ma, Length of wire = 6.8 cm
+=> T-500=50x5 Diameter of wire = 1.5 mm +7 x L.C
+=> T=750N =1.5mm+7x 01=1.57mm
+Breaking strength of string = 350 N Curved surface area = mD@
+“. String will break while monkey is moving upward = 3.14 x 6.8 x 1.57 x10" cm’
+= 3.352 cm’ = 3.4 cm?
+JEE Exam Solution www.esaral.com 6
+wSaral
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP [> acd
+SECTION-B 1 1 ;
+mg2R =a Liaise @ FHT vricte®
+1. If the initial velocity in horizontal direction of 2 2
+a projectile is unit vector i and the equation of mg2R = o = + mr
+trajectory is y=5x(1—x) . The y component 2 2
+nN 2
+vector of the initial velocity is j mg2R = a 3 mR2
+22
+(Take g =10m/s’) 3 2e
+2 _ 76
+Official Ans. by NTA (5) 4° "Ri
+Ans. (5) Sol.
+@? = 38
+ux = 1 3R
+y = 5x (1-x) 30
+O=, j—
+dy =5 dx —10x dx 3R
+dt dt dt
+For initial y-component of velocity Given o=4 x
+d \ 3R
+u, = (*) = 5(1)=5 ”
+x=0 16 2S =——
+. 4 3R 3R
+u, =SJ
+x=5
+2. A disc of mass | kg and radius R is free of . ;
+
+; 3. In an experiment of determine the Young’s
+rotate about a horizontal axis passing through modulus of wire of a length exactly 1m, the
+its centre and perpendicular to the plane of extension in the length of the wire is measured
+disc. A body of same mass as that of disc is as 0.4mm with an uncertainty of 0.02 mm
+
+. . ; h l f lkgi lied. The di f
+fixed at the highest point of the disc. Now the waen @ oad of Ikg is applied. The diameter °
+the wire is measured as 0.4mm with an
+system is released, when the body comes to uncertainty of +0.01 mm. The error in the
+the lowest position, its angular speed will be measurement of Young’s modulus (AY) is
+x 4 found to be xx10'°Nm~. The value of x is
+4,/—— rads” where x =
+3R ee
+[Take g=10m/s"]
+(g = 10ms *)
+Official Ans. by NTA (2)
+Official Ans. by NTA (5) Ans. (2)
+Ans. (5)
+Sol. L=1m
+Sol.
+Initial Final AL =0.4x 10° m
+2 m= lkg
+. ™ d=0.4x10°m
+F
+FUyAb
+A L
+m
+using conservation of mechanical energy
+JEE Exam Solution www.esaral.com 7
+wSaral
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP_ B
+y_ Fk _ (mg).(1) 2C -2V,=C+V,
+~ AALS (nd? 3V,=C
+Ga 0.4x10°
+v,=£
+_ 10x4 3
+2
+n(0.4x10°) x0.4x10° _¢ © _3
+( ) 100=f 56-5 f
+40 3
+Y = ———
+(0.4107) ¢ — 200
+© 3
+40x7
+Y = 5. A composite parallel plate capacitor is made
+22x 64x10 x10° —e le
+“yet up of two different dielectric materials with
+Y =0.199 x 10° N/m
+AY AF AL AA A(AL) different thickness (t,andt,) as shown in
+— = — + — + — +
+Y -F LA (AL) figure. The two different dielectric material are
+_ 0.02 42 Ad _ 0.2 42% 0.01 separated by a conducting foil F. The voltage
+0.4 d 4 0.4 of the conducting foil is V.
+= 0.1 + Ol =0.1
+2 2 | |
+=> AY =0.1xY oa 100 V
+= 0.199 x10'"= 1.99 x 10° | |
+4. | When a car is approaching the observer, the
+Official Ans. by NTA (60)
+frequency of horn is 100Hz. After passing the
+Ans. (60) Sol.
+observer, it is 50Hz. If the observer moves
+with the car, the frequency will be 7 Hz
+€, =S7 tj =0.5 mm 100 V
+where x= €, =4; ty=1 mm
+Official Ans. by NTA (200 ) rsd
+Ans. (200) Capacitance of each capacitor
+A3 &
+C C= T= 6A &,
+Sol. f, =100=f,| ——— *
+C-V. 2
+C, =A4—,=4Ae,
+C = speed of sound Equivalent capacitance
+C.C 24
+Vs = speed of source C,, = C, +C, > 0° €
+f, = 50 = f, ES — Det = C., (AV) => 240A Eo
++ V, 240 A
+av, - 20 Ao _ gov
+f,_5_C+V, 4A &
+f° C-V (AV, = Potential drop across C,)
+2 Ss
+V,o;1 = 60V
+JEE Exam Solution www.esaral.com 8
+wSaral
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP_ B
+6. Resistance are connected in a meter bridge | Sol. At very high frequencies,
+circuit as shown in the figure. The balancing X= 1 0
+cm —_—
+length 1, is 40cm. Now an unknown resistance oC
+Also X, =@L = 00
+x is connected in series with P and new
+. . Thus, equivalent circuit can be redrawn as
+balancing length is found to be 80cm
+8Q 4Q, 8O
+measured from the same end. Then the value wwe
+of x will be Q
+4 2 10 40 20
+©
+A J G
+E K
+Z=14+24+2=50
+Official Ans. by NTA (20)
+220V
+I =—— =44A
+Ans. (20) 5Q
+we P 40cm 2 l l
+Sol. Initially, Q ~ 60em 3 (1) 8. The graph between a and y for a thin convex
+Finally, PHx _ Trop _ - 2) lens in order to determine its focal length is
+cm . .
+Q plotted as shown in the figure. The refractive
+Divide (2) by (1 . . .
+ivide (2) by (1) index of length is 1.5 and its both the surfaces
+P+x 3 .
+> =4~x 5 =6 have same radius of curvatures R. The value of
+R will be cm.
+x x —_—_
+=> 14-==6>5>—=5 . . .
+P P (Where u = object distance , v = image
+. X=5P=5x4=200 distance)
+7. The effective current I in the given circuit at Y 4 ,
+—(cm~')
+very high frequencies will be A A poa0
+0.08
+89 20mH 6uF 40 50mH 82 Ons
+0,04
+0.5 pF 0.5 pF oo
+ww wv L 8
+I O5pF 10 O8pF 40 0.8 pF 20 x i —0.10 —0.08 —-0.06 —0.04 -0.02 9
+a. |
+220 V oom)
+Official Ans. by NTA (44) Official Ans. by NTA (10)
+Ans. (44) Ans. (10)
+JEE Exam Solution www.esaral.com 9
+’Saral
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP_ B
+Sol. 10. In the circuit shown below, maximum zener
+* 1 em-1) diode current will be mA
+Al. v
+0.08 4kO I I
+0,06 L
+. (100-120) V KV,=60 VS 10kO
+B
+x -0.10 —0.08 —-0.06 ~0.04 -0.02 '0
+zem-})
+Official Ans. by NTA (9)
+For point B, — =—0.10em",— =0
+or point B, — =—0. s-=
+P U V Ans. (9 )
+- Thus, u=—10cm, v = 0 Sol. Consider input 120V
+ie. f=10cm 100
+a =(1.5-1 2 \-1 R=10 120 /\
+= Tom USD RHR Ra toem 60V — 310,0000
+I 60V
+9. Ina hydrogen spectrum ,A be the wavelength L =————— = 0.006A
+* 10,0002
+of first transition line of Lyman series. The
+wavelength difference will be "aA" between (120-60)V
+4 a | = ~————_ = 0.015A
+the wavelength of 3" transition line of Paschen 40002
+series and that of 2™ transition line of Balmer Thus h=I-hL
+Series where a= = 0.015 — 0.006 = 0.009 A=9 mA
+Official Ans. by NTA (5)
+Ans. (5)
+Sol. For first line of Lyman
+I _p{y_t)er(3
+X 4 4
+4
+> A= ..AI
+3R (1)
+3" line(Paschen)
+1
+Lagi tt) Bd
+A; 3° 6 9 4
+2nd line(Balmer)
+1
+Lan(k-2)-83
+ir, 2. 4 4 4
+12 16 20
+Thus aA =A, -A, =— -—— =— putting (1
+37 "2 BR 3R 3R p g (1)
+4 20
+a} —— |=——>a=5
+3R) 3R
+JEE Exam Solution www.esaral.com 10
+

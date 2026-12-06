@@ -1,0 +1,232 @@
+wSa fa JEE | NEET | Class 8 - 10 Download eSaral APP Ss
+FINAL JEE—-MAIN EXAMINATION — JULY, 2021
+Held On Thursday 22nd July, 2021
+TIME: 3:00 PM to 06:00 PM
+SECTION-A 2s A Copper (Cu) rod of length 25 cm and cross-
+1. In a circuit consisting of a capacitance and a sectional area 3 mm’ is joined with a similar
+generator with alternating emf E, -E, sinot, Vc Aluminium (Al) rod as shown in figure. Find the
+° resistance of the combination between the ends A
+and Ic are the voltage and current. Correct phasor and B.
+diagram for such circuit is : (Take Resistivity of Copper = 1.7 x 10°Qm
+Resistivity of Aluminium = 2.6 x 10° Qm)
+By le) ClV¢ A pS B
+()_ al)
+(1) 2.170 mQ (2) 1.420 mQ
+(3) 0.0858 mQ (4) 0.858 mQ
+Ve Official Ans. by NTA (4)
+ot 3. What will be the projection of vector A= i +j +k
+() = 8 A
+on vector B=i+]j ?
+Ic (1) ¥2(i+j+k) (2) 2(i+j+k)
+(3) v2(i+3) (4) (i+)
+i Official Ans. by NTA (4)
+Vi 4. A porter lifts a heavy suitcase of mass 80 kg and at
+2) the destination lowers it down by a distance of
+ot
+80 cm with a constant velocity. Calculate the
+workdone by the porter in lowering the suitcase.
+(take g = 9.8 ms”)
+Ik Vc (1) -62720.0 J (2) -627.2 J
+ot (3) +627.2 J (4) 784.0 J
+(3) Official Ans. by NTA (2)
+5. To is the time period of a simple pendulum at a
+place. If the length of the pendulum is reduced to
+4 times of its initial value, the modified time
+Ve 16
+period is :
+wt
+(4) (1) To (2) 82To
+1
+Ie (3) 4To (4) a To
+Official Ans. by NTA (4)
+Official Ans. by NTA (3)
+JEE Exam Solution www.esaral.com 1
+wSa fa JEE | NEET | Class 8 - 10 Download eSaral APP Ss kad
+
+6. A ray of light passes from a denser medium to a | 9. Choose the correct option :
+rarer medium at an angle of incidence i. The (1) True dip is not mathematically related to
+reflected and refracted rays make an angle of 90° apparent dip.
+with each other. The angle of reflection and (2) True dip is less than apparent dip.
+nace, are resepectively r and r'. The critical (3) True dip is always greater than the apparent
+angle is given by : .
+
+; dip.
+! 1 (4) True dip is always equal to apparent dip.
+itr Official Ans. by NTA (2)
+10. Consider a situation in which a ring, a solid
+I
+Tr cylinder and a solid sphere roll down on the same
+| inclined plane without slipping. Assume that they
+_ start rolling from rest and having identical
+(1) sin™ (cotr) .
+\ diameter.
+2) tan (sini
+2) oT (iy) The correct statement for this situation is:-
+3) “ ; en) (1) The sphere has the greatest and the ring has the
+(4) sin” (tanr) least velocity of the centre of mass at the
+Official Ans. by NTA (4) bottom of the inclined plane.
+
+7. Statement I : The ferromagnetic property depends (2) The ring has the greatest and the cylinder has
+on temperature. At high temperature, ferromagnet the least velocity of the centre of mass at the
+becomes paramagnet. bottom of the inclined plane.
+
+Statement IT: At high temperature, the domain (3) All of them will have same velocity.
+' . (4) The cylinder has the greatest and the sphere has
+wall area of a ferromagnetic substance increases. :
+the least velocity of the centre of mass at the
+In the light of the above statements, choose the bottom of the inclined plane.
+most appropriate answer from the options given Official Ans. by NTA (1)
+below : 11. Consider a situation in which reverse biased
+(1) Statement I is true but Statement II is false current of a particular P-N junction increases when
+(2) Both Statement I and Statement II are true it is exposed to a light of wavelength < 621 nm.
+During this process, enhancement in carrier
+(3) Both Statement I and Statement II are false . .
+concentration takes place due to generation of
+(4) Statement I is false but Statement IT is true hole-electron pairs. The value of band gap is
+Official Ans. by NTA (1) nearly.
+8. A bullet of '4g' mass is fired from a gun of mass (1) 2 eV (2) 4 eV
+4 kg. If the bullet moves with the muzzle speed of er 1 ev (0.5 eV
+fficial Ans. TA (1
+50 ms", the impulse imparted to the gun and aie eta by net
+. . 12. A nucleus with mass number 184 initially at rest
+velocity of recoil of gun are : : . ,
+emits an o.-particle. If the Q value of the reaction is
+1 1
+(1) Oebiee mis", 0.1 ams 5.5 MeV, calculate the kinetic energy of the a-
+(2) 0.2 kg ms, 0.05 ms" particle.
+(3) 0.2 kg ms", 0.1 ms (1) 5.0 Mev (2) 5.5 MeV
+(4) 0.4 kg ms", 0.05 ms" (3) 0.12 MeV (4) 5.38 MeV
+. Official Ans. by NTA (4)
+Official Ans. by NTA (2)
+JEE Exam Solution www.esaral.com 2
+WS ara JEE | NEET | Class 8 - 10 Download eSaral APP B
+13. An electron of mass m, and a proton of mass mp | 16. What will be the average value of energy for a
+are accelerated through the same potential monoatomic gas in thermal equilibrium at
+difference. The ratio of the de-Broglie wavelength temperature T ?
+associated with the electron to that with the proton (1) 2.,T (2) k,T (3) 3,7 (4) lyr
+is :- 3 2 2
+m mm m Official Ans. by NTA (3)
+Oo, Orr Oy 17. Intensity of sunlight is observed as 0.092 Wm”
+m, m, m, . ensity of sunlight is observed as 0. m~ at
+Official Ans. by NTA (3) a point in free space. What will be the peak value
+14. Match List-I with List-II : GLinapnaits Held ae tiay pains ¢
+(6 = 8.85 x 10°°C’°N‘'m”)
+8 8
+| [tis | [tis ee Ak eee
+: ; ; (3) 8.31 T (4) 5.88 T
+(a) oL > 1 |G) | Current is in :
+oc phase with emf Official Ang by NTA (1) . . .
+(b) OL 1 | Gi | Current tags 18. The men of a aa on a spring, with spring
+ac behind the constant K is as shown in figure.
+applied emf
+(c) oL ei (iii) | Maximum current a
+@C occurs wT |
+(d) | Resonant | (iv) | Current leads the ; a
+frequency emf x
+Choose the correct answer from the options given
+. The equation of motion is given by x(t) = Asinat +
+below :
+_ (3) - (bh) _ 4): - iv) + (a) — Gi K
+(1) @— Gi) 36) -H 3 - Gv) @ ~ Gi Bcost with o=.
+(2) (a) — Gi) ; (b) — (i) ; (€)_ - Gi) ; (d) — (iv) m
+(3) (a) — (aii) ; (6) — Gi) ; () - Gv); (d)—- Gi) Suppose that at time t = 0, the position of mass is
+(4) (a) — (iv) ; (b) — Gili) 5 (c) - Gi); (d) -@) x(0) and velocity v (0), then its displacement can
+Official Ans. by NTA (1) also be represented as x(t) = Ccos(wt — ), where C
+15. What should be the height of transmitting antenna and ¢ are :
+and the population covered if the television telecast 5
+zi : 2v(0) 2 a Vv (0)
+is to cover a radius of 150 km ? The average (1) C= —++x(0) »g = tan | —
+population density around the tower is 2000/km? © x(0)a
+and the value of R, = 6.5 x 10° m. 5 (0) (0)
+: Vv x(0)@
+(1) Height = 1731 m (2) C= + +x(0)',o= tan’ a)
+Population Covered = 1413 x 10° e 2v(0)
+2) Height = 1241
+(2) Heig m ; v(0) 4 _{ x(0)o
+Population Covered = 7 x 10° (3) C=,/——- + x(0) »o = tan “v(0)
+o Vv
+(3) Height = 1600 m
+: = 5 2
+Population Covered = 2 x 10 v(0) 5 | v(0)
+(4) Height = 1800 m (4) C= — 2 +x(0) » = tan x(0)o
+Population Covered = 1413 x 108
+Official Ans. by NTA (1) Official Ans. by NTA (4)
+JEE Exam Solution www.esaral.com 3
+WS ara JEE | NEET | Class 8 - 10 Download eSaral APP B
+19. An electric dipole is placed on x-axis in} 2. The position of the centre of mass of a uniform
+proximity to a line charge of linear charge density semi-circular wire of radius 'R' placed in x-y plane
+3.0 x 10° Cm. Line charge is placed on z-axis and with its centre at the origin and the line joining its
+positive and negative charge of dipole is at a ends as x-axis is given by (028 .
+distance of 10 mm and 12 mm from the origin "
+respectively. If total force of 4 N is exerted on the Then, the value of |x|is___.
+dipole, find out the amount of positive or negative Official Ans. by NEA(@)
+charge of the dipole. 3. In an electric circuit, a call of certain emf provides
+(1) 815.1 nC (2) 8.8 pC a potential difference of 1.25 V across a load
+(3) 0.485 mC (4) 4.44 uC resistance of 5 QO. However, it provides a potential
+Official Ans. by NTA (4) difference of 1 V across a load resistance of 2.
+20. <A body is projected vertically upwards from the
+. : xX
+surface of earth with a velocity sufficient enough The emf of the cell is given by rT V. Then the
+to carry it to infinity. The time taken by it to reach ;
+height h is S. value of x is :
+R h 3/2 Official Ans. by NTA (15)
+(1) \2e i: 2 -l 4. The total charge enclosed in an incremental
+° volume of 2 x 10° m’ located at the origin is
+Q) [2 R, : ; h ) 1 nC, if electric flux density of its field is
+g R, found as D = e~* siny i —e”* cosy j +2zk C/m?.
+1 TR he 3/2 Official Ans. by NTA (4)
+(3) 3122 i: zt) ol 5. Three particles P, Q and R are moving along the
+vectors A=itj, B=j+k and C=-i+j
+1 [2R h)”
+(4) 4 —= [P| -1 respectively. They strike on a point and start to
+R
+= . move in different directions. Now particle P is
+Official Ans. by NTA (4) moving normal to the plane which contains vector
+A and B. Similarly particle Q is moving normal
+SECTION-B - “s
+1. —_ Ina given circuit diagram, a 5 V zener diode along to the plime' which codiaius vector Avand ©. The
+with a series resistance is connected across a 50 V angle between the direction of motion of P and Q
+power supply. The minimum value of the . (eal .
+. . . : is cos. | —= |. Then the value of x is .
+resistance required, if the maximum zener current Vx —_
+is 90 mA will be Q. \
+— Official Ans. by NTA (3)
+J b 6. The centre of a wheel rolling on a plane surface
+R
+I, moves with a speed vo. A particle on the rim of the
+V.=50V Ry V, wheel at the same level as the centre will be
+Zz
+moving at a speed vx vo. Then the value of x is
+Official Ans. by NTA (2)
+Official Ans. by NTA (500)
+JEE Exam Solution www.esaral.com 4
+wSa fa JEE | NEET | Class 8 - 10 Download eSaral APP Ss
+
+7. A ray of light passing through a prism (yp = mE] ) 9. Three students S;, S. and S; perform an experiment
+suffers minimum deviation. It is found that the for determining the acceleration due to gravity (g)
+angle of incidence is double the angle of refraction using a simple pendulum. They use different
+within the prism. Then, the angle of prism is lengths of pendulum and record time for different
+
+(in degrees) number of oscillations. The observations are as
+
+Official Ans. by NTA (60) shown in the table.
+
+8. The area of cross-section of a railway track is
+0.01 m?. The temperature variation is 10°C. (cm) (n) (s)
+Coefficient of linear expansion of material of track a ee
+is 10 °/°C. The energy stored per meter in the track poe fa foe fe |
+is S/m. (Least count of length = 0.1 m
+(Young's modulus of material of track is 10'' Nm”) least count for time = 0.1 s)
+
+Official Ans. by NTA (5) If E;, Ey and E; are the percentage errors in 'g' for
+students 1, 2 and 3 respectively, then the minimum
+percentage error is obtained by student no.
+Official Ans. by NTA (1)
+
+10. In 5 minutes, a body cools from 75°C to 65°C at
+room temperature of 25°C. The temperature of
+body at the end of next 5 minutes is °C.
+Official Ans. by NTA (57)
+
+JEE Exam Solution www.esaral.com 5
+

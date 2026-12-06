@@ -1,0 +1,314 @@
+N =
+wSa fa | JEE | NEET | Class 8 - 10 Download eSaral App [> ES
+SECTION -A 1
+Let 2x =tthen dx = —dat
+Multiple Choice Questions: This section contains 20 2
+multiple choice questions. Each question has 4 choices n/2 t Vt
+(1), (2), (3) and (4), out of which ONLY ONE is correct. j= [ —22___
+9 sin’ t+cos*t
+Choose the correct answer :
+1"? tat
+1. If3,a, b, careinA.P. and 3,a—1,6+1arein GP. =— i} OFF
+Then arithmetic mean of a, b and cis 4 4 sin" t+cos"t
+(1) 11 (2) 10 1
+(3) 9 (4) 13 Mi [5-t
+. f=— | ——~+_ai
+Answer (1) 4 4 sin’ t+cos*t
+Sol. 3, a, b, care in AP.
+a-3=b-a (common diff.) 1 ? pit
+_ . 2h=— | —4—_
+2Za=b+3 4 5 sin’ t+cos*t
+and 3, a-—1,6+1arein GP.
+a-1 b4+1 a=*'f sin* t at
+3 a-1 8 5 tan*t+1
+a’ +1—2a=3b+3 Let tan t= y then
+a?-—8a+7=0 [° 2a=b+3] 24 2
+x (1+ y*)dy
+(e@—O(a—1)=0 a= 5) 1+y4
+Ifa=7, b=2(7)-3=11, b=11 °
+andc—b=a-3 » 145
+c-11=4 _ xy dy
+c= 15 Boy? 45-242
+y
+~ AMot7, 14,152 2t1t+18
+3 1
+xo 14+—5 dy
+_ 33 _4, =
+3 8 4%
+Oo4 y-—
+1/4 xdx y
+2. The value of i} THe is equal to
+9 sin’ (2x)+cos*(2x) 1
+Let y- y =u
+(1) we (2) nm
+16/2 64 a: i du
+ne 2 8 © 2+u"
+3) — 4) ——
+(3) 30 (4) 3/2 ; Ye
+= —_| tan”! —
+Answer (1) | al.
+w/4
+Sol. |= [ — OO 2
+sin’ (2x)+ cos "(2x “ f=——=
+0 ( ) ( ) 16/2
+JEE Mains Shift-1 Answer Key www.esaral.com 1
+\ —s
+wSa fa | JEE | NEET | Class 8 - 10 Download eSaral App |B aad
+v2 11] ; 0] x
+3. If A= , B= , C = ABA’ and 2
+“ al 1 1 _ i 82 o08x —+ Bi2008* . lo
+X = AC2AT, then |X| is equal to oll(1+e°"™ (14+ sin® x) (1478 )(1+ sin” x)|
+(1) 729 (2) 283 x
+3) 27 4) 23 2
+(3) (4) - 82 | osx dx
+Answer (1) 9 1+sin" x
+Sol. |A| =3
+Let sinx =f
+|B| = 1
+1
+= |C| = |ABA’| = |A||BIA’| = |A/?|B| |= 8/2 | at
+=9 1+¢4
+0
+=|X] = |AIIC?PIA7| 1 1
+=3x92x3=9x92=729 (3 (2 |
+4, If 3,7, 11, ..., 403 = APr = 4/2 St
+2, 5, 8, ...., 401 = APz ° +2
+Find sum of common term of AP and AP2
+1 1
+(1) 3366 (2) 6699 1 [1 2 fa 1 [1 Ja
+(3) 9999 (4) 6666 = 4/2 | - 4/2 | ae
+Answer (2) oft-1) +2 ote 2) -2
+Sol. 3, 7, 11, 15, 19, 23, 27, ... 403 = AP;
+2, 5, 8, 11, 14, 17, 20, 23, ... 401 = AP2 1 } 1 all
+so common terms A.P 4/2 1 t fy 4/2 1 | OT 2
+vv = -—=| tan’ —= | -4V¥2-—~] log
+11, 23, 35, ..., 395 V2 V2 22 |
+= 395 = 11+ (n—1) 12 ° 0
+= 395-11 = 12 (n—1) = on —2logl2=N2
+384 4 2+/2
+12
+32=n-1 = 2n+ 2log(3 +22}
+n= 33 . a=b=2
+Sum = Fax 11+(32)12] 6. If (t+ 1)dx = (2x + (t + 1)3)dt and x(0) = 2, then x(1)
+is equal to
+= Fi22 +384) (1) 5 (2) 12
+= 6699 (3) 6 (4) 8
+tn Answer (2)
+2 Sol. (t+ 1)dx = (2x + (t+ 1)?)dt
+5. i} ___8v2cosx __ dx = an-+ blog(3 + 2V2) (EF Tas (2x (E+ 1)!)
+x(1+e8"*}(1+ sin’ x) — ax 2x | >
+— “ —-——=(t+1)
+2 dt t+1
+then find a + b. 5
+(1) 4 (2) 6 ce
+(t +1)
+(3) 8 (4) 2
+Answer (1) “. Solution is
+Tt x
+2 —"_ = [tat
+¢ t+1)° J
+sol. 1= [| ——8v2008x__ ay (+1)
+“n(1+69*)(14 sin4 x) x =(t+0c) (t+ 17
+2
+JEE Mains Shift-1 Answer Key www.esaral.com 2
+N a
+wSa fa | JEE | NEET | Class 8 - 10 Download eSaral App > EY
+- x(0) = 2 then c=2 OF(x) = 5x24
+x= (t+ 2) (t+ 1) x , ,
+ x(1) = 12 y = 9f(x): x2 = 2X FAO 2
+7. Five people are distributed in four identical rooms. 5 x
+A room can also contain zero people. Find the y=5xt—4—4x
+number of ways to distribute them. y =20x°-8x>0
+(1) 47 (2) 53 4x(5x* —2) > 0
+(3) 43 (4) 51 +
+Answer (4) - O
+Sol. Total ways to partition 5 into 4 parts are: ‘z fz
+5 5
+5000-1
+|
+41005 2 =5 xe(-[2.0)-[ 2 |
+A! 5 5
+3200 ot 410 9. If hyperbola x2 — ycosec20 = 5 and ellipse
+3!. 2! x*cosec20 + y? = 5 has eccentricity ey and e¢
+5) respectively and e,, = V7e, , then @ is equal to
+31105 311 =10 1
+he . 1 _
+1 (1) 3
+2210> ——— =15
+” 212121 wa 2
+5! 6
+21113 —— =10
+2
+51 > Total way
+TT
+1) 2 . (4) 7
+8.  5f(x)+4f| — |=x*-4 and y = Qf(x)-x?. If y is 4
+x Answer (1)
+strictly increasing function, find interval of x. ; ;
+1 | | Sol. x? — y*cosec26 = 5 > x __Y =5
+(1) | 0, Waly” eo 1 sin’é
+2 2
+-1 1 x*cosec20 + y2=5 => ~*~ + Yo _ 5
+2) | =,0 |U| 0, — sin’6 1
+(2) ic 5
+ey, = Te,
+1 1
+(3) [0 EMG 2) | sin’ 0
+V5 V5 e, = 1+ —
+2 2
+4) |-J=,0 JU}. fe, | in2
+4) -E E> | and e, = 1-50"
+Answer (4)
+, => V1+sin?0 = J/7V1-sin?0
+Sol. sttx)+4f{ + = 12-4 (1) = 1+ sin20 = 7-7 sin20
+= 8sin20 =6
+Replace x by 1 V3
+x => sind = & -x3
+1 1 4 2
+st( 7). 4f(x)=—7-4_ ...(2)
+x x _t
+> 0=—
+5 x equation (1) — 4 x equation (2) 3
+JEE Mains Shift-1 Answer Key www.esaral.com 3
+\ pom
+wSa fa | JEE | NEET | Class 8 - 10 Download eSaral App PP EG
+10. Abag contains 8 balls (black and white). If four balls | Answer (2)
+are chosen without replacement then 2W and 2B | Sol. |n—1|<cie<n+h
+are found then the probability that number of white
+and black balls are same in bag is equal to > 2- V4A2 -9 <|2A|< 2+ V4.2 -9
+1 2
+1) = 2) =
+7 5 => |2|-2< 42-9
+@) (4) 5 => 4.2+4-8)|< 422-9
+1 1
+Answer (2) n> Ba<-Z
+Sol. P(2W and 2B) = P(2B, 6W) x P(2W and 2B)
++ P(3B, 5W) x P(2W and 2B) V4.2 -9 >0
++ P(4B, AW) x P(2W and 2B) 4534-3
++ P(5B, 3W) x P(2W and 2B) 2 2
++ P(6B, 2W) x P(2W and 2B) he [~- -S)(8 «|
+040 °C, x °C, °C, . °C, *C, . ‘C, 8 8
+“91 50.30 8.2 2,
+7 7 e 4n 9] <[2n|
+4 4
+14 = 444,.2~-9-4V4.2-9 < 472
+= —x ——(15+304+36+304+15)
+9 8c, => 4V42-9>-552eR
+-1, 1 426 ~ ref-0,-8)U[8,
+9 °C, 8 8
+1 *C, x °C, 12. If S=|xe R:3( 8+ v2)" +(v8-V2)- 2
+p(4Band4w)_9 °C,
+2W and 2B } 1 1 496 then number of elements in set S is
+9 °C, (1) Zero (2) 1
+_ 36 (3) 2 (4) 3
+~ 196 Answer (3)
+18 Sol. 3-3 (V3+V2)(V3-v2) 4
+=— ol. — V2 =~ ___4__* = —___
+63 (+2) B+s2
+6
+21 Let /3+J2=t
+2
+=< = *%,1_1
+7 * 3
+11. If two circle x? + y? = 4 and x* + y*-4,x+9=0 x 1 10
+intersect at two distinct points, then find the range Letf°=y > yt—= 3
+of 2. y
+1
+(1) [—«,-18 U8, « = y=3 oO
+2 2
+x 1
+13\ (13 = (V3+V2) =3 ors
+(2) —o, "3 U 8” CO 3
+9 (- 13] xlog( V3 + V2) = In3 or —In3
+8’ || 5 ye __ ins or 2 n3
+3 In(V3+V3) V3 + V2
+(4) AE} =,
+2
+= tworeal values of x
+JEE Mains Shift-1 Answer Key www.esaral.com 4
+\ wm
+e JEE | NEET | Class 8 - 10 Download eSaral A 4
+eC pp >
+x => A=30°, B=30°, C=30°
+13. ra="0 “ss 17
+nx, x tan =tanB = tan =)
+(ex , x<0
+g(x) =] 0 rt
+xX, X> - A+B=5-C
+The gof: A> Ris 5
+cos” '(1-{x'“]sin-1(1-{ x
+(1) Onto but not one-one 15. lim cos (1-{x)")sin"(1-f) 7 (1-144) , where { } is fractional
+(2) Into and many one {x}-{X}
+(3) Onto and one-one part function.
+(4) Into and one-one If L.H.L = L and R.H.L = R, then the correct relation
+between L and R is
+Answer (2)
+’ (1) J2R=4L (2) /2L=4R
+Sol. f(x) y
+(3) R=L (4) R=2L
+oO) Answer (1)
+x Sol. RHI —> lim cos~1(1— x?) sin(1— x)
+" x30" x-x?
+1 2
+(f(x) , f(x)<0 -5 jim F908 (t= %*)
+gof(x)= x30' 2 x
+f(x) , f(x)>0
+© tim =! _(-2x)
+Inx _ +
+[e =x (0, 1) 2 x0 (a-a—ey
+= e”* (-~0, 0)
+. 2x . x
+Inx (1, 00) n= lim —— = lim ——
+2 x0* 2x? — x4 "0" xV2- x?
+y _t
+2
+“7 — cos 1(1-(14. x)*) sin(4-(14. x)
+x LHL => lim =~
+ol. 4 x0 4.(1-(14 x)*)
+1 2 1
+— tim £28 (-x =2x).sin (—x)
+x30" —x* —2x
+“. gof(x) is many one and into 2 im _ sin-tx : 4 “fn
+14. if tana=—— 1, tanB= YX and Broo —x(x4+2) 2 2 4
+Vx? 4x41 Vx? 4x41 16.
+1 17.
+tanC = —————. , thenA+ B= 48
+v x(x? +x+1) ,
+1) 0 2 Cc 19.
+(1) (2) x- 20.
+(3) se (4) None SECTION -B
+Answer (3) Numerical Value Type Questions: This section
+contains 10 Numerical based questions. The answer to
+Sol. tanBxtanC = vx x 1 each question should be rounded-off to the nearest
+Vx2 4x41 x(x? 4x41) integer.
+21. Let S={1, 2,3,....,20
+-—1 Ltan2a “i
+x7 4x41 R= {(a, b) : a divide b}
+tan2A = tanBtanC Ro = {(a, b): ais integral multiple of b} a, be s
+It is only possible when A = B= Cat x = 1 n(Ri — Re) =?
+JEE Mains Shift-1 Answer Key www.esaral.com 5
+\ —
+wSa fa | JEE | NEET | Class 8 - 10 Download eSaral App > acd
+Answer (46) 6 x+2y=24=> 13 cases
+Sol. Ri = {(1, 1), (1, 2), (1, 3)...., (1, 20), (2, 2), 7 x+2y=21=> 11 cases
+(2, 4)....(2, 20), (3, 3), (3, 6), ....(3, 18), (4, 4), (4, 8), ... -
+(4, 20), (5, 5), (5, 10), (5, 15), (5, 20), (6, 6), (6, 12), (6, 8 x+t2y= 18 = 10 cases
+18), (7, 7), (7, 14), (8, 8), (8, 16), (9, 9), (9, 18), (10, 10), 9 x+2y=15=> 8 cases
+(10, 20), (11, 11), (12, 12), ....(20, 20)} 10 x+2y=12->7 cases
+n(R1) = 66
+_ . 11 x+2y=9=>5 cases
+R2 = {ais integral multiple of b}
+So n(Ri — Re) = 66 — 20 = 46 12 x+ 2y=6 = 4 cases
+as Rin Ro={(a, a): ae s}={(1, 1), (2, 2)..., (20, 20)} 13 x+2y=3—= 2 cases
+22. The number of solution of equation x + 2y + 3z = 42 14 x+2y=0= 1 cases
+and x, y, Ze zand x, y,z>Ois 23.
+Answer (168) 24.
+Sol. x + 2y + 3z = 42 25.
+0 x+2y=42 => 22 cases 26
+1 x+2y=39=> 19 cases 97
+2 x+2y=36= 19 cases ,
+3 x+2y=33—> 17 cases 26.
+4 x+2y=30= 16 cases 29.
+5 x+2y=27 > 14 cases 30.
+JEE Mains Shift-1 Answer Key www.esaral.com 6
+

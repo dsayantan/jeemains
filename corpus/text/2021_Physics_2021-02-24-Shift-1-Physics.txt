@@ -1,0 +1,445 @@
+YY -
+© Sa ra | JEE | NEET | Class 8 - 10 Download eSaral APP Ss acd
+FINAL JEE-MAIN EXAMINATION — FEBRUARY, 2021
+Held On Wednesday 24th February, 2021
+TIME: 9:00 AM to 12:00 NOON
+SECTION-A T T
+1. n mole a perfect gas undergoes a cyclic process W, =nR = 1) = aR
+ABCA (see figure) consisting of the following
+processes. W3 = 0
+A — B: Isothermal expansion at temperature = Wret = Wi + W2 + Ws
+T so that the volume is doubled from 1
+V, to V, = 2V, and pressure changes Wret = ORT | In2 2
+from P, to Py. ;
+B — C: Isobaric compression at pressure P, 2. The focal length f is related to the radius of
+to initial volume V,. curvature r of the spherical convex mirror by:
+C — A: Isochoric change leading to change 1 pasty >) f=
+of pressure from P, to P,. () t= 2 Q)f=-4
+Total workdone in the complete cycle ABCA 1
+is : G)f=—5r (4) f=r
+P A Official Ans. by NTA (1)
+P, al Sol. For convex mirror, focus is behind the mirror.
+P, ee eee 1B J
+a t FC
+V r
+V, V=2V, >f= ey
+(1) 0 (2) nRT(In2 3 3. In a Young's double slit experiment, the width
+2 of the one of the slit is three times the other slit.
+1 The amplitude of the light coming from a slit
+(3) nRTIn2 (4) nRT [in2-5) is proportional to the slit-width. Find the ratio
+. of the maximum to the minimum intensity in
+Official Ans. by NTA (4) the interference pattern.
+V5 G)1:4 (3:1 @6)4:1 @2:1
+Sol. Wisotherma = ARTIn| Official Ans. by NTA (3)
+Wreobaie = PAV = nRAT Sol. wane Width of slit
+Wisochoric =0 — AO = | 5
+P Tnax _ f Ji +VL |
+a) low 7 ry iI
+3 | \ 1 :; Intensity I « A?
+P,=P/2}-------2--------4 » B(T
+° C(T/2)k 2 | 7) Tinax [ A, +A, )
+t ' > —_— =
+i Lain A,-A
+ae JA, A
+V 2V 5
+A, +3A,
+2V ~ | |A,-3A, |
+W, = oRT In yi= nRT 1n2
+(28) te
+~ (2A,) 9°"
+JEE Exam Solution www.esaral.com 1
+wy =
+e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP» Ga
+4. Two stars of masses m and 2m at a distance d q = 2250 + 9000
+rotate about their common centre of mass in q = 11250 C
+free space. The period of revolution is : 6. Moment of inertia (M.I.) of four bodies, having
+same mass and radius, are reported as ;
+()) i d° (2) 2n d I, = MLL. of thin circular ring about its diameter.
+In V3Gm 3Gm I, = M.I. of circular disc about an axis
+perpendicular to the disc and going through the
+1 /3Gm 2 3Gm centre,
+(3) nV @ (4) <™ a I, = MI. of solid cylinder about its axis and
+I, = MI. of solid sphere about its diameter.
+Official Ans. by NTA (2) Then :
+——___ d —— > Q1i+h<L+h
+Sol. (m) c.o.m. Gn) 5
+<—2d/3—2<— di3 > (2)1, +1,=1, + 7s
+F= pp = mje (d/3) 4) =L=L<l
+Official Ans. by NTA (3)
+Gm ad MR?
+a? 3 Sol. Ring I, = 5 about diameter
+3Gm MR?
+SO = eo =
+MR?
+3Gm Solid cylinder I, = ——
+>o= d3 2
+2
+On ; fe Solid sphere I, = 5 MR?
+=> =__ = TU, | ————_
+5. A current through a wire depends on time as 7. Stan ane af “ ven hain 13
+i = aot + Bt? where a, = 20 A/s and atemen . : Two proions wine equal linear
+6B = 8 As~. Find the charge crossed through a momenta have equal wavelengths. .
+. oo, Statement-II : If the wavelength of photon is
+section of the wire in 15 s. d d. then th d f
+(1) 2250 C (2) 11250 C ecrease , an © momentum and energy o
+(3) 2100 C (4) 260 C oe fe eenang , ,
+Official Ans. by NTA (2) n the light of the above statements, choose the
+Sol. i= 20t + 802 correct answer from the options given below.
+(1) Both Statement I and Statement II are true
+i- dq = J dq = J idt (2) Statement I is false but Statement II is true
+dt (3) Both Statement I and Statement II are false
+15 ; (4) Statement I is true but Statement II is false
+=> q = | (20t+8t?)dt Official Ans. by NTA (4)
+° Sol. If linear momentum are equal then wavelength
+02 3 15 also equal
+q= 2 3 h he
+0 p=7> E=—
+X r
+q = 10 x (15)2 + 8(15)° On decreasing wavelength, momentum and
+3 energy of photon increases.
+JEE Exam Solution www.esaral.com 2
+Aw —
+e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP [> ES
+8. In the given figure, a mass M is attached to a OK
+horizontal spring which is fixed on one side to (1) Y “Koy! m?
+a rigid support. The spring constant of the
+spring is k. The mass oscillates on a frictionless 3YK 5
+surface with time period T and amplitude A. (2) n= OK + y N/m
+When the mass is in equilibrium position, as
+shown in the figure, another mass m is gently (3) Y= 9Kny N/m?
+fixed upon it. The new amplitude of oscillation 2n+3K
+will be :
+(4) K =~ *1_ N/m?
+9n-3Y
+Official Ans. by NTA (4)
+QOHHHIOO
+M k Sol. Y- Younge modulus, K- Bulk modulus,
+y- modulus of rigidity
+” We know that
+y = 3k C1 - 20)
+M-m M 1 y
+1) A,/-—— 2) A,/—— —~—{1-4 ;
+a) A (2) A — o=5 |! sli)
+y=2n (+0)
+M+m M
+(3) Ay (4) A y
+M i o=>7 71 (ii)
+Oi vee
+| sla} an!
+1-2 =4 2
+Momentum of system remains conserved. 3k Oo
+Pi = Pr y_ 3 Ly
+MA® = (m + M) A‘a' 3k n
+k k y _3n-y
+MA,/— = M) A’ 4{/———_ ap!
+VM 7+ MA VM 3k
+ny
+JY = 3n
+VM+m
+9. If Y, K and ny are the values of Young's k- nN
+modulus, bulk modulus and modulus of rigidity on 3y
+of any material respectively. Choose the correct
+relation for these parameters.
+JEE Exam Solution www.esaral.com 3
+Aw —
+© Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP» ES
+10. In the given figure, the energy levels of
+hydrogen atom have been shown along with @
+some transitions marked A, B, C, D and E. The rN
+transitions A, B and C respectively represent : “fh
+f 454
+(m) mrorororoneectoas tm m=l1kg
+: +eV Sol. _ R=1lm
+1 O*
+Pe Ue
+n=5 —0.54 eV A"
+EE tes °
+=3 -1.51 eV
+tS P|,
+n=2 —3.4eV Gmm Gm?
+n=1 -13.6 eV
+Gmm Gm?
+(1) The ionization potential of hydrogen, B= (J2RY ~ oR?
+second member of Balmer series and third
+member of Paschen series.
+. : ; Gmm Gm?
+(2) The first member of the Lyman series, third F, = (JaRy _
+member of Balmer series and second Wak) 2R
+member of Paschen series.
+> Fre = F, + F 45° + F 45°
+(3) The series limit of Lyman series, third ney 1 2 COS 3 COS
+member of Balmer series and second 5 5 5
+member of Paschen series. _ ee + om
+(4) The series limit of Lyman series, second 4R 2R V2 2R V2
+member of Balmer series and second
+member of Paschen series. Gm2(1 1 1
+. - — — + — 4+ — =|
+Official Ans. by NTA (3) R2 c 2/2 5
+Sol. A — Series limit of Lymen series.
+B —> Third member of Balmer series.
+C — Second member of Paschen series. _ Gm? +s _ Gm? (1422)
+11. Four identical particles of equal masses 1kg ~ RR? \4 V2) ~ AR?
+made to move along the circumference of a
+circle of radius 1 m under the action of their 2 2
+: _ Gm 142 V2 _ mv
+own mutual gravitational attraction. The speed Fret = aR? ( + =
+of each particle will be :
+G
+— 1+2V2
+D V5 (1+ 2V2) (2) JGa+2V2) sys 60422)
+[G 14+2V2)G
+(3) ~ (2/2 -1) (4) (1+2V2)G
+2 2
+Official Ans. by NTA (4)
+JEE Exam Solution www.esaral.com 4
+wy -
+© Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP Ss acd
+12. If the velocity-time graph has the shape AMB, | 13. Two equal capacitors are first connected in
+what would be the shape of the corresponding series and then in parallel. The ratio of the
+acceleration-time graph ? equivalent capacities in the two cases will be:
+Vv (4:1 (2)2:1
+A®fcrrpocnprrccp a B (3)1:4 (4)1:2
+Official Ans. by NTA (3)
+time (t)
+M Sol. For series combination
+Za 4F4Fs4bk
+C C Cy,
+(1) t
+C C C
+eq)
+a
+* For parallel combination
+(2) t
+C Ls4k
+Con,
+a ic
+* C.,, =C#C => Cy, =2C
+(3) t
+Cog (C/2) 1
+—c, 2 41:4
+2
+a
+14. If an emitter current is changed by 4 mA, the
+(4) t collector current changes by 3.5 mA. The value
+of B will be:
+Official Ans. by NTA (2) ()7 (2) 0.5
+Sol. Slope of v-t graph gives acceleration (3) 0.875 (4) 3.5
+V, Official Ans. by NTA (1)
+B =
+A Slope (—ve) Slope (+ve) Sol. I, = Ic + Ih
+t => Al, = Alc + Alg
+— 1 +
+Slope (—ve) w Slope (+ve) AmA = 3.5 mA + Alp
+> Alp = 0.5 mA
+=> Acceleration will be
+AI
+a _ oc
+>fp= Al,
+-——B
+it 35
+A iM P= O5
+>B=7
+JEE Exam Solution www.esaral.com 5
+Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP» ES
+15. Match List-I with List-II : 6-4 I
+List-I List-II Sol I=——_= ZA
+(a) Isothermal (i) Pressure constant 10 7
+(b) Isochoric (ii) Temperature constant 1
+(c) Adiabatic (iii) Volume constant Vx, t4+8x 5 Vv, =0
+(d) Isobaric (iv) Heat content is constant
+Choose the correct answer from the options Vx Vy = 9.6 = |Vx - Vyl = 5.6 V
+given below : 18. A cube of side 'a' has point charges +Q located
+(1) (a) > @, (b) > (iid), (©) > Gi), @) > (iv) at each of its vertices except at the origin where
+(2) (a) > (ii), (b) > Git), (©) > (iv), @ > @ the charge is -Q. The electric field at the centre
+(3) (a) > Gi), (6) > Gv), © > Gi), @ > @ of cube is,
+(4) (a) > Gai), (b) > (a1), (©) > @), ) > Gv)
+Official Ans. by NTA (2) x
+Sol. (a) Isothermal => Temperature constant +Q +Q
+(a) > Gi) wom
+(b) Isochoric => Volume constant
+(a) > (iii) pa +Q
+(c) Adiabatic > AQ = 0 +s9oL~-0_ [7 Z
+= Heat content is constant <—a—> +Q
+(c) > (iv)
+(d) Isobaric => Pressure constant
+(d) > @ Qo...
+16. Each side of a box made of metal sheet in cubic (1) ane +9+2)
+shape is 'a' at room temperature 'T’, the
+coefficient of linear expansion of the metal 20 .. ..
+sheet is 'a'. The metal sheet is heated uniformly, (2) 3a +yt z)
+by a small temperature AT, so that its new
+temperature is T + AT. Calculate the increase 20
+in the volume of the metal box. (3) Bane et t4)
+(1) 3a30AT (2) 4a30AT Mega
+(3) 4na3aAT (4) + nadaAT 2 (4.542)
+3 (4) 3V3 TE,a°
+Official Ans. by NTA (1) .
+Sol. AV = VyAT Official Ans. by NTA (2)
+AV = 3a3GAT Sol. We can replace —Q charge at origin by +Q and
+17. Accell E, of emf 6V and internal resistance 20 ~2Q . Now due to +Q charge at every corner
+is connected with another cell E, of emf 4V and of cube. Electric field at center of cube is zero
+internal resistance 8Q (as shown in the figure). so now net electric field at center is only due
+The potential difference across points X and Y to -2Q charge at origin.
+is :
+poof x Fy iy _ kgi 1(-2Q) = (+9 +2)
+6V, 2Q AV, 8Q E= = 2
+Ane, E V3
+2
+(1) 10.0 V (2) 3.6 V nk
+(3) 5.6V (4) 2.0 V p= Qa tyrD)
+Official Ans. by NTA (3) 3V3na"e,
+JEE Exam Solution www.esaral.com 6
+wy =
+e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP» Ga
+19. Consider two satellites S, and S, with periods | Sol. F.B.D. of the block is shown in the diagram
+of revolution 1 hr. and 8hr. respectively
+revolving around a planet in circular orbits. The Fr
+ratio of angular velocity of satellite S, to the F
+angular velocity of satellites S, is : =—>N
+(1) 8:1 2)1:4
+m
+(3) 2:1 (4) 1:8 .
+Official Ans. by NTA (3) Since block is at rest therefore
+Official Ans. by ALLEN (1) fr — mg = 0 (1)
+Tol F-N=0 ..(2)
+Sol. T, 8 fr < uN
+In limiting case
+2n/o, 1 fr = uN = uF .(3)
+2n/ a, ~ g Using eq. (1) and (3)
+.. HF = mg
+o 8 0.5x10
+o, Il =>Fe= 02. = 25 N
+20. The workdone by a gas molecule in an isolated Ans. 25.00
+’e 2. A resonance circuit having inductance and
+system is given by, W= ape oT , where x is resistance 2 x 10+ H and 6.28 Q respectively
+the displacement, k is the Boltzmann constant oscilla cia MHz frequency. The value of
+and T is the temperature, a and B are constants. quality factor of this resonator is _______.
+Then the dimension of B will be : ie — 3.14]
+(1) [M L2 T2] (2) [ML T2] ees Ans. by NTA (200)
+(3) [M2L 72] (4) [MOL T°] ee Ans. by ALLEN (2000)
+Official Ans. by NTA (2) Sol. Given : L=2x10¢H
+R = 6.28 ©
+x? ae f = 10 MHz = 107 Hz
+Sol. —— —- dimensionless . .
+okT Since quality factor,
+L L
+[x7] Vv Q=a — =2?nf —
+> [a] = 7 = C= M'!T? 9
+l= TT] MT? R R
+Now [W] = [a] [PB]? 2x10
+[W] = [a] [B] 2 Q= In x 107 x
+MUT?
+[B] =4/—0~«O= M!L!T-2 Q = 2 x 103 = 2000
+MT
+“. Ans. is 2000
+3. A hydraulic press can lift 100 kg when a mass
+SECTION-B '‘m' is placed on the smaller piston. It can lift
+1. The coefficient of static friction between a kg when the diameter of the larger
+wooden block of mass 0.5 kg and a vertical piston is increased by 4 times and that of the
+rough wall is 0.2. The magnitude of horizontal smaller piston is decreased by 4 times keeping
+force that should be applied on the block to the same mass 'm' on the smaller piston.
+keep it adhere to the wall will be___s—N.. Official Ans. by NTA (25600)
+[g = 10 ms~]
+Official Ans. by NTA (25)
+JEE Exam Solution www.esaral.com 7
+Aw coy
+© Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP» es
+Sol. Using Pascals law = 25 cm
+“. Answer is 25 cm
+(Assuming that x & y in the equation are given
+A, A, in meter)
+Hvdraulic Lift 5. An electromagnetic wave of frequency 5 GHz,
+is travelling in a medium whose relative electric
+ermittivity and relative magnetic permeabilit
+100xg mg P y g P y
+A, AL (1) both are 2. Its velocity in this medium is
+__——— X «(107 ~ m/s.
+Let m mass can lift My in second case then Official Ans. by NTA (15)
+Mog mg Sol. Given : Frequency of wave f = 5 GHz
+16A, = A, /16 -+(2) = 5x 10° Hz
+Relative permittivity, €. = 2
+nd and_ Relative permeability, u, = 2
+{Since A = 4? Since speed of light in a medium is given by,
+From equation (1) and (2) we get 1 1
+v= —_ = OE OMS
+M, 16 V HE V H,Ho"&, &o
+16.100 ~
+=> M, = 25600 k v= : : = Lo
+o= g = —— ——— _ = —
+4. An inclined plane is bent in such a way that the VEr Sr Vo So Br Sr
+D Where C is speed of light is vacuum.
+vertical cross-section is given by y =* where 8
+4 3x10" — 30x10’
+. . . —. VE = —.— m/s
+y is in vertical and x in horizontal direction. If V4 2
+the upper surface of this curved plane is rough -~ 15x 107 m/s
+with coefficient of friction p = 0.5, the ~ Ans. is 15
+maximum height in cm at which a stationary | 6, In connection with the circuit drawn below, the
+block will not slip downward is _______cm. value of current flowing through 2 kQ resistor
+Official Ans. by NTA (25) < x 10-4 A.
+y.
+1kQ
+2kO
+Q iD OS's
+Sol. x
+10V
+; ; ; Official Ans. by NTA (25)
+At maximum ht. block will experience Sol. Current through 2kQ resistance
+maximum friction force. Therefore if at this
+height slope of the tangent is tan 0, then I= > =25%x 103A
+0 = Angle of repose. 2x10
+= 4
+tan dy 2x x 05 I=25x 104A
+“tan@= 7 = a5 0. Ans. 25
+x?
+=> x = 1 and therefore y = a7 0.25 m
+JEE Exam Solution www.esaral.com 8
+NW .
+aC Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP» ES
+7. An audio signal v,, = 20 sin 2x (1500 t) N. V
+amplitude modulates a carrier Sol. N. =v
+Vc = 80 sin 27 (100,000 t). s s
+The value of percent modulation is____. N, 220
+Official Ans. by NTA (25) 4 > 12
+. Am
+Sol. % modulation = —— x 100 220 x 24
+Ac Np = —>—
+12
+% modulation = » x 100 Np = 440
+80 Ans. 440 turns
+% modulation = 25% 10. An unpolarized light beam is incident on the
+Ans 25 polarizer of a polarization experiment and the
+8. A ball will a speed of 9 m/s collides with intensity of light beam emerging from the
+another identical ball at rest. After the collision, analyzer is measured as 100 Lumens. Now, if
+the direction of each ball makes an angle of 30° the analyzer is rotated around the horizontal
+with the original direction. The ratio of axis (direction of light) by 30° in clockwise
+velocities of the balls after collision is x : y, direction, the intensity of emerging light will
+where xis in. be _———sWLLumeens.
+Official Ans. by NTA (1) Official Ans. by NTA (75)
+], Polarizer = Analyzer
+Sol. Before Collision | After Collision Sol S c | } [,/2 | be = 100 lumens
+1 .
+A@—>----0B | "e
+m 9m/s m } M¥X30° ae . . .
+B V, Assuming initially axis of Polarizer and
+tL. Analyzer are parallel
+* I, Polarizer Analyzer
+= : ( } 1,/2 yy cos’ 30°
+From conservation of momentum along y-axis. ¥
+PB, =P,
+0 + 0 = my, sin 30°) + mv, sin 30°(—)) Now emerging intensity = fo cos? 30°
+mv, sin 30° = mv, sin 30° 2
+2
+v= yor b= 1 = 100] =100x > =75
+Vo — 2 — 4
+Ans. | Ans. 75
+9. A common transistor radio set requires
+12V (D.C.) for its operation. The D.C. source
+is constructed by using a transformer and a
+rectifier circuit, which are operated at 220 V
+(A.C.) on standard domestic A.C. supply. The
+number of turns of secondary coil are 24, then
+the number of turns of primary are_ i.
+Official Ans. by NTA (440)
+JEE Exam Solution www.esaral.com 9
+

@@ -1,0 +1,520 @@
+NU
+~e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP B
+FINAL JEE-MAIN EXAMINATION — JUNE, 2022
+Held On Tuesday 28th June, 2022
+TIME: 3:00 PM to 06:00 PM
+SECTION-A 2. A ball is spun with angular acceleration
+1. Velocity (v) and acceleration (a) in two systems of @ Gt” —W wees + ie da second and w de a
+units 1 and 2 are related as v, = vy, and rads. At t = 0, the ball has angular velocity of 10
+m
+rads' and angular position of 4 rad. The most
+a
+a, =—L respectively. Here m and n are . . ..
+mn appropriate expression for the angular position of
+constants. The relations for distance and time in the ball is:
+two systems respectively are: 3
+(A) —t*-t? +10t
+tie n 2
+(A) —;L, =L, and—T, =T,
+m m tt
+(B) —-— +10t+4
+n* n? 2
+(B) L, =—;L, andT, = —T, 1 B
+= = (C) —-—+10t+12
+3 6
+n n’
+(C) L, =—L, and T, =—;T, 3
+4
+m m (D) 2t ea"
+1 ni? .
+(D) —L, =L, and —T, =T, Official Ans. by NTA (B)
+m m Ans. (B)
+Official Ans. by NTA (A)
+sol. 2% - 6t?—2t
+Ans. (A) dt
+so, 2-2 | dw =2¢° -¢?
+T, m T, 10
+iL, 4 w=10+2t?-¢
+Tt «im
+“ 98 _ 1042 -t2
+nT Te dt
+m TT, Txmn ;
+d0=10+2t* -t”
+nt, [eau
+mT,
+0 4 3
+t t
+dé =10t +—-—
+Tym J 2 3
+L, m’ mn
+t* t®
+8 0=4+10t +— -—
+Ly 2 2 3
+L, m°
+JEE Exam Solution www.esaral.com 1
+NW
+ass 8 - ownload eSara ,
+‘ JEE | NEET | Class 8 - 10 Download eSaral APP we
+3. A block of mass 2 kg moving on a horizontal | Sol.
+surface with speed of 4 ms’ enters a rough surface N,
+ranging from x = 0.5 m to x = 1.5 m. The retarding
+force in this range of rough surface is related to flee
+distance by F=—kx where k = 12 Nm’. The Sg
+speed of the block as it just crosses the rough N, mg
+surface will be: ot
+—___———
+(A) Zero (B) 1.5 ms! 3m
+(C) 2.0 ms! (D) 2.5 ms" f=N,
+Official Ans. by NTA (C)
+N, =mg
+Ans. (C)
+Sol a = 2k% = 212% = _6x N, xésin0=mg~cos@
+2 2 2
+vv _ _¢y N, = 2 cot 0
+dx 2
+v 3/2 mg
+[vay = -f 6xdx F, 9) cot 8
+“4 ‘ ——S- — =
+= EF 2
+° ‘ [(mg)’ (3 cot 0|
+v-4 6/(38) (1) a
+2 2 (3) - q ee |
+4
+1+—,—
+y2-16=-6 2-2 cot” 0
+4 4
+3
+2 = —<—
+v? =16-6x2=4 V109
+V=2 m/s 5. Water fall from a 40 m high dam at the rate of
+4. A 34m long ladder weighing 10 kg leans on a 4
+. 9x10°kgper hour. Fifty percentage of
+frictionless wall. Its feet rest on the floor 3 m away
+from the wall as shown in the figure. If Fy and Fy gravitational potential energy can be converted into
+are the reaction forces of the floor and the wall,
+then ratio. of F,/F; will be: electrical energy. Using this hydroelectric energy
+(Use g = 10 m/s’) number of 100W lamps, that can be lit, is:
+y/ (Take g = 10 ms”)
+yy (A) 25 (B) 50
+(C) 100 (D) 18
+L/ Official Ans. by NTA (B)
+"a=" Ans. (B)
+6 3 4
+(A) —— (B) —— 1. 9x10* xgx 40 -nxl
+Vi0 VIB So ——se00 x0.5=nx100
+3 2 10 x0.5
+(C) ———= (D) ———= oe ee es
+109 109 100
+Official Ans. by NTA (C) 100x0.5=n
+Ans. (C) n=50
+JEE Exam Solution www.esaral.com 2
+NW
+~e Sa fa JEE | NEET | Class 8 - 10 Download eSaral APP B
+6. Two objects of equal masses placed at certain | 8. A sample of an ideal gas is taken through the
+distance from each other attracts each other with a cyclic process ABCA as shown in figure. It
+force of F. If one-third mass of one object is absorbs, 40 J of heat during the part AB, no heat
+transferred to the other object, then the new force during BC and rejects 60J of heat during CA. A
+ill be:
+“ 5 16 work 50J is done on the gas during the part BC.
+(A) rl (B) a The internal energy of the gas at A is 1560J. The
+8 work done by the gas during the part CA is:
+(C) oF (D) F P
+B
+Official Ans. by NTA (C)
+Ans. (C) “
+A
+2
+So. F=o™
+Yr Vv
+o( (2) (A) 20J (B) 30J
+F'= Si Aes (C) 305 (D) -60 J
+. Official Ans. by NTA (B)
+F'= 5 F Ans. (B)
+—_ Sol.
+7 A water drop of radius lum falls in a situation p
+where the effect of buoyant force is negligible. Co- AQyo = 0 B
+BC
+efficient of viscosity of air is 1.8x10° Nsm™~ and Woo = —BOI
+its density is negligible as compared to that of AQan = 405
+water 10°gm™. Terminal velocity of the water
+‘ C A
+drop is: AQ, = —60I
+(Take acceleration due to gravity = 10 ms~) V
+= lasaietl weW AQ yee = 40 — 60 = AW
+(A) 145.4x10™ ms (B) 118.0x10° ms
+(C) 132.6x10%ms — (D) 123.4x10° ms" ay 20 + Wx
+Official Ans. by NTA (D) => We, =—20d — Wa
+“a Ans. (D) = ~20 — (-50)
+ol.
+F, = 6nnrv, ed
+9. What will be the effect on the root mean square
+4 velocity of oxygen molecules if the temperature is
+Vt . . .
+A doubled and oxygen molecule dissociates into
+mg = 3 mr pg atomic oxygen?
+4 (A) The velocity of atomic oxygen remains same
+6mnrVv, = 3 mpg (B) The velocity of atomic oxygen doubles
+4 nrpg (C) The velocity of atomic oxygen becomes half
+Ve ~3 6nnr (D) The velocity of atomic oxygen becomes four
+_4_ mpg _ 2x10" x10° x10 nae
+“3 6anr  9x1.8x10° Official Ans. by NTA (B)
+= 123.4 x 10° m/s Ans. (B)
+JEE Exam Solution www.esaral.com 3
+NU =
+~e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP B
+a [3RT Sol. R=R,(1+aAT)
+rms M
+7 3=R,(1+a(30-0))
+mMo>™M 2=R,(1+a(10-0))
+2
+T 3 1+300
+aeas x \ M 2 1+10a
+1
+| 2 a =— = 0.033
+= (Vins ) atomic = a — x 1 / 2 =2 (Vins — 30
+10. Two point charges A and B of magnitude 12. The space inside a straight current carrying solenoid
+48x10°C and —-8x10°C respectively are is filled with a magnetic material having magnetic
+placed at a distance d apart. The electric field at the susceptibility equal to 1.2x10™. What is fractional
+mode pant O Te, CES Se increase in the magnetic field inside solenoid with
+6.4x10*NC''. The distance ‘d’ between the point : ae ‘
+respect to air as medium inside the solenoid?
+charges A and B is:
+5 -3
+(A)2.0 m (B) 3.0 m (A) 1.2x10 (B) 1.2x10
+(C) 1.0m (D) 4.0m (C) 1.8107 (D) 2.4x10°
+OictaL Ams. by NE iB) Official Ans. by NTA (A)
+Ans. (B)
+Sol Ans. (A)
+ol.
+Ga) o E, G) Sol. y=1.2x10°
+K 5
+H, =14+y%=14+1.2x10
+Kq
+K, =2x (a/2y Fractional Change
+AB ni-—p,ni
+Kq _AB _Moltmi-poni 7 4
+=> K, = oe B Uni (#4, )
+_, gq? — 8X 9x10" x8x10° =12%10°
+6.4104 ; ‘
+13. Two parallel, long wires are kept 0.20 m apart in
+d=3m
+vacuum, each carrying current of x A in the same
+11. Resistance of the wire is measured as 2Q and 3Q ens
+direction. If the force of attraction per meter of
+at 10°C and 30°C respectively. Temperature co—
+each wire is 2x10°N, then the value of x is
+coefficient of resistance of the material of the wire is :
+approximately:
+(A) 0.033°C"! (B) -0.033°C"!
+(A) 1 (B) 2.4
+C)0.011°C" D) 0.055°C"
+© oy (C) 1.4 (D) 2
+Official Ans. by NTA (A) Official Ans. by NTA (C)
+Ans. (A)
+Ans. (C)
+JEE Exam Solution www.esaral.com 4
+NU
+~e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP B
+i 15. An EM wave propagating in x-direction has a
+wavelength of 8 mm. The electric field vibrating y-
+xXA xA
+Sol direction has maximum magnitude of 60 Vm".
++> Choose the correct equations for electric and
+d=0.20m
+: : magnetic fields if the EM wave is propagating in
+tial vacuum :
+Force per unit length = —242
+2nd . | 3 84) |tx744-1
+(A) E, = 60sin| —x10° (x —310°t) |jVm
+2 4
+__ Hox
+21 x 0.2
+. | 7 3 3.\ |
+dex xx? B, =2sin| S10 (x-3x10 t) fer
+F=2x 10°= ~~ —"**_
+2nx0.2
+: Tl a 8 * a1
+2 (B) E, =60sin|] —x10° (x —3x10°t) |;Vm
+=> 10° =107 = ; 4 | I}
+0.2
+D. 7.: | 1% 3 8 .
+=> x° =10x0.2 B, =2x10 sin| E10 (x-3x10 t) fer
+= 2
+= x= 2 ~1.4 Amp. (C) BE, =2x107 sin [Exo (x-3%10") five
+14. Acoil is placed in a time varying magnetic field. If
+_ . ( 3 3.\|s
+the number of turns in the coil were to be halved B, = 60sin [Fx10 (x —3x10 7) kT
+and the radius of wire doubled, the electrical power
+4. .| 7 Boe ici
+dissipated due to the current induced in the coil (D) E, =2x10 sin) E10 (x-4«10":)|ivm
+would be:
+=| a
+(Assume the coil to be short circuited.) B, = 60sin E x10" (x —4x10° i) kT
+(A) Halved
+Official Ans. by NTA (B)
+(B) Quadrupled
+. Ans. (B)
+(C) The same
+(D) Doubled Sol. By = Fo _ a 2x10 'T
+c 3x10
+Official Ans. by NTA (B)
+Ans. (D) ExB must be direction of propagation.
+2 ree .
+dB So, B > z-axis
+2 [wa] x Ac
+Sol. P=— = s—— @— 2n 1 3-1
+k=—=—x10°m
+R pe rn 4
+2
+ee x4A. E = 605in| 210° -3%108H |} vm"
+2 dt 4
+Pe ————
+pl/2 . .
+B, =2x107 sin] 2 10°(x -3x io'o fe T
+=> P'=2P 4
+JEE Exam Solution www.esaral.com 5
+NW
+~e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP B
+16. In young’s double slit experiment performed using he
+Sol. a - b = K,
+a monochromatic light of wavelength 4, when a
+he -K
+glass plate (u=1.5) of thickness xA_ is do ~o=K,
+introduced in the path of the one of the interfering dy, = 3A,
+beams, the intensity at the position where the 3K, =. 36
+central maximum occurred previously remains
+he
+unchanged. The value of x will be: 3K, = — 3h
+2
+My) 3 Bye 3K, =K, -26
+(C) 1.5 (D) 0.5 3K, <K>
+Official Ans. by NTA (B) i K,
+Ans. (B) 1 3
+x} 18. Following statements related to radioactivity are
+Source <- - - 4- - - - - -- ->>10 (Central given below:
+Point) (A) Radioactivity is a random and spontaneous
+mol, process and is dependent on physical and chemical
+Path difference at O = (u— 1)t. .
+conditions.
+If the intensity at O remains (maximum)
+. (B) The number of un—decayed nuclei in the
+unchanged, path difference must be n A.
+radioactive sample decays exponentially with time.
+>(u-Dt=na
+(1.5—D)xd=mh (C) Slope of the graph of log.(no. of undecayed
+oe nuclei) Vs. time represents the reciprocal of mean
+For n= 1, x=2 life time (t).
+17. Let K, and K; be the maximum kinetic energies of (D) Product of decay constant (A) and half-life
+photo-electrons emitted when two monochromatic time (T,,,) is not constant.
+beams of wavelength dy and Tas 5 respectively are Choose the most appropriate answer from the
+options given below:
+incident on a metallic surface. If A, =3, then:
+(A) (A) and (B) only
+K K
+(A) K, > 2 (B) K, <2 (B) (B) and (D) only
+3 3 (C) (B) and (C) only
+K K D) (C) and (D) onl
+© k, =k w) K, = (D) (C) and (D) only
+3 3 Official Ans. by NTA (C)
+Official Ans. by NTA (B) Ans. (C)
+Ans. (B)
+JEE Exam Solution www.esaral.com 6
+NU ;
+~e Sa fa JEE | NEET | Class 8 - 10 Download eSaral APP B
+19. In the given circuit the input voltage Vi, is shown | 20. Amplitude modulated wave is represented by
+in figure. The cut—in voltage of p-n Junetion diode Vou = 10[ 1+ 0.4cos(2nx 10't) cos (2nx10"t)
+(D, or Dz) is 0.6 V. Which of the following output
+voltage (Vo) waveform across the diode is correct? The total bandwidth of the amplitude modulated
+V,,(V) wave is :
+(A) 10 kHz (B) 20 MHz
+fo O6V. (C) 20 kHz (D) 10 MHz
+* t ;
+FOGN NS coun/ en) Official Ans. by NTA (C)
+Ans. (C)
+RQ Sol. Bandwidth = 2 f,
+4 =2x 10'Hz=20x 10° Hz
+V.& V, = 20 kHz
+" L\
+VY Dd, | SECTION-B
+‘ 1. A student in the laboratory measures thickness of a
+. \ ' wire using screw gauge. The readings are 1.22
+(A) | | mm, 1.23 mm, 1.19 mm and 1.20 mm. The
+1 1 t ¥
+1 I percentage error is D1 % . The value of x is___
+‘ Official Ans. by NTA (150)
+a ! ' Ans. (150)
+Sol. X= 1.22mm + 1.23mm+1.19mm +1.20mm
+{ 1 : 4
+(B) | X= 121 mm
+Ax = 2:01+0.02 +0.02+0.01 _ 0.06 _ 9 915
+4 4
+V i Percentage error = BOS x 100
+(C) ot. - ante, 1.21
+jy 0.6% X = 150
+| 2s A Zener of breakdown voltage Vz = 8V and
+V, maximum zener current, Izy = 10 mA is subjected
+to an input voltage V; = 10V with series resistance
+(D) A ype 0.6 V R =100Q. In the given circuit Ry represents the
+t 0.6V! t variable load resistance. The ratio of maximum and
+contin i “" minimum value of Ry is
+Official Ans. by NTA (D) R=1000
+Ans. (D)
+Sol. In +ve half cycle Vi = 10V R.
+D, FB; D,>RB ay
+12> FB > >RB. Ly - 10 mA
+0-0.6 V
+Vou Vin .
+aR Official Ans. by NTA (2)
+In -ve half cycle
+D,>FB; D,>RB. Ans. (2)
+JEE Exam Solution www.esaral.com 7
+NU
+~e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP B
+iW Sol. V, = Vo =2Vp
+2V
+Sol. =X,=
+V=10V Asv AR, XL = Xe =2R
+X, =10Q
+L=10mA
+oL=10
+2 T=+h 2nfL =10
+I=—=20mA
+100 I =10mA
+Vi = ILRi 5 Z pa lO tg 100
+8=10x10~ x Ri... I, =20mA 2nf 107 10x
+410° =, Ve es te 1 1
+5 mm 8 L=——; Tg 8
+800=R —x10°=R, —s
+Ln 20 Lin 100"
+400 = Rin
+5. All resistances in figure are 1Q each. The value of
+Ru. _ 800 il 2
+R,. 400 a
+m current ‘T’ is ro . The value of a is
+3. In a Young’s double slit experiment, an angular
+width of the fringe is 0.35° on a screen placed at 2
+m away for particular wavelength of 450 nm. The
+angular width of the fringe, when whole system is
+immersed in a medium of refractive index 7/5, is
+1
+—. The value of is I
+a +
+- 3V
+Official Ans. by NTA (4)
+Ans. (4)
+Sol. B = = (0.25
+1 25 Official Ans. by NTA (8)
+om _ Un Ans. (8)
+R R/2
+4, In the given circuit, the magnitude of Vi and Vc R
+are twice that of Vr. Given that f = 50 Hz, the R R
+1
+inductance of the coil is cee The value of K
+. a . R R/2
+is 3V =~
+Ve
+Sol.
+15R_ 15
+220 V, bai
+50 Hz L 8V,
+3 8
+I=—=-A
+155
+Official Ans. by NTA (0) 8
+Ans.
+nis. (9) “ a=8
+JEE Exam Solution www.esaral.com 8
+NW =
+~e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP B
+6. Acapacitor C; of capacitance 5uF is charged to a | Sol. Assumption : Ignore word “fundamental mode”
+1 stion.
+potential of 30 V using a battery. The battery is mm question
+Vv 340
+then removed and the charged capacitor is A=--=——=1m
+f 340
+connected to an uncharged capacitor C, of / . x
+First resonating length = Z =25 cm
+capacitance 10uUF as shown in figure. When the
+. 3h
+switch is closed charge flows between the Second resonating length = 4 =75 om
+itors. At ilibrium, the ch th . .
+capacitors equilibrium, the charge on the Third resonating Iength = x = 125 em
+capacitor C) is uc.
+Height of water required = 125 —75 = 50 cm
+8. A liquid of density 750 kgm™ flows smoothly
+5uF through a horizontal pipe that tapers in cross—
+10uF 4%
+sectional area from A,=1.2xl0~m’ to
+Cc, Cy
+A, .
+A, = - The pressure difference between the
+Official Ans. by NTA (100) wide and narrow sections of the pipe is 4500 Pa.
+The rate of flow of liquid is x10“m*s™.
+Ans. (100)
+. . Official Ans. by NTA (24)
+Sol. Before closing the switch
+Ans. (24)
+Q=C,Vo =5 x30 150uC ik
+After closing the switch A,
+V, V,
+V= _Q- = _150_ =10V Pp,
+C,+C, 104+5 .
+Sol. P:
+Q, =C,V =10x10=100nC
+A
+A, =a
+7. A tuning fork of frequency 340 Hz resonates in the
+P, —P, =4500Pa
+fundamental mode with an air column of length
+1 1
+125 cm in a cylindrical tube closed at one end. P, tet +pgh =P, +59N2 +pgh
+When water is slowly poured in it, the minimum I
+P.-P,=5(V2 -W) eal)
+height of water required for observing resonance
+to. And AV, = AoV>
+once again is cm.
+> V,=2V, ...(2)
+(Velocity of sound in air is 340 ms”') 1
+4500 = —x750x3V/
+Official Ans. by NTA (50) 2
+V,=2m/s
+Ans. (50) 344
+Volume flow rate = A, V; = 24 x 10° m°s”
+JEE Exam Solution www.esaral.com 9
+NL
+~e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP B
+9. Auniform disc with mass M =4 kg and radius R= | 10. A car covers AB distance with first one-third at
+10 cm is mounted on a fixed horizontal axle as velocity v, ms™', second one-third at v. ms™! and
+shown in figure. A block with mass m = 2 kg last one-third at v3 ms”. If v3 = 3V1, V2 = 2v; and
+hangs from a massless cord that is wrapped around v, = 11 ms” then the average velocity of the car is
+the rim of the disc. During the fall of the block, the ms”,
+cord does not slip and there is no friction at the O——+——-2)
+A ”™ V2 v3 +B
+axle. The tension in the cord is N.
+(Take g = 10 ms”) Official Ans. by NTA (18)
+Ans. (18)
+(9)
+M m1. <3s- Deeepoent
+time
+(Let displacement be /)
+_ t
+( ee ¢ ) 1
+Official Ans. by NTA (10) V3; Va. Vi/3
+Ans. (10) 3 3
+“1 21 1°21 ~=21~2
+—+—4+— —4+—4+—
+Cs) V, V> V; 11 22. 33
+= 18 m/s
+Sol. |
+2g-T=2a (1)
+2
+ry =e g (2)
+2
+a
+a=— asl
+R (3)
+T=2a
+2g-T=2a
+T=g=10N
+JEE Exam Solution www.esaral.com 10
+

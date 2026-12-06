@@ -1,0 +1,372 @@
+WW :
+© Sa ra JEE | NEET | Class 8 - 10 Download eSaral APP Ss gs
+FINAL JEE-MAIN EXAMINATION — MARCH, 2021
+Held On Wednesday 17th March, 2021
+TIME: 9:00 AM to 12:00 NOON
+
+SECTION-A Sol. Excess pressure at common surface is given by
+1. A triangular plate is shown. A force F = 4i-3} 4
+4T
+is applied at point P. The torque at point P with P., = 4T (: -<| =
+respect to point 'O' and 'Q' are :
+-tLiit
+Y “roa b
+&
+P
+y \ ab
+S/\Ys ro
+O L960" 60%\ X 3. A polyatomic ideal gas has 24 vibrational
+10 cm—*1Q modes. What is the value of y ?
+(1) 1.03 (2) 1.30
+(1) — 15 - 20/3, 15 — 20/3 (3) 1.37 (4) 10.3
+Official Ans. by NTA (1
+(2) 15 + 20 3, 15 - 203 by NTA @)
+Sol. Since each vibrational mode has 2 degrees of
+(3) 15 — 20/3, 15 + 20/3 freedom hence total vibrational degrees of
+(4) — 15 + 20/3, 15 + 203 freedoms
+f=3+3+ 48 = 54
+Official Ans. by NTA (1)
+Sol. F=4i-3j 14222 2103
+. =4)- = — = mE .
+j yee FoF
+i, =5i+5V3} & 3, =~ 5i+5V3} 4. If an electron is moving in the n® orbit of the
+Torque about 'O' hydrogen atom, then its velocity (v,,) for the nth
+i, =i xB = (-15-20V3)é = (15+20¥3)(-) orbit is given as :
+1
+Torque about 'Q' (1) v, en (2)v,*« —
+n
+ig =H, xF = (-15+20V3 )k =(15-20V3)(-K)
+1
+2. When two soap bubbles of radii a and (3) v, © n? (4) v, x ne
+b (b > a) coalesce, the radius of curvature of ;
+common surface is : Official Ans. by NTA (2)
+Sol. We know velocity of electron in n' shell of
+ab a+b ic of
+(1) —— (2) —— hydrogen atom is given by
+b-a ab
+v= 2nkZe*
+GB b-a 4 ab nh
+) ab O a+b
+1
+Official Ans. by NTA (1) Ve
+n
+JEE Exam Solution www.esaral.com 1
+wSaral c
+e a ra JEE | NEET | Class 8 - 10 Download eSaral APP» acd
+5. An electron of mass m and a photon have same | 7- The vernier scale used for measurement has a
+energy E. The ratio of wavelength of electron positive zero error of 0.2 mm. If while taking
+. . . a measurement it was noted that '0' on the
+to that of photon is : (c being the velocity of : .
+lich vernier scale lies between 8.5 cm and 8.6 cm,
+ight) vernier coincidence is 6, then the correct value
+12 v2 of measurement is____—scm.
+(1) (2) (2) (x) (least count = 0.01 cm)
+cLE c\2m (1) 8.36 cm (2) 8.54 cm
+(3) 8.58 cm (4) 8.56 cm
+EY” ip Official Ans. by NTA (2)
+(3) 2m (4) ¢ (2mE) Sol. Positive zero error = 0.2 mm
+Official Ans. by NTA (2 Main scale reading = 8.5 cm
+feral AMS. DY (2) Vernier scale reading = 6 x 0.01 = 0.06 cm
+h Final reading = 8.5 + 0.06 — 0.02 = 8.54 cm
+Sol. = lomE 8.  AnAC current is given by =I, sinwt + I, cosat.
+A hot wire ammeter will give a reading :
+he 2 2 2 2
+A, == Tr -l, I+]
+1) ,J-——= 2) 4|/-—=
+E (1) 4 5 (2) y 5
+am 1f BEY” @) I +1, (4) +h
+i, ~ cl2m J2 2/2
+Official Ans. by NTA (2)
+6. Two identical metal wires of thermal | gg) j= I, sin wt + I, cos at
+conductivities K, and K, respectively are
+; : ° ; oy =P +L
+connected in series. The effective thermal =
+conductivity of the combination is : = “I fe
+2K, K, K,+K, vom V2 2
+(1) K, +K, (2) 2K, K, 9. A moder grand-prix racing car of mass m is
+travelling on a flat track in a circular arc of
+K 4K KK radius R with a speed v. If the coefficient of
+1 2 1 2
+3 4 tatic friction bet the t d the track
+(3) KK, (4) K, +K, Static riction eagecn e tyres and e rac
+is L., then the magnitude of negative lift F,
+Official Ans. by NTA (1) acting downwards on the car is :
+(Assume forces on the four tyres are identical
+i ! and g = acceleration due to gravity)
+Cd
+K, K, V
+Sol. 21
+K., a R
+l l 21 v2 v2
+Rer=pwatwreai=t®a m|——+ m|——-—
+eff" KA * KA ~ KA OM ™ aR? 2 "aR ©
+2K,K v v
+K,, =——"++ m| g—-—— —m| g+——
+“ K, +K, @) . a oe [ na
+Official Ans. by NTA (2)
+JEE Exam Solution www.esaral.com 2
+wSaral .
+e a ra JEE | NEET | Class 8 - 10 Download eSaral APP» ES
+5 Sol. B = unl = uy nl
+Sol. wN=—— B = 4n x 10-7 x 500 x 1000 x 5
+/ R B = 7 Tesla
+12. A mass M hangs on a massless rod of
+N= mv" _ F length / which rotates at a constant angular
+uR 7 mg + PL frequency. The mass M moves with steady
+speed in a circular path of constant radius.
+mv? Assume that the system is in steady circular
+FL= TR —mg motion with constant angular velocity w. The
+Me angular momentum of M about point A is Ly
+10. A car accelerates from rest at a constant rate a which lies in the positive z direction and the
+for some time after which it decelerates at a angular momentum of M about B is Lg. The
+constant rate B to come to rest. If the total time correct stalament for this system is :
+elapsed is t seconds, the total distance travelled
+@
+is : t
+B
+4aB 2 208 2
+() (a+) ) (a+) o\1
+aB oo ap i> i
+(3) S48)" (4) Fae) BAS QM
+2(a+) 4(a+8) ‘. :
+Official Ans. by NTA (3) oe
+Sol. Vo = at; and 0 = vo — Bty = Vo = By (1) La and Lg are both constant in magnitude
+{thet y and direction
+Io (2) Lg is constant in direction with varying
+Vo (-+5) =t Vol magnitude
+a 8 oN ; (3) Lg is constant, both in magnitude and
+time , ;
+*#—— t{——1 direction
+= Vy _ oBt (4) La is constant, both in magnitude and
+a+Bp direction
+Distance = area of v-t graph Official Ans. by NTA (4)
+1 1 apt opt Sol. We know, L=m(fxv)
+= 5% CX Vo = > * tx Qe B 2(a+ B) Now with respect to A, we always get direction
+11. A solenoid of 1000 turns per metre has a core of L along FVE Z-aXIs and also constant
+with relative permeability 500. Insulated magnitude as mvr. But with respect to B, we
+ar . . get constant magnitude but continuously
+windings of the solenoid carry an electric hanging directi
+current of 5A. The magnetic flux density changing direction. . oo,
+, 13. For what value of displacement the kinetic
+produced by the solenoid is : . :
+_. energy and potential energy of a simple
+(permeability of free space = 4x x 10-7 H/m) . cag:
+Lb at >) 2x 10-3 nT harmonic oscillation become equal ?
+(1) x (2) 2 x n (1)x =0 (2)x=+A
+a
+3) =T (4) 10-4nT __ A _A
+5 Gx=t 5 (x= 5
+Official Ans. by NTA (1) Official Ans. by NTA (3)
+JEE Exam Solution www.esaral.com 3
+NW .
+ec Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP» ES
+Sol. KE= PE 16. The output of the given combination gates
+1 1 represents :
+7 mo? (A2 — x2) = 3 mo x2
+A
+A2— x2 = x2 Y
+xae (1) XOR Gate (2) NAND Gate
+v2 (3) AND Gate (4) NOR Gate
+14. A Carnot's engine working between 400 K and Official Ans. by NTA (2)
+800 K has a work output of 1200 J per cycle. | go, By De Morgan's theorem, we have
+The amount of heat energy supplied to the
+engine from the source in each cycle is : ee = NAND
+(1) 3200 J (2) 1800 J - Y
+(3) 1600 J (4) 2400 J B P
+Official Ans. by NTA (4) 17. A boy is rolling a 0.5 kg ball on the frictionless
+Tt Q Q-W floor with the speed of 20 ms-!. The ball gets
+So. n= TQ = Q (" W = Qi = Q) deflected by an obstacle on the way. After
+1 1 1 y y
+400 Ww deflection it moves with 5% of its initial kinetic
+300. 0, energy. What is the speed of the ball now ?
+‘ (1) 19.0 ms-! (2) 4.47 ms"!
+W_,1L1 (3) 14.41 ms-! (4) 1.00 ms-!
+Q 2 2 Official Ans. by NTA (2)
+Q, = 2W = 2400 J Sol. Given, m = 0.5 kg and u = 20 m/s
+15. The thickness at the centre of a plano convex 1,
+lens is 3 mm and the diameter is 6 cm. If the Initial kinetic energy (k;) = mu
+speed of light in the material of the lens is
+2 x 108 ms-!. The focal length of the lens is 1
+i, =e 0.5 x 20 x 20 = 100 J
+(1) 0.30 cm (2) 15 cm oo. ;
+(3) 1.5 em (4) 30 cm After deflection it moves with 5% of k;
+Official Ans. by NTA (4) 5 5
+Sol. R2 =r? + (R —t)? B/N “ Ke= Tog * Ki = Jog * 100
+R2 =r? + R? + t? — 2Rt
+Neglecting t2, we get ty) = kp= 5 J
+2 Now, let the final speed be 'v' m/s, then :
+R= \
+ke=5= mv?
+1 1 1 u-l
+“ pro D F-3) = => v2 = 20
+R 2 Gx102)° =>v= /20 = 4.47 m/s
+f= u-l = atu) a a 18. Which level of the single ionized carbon has
+HD) 2x3x10° (3-1)
+9 the same energy as the ground state energy of
+hydrogen atom?
+9x10" (1) 1 (2) 6
+~ 6xl0°x1 * 7 (3) 4 (4) 8
+f=0.3 m = 30cm Official Ans. by NTA (2)
+JEE Exam Solution www.esaral.com 4
+wSaral es
+e a ra JEE | NEET | Class 8 - 10 Download eSaral APP» ES
+Sol. Energy of H-atom is E = — 13.6 Z?/n2 Sol. i= 10A, A =5 mm?’ = 5 x 10° m?
+for H-atom Z = | & for ground state, n = | and vy = 2 x 10° m/s
+We know, i = neAvd
+Vv . _ _ _ _
+>E=- 13.6 x= =- 13.6eV . 10=nx 1.6 x 10°79 x 5 x 10-6 x 2 x 10°
+! = n = 0.625 x 1028 = 625 x 1025
+Now for carbon atom (single ionised), Z = 6 SECTION-B
+r 1. For VHF signal broadcasting, __—s km? of
+E=— 13.6 nm! 13.6 (given) maximum service area will be covered by an
+3 HB on=6 antenna tower of height 30m, if the receiving
+19. Two ideal polyatomic gases at temperatures antenna is placed at ground. Let radius of the
+T, and T, are mixed so that there is no loss of earth be 6400 km. (Round off to the Nearest
+energy. If F, and F,, m, and m,, n, and n, be Integer) (Take 7 as 3.14)
+the degrees of freedom, masses, number of Official Ans. by NTA (1206)
+molecules of the first and second gas | Sol. d= /2Rh
+respectively, the temperature of mixture of A = nd2
+these two gases is : A = 72Rh
+n,T,+n,T, n, KT, +n, KT, 30
+(1) n, +n, (2) “aE +n,F, = 3.14 x 2 x 6400 x F505
+A = 1205.76 km?
+n, AT, +n, KT, 4 n, AT, +n, KT, A ~ 1206 km2
+(3) F+F, (4) n, +n,
+2. The angular speed of truck wheel is increased
+Official Ans. by NTA (2) from 900 rpm to 2460 rpm in 26 seconds. The
+Sol. Let the final temperature of the mixture be T. number of revolutions by the truck engine
+Since, there is no loss in energy. during this time is__ tt.
+AU =0 (Assuming the acceleration to be uniform).
+F BE Official Ans. by NTA (728)
+©, +0,
+Sol. We know, 9= t
+F B °
+2 2 Let number of revolutions be N
+3sT= Fn,RT, +En,RT, => Fa,T, +En,T, 900+ 2460 x26
+Fn,R+En,R Fn, +En, “ 2nN = 2n 60x2
+20. A current of 10A exists in a wire of N = 728
+. Dw .
+crosssectional area of 5 mm? with a drift 3. The equivalent resistance of series combination
+i -3 ms-l
+velocity of 2 x 10° ms~'. The number of free of two resistors is 's'. When they are connected
+electrons in each cubic meter of the wire is__. in parallel, the equivalent resistance is 'p’.
+6 25
+(1) 2 x 10 (2) 625 x 10 If s = np, then the minimum value fornis___.
+25 23
+(3) 2 x 10 (4) 1 x 10 (Round off to the Nearest Integer)
+Official Ans. by NTA (2) .
+Official Ans. by NTA (4)
+JEE Exam Solution www.esaral.com 5
+wSaral ;
+e a ra JEE | NEET | Class 8 - 10 Download eSaral APP S acd
+Sol. R,+R,=s ... (1) 2c IEA
+C= a0 _ AO
+RR, “4 3 3 d
+R, +R, =p ... (2) ; 3 3
+Cy = $8es{ 203) =2 (: A=lb=2x 7)
+R,R, = sp 2
+R,R, = np? 5. The radius in kilometer to which the present
+nRR radius of earth (R = 6400 km) to be compressed
+17*2
+R,+R,= that th locity is i d 10 ti
+1 2= (R, +R,) so that the escape velocity is increased 10 time
+is_
+(R,+R,) | . Official Ans. by NTA (64)
+RR, 2Gm
+Sol. V.=,/——_.... (1)
+for minimum value of n R
+/2Gm
+(2R) 10V, i Rt see (2)
+n= RT 4
+4. Four identical rectangular plates with length, - 10= jR
+R'
+3
+1 = 2 cm and breadth, b = —cm are arranged
+2 R 6400
+as shown in figure. The equivalent capacitance = R'=— =—=64km
+- 100 100
+between A and C is —”. The value of x is _ . . . . . .
+d 6. Consider two identical springs each of spring
+(Round off to the Nearest Integer) constant k and negligible mass compared to the
+mass M as shown. Fig.1 shows one of them and
+A B C D Fig.2 shows their series combination. The ratios
+of time period of oscillation of the two SHM is
+Ty =x , Where value of x is st
+T,
+(Round off to the Nearest Integer)
+d d d
+Official Ans. by NTA (2)
+T, T,
+Sol.
+=
+A BC D Fig.1 2
+C, B,D C, | M|
+a C ~
+Fig.2
+C, :
+Official Ans. by NTA (2)
+JEE Exam Solution www.esaral.com 6
+wSaral e
+ass 8 - ownload eSara | aan
+e ara JEE | NEET | Class 8 - 10 Download eSaral APP
+8. A parallel plate capacitor whose capacitance C
+Sol. T, = 2n \e is 14 pF is charged by a battery to a potential
+difference V = 12V between its plates. The
+M charging battery is now disconnected and a
+T, = 20 Vkpo porcelin plate with k = 7 is inserted between the
+plates, then the plate would oscillate back and
+forth between the plates with a constant
+Tig =
+T mechanical energy of _____sip’J;.
+(Assume no friction)
+>x=2
+. . Official Ans. by NTA (864)
+7. The following bodies,
+: : 1 1
+(1) a ring (Smaisc Sol. Up= 5x 14x 12x 12 pl Cs U= SCV’)
+(3) a solid cylinder (4) a solid sphere,
+of same mass 'm' and radius 'R' are allowed to = 1008 pJ
+roll down without slipping simultaneously from 1008
+the top of the inclined plane. The body which Us = 7 pJ = 144 pJ C2 Cn = kCo)
+will reach first at the bottom of the inclined :
+; Mechanical energy = AU
+planeis_ tx
+= 1008 — 144
+[Mark the body as per their respective = 864 pl
+numbering given in the question]
+9. Two blocks (m = 0.5 kg and M = 4.5 kg) are
+arranged on a horizontal frictionless table as
+LS shown in figure. The coefficient of static
+Ss 3
+ZO h friction between the two blocks is 7° Then the
+4 | maximum horizontal force that can be applied
+on the larger block so that the blocks move
+Official Ans. by NTA (4) together is N. (Round off to the Nearest
+Sol. Mg sinO R = (mk2 + mR2) @ Integer) [Take g as 9.8 ms~2]
+Rgsin0 _ gsind
+1+ R
+Official Ans. by NTA (21)
+2
+t=,/7 - (25 3
+a gsin® R Sol. anax = HE = 7 x 9.8
+for least time, k should be least & we know k F = (M4) any = 5 Am
+is least for solid sphere. — 21 Newton
+JEE Exam Solution www.esaral.com 7
+wSaral 3
+codalra JEE | NEET | Class 8 - 10 Download eSaral APP B
+10. If 2.5 x 10° N average force is exerted by a
+light wave on a non-reflecting surface of 30 cm?
+area during 40 minutes of time span, the energy
+flux of light just before it falls on the surface
+iss W/cm.
+(Round off to the Nearest Integer)
+(Assume complete absorption and normal
+incidence conditions are there)
+Official Ans. by NTA (25)
+Sol. F iA
+ol. =
+FC 2.5x10°x3x10°
+I= — = — ——— =25 Wiem?
+A 30
+JEE Exam Solution www.esaral.com 8
+

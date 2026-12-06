@@ -1,0 +1,482 @@
+\ a
+wSa fa | JEE | NEET | Class 8 - 10 Download eSaral APP DP EQ
+FINAL JEE—-MAIN EXAMINATION — JANUARY, 2019
+Held On Saturday 12th JANUARY, 2019
+TIME: 09 : 30 AM To 12: 30 PM
+1. Two light identical springs of spring constant | 2. A cylinder of radius R is surrounded by a
+k are attached horizontally at the two ends of cylindrical shell of inner radius R and outer
+a uniform horizontal rod AB of length ¢ and radius 2R. The thermal conductivity of the
+mass m. The rod is pivoted at its centre 'O' and material of the inner cylinder is K, and that of
+can rotate freely in horizontal plane. The other the outer cylinder is K,. Assuming no loss of
+ends of the two springs are fixed to rigid heat, the effective thermal conductivity of the
+supports as shown in figure. The rod is gently system for heat flowing along the length of the
+pushed through a small angle and released. The cylinder is:
+frequency of resulting oscillation is: K,+K,
+(1) K, + K, (2) ~~
+1) 1 [ok A 2
+2am , gy 2hut3Ka ay Bit3Ke
+1 [2k ; 4
+(2) <-4]— x Ans. (4)
+2am
+3» 2 fe i.
+(3) 2a Vm yi
+1 {3k (
+of Yi
+TYm KSA
+Ans. (1) Sol. \ LY ‘\
+= (3
+— >?
+Ld
+i YOQOO
+ig K = k,A, +K,A,
+“ A, + A,
+K,(nR*)+K, (32R’)
+5 - 4nR?
+OOH000-<5 _ K,+3K,
+Sol. Kx } ~ 4
+3. A travelling harmonic wave is represented by
+e the equation y (x, t) = 10-3 sin (50 t + 2x), where
+tT ~2Kx-, cos x and y are in meter and t is in seconds. Which
+of the following is a correct statement about the
+K¢? 9
+_, t= Ke 9=-ce wave? . .
+2 The wave is propagating along the
+5 (1) negative x-axis with speed 25ms-!
+Ke (2) The wave is propagating along the positive
+r-t fe _t 2 x-axis with speed 25 ms7!
+> 2mVT 274) Mer (3) The wave is propagating along the positive
+12 x-axis with speed 100 ms~!
+(4) The wave is propagating along the negative
+1 {6K . -
+= f=—,/— x-axis with speed 100 ms~!
+2a VM Ans. (1)
+JEE Exam Solution www.esaral.com 1
+N are
+wSa fa | JEE | NEET | Class 8 - 10 Download eSaral APP-_ BP EY
+Sol. y= a sin(wt + kx) (1) 10 V/m (2) 24 V/m
+=> wave is moving along —ve x-axis with speed (3) 30 V/m (4) 6 V/m
+Ans. (2)
+v=o =p v= = 25m/sec. 96
+Sol. Prefracted =——P,
+4. A straight rod of length L extends from x = a 100
+to x=L + a. The gravitational force is exerts on » %6 ;
+a point mass 'm' at x = 0, if the mass per unit = KA; “F090 A
+length of the rod is A + Bx2, is given by:
+96
+nA’ =—rA?
+(1) Gm] a( = 2) 7 e008
+a+L a
+1 4 = Ar=7° 2 x(30)'
+(2) Gm| a(t) at | 100 °3
+a a+L 2
+(3) Gm} A i +BL A & (30) —24
+at+tL a ‘VY 100
+1 1 6. The output of the given logic circuit is :
+(4) Gm] A . a) = aL |
+a a+L A
+Ans. (2)
+Y
+x=0 ay
+°
+Sol. m dF — _
+° (1) AB
+* (2) AB
+— 2 a
+dm= (A + Bx )dx (3) AB+AB
+GMdm —
+dF =—— (4) AB+AB
+xX
+Ans. (2)
+- F= [SM (a+ Bx’)ax A
+x A DB:
+A atL ar A+B=A+B
+— GM| -—+Bx |p { P-y =(A+B)A
+B >
+1 1 B
+_ om a(t-—1 at |
+aath y=(A+B)A
+5. A light wave is incident normally on a glass slab
+of refractive index 1.5. If 4% of light gets = A+AB
+reflected and the amplitude of the electric field __
+of the incident light is 30V/m, then the = A(AB)
+amplitude of the electric field for the wave
+propogating in the glass medium will be: = A(A+B)
+= A+AB = AB
+JEE Exam Solution www.esaral.com 2
+N a=
+wSa fa | JEE | NEET | Class 8 - 10 Download eSaral APP BP EY
+7. In the figure shown, after the switch 'S' is turned 2 Vn
+ele ele r x n
+from position 'A’ to position 'B', the energy
+dissipated in the circuit in terms of capacitance E lie 4s? er
+'C’ and total charge 'Q' is: 2 2
+A B cn
+| ts | 9, Two electric bulbs, rated at (25 W, 220 V) and
+(100 W, 220 V), are connected in series across
+J} J 4 a 220 V voltage source. If the 25 W and
+100 W bulbs draw powers P, and P,
+respectively, then:
+(1) 3Q (2) 3Q (3) 1Q (4) 5Q (1) Pl =9 W, P, = 16 W
+8 C 4C 8 C 8 C (2) P; = 4 W, P, = 16W
+(4) P, 16 W, P, = 9W
+1 .
+Sol. V,=CE’ Ans. (3)
+220
+Sol. R, 95
+Vy - (CE) 1CE?
+"2x4de 2 4 R= 220°
+_
+100
+AE = —CE?x> =2.CE? 220
+2 4 8 L=——
+: 5 a . R, +R,
+8. A particle of mass m moves in a circular orbit
+P,=iR
+1 1 1
+in a central potential field U(r) = > kt”. If Bohr's P,=i° (R,= 4W)
+quantization conditions are applied, radii of 7 220° . 220°
+possible orbitals and energy levels vary with 220° 220° 25
+quantum number n as: 25 * 100
+(1) 2. Ba 2) Va
+ioe Cc Ty o Cc T_
+r,«n-,&, © t, n,E, n _ 400 _ sew
+(3) E (4) t* Vn» E »
+Yr, <n, n cn th oe » Ea cn . to. . .
+" n 10. A satellite of mass M is in a circular orbit of
+Ans. (4) radius R about the centre of the earth. A
+F dV kr mv. meteorite of the same mass, falling towards the
+Sol. dr earth, collides with the satellite completely
+inelastically. The speeds of the satellite and the
+mvr = nh meteorite are the same, just before the collision.
+2n The subsequent motion of the combined body
+3 will be :
+ron
+JEE Exam Solution www.esaral.com 3
+wSa fa | JEE | NEET | Class 8 - 10 Download eSaral APP-_ BP EG
+(1) in a circular orbit of a different radius I f
+(2) in the same circular orbit of radius R Sol. Energy = ankt =3PV
+(3) in an elliptical orbit
+(4) such that it escapes to infinit f
+
+Ans. @) P y = 5 (3%10°)(2)
+
+Sol. mvi+mvj = fx 3x 10°
+_ omy! Considering gas is monoatomic i.e. f = 3
+
+E.=9x 10°J
+_ 1 [om Option-(4)
+Vv =—=x,|/—
+V2 R 14. <A 100 V carrier wave is made to vary between
+
+11. Let the moment of inertia of a hollow cylinder 160 V and 40 V by a modulating signal. What
+of length 30 cm (inner radius 10 cm and outer is the modulation index?
+radius 20 cm), about its axis be I. The radius (1) 0.6 (2) 0.5 (3) 0.3 (4) 0.4
+of a thin cylinder of the same mass such that | 49s- (1)
+its moment of inertia about its axis is also I, is: Sol. E, +E, = 160 w= Ey = 60
+(1) 12 em (2) 18 em (3) 16 cm (4) 14cm E, + 100 = 160 10 Pm
+
+Ans. (3) E,, = 60 ,
+
+12. A passenger train of length 60m travels ata | 15. The galvanometer deflection, when key K, is
+speed of 80 km/hr. Another freight train of closed but K, is open, equals 0, (see figure).
+length 120 m travels at a speed of 30 km/hr. On closing K, also and adjusting R, to 5Q, the
+The ratio of times taken by the passenger train 9
+to completely cross the freight train when : (i) deflection in galvanometer becomes 3" The
+they are moving in the same direction, and (ii)
+in the opposite directions is : resistance of the galvanometer is, then, given
+
+by [Neglect the internal resistance of battery]:
+35 25 3 EE
+OF OF @F @% ok
+
+Ans. (4) R=2200/— ?
+
+13. An ideal gas occupies a volume of 2m? at a
+pressure of 3 x 106 Pa. The energy of the gas
+is:
+
+(1) 3 x 102 (2) 108 J
+(3) 6 x 104 J (4) 9 x 1085 HF—~)
+
+Ans. (4)
+
+(1) 12Q 8 3=(2) 25Q (3) 5 (4) 220
+Ans. (4)
+JEE Exam Solution www.esaral.com 4
+wSa fa | JEE | NEET | Class 8 - 10 Download eSaral APP-_ BP EY
+. E AB = V, xt
+Sol. case I e 004R, =C® (i) BC = Vt
+Case II cos 60° _ AB
+BC
+1 V,xt
+i= eS x— > Po 2 Vt
+204 (R, +5) 5 .. (iL)
+5+R, v= Vv
+P 2
+5E Cé, 17. <A proton and an o-particle (with their masses
+> 225R, +1100 5 ..(ii) in the ratio of 1:4 and charges in the ratio of
+1:2) are accelerated from rest through a
+E potential difference V. If a uniform magnetic
+0uR °° (i) field (B) is set up perpendicular to their
+. velocities, the ratio of the radii r, : r, of the
+225R, +1100 5 circular paths described by them will be :
+=> “1100+5R,_ = ()y:J2 (2)1:2 @ 1:3 @1:V3
+Ans. (1)
+= 5500 + 25R, = 225R, + 1100 Sol. KE = qAV
+200R, = 4400
+R, = 220 oN 2mgAV
+Ans. — 4 oe
+16. A person standing on an open ground hears the
+sound of a jet aeroplane, coming from north at ro 2
+an angle 60° with ground level. But he finds q
+the aeroplane right vertically above his position.
+If vb is the speed of sound, speed of the plane RL
+is : r, V2
+20 18. A point source of light, S is placed at a
+(1) V3 (2) v distance L in front of the centre of plane mirror
+of width d which is hanging vertically on a wall.
+(3) v (4) v3 5 A man walks in front of the mirror along a line
+2 2 parallel to the mirror, at a distance 2L as shown
+Ans. (3) below. The distance over which the man can
+see the image of the light source in the mirror
+Sol. is:
+B Ve A
+Av)
+v I
+\ ca
+<_|—
+C <—>2L
+JEE Exam Solution www.esaral.com 5
+\ a
+wSa fa | JEE | NEET | Class 8 - 10 Download eSaral APP-_ BP EG
+(1) 3d (2) d
+) 2 ’
+(3) d (4) 2d 0,
+Ans. (1) vy iff
+Sol. ¢“
+t nM
+Sol. 3d
+ee S 2 Before colision After collision
+5 [-e------ t y
+“re [be >] tt,
+2 1
+4 v =,/2g¢(1-cos®, ) v, =/2g¢(1—cos®, )
+By momentum conservation
+3d m,/2g¢(1—cos®, ) = MV,, —m,/2gl(1—cos@
+19. The least count of the main scale of a screw
+gauge is 1 mm. The minimum number of = m/2g¢ { J1=cos8, + Ji=cos0, } = MV,,
+divisions on its circular scale required to
+measure 5um diameter of wire is : , Vin +,/2g¢(1-cos 0, )
+e = 1 = ——Ov—Rs—S—_
+(1) 50 (2) 100 and |2¢0(1—cos0,)
+(3) 200 (4) 500
+Ans. (3) 280 (.1-cos0, -,/1=c0s0, )=V,, (1)
+Sol. Least t Pitch
+ol. Least count = ——__—__.....—._....___
+Number of division on circular scale m. [2g0( lt —cos 0, + l\—cos 0, ) =MV,, (I)
+«10° Dividi
+5x10° =—— 1viding
+N
+N = 200 (/1-cos6, +/1-c0s0,)
+20. A simple pendulum, made of a string of length (/1-cos 8, —1—cos8, ) m
+1 and a bob of mass m, is released from a small
+angle 0. It strikes a block of mass M, kept on By componendo divided
+a horizontal surface at its lowest point of
+cays . 9
+oscillations, elastically. It bounces back and in| —
+» oo m-M_ ,1-cos®, sin(
+goes up to an angle 0,. Then M is given by : ——— _ = 2 = —
+m+M _ ./l—cos0, sin{
+m( ®,-9, m(0,+9, 2
+1) “316, +0, (2) “3 6,-6,
+_, ML 8-8, yg 80%
+(Bee) mo Gee] m 0, +9, 0, +9,
+3 BA 4 a LA
+(3) (6, -8, (4) 10, +8,
+Ans. (3)
+JEE Exam Solution www.esaral.com 6
+\ pom
+wSa fa | JEE | NEET | Class 8 - 10 Download eSaral APP-_ BP EY
+21. What is th iti d nat fi (1) 6A (2) T9A
+. and nature of image
+at is the posi ion | u of i g (3) 5.5A (4) 3A
+formed by lens combination shown in figure?
+Ans. (1)
+(f, fy are focal lengths) ; . .
+Sol. Ideal inductor will behave like zero
+> em —+! resistance long time after switch is closed
+A B
+[) L R
+20cm _ i f= +45 i f=-5
+< > hi cm tL cm 1-26 _ 2x15_ 4,
+1) 70 fi int B at left; virtual x °
+() cm irom P oint at © ee rua 23. Determine the electric dipole moment of the
+(2) 40 cm from point B at right; real .
+system of three charges, placed on the vertices
+(3) — cm from point B at right , real of an equilateral triangle, as shown in the
+3 figure:
+(4) 70 cm from point B at right, real
+Ans. (4)
+Sol. For first lens yy a ,
+Joi it +g ___, 5
+V -20 5 OO
+itj j-i
+1) @Q4)—= 2) V3ql—
+y 20 (1) (44) 2 (2) q 2
+3
+For second lens (3) -V3q 2} (4) 2q¢j
+Ans. (3)
+ya 282i
+3 3
+y
+A oat
+v 4-5
+3 “44
+V = 70cm Sol. Py P,
+22. In the figure shown, a circuit contains two x
+identical resistors with resistance R = 5Q and + q +q
+an inductance with L = 2mH. An ideal battery
+of 15 V is connected in the circuit. What will |P,|=q(d)
+1
+be the current through the battery long after the IP,| = qd
+switch is closed? |Resultant| =2 P cos30°
+s v3
+| 2 qd 5 = /3qd
+R
+15 V
+R
+JEE Exam Solution www.esaral.com 7
+\ on
+wSa fa | JEE | NEET | Class 8 - 10 Download eSaral APP-_ BP EG
+os > Jy
+24. The position vector of the centre of mass + om 5 i
+of an symmetric uniform bar of negligible area iy
+of cross-section as shown in figure is : L P 3 Q
+: M x
+’
+(1) 40 A, perpendicular into the page
+L
+(2) 40 A, perpendicular out of the page
+L 2L 3L
+(3) 20 A, perpendicular out of the page
+> 13... ~ . .
+(1) tr om = 18 +OLy (4) 20 A, perpendicular into the page
+7 Ans. (4)
+(2) rem=—L s43Ly Sol. Magnetic field at ‘O’ will be done to ‘PS’ and
+(3) rom=2L gitiy i.e. B, = Bys + Boy > Both inwards
+8 8 Let current in each wire = i
+> 5. 13, Hol | Hol
+4) rem=—Lx+—L . B = 70448
+ae 8° 8 °- 4nd 4nd
+Ans. (1) Moi = 2x10? xi
+or 10¢= | =—_
+2nd 4x10
+2m (LL) _——.
+26. Ina meter bridge, the wire of length 1 m has
+Sol. m2. | a non-uniform cross-section such that, the
+{SL
+( 2°? 0 variation dR of its resistance R with length
+2L m 3L de
+5mL _ GR 1 .
+2mL + 2mL + ——— 18 aw Ve: Two equal resistances are
+X= 2 13) dé L
+4m 8 connected as shown in the figure. The
+L galvanometer has zero deflection when the
+2mxL+mx{ © }+mx0 SL jockey is at point P. What is the length AP?
+Yo = SO
+™ 4m 8
+25. As shown in the figure, two infinitely long, |
+identical wires are bent by 90° and placed in R! R'
+such a way that the segments LP and QM are |
+along the x-axis, while segments PS and QN
+are parallel to the y-axis. If OP = OQ = 4cm, ©)
+and the magnitude of the magnetic field at O 5
+is 10 T, and the two wires carry equal currents A B
+(see figure), the magnitude of the current in e— |—«— | -— | ——
+each wire and the direction of the magnetic field
+at O will be (tg = 4a x 10-7 NA-?) : (1) 0.25 m (2) 0.3m
+(3) 0.35 m (4) 0.2 m
+Ans. (1)
+JEE Exam Solution www.esaral.com 8
+\ a
+wSa fa | JEE | NEET | Class 8 - 10 Download eSaral APP-_ BP EG
+dé 28. An ideal battery of 4 V and resistance R are
+Sol. For the given wire : dR = C7, where C = . Lo, . .
+Ve connected in series in the primary circuit of a
+constant potentiometer of length 1 m and resistance 5Q.
+Let resistance of part AP is R, and PB is R, The value of R, to give a potential difference
+R' R of 5 mV across 10 cm of potentiometer wire,
+o RR. or R, = R, By balanced is :
+2 (1) 490 Q (2) 480 Q
+WSB concept. (3) 395 Q (4) 495 Q
+dé Ans. (3)
+dR =c |=
+Now f I
+4v R
+f
+Rp =C fede = C2.)
+0 i i
+Sol. 5Q
+| i
+-1/2 m
+R= foe C229)
+f Let current flowing in the wire is i.
+Putting R; = R, 4
+C20 =C 2-2/7) = i=(qos)a
+2/¢ =1 If resistance of 10 m length of wire is x
+1 0.1
+Ve=5 then x =0.5Q=5 x 7-O
+1 “ AV =P. d. on wire = i. x
+Le. = 7m => 0.25m
+4 3. (hos
+27. For the given cyclic process CAB as shown for ro = R+5)—
+a gas, the work done is : 4
+a —— = 102 R+5=4000
+‘bok A R+5 or R+
+5 “ R=395 QO
+4 29. <A particle A of mass 'm' and charge 'q' is
+p(Pa) 3 accelerated by a potential difference of 50 V.
+2 Another particle B of mass '4 m' and charge ‘q'
+1 B is accelerated by a potential difference of 2500
+123 4 % 3 V. The ratio of de-Broglie wavelengths Aa is
+V(m’) Mp
+1) 1 2
+3) 10 1 a) 305 close to :
+(1) 10.00 (2) 14.14 (3) 4.47 = (4) 0.07
+Ans. (3) Ans. (2)
+Sol. Since P-V indicator diagram is given, so work Sol. K.E. acquired by charge = K = qV
+done by gas is area under the cyclic diagram.
+1 hob
+.. AW = Work done by gas = aX 4x5I A= p V2mK  ./2mqV
+=10J
+Xx  ¥2Mpdz Vp 4m.q.2500
+“dg 4f/2m,qy Va m.q.50
+= 2 x 7.07 = 14.14
+JEE Exam Solution www.esaral.com 9
+N ——
+wSa fa | JEE | NEET | Class 8 - 10 Download eSaral APP B acd
+30. There is a uniform spherically symmetric | Sol. At any instant 't'
+surface charge density at a distance Ry from the Total energy of charge distribution is constant
+origin. The charge distribution is initially at rest 5 5
+. 1 2, KQ KQ
+and starts expanding because of mutual i.e. amy +R Ot SR
+repulsion. The figure that represents best the °
+speed V(R(t)) of the distribution as a function 5 5
+a ; ; 1 2 KQ  KQ
+of its instantaneous radius R (t) is : . =mV =—-—
+“2 2R, 2R
+Vv(R(D) Vv(R()
+Vi 2
+— ye [2K@ (1
+- m 2 \Ry R
+(1) (2)
+R, Rt) R, RO Kx 1 | c f1 1
+. Vea }|ap 7p] “lp op
+V(R(t)) V(R(t)) m (Ry R Ryo R
+Also the slope of v-s curve will go on
+decreasing
+(3) (4) .. Graph is correctly shown by option(1)
+RB RG) Ry RO)
+Ans. (1)
+JEE Exam Solution www.esaral.com 10
+

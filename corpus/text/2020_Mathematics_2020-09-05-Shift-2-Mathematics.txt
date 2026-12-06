@@ -1,0 +1,416 @@
+’Saral
+~ ==,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP_ B
+FINAL JEE-MAIN EXAMINATION - SEPTEMBER, 2020
+Held On Saturday, 5 September 2020
+TIME : 3: 00 PM to 6 : 00 PM
+1. If the system of linear equations 3. If the sum of the first 20 terms of the series
+X+y+3z=0 \ 1 1 .
+x+3y+k’z=0 O08 gin, X F108 ys) X +108 4) X +... is 460, then
+3x +y + 3z=0 xX is equal to :
+has a non-zero solution (x, y, z) for some (1) 746/21 (2) 71/2
+2 2
+k € R, then x + () is equal to : (3) e (4)7
+(1) 9 Zz (2) -3 Official Ans. by NTA (4)
+. Sol. 460 = 1 ((24+34+44....+ 20421
+(3) -9 (4) 3 ° oem * | ,
+Official Ans. by NTA (2) W122
+Sol. x+y +3z=0 ei) = 460 = log, x -|— 71
+x + 3y +k2z=0 wee (il)
+3x + y + 3z=0 (iii) => 460 = 230 - log>x
+=> logyxx =2>x = 49
+1 1 3
+1 3 KR _ 0 é x (glint alls _1)
+= 4. io
+3 1 3 sO AL ex? tx* A
+>94+34 3k?-27-k?-3=0 f .
+= Meo (1) does not exist. (2) is equal to Je.
+(i) - Gu) > -2x =O > x =0 (3) is equal to 0. (4) is equal to 1.
+Now from @) = y + 3z = 0 Official Ans. by NTA (4)
+= y = 3 ( (Viex? act —1)/x _1)
+Z Sol. ——_ ——
+y moo Lx? +x" -1
+xXx+7=-3
+Zz
+2. Ifa and B are the roots of the equation, == Tim Vi+x" +x" =1 co from)
+Tx? — 3x — 2 = O, then the value of a x 0
+ta F_ is equal to : — (+x? +x*)-1
+l-a 1-8 im
+7 1 so x(Vvl¢x2 4x +1
+(Di Qa ys
+‘ xXU+ x"
+7 3 lim —————_ = 0)
+(3) 33 (4) 3 at (Vi+x2 +x +1)
+Official Ans. by NTA (1) _
+Sol. 7x? - 3x-2=0 ( [shasta
+So lim : =t _ from)
+3 —2 ——_—> —- ,
+a+ Par op = — seal l+x°+x*-1 0
+a, BL a+P-aB(a +B) diets
+l-a” 1-p° 1-o? —B° + 0°B° lim -1 =i
+3273 aera
+—ifensy oad
+_ 7 G3) _ = a
+1-(a+B) +20B+07p? ‘16
+. 1
+JEE Exam Solution www.esaral.com
+’Saral
+&,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss
+5. If the sum of the second, third and fourth terms
+ah ‘ : Ey cued
+of a positive term G.P. is 3 and the sum of its ¢ ‘The derivative of tan-! [ 1+x 1) @ith
+sixth, seventh and eighth terms is 243, then the x
+sum of the first 50 terms of this G.P. is :
+2 1 respect to tan”! [zelicw’ x) at x Yj
+- = — is:
+a) 6") (2) —G"-1) P 12x" 2
+13 26
+1 1 3 3
+(3) Ge"-D (4) 58° nr) 79
+Official Ans. by NTA (2) 54/3 2/3
+Sol. Let first term = a > 0 (3) 5 (4) 3
+Common tiie = 2 > 2 Official Ans. by NTA (2)
+ar + ar? + ar? = 3 eves)
+ars + ar® + ar? = 243 ...(ii) Ba Tete ee
+; = tan-! | ————_
+r(ar + ar? + ar?) = 243 F © an x
+M3) = 243 >r=3asr>0 Put x = tan 0 > 0 = tan! x
+from (1)
+3a + 9a + 27a =3 a. (=e)
+tan 0
+I
+as 13 e._ (22s) 9
+= fae sing) = 2
+a(r’ -1) 1 rr
+Sso = c-j ™ 26° 7) f= tan’! x df .
+= 2 => an = 21 +x?) wa (A)
+30
+|i
+6. The value of [ata is : God l— of
+Let g = tan"! | ——_,.—
+; 1-2x
+(1) 215 i (2) -215
+) 25 i (4) 65 Put x = sin 0 > 0 = sin! x
+Official Ans. by NTA (3) (228 eee? |
+= tan-! | —————
+B 30 x0 a 1—2sin’ 0
+-l+i 2
+Sol. ee -(72} g = tan”! (tan 20) = 20
+fi _
+: g=2sin! x
+__ Po we 2
+(a) ax Vine
+7304 df or V1=x?
+_ - dg ~ 2(1+x’) 2
+(1+i? -2i)
+7 wet (GZ), -2
+=—__ 2 MOB 10
+2 5 i 4
+= —215]
+. 2
+JEE Exam Solution www.esaral.com
+’Saral
+~,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss
+8. The area (in sq. units) of the region | Sol. Let chord
+A={(x, y)i (x— 1) [x] <y < 2Vx,0<x <2}, AB =r
+where [t] denotes the greatest integer function, ‘: AAOM is right angled triangle
+is:
+rv3
+8 1 8 “, OM= ry3 = perpendicular distance of line
+a) 3v2-5 @) 5v2-1 °
+AB from (0,0)
+4 1 4
+(3) -v2-> (4) V2 +1 v3 _ |3
+3 2 3 eee es LA B
+2 |S
+Official Ans. by NTA (1)
+A
+-)blsy< 2
+Sol. (x - 1) [x] Sy $2\x. [0<x<2 pa = 2x-y+3=0
+Draw y = >ye=4 ‘
+Y= 2x F se 10. If x = 1 is a critical point of the function
+— 2. _ — bd :
+0 ,0<x<1 f(x) = (3x2 + ax — 2 — a) e*, then:
+y=(«- 1) kk] = (x-1,1<x<2 .. 2.
+(1) x = 1 isa local minima and x =—7= is a local
+2 5 KS 3
+maxima of f.
+. 2,
+y= anlx (2) x = 1 is a local maxima and x = -3 is a local
+(2, 2)
+minima of f.
+(2, 1)
+va 2 a
+0 i 7 (3) x = 1 andx = =3 are local minima of f.
+2 :
+(4) x = 1 and x = -3 are local maxima of f.
+Official Ans. by NTA (1)
+2 = 2 — 2 x
+AK [ove dx li Sol. f(x) = (3x2 + ax — 2 —a)e
+. 2 f(x) = (3x2 + ax — 2 — a)ex + e* (6x + a)
+= eX(3x2 + x(6 + a) — 2)
+x? 7 1 sv2_1 f(x) =Oatx=1
+A=2'G672)|, 2. 3. 2 >3+6+a)-2=0
+9. If the length of the chord of the circle, tard 5
+x2 + y? =r? (r > 0) along the line, y — 2x = 3 BS) eRe — i By
+is r, then r2 is equal to : = & (x — 1) 3x + 2)
+9 2 ay =
+(1) 5 (2) 5 —2/3 1
+x = | is point of local minima
+24
+(3) 12 A= 2. we
+5 X= 3 is point of local maxima
+Official Ans. by NTA (2)
+; 3
+JEE Exam Solution www.esaral.com
+’Saral
+&,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss
+11. Ifthe mean and the standard deviation of the
+data 3, 5, 7, a, b are 5 and 2 respectively, then % y a
+a and b are the roots of the equation : y-x 0 b-a
+(1) 2x2 — 20x + 19 =0 z-x 0 c-a
+(2) x2- 10x + 19=0 _ b
+(3) x2- 10x + 18 =0 ae ee oan
+(4) x2 — 20x + 18 = 0 Oe at er ]
+Official Ans. by NTA (2) = ce —b) e- °° (a—b) @—c) +b ~a)
+Sol. Mean = 5 = yb — aps vie — bp
+0
+34+5+7+a+b 13. If ___—O ie A BO Cc
+—— >. ==d Fema doawe 0B. [BO + C,
+at+b=10 we (A) B(@)
+where C is a constant of integration, then 5
+5
+>; -xY can be :
+S.d.=2 => (/£-—_—_- = 2
+5 2sin0+1 2sin0+1
+C) Sine +3) (2) “in043
+(3-5)? + (5-5)? + (7-5)? + (a-5)? + (b-5)? = 20 SINUr
+>4+04+4+(a-5)+(b—-5)? = 20 s+ 3 seicintae]
+a2 + b? — 10(a + b) + 50 = 12 pay Te +B) pp, See
+(a + b)? — 2ab — 100 + 50 = 12 esng+ | ain G+ 3
+ab = 19 wii) Official Ans. by NTA (4)
+Equation is x? — 10x + 19 =0
+12. Ifa+x=b+y=c+z+1, where a, b,c, x, | Sol, —
+y, Z are non-zero distinct real numbers, then 5+ 7sin8—2cos’ @
+ee irre
+y bty y+} is equal to : 3+7sinO0+2sin°@ — |cosOd0 = dt
+Zz ct+y zt+ec
+dt dt
+(1) 0 (2) y(a - b) lo = Gem
+207 +7t4+3 (2t+1(t+3)
+(3) y (b - a) (4) y(a - c)
+Official Ans. by NTA (2) hall ;
+Sok at+x=b+y=c+z+1 - tf 5-4 ee
+x aty x+a
+1, j2t+1
+b+ +b = ~/n|-—+
+y y ¥ C=» &= &, = tnt.
+Z c+y z+c
+_ bins
+xX aty a 5 | sin0+3
+y bry b Cy > Cy - C3 .
+Zz cty ¢ Aw 2 d BQ) = 2sin8+1
+~ 5 ~ “sind +3
+x ya
+y y b) R,>R,-R,R, OR -R,
+zye
+; 4
+JEE Exam Solution www.esaral.com
+’Saral
+&,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss
+14. If the line y = mx +c is a common tangent to | 16. If for some a ¢€ R, the lines
+x oy _ _
+the hyperbola oh and the circle L,: <i - and
+x? + y? = 36, then which one of the following
+: RAD +1 zl
+is true? L,: — ae are coplanar, then the
+(1) 5m = 4 (2) 4c2 = 369 a 5-a 1
+(3) c2 = 369 (4) 8m +5=0 line L, passes through the point :
+Official Ans. by NTA (2) (1) (-2, 10, 2) (2) (10, 2, 2)
+Sol. y = mx +c is tangent to (3) (10, —2, —2) (4) (2, -10, —2)
+fl 2 Official Ans. by NTA (4)
+* HY 2] and x2 + y? = 36
+100 64 Gil, Tne x+l1  y-2 z-l
+c? = 100 m? — 64 | c2 = 36 (1 + m2) me ee
+=> 100 m2 — 64 = 36 + 36m?
+L x+2 yt+l z+1
+2 — rr — ee — rs
+m2? = a >m= 2 * ed ,
+Point A(-1, 2, 1) B(-2, -1, -1)
+( | 36x 164 .* L, and L, are coplanar
+c2 = 36| 1+—— ] = ——~—
+64 64
+4c? = 369 7 &
+a . , a 5-a 1/=0
+15. There are 3 sections in a question paper and >
+; ; 5 ; 1 3 2
+each section contains 5 questions. A candidate
+has to answer a total of 5 questions, choosing e ood
+at least one question from each section. Then
+the number of ways, in which the candidate can Le x+2  ytl z+l
+choose the questions, is : 2-4" 9 ~~ |
+(1) 1500 (2) 2255 Check options (2, —10, —2) lies on L,
+(3) 3000 (4) 2250
+SAIN i By Ae. 17. Let y = y(x) be the solution of the differential
+Sol. A B Cc
+; dy '
+equation cosx 7 + 2y sin x = sin 2x,
+1 2 2
+Tt
+2 1 2 xe (0. 2). If y(n/3) = 0, then y(n/4) is equal
+2
+2 2 1
+1 1 3 to:
+1 3 1 1
+3 1 1 (I) «22 (2) ie 1
+Total number of selection
+= (5C, 5C, 5C)-3 + (5C, SC, 5C3)3 G) 2- /2 @2+ J2
+=5-10-10-3+5-5-10-3 Official Ans. by NTA (1)
+= 2250
+; 5
+JEE Exam Solution www.esaral.com
+’Saral
+~,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss kad
+dy 19. The statement (p >(q—p))>(p—>(pvq))
+Sol. cos x —— + 2y sin x = sin 2x
+dx is:
+dy 2sinx (1) a contradiction
+dc woex 2 sin x (2) equivalent to (pAq)v (~q)
+(3) a tautology
+LF. = olecex™ (4) equivalent to (pv q) A(~ p)
+= e2insec x = gec2 x Official Ans. by NTA (3)
+: 2 Sol.
+y+ sec? x = [2sinx-sec” xdx
+oe EXER ee CS
+q—Pp Pvq
+y sec? x = 2 secx +c (1p) Pvd |(p>(pvq))
+T
+Mac, 9 <8
+T
+= D=2 see | +C>C=4
+2 Tt . 7
+20. If L= sin? 16) 7 sin? 8 and
+T
+Put x = — _ 2 {%) — sine (2) .
+4 M = cos 16 sin’ | 3} then :
+y-2= 2/2 -4
+M= =s + Leo3™
+y= 2-2 (1) 2/2 2 8
+18. Which of the following points lies on the (2) L= 1 —doos™
+4/2 4° 8
+tangent to the curve x4eY + 2,/y+1 = 3 at the
+point (1, 0) ? (3) M= 1 tdcos t
+(1) @, 2) (2) (2, 6) 42 4° 8
+(3) (-2, 4) (4) (2, 6) y 3
+Official Ans. by NTA (2) (4) ee Seg
+2/2 2 8
+Sol. xteY + 2fy+1 =3
+Official Ans. by NTA (1)
+d.w.r. to x
+ay ™ .» {| 1
+2y' Sol. L = sin? (=) — sin? ()
+4 ' 34 275 — =
+xt ey y' + e¥ 4x3 + 2Jytl =0
+at P(1, 0) (: sin? 0 = ‘20820
+Ypt4typ=0 °
+= Yp=~2 . 1—cos(1/8) 1—cos(m/ 4)
+Tangent at P(1, 0) is >L= 7 SL D>
+y-0=-2 (x -1)
+2x+y=2
+(2, 6) lies on it
+; 6
+JEE Exam Solution www.esaral.com
+’Saral
+&,
+e a fa JEE | NEET | Clas 8 - 10 Download eSaral APP_ B
+Sol. C= {f:A—B]2 ¢€ f(A) and f is not one-one}
+Lat cos{=]-cos( =) Case-I: If f(x) = 2 Vx © A then number
+2 4 8 of function = 1
+1 1 x Case-II : If f(x) = 2 for exactly two elements
+L=7 7, - =z cos g then total number of many-one
+a2 ~ 2 & function = 3C, 3C, = 9
+an a Case-III : If f(x) = 2 for exactly one element
+M = cos? (=) — sin? (Z) then total number of many-one
+functions = 3C, 3C, = 9
+‘ef 1+cos(m/8) _ 1—cos(1/ 4) Total = 19
+~ 2 2 23. The coefficient of x+ in the expansion of
+(1 +x + x? + x3)® in powers of x, is___.
+! ™ l Official Ans. by NTA
+os = — . by (120.00)
+M 5 cos (2) + 2/2 .
+Sok (+x4+x?24+x3f= e
+21. Ina bombing attack, there is 50% chance that ( ) (d+x(+x ))
+a bomb will hit the target. At least two = (1 + x)® (1 + x76
+independent hits are required to destroy the 6 6
+ws 6 Tr 6 2t
+target completely. Then the minimum number = » C,x > Cx
+of bombs, that must be dropped to ensure that ” -
+there is at least 99% chance of completely 6 6
+; . _ °C 8c atet
+destroying the target, is___ = 2, 2 Mt
+T= t=
+Official Ans. by NTA (11.00)
+For coefficient of xt > r+ 2t = 4
+1
+Sol. PH) =>
+°
+pat 0] 2 |
+=)
+Let total 'n' bomb are required to destroy the | 4] 0)
+target
+Coefficient of x4
+1 = nC (5) _ nC (5) > 29 = Cy 6C, + 6C, 6C, + ®Cy 6Cy
+ng a: 100 = 120
+24. If the lines xX + y = a and x — y = b touch the
+1— A ne > ae curve y = x? — 3x + 2 at the points where the
+2" 2° 100 a
+curve intersects the x-axis, then — is equal
+oo nel b
+100 — 2" —
+Official Ans. by NTA (0.50)
+Now check for value of n Sol y =x2-3x+2
+At x-axis y= 0 = x2-3x +2
+22. Let A = {a, b, c} and B = {1, 2, 3, 4}. 2S 1
+Then the number of elements in the set dy
+C = {f:A > B]2 € f(A) and fis not one-one} me EF
+area A(1, 0) BQ, 0)
+Official Ans. by NTA (19.00)
+. 7
+JEE Exam Solution www.esaral.com
+’Saral
+s —
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss
+savt om ($0)
+(2 x= emi dx /,2
+dy ; ;
+#x+y=a> x =-1 So AC, 0) lies on it
+>1+0=a>
+dy ; ;
+#x-y=b> = So B(2, 0) lies on it
+2-0=b>
+= = 0.50
+5 =o
+25. Let the vectors 4, b, é be such that [a] =2, lol = 4
+and |é|=4. If the projection of 5 on a is equal
+to the projection of € on 4 and ph is
+perpendicular to ¢, then the value of la+b-<
+is_
+Official Ans. by NTA (6.00)
+Sol. Projection of § on q = projection of @ on q
+bea C-G ™..
+>-— = 7 => »b-a=C-a
+lal lal
+‘: § is perpendicular to € > b-¢=0
+Let |4+b-Glek
+Square both sides
+= +b +0 +24-b-24-¢-2b-
+k2 = 4? +b? +e? = 36
+k=6= |a+b-¢l
+; 8
+JEE Exam Solution www.esaral.com
+

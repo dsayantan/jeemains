@@ -1,0 +1,203 @@
+wS alfa JEE | NEET | Class 8 - 10 Download eSaral App > EY
+JEE-Main-31-01-2024 (Memory Based)
+[MORNING SHIFT]
+Physics
+Question: Find the energy released in kilowatt-hour if 4 gram of mass converts to energy.
+Given speed of light is
+C=3 x 10° m/s
+Options:
+(a) 10° Kwh
+(b) 10’ Kwh
+(c) 108 Kwh
+(d) 10? Kwh
+Answer: (c)
+Question: Find the value of m if the 10 kg block accelerates at 2 m/s* down the plane when
+coefficient of friction is 4 at all the surfaces
+C2
+2
+ps 6 rs
+()
+Fixed Plane
+Options:
+(a) 4.5 kg
+(b) 3.5 kg
+(c) 2.5 kg
+(d) 1.5 kg
+Answer: (a)
+Question: A particle ‘P’ is released from a fixed height “H’ from the ground if falls on an
+incline at its top point. After striking the plane its velocity becomes horizontal. Find the ratio
+H/h so that total time of flight becomes maximum
+P
+1
+|
+4 " =
+HL
+Options:
+JEE (Main)-2024 : Shift-1 (31-01-2024) www.esaral.com 1
+\ —
+wS alfa JEE | NEET | Class 8 - 10 Download eSaral App > EY
+(a) 4
+(b) 6
+(c) 2
+(d) 8
+Answer: (c)
+Question: A uniform magnetic field Bo exists going inside the screen as shown. The two
+infinite parallel wires are joined to the semicircular wire of radius R as shown, and carry
+current I. Find the force on the wire if only the semicircular wire is present in the magnetic
+field region.
+‘
+I | =
+eA-~-| |
+» = 7 B.
+Options:
+(a) 2 IRBo
+(b) I RBo
+(c)4 1 RBo
+(d) 0
+Answer: (a)
+Question: A capacitor connected with a battery has a change Q. The charge increases to 2.5
+Q it a dielectric material with dielectric, constant ‘k’ is inserted. The value of ‘k’ is
+Options:
+(a) 0.4
+(b) 2.5
+(c) 1
+(d) 5
+Answer: (b)
+Question: In a region of space, the peak electric field due to electromagnetic wave is 50 N/C.
+Find the average energy density in this region.
+Options:
+(a) 1.1 x 10° J/m3
+(b) 2.1 x 10° J/m?
+(c) 5.5 x 10° J/m?
+(d) 2.2 x 10° J/m?
+Answer: (a)
+Question: Two charges ‘q’ and 3q are separated by a distance ‘r’ if ‘x’ is the distance from
+“q’ where the electric field is zero, find x
+Options:
+(a) 0.37r
+JEE (Main)-2024 : Shift-1 (31-01-2024) www.esaral.com 2
+2?
+(b) 0.73r
+(c) 1.7r 30-01-2024
+(d) 1.4r
+Answer: (a)
+Question: Light from two sources of intensities in ratio 1:9 and phase difference 60 degrees
+meet on the screen. Find the ratio of net intensity when they are coherent versus when they
+are not
+Options:
+(a) 8/5
+(b) 5/8
+(c) 13/10
+(d) 10/13
+Answer: (c)
+Question: Bulk modulus of rubber is 9 x 10° N/m?. To what depth a rubber ball is taken so
+that its volume decreases by 0.02 %. Density of water 10° kg/m?, g = 10 m/s”
+Options:
+(a)5m
+(b) 18m
+(c) 180m
+(d) 100
+Answer: (b)
+Question: Two equal resistances with temperature coefficients of resistances a1 and a2
+respectively are first joined in series and then joined in parallel. The equivalent temperature
+coefficients in the two cases will be
+Options:
+(a) a, +0,
+2
+(b) a,+a, ata,
+2° 2
+(-) 2a, +a,
+(d) a1 + O2, a1 + O2
+Answer: (b)
+Question: If t = ax” + Bx & v sphere velocity. Find Acceleration of particle
+Options:
+Answer: (2av*)
+Question: If the error in the length and cross sectional diameter of a wire is both 1%, then the
+error in the resistance will be:
+Options:
+(a) 2%
+(b) 3%
+(c) 4%
+(d) 5%
+Answer: (b)
+JEE (Main)-2024 : Shift-1 (31-01-2024) 3
+\ =
+WS ara | JEE | NEET | Class 8 - 10 Download eSaral App DB
+Question: What is the below logic gate circuit equivalent to
+g—_|»
+Options:
+(a) AND gate
+(b) OR gate
+(c) NAND gate
+(d) NOR gate
+Answer: (b)
+Question: A spherical ball is released from rest in a long cylinder filled with glycerine. The
+graph of its velocity vs time is
+Options:
+(a) t
+(b)
+(c) '
+| ne
+(d) t
+Answer: (a)
+Question: A Prism has a refractive index of 44 =cot > Find the minimum deviation if it is
+kept in air. A is angle of
+Prism
+Options:
+xz A
+a — —
+(a) 55
+JEE (Main)-2024 : Shift-1 (31-01-2024) www.esaral.com 4
+\ ——
+WwS alfa | JEE | NEET | Class 8 - 10 Download eSaral App > EY
+(b) 7-2A
+(c)a-A
+1
+d) —-A
+(d) 5
+Answer: (b)
+Question: Given two isobaric process compare the pressures ?
+V 2
+|Z
++
+Options:
+(a) Pl <P2
+(b) Pl >P2
+(c) Pl = P2
+(d) None of the above
+Answer: (b)
+Question: Four particles each of mass 'm' are placed at the four vertices of a square of side
+'a'. Find the net force on any one of the particle ?
+Options:
+Gm
+Answer: ——— (22 +1)
+2a
+Question: If the stopping potential for light of wavelength A is 8 Volts then find the threshold
+wavelength if the stopping potential becomes 2 Volts for a wavelength of 3A ?
+Options:
+(a) A
+(b) 2A
+(c) 3A
+(d) 9A
+Answer: (d)
+Question: An artillery of mass M; carries a shell of M2 mass. Initially both are at rest. If
+artillery fires the shell on smooth ground in the horizontal direction then the ratio of KE of
+artillery & shell will be
+Options:
+(a) Mi/M2
+(b) M2/Mi
+(c) Mi+M2/M2
+(d) Mi+M2/M,
+Answer: (b)
+Question: A block is performing SHM of amplitude A. When it is at 2A/3 from mean
+position, its velocity is tripled. Find the new amplitude of motion. A'= 3
+JEE (Main)-2024 : Shift-1 (31-01-2024) www.esaral.com 5
+wS alfa | JEE | NEET | Class 8 - 10 Download eSaral App
+Options:
+(a) 7
+(b) 6
+(c) 5
+(d) 3
+Answer: (a)
+JEE (Main)-2024 : Shift-1 (31-01-2024) www.esaral.com 6
+

@@ -1,0 +1,302 @@
+NU
+~e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral App DB
+SECTION -A 3. Consider the two statements :
+Multiple Choice Questions: This section contains 20 Statement-1 : A capillary tube is first dipped in hot
+multiple choice questions. Each question has 4 choices water and then dipped in cold water. The rise is higher
+(1), (2), (3) and (4), out of which ONLY ONE is correct. ‘
+in hot water.
+Ch th t :
+SESS MIS Ore cE ane ies Statement-2 : Capillary tube is first dipped in cold
+1. A body of man 100 kg travelled 10 m before coming , . eet fame
+. Ce . water and then dipped in hot water. The rise is higher
+to rest. If 1 = 0.4, work done against friction is (motion .
+is happening on horizontal surface, take g = 10 m/s?) in cold water.
+(1) 4500 J (2) 5000 J (1) Statement-1 is true and statement-2 is false
+(3) 4200 J (4) 4000 J (2) Statement-1 is false and statement-2 is true
+Answer (4) (3) Both statements are true
+Sol ve = (a = 119) (4) Both statements are false
+” 2a
+Answer (2)
+v=2xugs 56
+cos0
+v2=2x(4)x10x10 Sol. h =———_
+(4) og
+v= 80
+w, = Ak as TT, SY
+1 The correct answer is Option (2).
+=--~x100x80 . . .
+2 4. If a particle starting from rest having constant
+w, =—4000 acceleration covers distance S, in first (p — 1) seconds
+2. If an object is having same weight at same distance and S, in first p seconds, then determine time for
+above and below the surface of earth, find its distance which displacement is Ss ze 3,
+from surface of earth.
+2 _
+(1) & (2) (vs-1)8 (1) 2p*+1-2p
+R (2) 2p? +1+2p
+(3) (v8-1)> (4) (V5-1)R
+3) y(p-1)?-
+Answer (2) @) vip-"—P
+So, Mm _ GMm (R - x) (4) 2p
+‘ (R+ x)? R® Answer (1)
+3 = + 2 ne
+=e Rs (8+ eR) Sol. S; = 2a(p—1)?
+=> R= (R2- x (R+x) 2
+2 — Role
+=> x+Rx—-R2=0 Sy = 5p"
+. te -R+VR+4R?
+a 2 1 1.2
+S; +82 =5a[(p-1)? +p? ]=5at
+(v5 -1)
+x= R t = 2p? +1-2p
+JEE Mains Shift-1 Answer Key www.esaral.com 1
+NU
+eC Sa fa | JEE | NEET | Class 8 - 10 Download eSaral App DB
+5. de-Broglie wavelength of a proton and an electron is 8. A square loop of resistance 16 Q is connected with
+same. The ratio of kinetic energy of electron to that of battery of 9 V and internal resistance of 1 ©. In steady
+protons state, find energy stored in capacitor of capacity C = 4
+0 t ey 1SEe uF as shown (at steady state current divides
+(3) 1 (4) 933.5 symmetrically)
+1867
+Answer (2)
+Sol. x = i,
+Py Pe
+=> J2mk, = J2mk,
+k 9V 10
+2_™_
+-s k lie (1) 51.84 J
+6. If ratio of centripetal acceleration of two particles (2) 12.96 pJ
+moving on the same path is 3 : 4. Find the ratio of their (3) 25.92 wJ
+tangential velocities.
+9 (4) 103.68 J
+ee v3 Answer (3)
+(2) V3 :2 Sol. Equivalent circuit
+(3) V3:1 p 82
+(4) V2:1 i/2
+Answer (2)
+5 5 . i/2
+Sol. a mg set =(¥) f Q
+ro (a% )p Vo
+3 Vv. 7 v.
+—= wk > a = af 72 9V 1,.Q
+4 \vo Vo 9
+j=——=1.8A
+7. Acapacitor having capacitance of 100 iF is charged 4+1
+with a potential difference of 12 V is connected to an j
+inductor of inductance 10 mH. Find the maximum = ee A
+current through the inductor. 20
+(1) 2A (2) 16A
+20
+(3) 2.4A (4) 1.2A 20
+Answer (4) 20 20
+Sol. /= Qo. 40
+CV a (Ve— Va) = 0.9 x 6-0.9 x 2
+=~ =V, |=
+vLC L Vo= 3.6V
+-6
+=, pe U=ev? =144%3.6x3.6 wd
+101073 2 =
+=12A = 25.92 J
+JEE Mains Shift-1 Answer Key www.esaral.com 2
+NU
+~e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral App DB
+9. Agas undergoes a cyclic process ABCA as shown. 11. If electric current passing through a conductor varies
+Find the work done by the gas for A> B—> C. with time as / = fo + Bt, where lo = 20 A, B = 3 Ais,
+then find charge flow through conductor in first 10
+P(N/m’)
+sec.
+A (1) 400C (2) 500 C
+See (3) 200 (4) 350C
+Answer (4)
+300g §B 10
+i Sol.=> d= [lat = | (20+3¢)at
+: ' 0
+° ‘ ™ 10. ,(t2)-
+(1) 1800 J =(20t), 5] =350C
+0
+(2) 1200 J ; . .
+12. Consider a series of steps as shown. A ball is thrown
+(3) 3600 J from O. Find the minimum speed of directly jump to
+(4) 600 J i
+Answer (2)
+Sol. Work = Area
+1
+=> W==x600x4
+2
+= 1200 J bosm
+=
+10. If a biconvex lens of material of refractive index 1.5 05m
+has focal length 20 cmin air, then its focal length when (1) 5(V2 J f mis (2) 5/2 mis
+it is submerged in a medium of refractive index 1.6 is
+(1) 160 om (3) 5¥V2+1 m/s (4) 6VV3 +1 mis
+(2) 160 cm Answer (3)
+2
+(3) 1.6m Sol. y = xtano-— 2
+(a) 480m 2v~ cos* 0
+(2.5, 2.5) must lie on this
+Answer (1)
+1 2 => 1=tand- Ss
+Sol. — =(1 5-9(2) 2v* cos* 0
+20 R
+25
+=> ———_ = tano-1
+R= 20cm 2v* cos? 0
+r-(t2-1|(2| 5 y2-2° 1+tan?6
+LS Bs ~ 2 | tane-1
+we
+~ 16 20 = Vin = 5vV2 +1
+f’=—160 cm [ Happens when tano = /2 +1]
+JEE Mains Shift-1 Answer Key www.esaral.com 3
+NW
+~e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral App DB
+13. An electron is moving with speed of 1 m/s at distance _ 4x2x9x1 0712 9x 1973!
+of 1 m from a large sheet of charge with density we 1.6x10719
+o C/m?. Find maximum value of o such that electron
+hit the sheet after 1 sec. _ 8x81 x% 10724
+1.6
+f
++ PB pay
+~ = 4.05 x10°“* C/m
+; 14. In the voltage regulator circuit shown below, the
++ reverse breakdown voltage of zener diode is 3 V. Find
++ e the current through zener diode.
+> 1m
++ 1kQ
++
+i 10 " P Ko
+(mass of electron 9 x 10-31 kg, permittivity of free
+space ¢, = 9 x 10"? C?/Nm) (1) 7mA
+(1) 4.05 x 10-22 C/m? (2) 1.5 mA
+(2) 8.10 x 10-22 C/m2 (3) 5.5 mA
+(3) 4.05 x 1024 C/m2 (4) 10 mA
+(4) 2.02 x 10-2° C/m2 Answer (3)
+Answer (1) Sol. i 10-3
+battery = 7000 7 7mA
+Sol. For maximum value of o, initially, electron must
+i
+move away from plate. iia 2 ocd Bini
+2000
+iz = (7-—1.5) mA
+u
+— —>+ve =5.5 mA
+e
+15. Consider the circuit shown. Galvanometer resistance
+3 is 10 Q and current through galvanometer is 3 mA.
+ut+ at =3 Find the resistance of shunt.
+t=1 u=1m/s s=-1m 5
+el 1
+tet-Laxt? =-1
+(1) 10° Q
+=> a=4mls* (2) 7.5x 103.0
+gE _4 (3) 6.75 x 103.0
+m
+(4) 3.75 x 1030
+ae
+2e9m Answer (4)
+JEE Mains Shift-1 Answer Key www.esaral.com 4
+NU
+~e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral App DB
+Sol. Since G and S are in parallel y
+Sol.
+=> Vo=Vv,
+=> 3mAx10=8AxR,
+-x x
+16. A particle executing simple harmonic motion along (-5a, 0)
+x-axis, with amplitude A, about origin. If ratio of
+kinetic energy and total energy at x = : is
+8
+(1) 9 From Gauss law
+_ Wenclosed _ 5q
+(2 2 $= & 8
+8
+1 22. A stationary hydrogen atom de excites from first
+(3) 9 excited state to ground state. Find recoil speed of
+hydrogen atom up to nearest integral value. (mass
+(4) 1 of hydrogen atom = 1.8 x 10-2” kg)
+8 Answer (3)
+Answer (1) 1
+Sol. | AE |= (-126{1-7}) ev
+Sol. KE = 5 mo? (A2 — n?)
+|AE| = 10.2 ev
+TE= 5 mo2At
+vi h
+1 —_—o “7
+KE A? "9 8
+TE a2 1 9 Jy eee cg
+10.2
+We:
+h _663x10~*4 «10.2
+18. ea eee ee
+A 12400 x10
+19.
+ox Wheat
+20. : %
+SECTION -B
+‘ . ; . g, Aseior**
+Numerical Value Type Questions: This section
+contains 10 Numerical based questions. The answer to 6.63x10.2«10-34
+each question should be rounded-off to the nearest SS oe
+integer. 12400 x10
+21. A solid sphere of radius 4a with centre at origin. y ~ 2:63%10.2 | 493
+Two charge, —2q at (5a, 0) and 5q at (3a, 0) is 12400x1.8
+placed. Flux through sphere is a . Find x = 6.63 x102 = 3.02
+£9 124x1.8
+Answer (5) x 3m/s
+JEE Mains Shift-1 Answer Key www.esaral.com 5
+NU
+~e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral App DB
+23. In acontainer, 1 g of hydrogen and 1 g of oxygen . V3 V3
+are taken. Find the ratio of hydrogen pressure to 3. Aig g Zi g 2.
+1 3
+oxygen pressure. 1+— =
+ygen p 5 2
+Answer (16)
+g
+= > a=—=—
+Sol. PV= nRT V3
+=> Pen : ;
+26. Voltage and resistance for a resistor are measured
+=3. Rahn 32 _ 16 as V = 200 + 5 volts and R = 20 + 0.2 ©. The
+2
+percentage error in current pa Mag x. Find the
+24. In aconvex mirror having radius of curvature 30 cm R
+the height of image is half the object height. What value of 10x
+will be the object (in cm) distance? Answer (35)
+Answer (15) ——
+Sol. % =| —+—|x100
+Sol. f= 15 ae ( VR ).
+Vv 1
+Meseepe 5 =
+=| ——+— |«100
+uo 2 ES “30 )*
+—— =3.5
+2
+444 27. Potential energy function corresponding to a
+y e oF conservative force is given as
+3x? ;
+2 141 Esa) ey ee ERI eS at x =6is
+—+}—-=-
+-u u f
+pN. The value of p upto its nearest integral value is
+u=—f=-15cm
+Answer (20)
+25. A solid cylinder is placed gently over an incline
+plane of inclination 60°. The acceleration of cylinder | Sol, F, = =a
+dx
+when it start rolling without slipping is . where i ; oo,
+vx F =-3xi —5j-6k
+is coefficient of friction. (Take g = 10 m/s?)
+Answer (3) Flee =¥1 87 457467
+Sol. M
+<> = /324+25+36
+7 =
+mg sino l = 269
+mg cos0
+= 19.62 N
+we ma
+28.
+. _ gsino
+Since a= —— 29.
+1+ 5
+ms 30.
+JEE Mains Shift-1 Answer Key www.esaral.com 6
+

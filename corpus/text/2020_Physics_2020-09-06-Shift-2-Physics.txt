@@ -1,0 +1,482 @@
+’Saral
+“ a
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss
+FINAL JEE-MAIN EXAMINATION - SEPTEMBER, 2020
+Held On Sunday, 6 September 2020
+TIME : 3: 00 PM to 6 : 00 PM
+1. Two planets have masses M and 16 M and their . 14+64—4-16
+radii are a and 2a, respectively. The separation KE =GMm 8a
+between the centres of the planets is 10a. A body
+of mass m is fired from the surface of the larger 1 ow? -GMm 45
+planet towards the smaller planet along the line 2 8a
+joining their centres. For the body to be able to
+reach at the surface of smaller planet, the minimum V= jaca
+as , 8a
+firing speed needed is :
+a fee Vv 3 |5GM
+GM? M = 34
+(1) J — (2) 54{— oe
+ma 2 a
+2. Three rods of identical cross-section and
+GM GM lengths are made of three different materials of
+(3) 4 a (4) 2 7 thermal conductivity K,, K>, and K;,
+respectively. They are joined together at their
+Official Ans. by NTA (2) ends to make a long rod (see figure). One end
+of the long rod is maintained at 100°C and the
+other at O°C (see figure). If the joints of the rod
+P are at 70°C and 20°C in steady state and there
+Sol a is no loss of energy from the surface of the rod,
+o x Luar) the correct relationship between K,, K, and K,
+10a i is :
+K, K, K,
+GM _ aoe 100°C ANNE 00°C
+X a—x)”
+70°C 20°C
+1__*
+x (10a—x) => dx = 10a. —% (1) K, : Ky=2:3;K>:K,=2:5
+x = 2a (i) (2) Kk, < K,< K,
+COME (3) K,: K, =5:2;K,:K,;=3:5
+_GMm_ G(16M)m +KE (4) K, > K, > K,
+8a 2a Official Ans. by NTA (1)
+_, Sin, _ Sanja K, K, K,
+ot mt Sor, 100°C NXE °C
+70°C 20°C
+KE=GMm eee
+8a 2a 2a Ba . .
+Rods are identical have same length (/) and area
+of cross-section (A)
+JEE Exam Solution www.esaral.com 1
+’Saral
+~,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss
+Combination are in series, so heat current is Propagation is along —x-axis, B is along z-axis
+same for all Rods hence # must be along y-axis.
+(2) (2) (<2) So, option (2) is correct
+ae | ON we | ave = Heat current
+At Jag \ At Jae \ At Jep 4. Adouble convex lens has power P and same radii
+(100-70)K,A (70-20)K,A (20-0)K.A of curvature R of both the surfaces. The radius
+t — ? —s t ; of curvature of a surface of a plano-convex lens
+30K, = 50K, = 20K made of the same material with power 1.5 P is:
+1= Qi 3
+3K, = 2K, «) R or
+Le Te é
+K, 3
+GB) > Os
+Ki 29-5
+K, 5 Official Ans. by NTA (4)
+3. Fora plane electromagnetic wave, the magnetic
+field at a point x and time t is R
+B(x,t) = [1.2107 sin(0.5x10°x +1.5x10"t)k |T
+The instantaneous electric field @ corresponding | Sol.
+to B is : (speed of light c = 3 x 108 ms“)
+r : 3 ay _Y
+(1) EG,t)= [ 36sin(0.5 x10°x +1.5x10 tk |—
+m R,=R,=R
+Power (P)
+(2) E(x,t)= [ -36sin(0.5 x 10°x +1.5x10"t)j | Refractive index is assume (1,)
+m
+1 2
+P=—=(u,-b/ =—
+; NN ge {Z| (i)
+(3) E(x,t) =[36sin( x10°x + 0.5 «10!'t)j J
+m
+R'
+(4) E(x,t)=[36sin(L x10°x +1.5x 10!"t)j |=
+m
+Official Ans. by NTA (2)
+Sol. — and B are perpendicular for EM wave
+=3 x 108 x 1.2 x 107 P=t=,-0( 7] (ii)
+= 36
+Having same phase
+g Pp p= a p
+2
+JEE Exam Solution www.esaral.com 2
+’Saral
+&,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss
+1 3 2 dv Vv
+=D) — }=n=(u, -b} = —L=-4 _
+(he fz) He (he {z) dv. v, = Jv,dvy = J vay,
+a R'=> v, =v, +C
+5. A circuit to verify Ohm's law uses ammeter and vy —v? =constant
+voltmeter in series or parallel connected Onti 3
+correctly to the resistor. In the circuit : piton (3)
+(1) amumeter is always connected series and 3n5— (vi 4 v,i) x (wv, i 4 vj)
+voltmeter in parallel. : m
+(2) Both, ammeter and voltmeter mast be own
+connected in series. = (v,.k vk)
+(3) Both ammeter and voltmeter must be
+. k 5s
+connected in parallel. = (Vv? -v)=k
+(4) ammeter is always used in parallel and i:
+voltmeter is series. = Constant
+Official Ans. by NTA (1) 7. Consider the force F on a charge 'g' due to a
+Sol. Conceptual uniformly charged spherical shell of radius R
+: 5 carrying charge Q distributed uniformly over it.
+eye ba correct . Which one of the following statements is true for
+Ammeter :- In series connection, the ae F, if 'q' is placed at distance r from the centre of
+current flows through all the components. It aims the shell 2
+at measuring the curent flowing through the circuit
+and hence, it is connected in series. Pe 1 Qq
+Voltmeter :- A voltmeter measures voltage change (1) ** Ane, r forr>R
+between two points in a circuit, So we have to
+place the voltmeter in parallal with the circuit 1
+1 E50
+component. (2) Ane. 2 forr<R
+6. A particle moving in the xy plane experiences a °
+velocity dependent force F = k(v,i + v,j) , where 1 Qq
+oeep (vs dD (3) PeT ne for all r
+v, and v, are the x and y components of its velocity Mey, T
+y . If a Ls the acceleration of the particle, then
+which of the following statements is true for the (4) F= “4 forr <R
+particle ? WES
+(1) quantity ¥-4 is constant in time. Official Ans. by NTA (1)
+.. La. oo. Sol. Inside the shell
+(2) kinetic energy of particle is constant in time. Q,R
+E=0
+3) quantity ¥xa is constant in lime.
+G)4 o wee hence F = 0
+(4) fF arises due to a magnetic field. Oustside the sheell
+Official Ans. by NTA (3) 1
+Q
+dv k Ee 4me, 1°
+Sol —*=—Vvy a
+a dt m°
+1 Qq
+dv, _ky hence Pe forr>R
+dt m * "
+JEE Exam Solution www.esaral.com 3
+’Saral
+~,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss
+8. Given the masses of various atomic | 10. In the figure shown, the current in the 10 V
+particles m, = 1.0072u, m, = 1.0087u, battery is close to :
+m, = 0.000548u, m, = 0, my = 2.0141u,
+where p = proton, n = neutron, e = electron,
+Vv = antineutrino and d = deuteron. Which 5Q
+of the following process is allowed by
+ion ?
+momentum and energy conservation ? 100 16
+()n+pod+y
+Qyet+e7y
+. 20V 20 4Q
+(3) n +n > deuterium atom
+(electron bound to the nucleus)
+4) pontet+y (1) 0.36 A from negative to positive terminal.
+Official Ans. by NTA (1) (2) 0.71 A from positive to negative terminal.
+Sol. Only in case-I, Mpys > Mpus i.e. (3) 0.21 A from positive to negative terminal.
+total mass on reactant side is greater then that . . .
+on the product side. Hence it will only be (4) 0.42 A from positive to negative terminal.
+allowed. Official Ans. by NTA (3)
+9. Two identical electric point dipoles have dipole
+_ - _ ‘ B= 20x10 200
+moments p,=pi and p,=—pi andare heldon | Sol. E., = “7 7
+the x axis at distance 'a' from each other. When
+released, they move along the x-axis with the
+, ae _ 7x10 70
+direction of their dipole moments remaining and R,, "7 7
+unchanged. If the mass of each dipole is'm’,
+their speed when they arc infinitely far apart is:
+py tl _ 20V LOV
+(1) me yma (2) 4 2m€,ma 10Q
+710, 40
+pj_l_ PB), =
+G) a \ 2ne,ma 4) a\ me,ma
+Official Ans. by NTA (3) co
+Sol. Using energy conservation: = 10V
+> a > A 17
+P=Pi P,=-Pi
+— <o—
+<—————
+a 0 19
+2KP 1 1-11
+O0+——xP=—mv’ x2+0 oe 44/0 = 0.21 A
+a 2 17
+2:
+V= _2P" Pj} from +ve to —ve terminal
+4nxe,a°m a \ 27e,am
+JEE Exam Solution www.esaral.com 4
+’Saral
+~,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss
+11. The linear mass density of a thin rod AB of From (i) & (ii)
+length L varies from A to Bas 1/9 3
+I=—|=mMIV _ 7ML
+x 12\3 18
+AQ) =A, ae , where x is the distance
+Ans. (4)
+from A. If M is the mass of the rod then its | 12. A student measuring the diameter of a pencil
+moment of inertia about an axis passing of circular cross-section with the help of a
+through A and perpendicular to the rod is: vernier scale records the following four readings
+5.50 mm, 5.55 mm, 5.45 mm; 5.65 mm. The
+(1) 3 MI (2) 3 vr average of these four readings is 5.5375 mm and
+12 7 the standard deviation of the data is
+0.07395 mm. The average diameter of the
+2 a 2 ils c
+(3) =ML? (4) 7g MU pencil should therefore be recorded as :
+(1) (5.5375 + 0.0739) mm
+Official Ans. by NTA (4) (2) (5.538 + 0.074) mm
+dm (3) (5.54 + 0.07) mm
+LC
+Sol. = (4) (5.5375 + 0.0740) mm
+Xx d
+- Official Ans. by NTA (3)
+Sol. Use significant figures. Answer must be upto three
+[=[r'dm = [x°Adx ee ° P P
+significant figures.
+i. Ans. (3)
+2 x
+I= [x Xo (1 + * Jax 13. Whena particle of mass mis attached to a vertical
+° spring of spring constant k and released, its motion
+L 2 is described by y(t) =y sin2ot, where 'y' is
+[= inf a measured from the lower end of unstretched
+° spring. Then @ is :
+3 3
+roa] EE Ww [e 0) Ls
+3. #4 Y 2y,
+TL A
+I=—* wi) . Lie - [22
+3) 2VYo 4) Yo
+L i *
+M=(adx=[2, ( +) Se Official Ans. by NTA (2)
+0 0 L Sol. y = yosin2ot
+L 3L y= * (1 ~cos 2at)
+M=Ay(L+=)=2) 5 2
+2 2
+2 y 7p =~ eos 2at
+a =(A,L) w+ ({ii)
+JEE Exam Solution www.esaral.com 5
+’Saral
+~,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss
+15. A fluid is flowing through a horizontal pipe of
+Amplitude : a varying cross-section, with speed v ms-! at a
+point where the pressure is P Pascal. P At
+_ ?P .
+another point where pressure is 3 Pascal its speed
+is V ms-!. If the density of the fluid is
+f y= yo2 p kg m- and the flow is streamline, then V is
+equal to :
+EEA gauilibsium (ete (2) oY
+2p p
+y, mg 3) ane 4 Fey
+20 5 ( Va (4) J
+> K p p
+Official Ans. by NTA (2)
+20= [8 - [28 Sol. Applying Bernoulli's Equation
+m Yo
+1 2 1 2
+Bit SP Yi + PEs Be 5 B¥2 FREY
+o- [2
+Yo 1 9% P 1 2
+P+—pv =—+—=pV
+2"
+Ans. (2)
+14. Ina dilute gas at pressure P and temperature T, 2P ii pv” x2=V?
+the mean time between successive collisions of 2p 2p
+a molecule varies with T as :
+i fe+v =V
+p
+() VT Q)
+Ans. (2)
+1 16. Assuming the nitrogen molecule is moving with
+(3) VT (4) T r.m.s. velocity at 400 K, the de-Broglie
+wavelength of nitrogen molecule is close to :
+Official Ans. by NTA (3) (Given : nitrogen molecule weight :
+4.64 x 10-6kg, Boltzman constant :
+Sol. T
+Ol Vag VT 1.38 x 10-23 J/K, Planck constant:
+ty : mean time 6.63 x 10 J.s)
+% : mean free path (1) 0.34 A (2) 0.24 A
+, 4 (3) 0.20 A (4) 0.44 A
+t "Veg TF Official Ans. by NTA (2)
+JEE Exam Solution www.esaral.com 6
+’Saral
+~,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP_ B
+3KT After collision, ¥, = (i+V/3}) m/s
+Sol. Vins = a
+v,=?
+m — mass of one molecule (in kg) = Applying conservation of linear momentum,
+molar mass mM,Vo, +M,V4. =m,V, +m,V,
+NA x n
+de-Broglie wavelenth 2m,(V3i+j)+0= 2m, +V3))+m,¥,
+ae V, = 2(V3i + j) 211+ V3)
+mv so ns "
+. = 2(/31-j) +20 -V3))
+given, V = Vims
+h ¥, = 2~W3-1i-})
+ee
+m /3KT for angle between Vv, & V,,
+m
+Viv, _ 20/3 -Nd—3)
+cos § = = = ——_——
+eh VV,  2x2V2(/3-1)
+V3KTm
+coe Meas
+6.63x10™™ wa 7 =
+~3
+= 3 1.38%102 x400x| —28%10 or
+6.023 x10
+y >
+-ll Vv,
+p= 8:03%10" 9 30x10
+2.77
+X= 0.24A 60
+45° x
+17. Particle A of mass m, moving with velocity
+(V3i Ae jms" collides with another particle B of Vv,
+mass m, which is at rest initially. Let V, and
+. 18. A charged particle going around in a circle
+V, be the velocities of particles A and B after can be considered to be a current loop. A
+collision respectively. If m, = 2m, and after particle of mass m carrying charge q is
+aailigian v, =(4V3)ms", the aaals barween moving in a plane with speed v under the
+influence of magnetic field §. The magnetic
+V, and V, is : moment of this moving particle :
+: 2) 15° —45° 4) 105° -« =
+(1) 60" 2) 15°) 45°) 105 a's nv’
+Official Ans. by NTA (4) () — a 2) — aR
+Sol. Vo, =(V3i+}) m/s _ _
+(3) mv’B (4) _mv’B
+5. =6 2B’ 2B’
+02
+m, = 2m, Official Ans. by NTA (4)
+JEE Exam Solution www.esaral.com 7
+’Saral
+~,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss
+Vv y
+®B (0,b,0)
+Sol.
+Sol. I
+Magnetic moment x
+M=iA 2
+2 ° y
+M= 4 XT = Ae
+T 2nr 2 Ch)
+Vv
+r
+a 8
+Fcos
+Maa m . t r=vb? +a"
+2 qB 1D eo
+F a a x
+5 Fcos0
+Mae
+2B I
+F=BI2a="°1x2a
+As we can see from the figure, direction of 2mr
+magnetic moment (M) is opposite to magnetic _ Ja
+field. nb? at
+~ 2B t= Feos0x 2a
+M= mV 3
+6 Sse 7 x2a
+> ~ ab? +a? Vb? +a"
+mv =
+=-—7B By
+2B _ 2 l-a°b
+aa? +b)
+19. A square loop of side 2a and carrying current
+a - ¥ <1 et ' 2 Vv 2:
+Tis kept in xz plane with its centre at origin. A If b >> a then t= uléa
+long wire carrying the same current I is placed mb
+parallel to z-axis and passing through point But among the given options (1) is most
+(0, b, 0), (b >> a). The magnitude of torque on appropiate
+the loop about z-ax is will be : 20. When acaris at rest, its driver sees rain drops falling
+on it vertically. When driving the car with speed
+2u,I?ab u,I?ab v, he sees that rain drops are coming at an angle
+(1) ma’ +b’) (2) 2n(a* +b°) 60° from the horizontal. On further increasing the
+speed of the car to (1 + B)v, this angle changes to
+5. a8 45°. The value of B is close to:
+ula Qu la
+(3) nb (4) tb (1) 0.41 (2) 0.50
+a " (3) 0.37 (4) 0.73
+Official Ans. by NTA (1) Official Ans. by NTA (4)
+JEE Exam Solution www.esaral.com 8
+’Saral
+“ a
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss
+Sol. Rain is falling vertically downwards.
+Vi = v; ~ Wes Cc
+3p,+ 8
+He { }
+— V,, 60°=0 Sol. Po A D
+V, >
+ble Vy V; 2N,
+Vien
+tan60° V, B Wascpa = 2PoVo
+an 60° =—+ =
+Vin Qin = Qa + Qze
+v, =v,,V3 = v3 Qaz = nCTe ~ Ta)
+Now, v,, = (1 + B)v , _ n3R (T, -T.)
+and @ = 45° yin
+io
+a 3
+tan45= , 1 = 5 PVs —P,V,)
+Vein
+V, = Vm
+3
+v3 =(14+Byv = 5 GP, Vo = PoVo) = 3PM,
+f3=14 B Que = NCp(Te— Ty)
+n5R
+> B= 3-1=0.73 =~ (Tc~Ts)
+21. An engine operates by taking a monatomic ideal
+gas through the cycle shown in the figure. The 5
+. oe . = —(P.V,.—P,V,)
+percentage efficiency of the engine is close to a! cic *B'B
+5 15
+= 5 (OPoMo —3P,V,) = > FoNo
+Cc
+3P, B
+2P, =o *100 =“ — x 100
+P 0 3P, Vo + 2 P, Vy
+° A D
+V, 2V,
+, ° qa 1d wD
+21
+Official Ans. by NTA (19.00) n= 19
+JEE Exam Solution www.esaral.com 9
+’Saral
+~,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss
+22. The centre of mass of a solid hemisphere of
+radius 8 cm is X cm from the centre of the flat
+surface. Then value of xis is xX, R
+Official Ans. by NTA (3.00) 125=Z
+Sol, X= = =3cm
+Sol. cosh = 0.8
+x =3
+Cr) :
+23. The output characteristics of a transistor is
+shown in the figure. When Vc, is 10 V and P= E.. cos
+1, = 4.0 mA, then value of B,, is _= Z
+_ (250)° x 0.8
+r sf sf of ft ow. 4 (ls) o Zz
+8 on aye ae OHA Z.= 25 x5 = 125
+4 Yat _t—_t_Tt_T 3 50 pA :
+8 of fiona | X= 25 sing = 125 x 06=75
+“3 Ab. [A 30 pA 25. A Young's double-slit experiment is performed
+~ pvt er 20 pA using monochromatic light of wavelength 2.
+yii to td EE Le The intensity of light at a point on the screen,
+> 4 6 8 10 12 14 where the path difference is 4, is K units. The
+(V,,) in volts intensity of light at a point where the path
+. . mn, nk .
+difference is A 6 18 given by DD? where n is
+Official Ans. by NTA (150.00)
+Sol. Al, = (30 — 20) = 10HA an integer. The value of nis tis
+Alc = (4.5 — 3) mA = 1.5mA Official Ans. by NTA (9.00)
+Sok. Tax = k
+gp - Ale _LSmA _ 159 ve "a
+“AL,  10uA ==k4
+By. = 150 Ax= 6 => Ao = 2/3
+24. Ina scries LR circuit, power of 400 W is T=1,+1,+ 2/L1, coso
+dissipated from a source of 250 V, 50 Hz. The
+power factor of the circuit is 0.8. In order to K K K1
+bring the power factor to unity, a capacitor of I= 7 4 +2 Te
+value C is added in series to the L and R. Taking
+n K K 3K 9K
+the value of C as 3x uF | then value of n is = 37° 4 “72
+pi eeeeeas} n=9
+Official Ans. by NTA (400.00)
+JEE Exam Solution www.esaral.com 10
+

@@ -1,0 +1,394 @@
+wSaral
+JEE | NEET | Clas 8 - 10 Download eSaral APP > acd
+FINAL JEE-MAIN EXAMINATION - JULY, 2022
+Held On Thursday 28 July,2022
+TIME :9:00 AM to 12:00 NOON
+SECTION-A 3. In two different experiments, an object of mass
+5 5 kg moving with a speed of 25 ms” hits two
+1. The dimensions of Be will be : different walls and comes to rest within
+Uo (i) 3 second, (ii) 5 seconds, respectively.
+; . Choose the correct option out of the following :
+(if , : permeability of free space and
+(A) Impulse and average force acting on the object
+B: tic field
+men e ield) 5 will be same for both the cases.
+(A) [ML*T*] (B) [ML T"] ;
+aw oo a (B) Impulse will be same for both the cases but the
+(C) [ML T"] (D) [ML T* A’ ] F ‘ll be diff
+t.
+Official Ans. by NTA (©) average force will be differen
+Ans. (C) (C) Average force will be same for both the cases
+B? but the impulse will be different.
+Sol. u= 2 (D) Average force and impulse will be different for
+0
+both the cases.
+u — Energy per unit volume
+[ 5 2] Official Ans. by NTA (B)
+B2 MULT
+= = [u] = = | ML" T? | Ans. (B)
+Mo [L | Sol. Impulse = change in momentum
+2. A NCC parade is going at a uniform speed of I=AP
+9 km/h under a mango tree on which a monkey is
+sitting at a height of 19.6 m. At any particular F = AP
+instant, the monkey drops a mango. A cadet will us At
+receive the mango whose distance from the tree at
+time of drop is : At, =3 At, =5
+(Given g = 9.8 m/s’)
+AP, = AP,
+(A) 5m (B) 10m
+(C) 19.8m (D) 24.5 m I, =1,
+Official Ans. by NTA (A) F,yg in case (i) is more than (ii)
+Ans. (A) 4. A balloon has mass of 10 g in air. The air escapes
+Sol. Monkey from the balloon at a uniform rate with velocity
+4.5 cm/s. If the balloon shrinks in 5 s completely.
+he t Then, the average force acting on that balloon will
+Vi
+t=0 => + be (in dyne).
+time taken b _ [2n (A)3 (B) 9 (C) 12 (D) 18
+OT EAT Official Ans. by NTA (B)
+Ans. (B
+2x19. _ ong a)
+= ,]-———— = 2 secon dm
+9.8 Sol. F= dt Vv
+Distance = vt t
+10 cm cm
+5 -—& 15) 985-94
+~Oyx yx? = = . i yne
+= 9x7 x2 5m 55 ( 5 32
+JEE Exam Solution www.esaral.com 1
+wSaral
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP [B acd
+5. If the radius of earth shrinks by 2% while its mass Sol 1 T,
+ol. 7 =1-—
+remains same. The acceleration due to gravity on Ty
+the earth’s surface will approximately : 1 T
+_ L
+(A) decrease by 2% (B) decrease by 4% 2 =1- T
+H
+(C) increase by 2% (D) increase by 4%
+Official Ans. by NTA (D) *(1.3) | (4 “|
+Ans. (D) 2 Ty
+GM 1 1 40
+Sol. g=—>~ ~(1-3)=-+— T, = 266.7 K
+R 2 2 Ty
+M = constant g < - 8. Given below are two statements :
+R
+A AR Statement I :The average momentum of a
+g ; .
+100 e = 2 100 molecule in a sample of an ideal gas depends on
+temperature.
+% change = — 2 (—2)
+% change in g = 4% Statement II : The rms speed of oxygen molecules
+0 —_ 0
+increase by 4% in a gas is v. If the temperature is doubled and the
+0
+6. The force required to stretch a wire of cross- oxygen molecules dissociate into oxygen atoms,
+section 1 cm’ to double its length will be : Crema Eeeea tll become 2y.
+(Given Yong’s modulus of the wire = 2 x 10'! N/m’) In the light of the above statements, choose the
+(A) 1x 107N (B) 1.5 10’N correct answer from the options given below :
+(C)2 x 10’N (D) 2.5 x 10’N (A) Both Statement I and Statement II are true
+Official Ans. by NTA (C) (B) Both Statement I and Statement II are false
+Ans. (C) (C) Statement I is true but Statement II is false
+AC . .
+Sol. F= yA (D) Statement I is false but Statement II is true
+wet Official Ans. by NTA (D)
+= 2x10! 107} ——
+Ans. (D)
+—2x10’N Sol. [Payg = 0] (due to random motion)
+7. A Carnot engine has efficiency of 50%. If the v= 3RT
+temperature of sink is reduced by 40°C, its M
+efficiency increases by 30%. The temperature of Trew = 2T
+the source will be : M.- M
+(A) 166.7 K (B) 255.1 K a)
+(C) 266.7 K (D) 367.7 K oT
+Official Ans. by NTA (C) View _ \ M/2
+Ans. (C) Vv /T
+M
+Vnew = 2V
+JEE Exam Solution www.esaral.com 2
+wSaral
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP > gs
+9. In the wave equation 11. A wire of resistance R; is drawn out so that its
+y =0.5 sin=*(400¢ —x)m length is increased by twice of its original length.
+the velocity of the wave will be : The ratio of new resistance to original resistance is:
+(A) 200 m/s (B) 200V2 m/s (A)9:1 (B)1:9
+(C) 400 m/s (D) 400/2 m/s (4:1 (D)3:1
+Official Ans. by NTA (C)
+Official Ans. by NTA (A)
+Ans. (C)
+(2 2 Ans. (A)
+Sol. y=0.5sin ** 400t “2x
+A A L
+on Sol. R, = p—
+w= 400 A,
+A
+3L Lv
+2a R, =p| —- |=9e +
+K=— ° of 5) Pn
+Qo R
+v=— [v = 400 m/s] + =9
+k R,
+10. Two capacitors, each having capacitance 40 pF 12. The current sensitivity of a galvanometer can be
+are connected in series. The space between one of ;
+increased by :
+the capacitors is filled with dielectric material of
+dielectric constant K such that the equivalence (A) decreasing the number of turns
+capacitance of the system became 24 uF. The (B) increasing the magnetic field
+value of K will be :
+(A) 15 (B) 2.5 (C) decreasing the area of the coil
+(C) 1.2 (D) 3 (D) decreasing the torsional constant of the spring
+Official Ans. by NTA (A)
+Choose the most appropriate answer from the
+Ans. (A)
+Cc C>KC options given below :
+Sol.
+| ;-—--4- (A)(B) and (C) only (B) (C) and (D) only
+(C) (A) and (C) only (D) (B) and (D) only
+Ce C(KC) KC
+“C+KC K+! Official Ans. by NTA (D)
+94 = K40 Ans. (D)
+K+1
+= . K
+[K=1-5] Sol. i=|—— |0
+NAB
+. dé _ NAB
+~ di OK
+JEE Exam Solution www.esaral.com 3
+wSaral
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP > gs
+13. As shown in the figure, a metallic rod of linear | Sol, Vo =ipX,
+density 0.45 kg m' is lying horizontally on a
+=1,(wL
+smooth incline plane which makes an angle of 45° of )
+with the horizontal. The minimum current flowing =(5)(49z) (30x10°)
+in the rod required to keep it stationary, when
+0.15 T magnetic field is acting on it in the vertical =23.1
+upward direction, will be : Voltage will lead current by 90°.
+{Use g = 10 m/s*} “ V=23.1 sin (49 nt + 60°)
+Bt 4! 15. As shown in the figure, after passing through the
+medium 1. The speed of light v2 in medium 2 will
+45° "1 be:
+(A)30 A (B) ISA (Given c = 3 x 10° ms")
+(C)10A (D)3A
+Air |Medium 1| Medium 2
+Official Ans. by NTA (A) Bp=1 By=1
+e=4 | &=9
+Ans. (A)
+Cc ¥ %
+Sol.
+. (A) 1.0 x 10° ms! (B) 0.5 x 10° ms
+B cos AD
+N WL (C) 1.5 x 10° ms” (D) 3.0 x 10° ms”
+Lie
+Bt “> ILB Official Ans. by NTA (A)
+‘ ILB sin 45°
+rS 58
+mg sin 45 ae oa Ans. (A)
+As mg C
+Sol. fo
+: ° ° Hair Vo
+mg sin 45° = ILBcos 45
+-1=/= |£ » NboP, ©
+L/B (1) sv,
+(0.45) (1 0) Cc
+= ~—__+~—__ =30A 2 f(1)(9) ==
+0.15 ( ) ) Vv,
+14. The equation of current in a purely inductive C
+circuit is 5sin(49 xt —30°). If the inductance is “V2 = 3
+30 mH then the equation for the voltage across the 16. In normal adjustment, for a refracting telescope,
+inductor, will be : the distance between objective and eye piece is
+{Let n= = 30 cm. The focal length of the objective, when the
+angular magnification of the telescope is 2, will be:
+(A) 1.47sin(49 xt —30°) (B) 1.47sin(49 xt + 60°) (A) 20 (B) 30
+cm cm
+(C) 23.1sin(49 nt -—30°) (D) 23.1sin(49 xt + 60°) (©) 10 (D) 15
+cm cm
+Official Ans. by NTA (D) Official Ans. by NTA (A)
+Ans. (D) Ans. (A)
+JEE Exam Solution www.esaral.com 4
+wSaral
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP > gs
+Sol. f, +f, =30 Sol. 7/8 disintegrates means 1/8 remains
+f,
+m= 7. 0 1)
+Tt _
+. 2
+2= ty => f, =2f
+ff . 3 half lives
+f, =
+So f, += 30 ~ 180 days
+f, =20cm 19. Identify the solar cell characteristics from the
+1.227 following options :
+17. The equation 1 =———nm can be used to find the
+x I
+de-Brogli wavelength of an electron. In this !
+equation x stands for : (A) (B) V
+Where, y
+m = mass of electron
+P = momentum of electron I I
+K = Kinetic energy of electron (C) (D)
+V
+V = Accelerating potential in volts for electron *
+(A) VmK (B) VP
+(C) VK (D) Jv Official Ans. by NTA (B)
+Official Ans. by NTA (D) Ans. (B)
+Ans. (D)
+h Sol. Conceptual / theory
+Sol. A=——(de-Broglie’s wavelength)
+mv 20. In the case of amplitude modulation to avoid
+A fb distortion the modulation index (1) should be :
+/2m(K-E)
+(A) ps1 (B) p21
+h
+h =—_————
+4/2mqV (C) p=2 (D) p=0
+Putting the values of m ; q
+Official Ans. by NTA (A)
+1-22
+We get 2 =——nm
+Vv Ans. (A)
+18. The half life period of a radioactive substance is
+An
+60 days. The time taken for zt of its original | Sok = “= A
+mass to disintegrate will be :
+< ta 4: .
+(A) 120 days (B) 130 days <1 to avoid distortion
+(C) 180 days (D) 20 days because p > 1 will result in interference between
+Official Ans. by NTA (C) career frequency & message frequency.
+Ans. (C)
+JEE Exam Solution www.esaral.com 5
+wSaral
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP [B acd
+SECTION-B 4. The frequencies at which the current amplitude in
+nA nA ; oo. 1. ;
+1. If the projection of 21+4j—2k on i+2j+ak is an LCR series circuit becomes wet times its
+zero. Then, the value of a will be maximum value, are 212 rad s! and 232 rad s".
+Official Ans. by NTA (5) The value of resistance in the circuit is R=5Q.
+Ans. . ; ow
+_ (5) The self inductance in the circuit is mH.
+Sol. a-b=0
+- 4-b=0 Official Ans. by NTA (250)
+. 2x1+4x2-2xa=0 Ans. (250)
+ a=([5]
+j R
+2. A freshly prepared radioactive source of half life | Sol. Band width =232—212= L
+2 hours 30 minutes emits radiation which is
+64 ti th issible safe level. The mini 5
+imes the permissible safe leve e minimum -Le>= 250] mH
+time, after which it would be possible to work 20
+safely with source, will be hours.
+. 5. As shown in the figure, a potentiometer wire of
+Official Ans. by NTA (15)
+Ans. (15) resistance 20Q and length 300 cm is connected
+ns.
+_tT with resistance box (R.B.) and a standard cell of
+Sol A=A)x2 .
+emf 4 V. For a resistance ‘R’ of resistance box
+Ao =A,x QT introduced into the circuit, the null point for a cell
+64 ; ;
+of 20 mV is found to be 60 cm. The value of ‘R’ is
+ae t =6T =6x2-5 =[15]hours QO.
+3. In a Young’s double slit experiment, a laser light
+4V R
+of 560 nm produces an interference pattern with te
+consecutive bright fringes’ separation of 7.2 mm.
+Now another light is used to produce an A 5 B
+interference pattern with consecutive bright 20 mV
+fringes’ separation of 8.1 mm. The wavelength of
+second light is nm. Official Ans. by NTA (780)
+Official Ans. by NTA (630) Ans. (780)
+Ans. (630)
+AC
+Sol, Bod Sol. E=—~(V,—-V,)
+9 AB
+1, =o
+3 60 4x20
+9 9 “. 20x10? =—x———
+. B, =— B =—x560 =|630|nm. 300 R+20
+8 8
+-, R=[780|A
+JEE Exam Solution www.esaral.com 6
+wSaral
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP acd
+6. Two electric dipoles of dipole moments | 8. The diameter of an air bubble which was initially
+-30 -30 ;
+1.2 x 10~ cm and 2.4 x 10" cm are placed in two 2 mm, rises steadily through a solution of density
+difference uniform electric fields of strengths 1750 ke m2 at the tate of 0.35 cms“. The
+5 x 10° NC” and 15 x 10* NC" respectively. The , ,
+ratio of maximum torque experienced by the coefficient of viscosity of the solution is
+i i t int . (the density of air 1
+electric dipoles will be i The value of x is poise (in nearest integer). (the density of air is
+x negligible).
+—_—— Official Ans. by NTA (11)
+Official Ans. by NTA (6
+icial Ans. by (6) Ans. (11)
+Ans. (6) oo. . ;
+Sol. As the bubble is rising steadily the net force acting
+Sol. Imax — PE on it will be zero
+t, PE, 1-2x10°x5x10* 1
+t PE, 2-4x10™x15x10° 6 8 ly
+Hence x = 6
+7. The frequency of echo will be Hz if the
+train blowing a whistle of frequency 320 Hz is mg
+moving with a velocity of 36 km/h towards a hill F = 6mnRv
+from which an echo is heard by the train driver.
+. es (Because of density of air the value of mg can be
+Velocity of sound in air is 330 m/s. neglected)
+. 4n
+Official Ans. by NTA (340) So B=F=> - R’pg =6nnRv
+Ans. (340)
+— Putting R=Imm=10°m
+Sol. The hill will be a secondary source.
+p=1-75x10°kg/m°
+g=10m/s"
+v=0.35x10° m/s
+10 . .
+n= =1-11 SIunit=11poise(CGS)
+CAR 10m/s
+9. A block of mass ‘m’ (as shown in figure) moving
+with kinetic energy E compresses a spring through
+f, =f f th .t. the hill
+1 ~ Frequency of the car w.r-t- the bt a distance 25 cm when, its speed is halved. The
+f -( Vv f -(# x32 0 =330Hz value of spring constant of used spring will be
+V—Vs 320 nE Nm! for n= .
+f, = Frequency of the sound reflected by hill w.r.t. —E
+sett —
+Vt+vV 330+10 .
+f, -( A _( 30 ) 330 =340 He Smooth surface
+v Official Ans. by NTA (24)
+Ans. (24)
+JEE Exam Solution www.esaral.com 7
+wSaral
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP B
+Sol. Using work — energy theorem So I=1,+1,+1,+I,
+Ware: =(K; —K; ) 2
+nel 1 MR
+, = SMR?
+=F kx? =5m{ *) -Smy? =5-E a
+= 3MR’, Putting R = 7
+1 3E 3E
+= jk’ = So K=55 3Ma2
+x I= 4 So x =3
+3E
+=> K=—_, =24E
+2x |
+4
+n= 24
+10. Four identical discs each of mass ‘M’ and diameter
+‘a are arranged in a small plane as shown in
+figure. If the moment of inertia of the system about
+OO' is Ma’. Then, the value of x will be
+O'
+Official Ans. by NTA (3)
+Ans. (3)
+MR?
+Sol. I, =I, =——
+4
+MR? 5
+I, =——+MR’ =—MR’ =I,
+4 4
+1
+4 2
+3
+JEE Exam Solution www.esaral.com 8
+

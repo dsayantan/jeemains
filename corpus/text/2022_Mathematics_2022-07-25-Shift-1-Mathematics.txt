@@ -1,0 +1,414 @@
+WS a ra | JEE | NEET | Clas 8 - 10 Download eSaral APP Ss gs
+FINAL JEE-MAIN EXAMINATION - JULY, 2022
+Held On Monday 25 July, 2022
+TIME :9:00 AM TO 12:00 NOON
+SECTION-A n
+3. ForneN, let S,=|peCile-3+2i1=2| and
+1. The total number of functions, 4
+f: {1, 2, 3,4} {1, 2, 3, 4,5, 6} 1
+such that f(1) + £(2) = £(3), is equal to : T, = Y eC:|z-2+3il= 4
+(A) 60 (B) 90 Then the number of elements in the set
+(C) 108 (D) 126 {neEN:S AT =O} is:
+Official Ans. by NTA (B) (A) 0 (B) 2 (C)3 (D) 4
+Ans. (B) Official Ans. by NTA (D)
+Sol. A= {1, 2, 3,4} Ans. (Bonus)
+B= {1, 2,3, 4, 5, 6} n
+Here £(3) can be 2, 3, 4, 5, 6 Sol. S.: Iz ~(3 —2i)| = 7 is a circle center C,(3,-2)
+f(3) = 2, C1), £(2)) > C1) > 6 cases and radius n/4
+HO)= 9, EO), M2) > 0,2), rl) T.: Iz —(2 —3i)| = I is a circle center C, (2,—3)
+—> 2x6= 12 cases n
+£3) = 4, (0), f(2)) > d,3), 3,1, (2,2) and radius 1/n
+—> 3x6= 18 cases Here ST, =6
+f(3) = 5, (f(1), f(2)) > (1,4), (4,1), (2,3), G.2) Both circles do not intersect each other
+— 4x 6= 24 cases Case-1 : C,C,>n/4+ I/n
+f(3) = 6, fC), £(2)) > (1,5),(5,D,(2,4),(4,2),(3,3) J2> nil
+— 5 x6= 30 cases 4 on
+Total number of cases = 6+ 12 + 18 + 24+ 30 =90 then rye 4
+2. If a,B,y,5 are the roots of the equation Case-2 : CC, < Pp
+x'+x+x'+x+1=0, then 4 n
+ot + Bt 4?! 4 8" is equal to . ~ J2 < ies
+(A)-4 (B)-1 4n
+(C) 1 (D) 4 => n has infinite solutions for n ¢ N
+Official Ans. by NTA (B) 4. The number of 0 € (0, 47) for which the system of
+Ans. (B) linear equations
+Sol. a,B, y, 5 root of the equation 3 (sin 30) x-y+z=2
+X+x 4x 4x4+1=0 3 (cos 2 0) x + 4y + 3z=3
+Which are 5" roots of unity except 1. 6x + 7y + 7z=9
+then 027 + 8° 4 2! 4 = has no solution is :
+4 Btytd <1 (6 @7 ©8 £@9
+Official Ans. by NTA (B)
+Ans. (B)
+JEE Exam Solution www.esaral.com 1
+wSaral
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP_ B acd
+Sol. The system of equation has no solution. 7. The curve y(x) = ax + bx’ + cx + 5 touches
+3sin30 —-1 1 the x-axis at the point P(—2, 0) and cuts the
+D=|3cos20 4 3/=0 y-axis at the point Q, where y’ is equal to 3.
+6 7 7 Then the local maximum value of y(x) is :
+21 sin 30 + 42 cos 20 — 42 =0 (A) 27 (B) 2 (C) 37 (D) ?
+4 4 4 2
+sin 30 + 2 cos 20 —-2=0
+Official Ans. by NTA (A)
+Number of solution is 7 in (0,47) Ans. (A)
+5. If lim(\ n’ —n-1+na+ ) =0 then 8(a + B) Sol. y(x) = ax + bx’ + cx + 5 is passing through
+. (-2,0) then 8a — 4b + 2c =5......(1)
+is equal to :
+(A) 4 (B) -8 y’ (x) = 3ax” + 2bx +c touches x-axis at (-2,0)
+12a-—4b+c=0 weve (2)
+(C) +4 (D) 8
+. again, for x= 0, y’(x) =3
+Official Ans. by NTA (C)
+c=3 veeeeeee (3)
+Ans. (C)
+1
+i Solving eq. (1), (2) & (3) a=——, b=—>
+. n+1 \2 2 4
+Sol. limn| 1-—.— | +an+B=0
+- " (x) =-3 x? 3x43
+aes —_..
+li 2 =
+ne -2( Bet) A 2{f att) Se rent =e y(x) has local maxima at x = 1
+27
+. 1 1 _ 7
+limn—-—+—+....+na+p=0 y@) 4
+n00 2 en
+I 8. The area of the region given by
+a=—1L B=, A={(x, y): x <y <min {x + 2,4-3x}} is:
+31 17 19 27
+8(a + B) =-4 (A) g (B) 6 (C) 6 (D) 3
+6. If the absolute maximum value of the function f(x)
+So Official Ans. by NTA (B)
+= (x°— 2x +7) e@* 78 1889) in the interval [-3, Ans. (B)
+O] is f(a), then : Sol.
+(A) a=0 (B) a =-3
+(C) a € (-1,0) (D) a € (-3,-1) y =Xx+2
+Official Ans. by NTA (B)
+Ans. (B)
+Sok. f(x) Se 890 (19(x? — 2x + 7)(K+3)(K —5) + 2K —D) —1 | 121
+for x € [-3,0] y=4-3x
+>f’(x*)<0
+f(x) is decreasing function on [-3,0]
+1
+The absolute maximum value of the function f(x) 2 1 17
+; A= [(x+2-x?)dx + [(4—3x—x?)dx =—
+is atx =—3 4 ) 6
+>a=-3 2
+JEE Exam Solution www.esaral.com 2
+wSaral
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP [> acd
+9. For any real number x, let [x] denote the largest dy 2e*%-—6e*+9
+Sok — = ———__
+integer less than equal to x. Let f be a real valued ° dx 2+9e*
+function defined on the interval dy ox 6e*
+—_=e — a
+_ if : dd dx 2e* +9
+[-10,10] by f(x)=2 * Lx], ' @) se oy .
+1+[x]—x  if(x) is even _eé +1 [2s )
+y =——-~— tan | ——|+c
+2 3
+1 10
+Then the value of 10 J f(x)cos7xdx is: If C passes through the point [0.5 + Tl
+-10 2 2/2
+(A) 4 (B) 2 ti
+(C) 1 (D) 0 4 3
+Official Ans. by NTA (A) 1,
+Ans. (A) Again C passes through the point [«, 3°
+Sol. f(x) is periodic function whose period is 2 3 : +/2 )
+then e* = ——| ————
+nm 10 ae 2 J2 3- 47
+— J f(x) cos mxdx =—_x 10] f(x)cos mxdx
+10 5, 10 ) 11. The general solution of the differential equation
+; ; (x —y)dx + y(5x + y dy = Ois:
+= 7 fa —x)cos mxdx + Kes —1)cos mxdx es y a) a Cly * 2x)!
+) , (B) (y + 2x) =Cl(y +x)
+. (C) I(y’ + x)'l = Cy’ + x)
+Using by parts (D) (y’ + 2x)'1 = CQy’ + x)
+=a x 4 -4 Official Ans. by NTA (A)
+Tt Ans. (A)
+10. The slope of the tangent to a curve C : y =y(x) at Sol. (x —y')dx + y(5x + y')dy = 0
+d >
+any point [x, y) on it is 2e™ — Ge" +9 If C ian ; 3 _Lety’=v
+yp »y 049 xX y(Sx+y")
+a: 2ydy _ of —
+asses through the points | 0,— +——= | and — 2
+Pp g p 275 | dx 5x+y
+dy [2] vekx
+[ater | then e“ is equal to : dx Sx+V
+2
+dk kx —x
+k+x— =2| ———
+(A) 3+ J2 dx 5x +kx
+3-2 ak __(K+3k +2)
+d k+5
+‘) = [22] "(6+b) d
+—==| -— = x
+_ ————— dk = | -—
+v2 3 v2 laces J x
+1 (V241 4 3 dx
+(C) —=| —=— | — -— dk =—[—
+J2\ J2-1 k+1 k+2 Xx
+o 241 4 In wes In(k+2) =-Inx + Inc
+V2-1 (e+) __inx +Inc
+Official Ans. by NTA (B) (k+2)
+Ans. (B) c(y’ +2x) =(y +x)
+JEE Exam Solution www.esaral.com 3
+wSaral ‘
+JEE | NEET | Clas 8 - 10 Download eSaral APP [> acd
+12. A line, with the slope greater than one, passes | Sol. a(x-3)+b(y+4)+c(z-7)=0
+through the point A(4, 3) and intersects the line x — P: 9a—b—5c=0
+y — 2 = 0 at the point B. If the length of the line -lla-b+5c-0
+segment AB is ae , then B also lies on the line : After solving DR’s « (1, -1, 2)
+Equati f pl
+(A) 2x +y =9 (B) 3x —2y =7 quamon or plane
+(C)x +2y =6 (D) 2x - 3y =3 x-y+2z=21
+Official Ans. by NTA (C) qa
+Ans. (C) V6
+Sol. Let B(x,, x, — 2) & 32
+| 24 3G, 2223p = 22 ; oe
+3 15. Let ABC be a triangle such that BC=a, CA=b,
+Squaring on both side  _ -_- . —
+18x,?— 162x, + 340 = 0 AB=c, lal=6V2, |bl=2V3and b-c = 12
+51 10 Consider the statements :
+xX, = 9 or xX, = 3 a _ wl a
+(S1): |(axb) +(cxb) |—1cl=6(2V2 -1)
+33 4
+ey meg 5
+10 4 (S2) : ZABC = os'( 2) Then
+Option (C) will satisfy 2.4)
+(A) both (S1) and (S2) are true
+13. Let the locus of the centre (a, 8), B > 0, of the (B) only (S1) is true
+circle which touches the circle x’ + (y - 1) = 1 C i 52);
+externally and also touches the x-axis be L. Then (©) only (52) is true
+the area bounded by L and the line y = 4 is: (D) both (S1) and (S2) are false
+(A) 32/2 ‘) 402 © 64 eo 32 Official Ans. by NTA (D)
+3 3 3 3 Ans. (C)
+Official Ans. by NTA (C) Sol. a+b+c=0
+Ans. (C) beCura
+Sol. (a-0) +(B-1) =(B +1)
+= |2 - =
+a? = 4p Ib] + Ie? +2b-¢ = lal
+x’ =4y 2
+cl = 36
+A=2 4-*)ax-% “
+~ “Jo 4 x= 3 lel =6
+14. Let P be the plane containing the straight line Sl: laxb+exbl —Icl
+X73 _yt4 277 and perpendicular to the I(a+e)xb| —Icl
+9 -1 -5
+plane containing the straight lines eas and I-bxbl —Icl
+0-6=-6
+* ==) If dis the distance of P from the point ra
+B78 is the distance of P from the poin S2:a+b+e-0
+(2, -5, 11), then d’ is equal to : b+c=-a
+a (B) 96 (C) ~ (D) 54 lal’ +1bP — 2lallblcos(ZACB) AcP’
+Official Ans. by NTA (D) cos (ZACB) = [2
+Ans. (C) 3
+JEE Exam Solution www.esaral.com 4
+wSaral
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss acd
+16. ‘If the sum and the product of mean and variance of | 18. The number of solutions of Icos xl = sin x, such
+a binomial distribution are 24 and 128 respectively, that 4n<x<4m7is:
+then the probability of one or two successes is : (A)4 (B) 6 (C) 8 (D) 12
+(A) = (B) x (C) x (D) = Official Ans. by NTA (C)
+Ans. (C)
+Official Ans. by NTA (C) Sol.
+Ans. (C)
+Sol. np +npq = 24 C1)
+np - npg = 128 ...(2)
+Solving (1) and (2):
+We get p= 1 o= 1 n= 32.
+2 2
+Now, 2 solutions in (0, 27)
+P(X = 1) + P(X = 2) So, 8 solutions in [4 2, 4 7]
+= "C, pq: + °C, Pp q° 19. A tower PQ stands on a horizontal ground with
+_ 33 base Q on the ground. The point R divides the
+2 tower in two parts such that QR = 15 m. If from a
+17. If the numbers appeared on the two throws of a fair point A on the ground the angle of elevation of R
+six faced die are o and B, then the probability that is 60° and the part PR of the tower subtends an
+x +ax+fB>0, forall x €R, is: angle of 15° at A, then the height of the tower is :
+(A) u B) 4 ©) 1 (D) e (A) 5(2V3 +3) m (B) 5(V3 +3) m
+Official Ans. by NTA (A) (©) 10(/3 +1) m (D) 102V3+1) m
+Ans. (A) Official Ans. by NTA (A)
+Sol. x’ +ax+B>0,VxeER enea®)
+D=a'-48 <0 :
+a < 4p X
+Total cases = 6 x 6 = 36
+Fav. cases =B =1,a=1 ®
+B=3,a=1,2,3 DB
+B=4,a=1,2,3 So, “0
+B =5,a=1, 2, 3,4 Ap 71" 60° (1)
+B =6,a=1,2,3,4 1S4x
+Total favourable cases = 17 AQ” = tan 75° (2)
+Po) = Ox =10N8
+(2)
+So, PQ = 5(2V3 +3) m
+JEE Exam Solution www.esaral.com 5
+wSaral
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP [> acd
+20. Which of the following statements is a tautology ? 2. The letters of the word ‘MANKIND’ are written in
+(A) (~p) vq) >p (B) p > ((~p) v q) all possible orders and arranged in serial order as
+(C) (~p) vq) > q (D) q => ((~p) vq) in an English dictionary. Then the serial number of
+Official Ans. by NTA (D) the word ‘MANKIND?’ is .
+Ans. (D) Official Ans. by NTA (1492)
+Sol. p q ~p ~q ~pvq Ans. (1492)
+T T F F T Sol.
+tO FFT UF PM patent «ti txt oe |
+F T T F T [oe + s<0)+( 423) 1x2) +02 x1) +(L! x1) +(0! x0) +1 = 1492
+F F T T T
+3. If the maximum value of the term independent of t
+options 1 2 3 4 1 1)
+. . 2; 5 ad —_ x)! .
+T T T T in the expansion of | t°x a , x20, is
+T F T T
+F T T T K, then 8K is equal to .
+F T F T Official Ans. by NTA (6006)
+SECTION-B Ans. (6006)
+2 -1 -1 1
+i— 1 _ y)10
+1 =LetA=|1 0 -1 and B=A-Lifo= V3i-!, Sok | 2x3 4050"
+2 t
+1 -1 O
+then the number of elements in the set Ns a
+= _ 10
+{n € {1, 2, ..., 100} : A" + (@B)" = A + B} is equal Tf= ‘c[es | . cx
+to .
+Official Ans. by NTA (17) For independent of t,
+Ans. (17) a
+7-1-1 =>r=10
+So. A=!1 0 -1|/ > AXA=A>A°=A. So, Maximum value of "Co x(1 -— x) will be at
+1 -1 0O 1
+x= 2
+Vne {1, 2,..., 100}
+1.e. 6006
+1 -1 -1l
+Now, B=A-I=]1 -1 —-1 4, Let a, b be two non-zero real numbers. If p and r
+1 -1 -1 are the roots of the equation x’ — 8ax + 2a = 0 and
+B?=-B q and s are the roots of the equation x° + 12bx + 6b
+3 2
+> B=-B=B = 0, such that fidd are in A.P., then a’ —b° is
+=>B=B pqrs
+=>B”=B equal to .
+Also, @” = 1 Official Ans. by NTA (38)
+So, n= common of {1, 3,5, ..., 99} and Ans. (38)
+{3, 6,9, ...,99} =17
+JEE Exam Solution www.esaral.com 6
+wSaral
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss gs
+Sol. x’ —8ax + 2a=0 x + 12bx + 6b =0 6 Let fx) = 14x? —8x4+5l, if 8x?—-6x+1>0
+ptr=8a q+s=—12b [4x° -8x+5], if 8x°-6x+1<0
+= 2 = 6b
+pee ee a where [a] denotes the greatest integer less than or
+1 1 1 1
+—+—=4 —+-=-2 equal to a. Then the number of points in R where f
+po. q s
+is not differentiable is .
+2 2
+ql 4 — 2 Official Ans. by NTA (3)
+1 Ans. (3)
+=— =-|
+q=5 t Sol.
+1
+P 5 4 13 >
+4
+Now, ~-+=+-© = 38 j 7 _/
+a b pr qs
+5. Leta=b,=l,a,=a,,+2andb =a,+b, _, for 2 yee iN
+is
+every natural number n > 2. Then ) a,-b, is 1 X, 1
+7 4 2
+equal to .
+1 1
+Official Ans. by NTA (27560) ND at ee,
+Ans. (27560) kA
+. (n+)
+Sol. a,=b,=1 7. If tim a [nk + 1) + (nk + 2) +... +
+a,=a,+2=3 1
+a,=a,+2=5 (nk + n)] = 33. lime Hh +25 +36 +... +0"),
+a,=a,+2=7 then the integral value of k is equal to .
+= a,=2n—1 Official Ans. by NTA (5)
+b,=a,+b,=4 aati
+b,=a,+b,=9 ns. ©)
+1.
+b, =a, +b, = 16 So LHS
+k-1
+b, =n" tim Ot) Ink 41 424...4n]
+no n
+a,b, k-l
+= = im Oh aes?)
+no n 2
+15
+>)(2n-1)n? 1
+n=l [1 )
+15 (n+1)*1-n?| k¢ 424
+> \(2n’ =n’) 2
+n=1
+= lim — ,—\—+
+_ nat) _ n(n+1)(2n+1) no n
+4 6 1
+Put n= 15 1 to
+une = tim[ t+) k+\_¥
+_ 2x225x16x16 15x16x31 melon 2
+4 6
+= 27560 ( |
+>/k+—
+2
+JEE Exam Solution www.esaral.com 7
+wSaral
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP [> acd
+RHS 3x — 4y =0
+_, lima +24. 4n*)= 1 equation of family of circle is
+en” k+l x3 + y- + 4(3x —4y) =0
+LHS = RHS 5 5
+3s pg ba 33. It touches y axis so f =c
+2 k+1 58 16 12
+=> (2k +1) (k + 1) = 66 xX +y +X 3A +y Ah +4=0
+=> (k-— 5) 2k + 13) =0 5
+12
+>k=Sor _B [4%]
+2 X35) 24
+8. Let the equation of two diameters of a circle x’ + y’ 4
+—2x + 2fy + 1 =0 be 2px — y = 1 and 2x + py = 4p. , a2 ,-38
+Then the slope m e€ (0, ©) of the tangent to the 5 ae 5
+hyperbola 3x’ —y* = 3 passing through the centre of 2
+the circle is equal to . A= 5° r= 1
+Official Ans. by NTA (2) g
+Ans. (2) A=--, r=4
+Sol. 2p+f-1=0 C1) 5
+2 - pf-4p =0 (2) d,/+d,=10
+2=p(f+4
+( > ) 10. The line of shortest distance between the lines
+Pr raa x-2_y-l_z and x=3_y-5_z-1 makes
+2p=1-f 0 1 1 2 2 1
+4 -|-f an angle of cos” [2 with the plane P : ax — y —
+f+4 27
+2
+f+ 3f=0 z= 0, (a> 0). If the image of the point (1, 1, —5) in
+f=0or—3 ; the plane P is (a, B, y), then a + B —y is equal to
+Hyperbola 3x’ — y’ = 3, x’ — Y =] ——
+3 Official Ans. by NTA (3)
+= [2
+y=mx tym" —3 Ans. (Bonus)
+It passes (1, 0)
+o=m +Vm2—3 Sol. DR’s of line of shortest distance
+m tends oo A AA
+It passes (1, 3) ijk A AA
+3=m +Vm?2—3 O 1 Ij=-i+2j-2k
+(3-m) =m'-3 22 1
+m=2
+9. The sum of diameters of the circles that touch (i) 5
+3 ; 8 6 angle between line and plane is cos’ ,/—- =a
+the parabola 75x = 64(5y — 3) at the point 5°5 27
+and (ii) the y-axis, is equal to . 2 | 5
+Official Ans. by NTA (10) COS 1 =,/7~ » SIN & = ~~ —
+Ans. (10) 27 3N3
+64.5 3 DR’s normal to plane (1, -1, -1)
+Sol. X= ly-3]
+ina = | —a-2+42 | 5
+V Va 3V3
+equation of tangent at (2) 4+4+1Va +141 N3
+‘ V3 lal=5Va? +2
++ —
+. 864] "5 3 3a’ = 25a’ + 50
+5 15] 2 5
+No value of (a)
+JEE Exam Solution www.esaral.com 8
+

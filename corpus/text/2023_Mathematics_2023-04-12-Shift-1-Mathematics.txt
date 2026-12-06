@@ -1,0 +1,530 @@
+MW a
+© Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP Ss acd
+FINAL JEE-MAIN EXAMINATION — APRIL, 2023
+Held On Wednesday 12th April, 2023
+TIME: 9:00 AM to 12:00 NOON
+SECTION-A 3. Let <a,> be a_ sequence such _ that
+1. The number of five digit numbers, greater than 7
+40000 and divisible by 5, which can be formed ay+ayt...+ap __ nt3n_ ep
+using the digits 0, 1, 3, 5, 7 and 9 without (n+ I)(n+ 2)
+repetition, is equal to 10 |
+(1) 120 28) =P,P.P3----P,,> Where pi, po, .....pm are
+= k
+(2) 132 . ; .
+8) 72 the first m prime numbers, then m is equal to
+(4) 96 (7
+Official Ans. by NTA (1) (2) 6
+i Ans. (1) (3) 5
+5 x x x 0 (4) 8
+7x x x O Official Ans. by NTA (2)
+Sok. 7 x x x 5 . Ans. (2)
+9 x x x 0 743 —1)(n+2
+So. a,=S.-S§_,=—2 738 _ (a Dat?)
+9 x x x 5 (n+1)(n+2) n(n+ 1)
+So Required numbers = 5 x “P; = 120 4
+2. Let a,f be the roots of the quadratic equation >a, = n(n+ 1)(n +2)
+23 923,14, al4
+2, Jéx43= as +P +a5T+P" . 1 oo k(k+1)(k +2)
+x +V6x+3=0. Then ———_——_————- is >28y'— =28y Seen’
+o> +15 4104 10 rs 2. 4
+equal to 7 lo
+(1) 729 = 4 > (k(k + 1)(k + 2)(k + 3)-(k — I) k(k + 1)(k + 2))
+(2) 72 “1
+(3) 81 =F 10.11.1213 =23.5.7.11.13
+(4)9 4
+Official Ans. by NTA (3) Som=6
+Ans. (3) x+5 yt4 z-a
+4, Let the lines 7, : ——- = >—— =—— and |): 3xt+
+Sol. 0,8 —J6+V6-12_ —V6+V6 i 3 1 -2
+ol. = a,b =——— = ———
+2 2 2y+z—2=0=x-3y + 2z— 13 be coplanar. If
+3 = the point P(a, b, c) on /; is nearest to the point Q(-
+~ wre 4, -3, 2), then lal + [b}+{c} is equal to
+Required expression a) 12
+23 14 42
+(V3) [2 cos 7 | (V3) [200527] (2) 14
+1s 45n 10 307
+(V3) (2 cos |(V3) [2008 °F] (4) 8
+8 Official Ans. by NTA (3)
+(V3) =81
+Ans. (3)
+JEE Exam Solution www.esaral.com |
+wSaral 2
+e a ra JEE | NEET | Class 8 - 10 Download eSaral APP Ss acd
+Sol. (6x+ 2y+z—2)+u(xk—-3y+2z—-13)=0 6. Let a, b, c be three distinct real numbers, none
+383 +p) + 1.2-3 w)— 2 (142 pw) =0 7 4 24 4s
+Dano (2-3 4) ( H) equal to one. If the vectors ai+ j+k,i+bj+k
+u= 9 and i+j+ ck are coplanar, then
+4 1 1 1
+4(-15 —-8+a—2)+9(-5+12+2a—13)=0 — +—— +—— is equal to
+~ 100 + 4a —54+18a=0 I-a 1-b Ie
+>a=-7 qd) 1
+Let P =(3 A —5, A —4,-20 +7) (2)-1
+Direction ratio of PQ (34 - 1,4 —1,-2A +5) ()—2
+ButPQ L £, (4) 2
+=> 3(3A —-1)4+1.A-—1)—2(—2A + 5) =0 Official Ans. by NTA (1)
+=>rA=1
+Ans. (1
+P (-2,-3,5) => |al+|b| + |e] = 10 >
+a l 1
+5. Let (22) , Q, R and S be four points on | go. b 1/=0
+1 loc
+the ellipse 9x>+4y? =36. Let PQ and RS be
+mutually perpendicular and pass through the C,>C,-C,, C; ~C,-C,
+origin. i —+—L_ =P, where p and q are a l-a l-a
+(PQ) (RS) gq
+. . 1 b-1 O =0
+coprime, then p + q is equal to
+(1) 143 (2) 137 1 0 c—l
+1 4) 14
+Ova a Ans. by NTA @) ea a(b-1)(c-1)-(1-a) (c-1)+(1-a)(1-b) = 0
+‘Ans. (3) a(1-b)(1-c)+(1-a) (1-c)+(1-a)(1-b) = 0
+Sol. Let R(2cos9, 3sin@) ai, 1 r 1 0
+as OP LOR l-a 1—-b 1-c
+i a => —j4+— ~ yt =0
+so 3sinO | V7 __] l-a 1-b Il-c
+2cos0 23
+J7 =t,H,1-;
+5 l-a 1-b Il-c
+=> tan0= 33 7. If the local maximum value of the function
+p( 3 6) 5, Rf 3-6 roo [3] - xe( 0.2), is Eten
+V31 ‘V31 V31 V31 2sin x 2 e
+1 1 1 1 1 8 8
+Now= += a( opr won (*) + 4&8 is equal to
+(PQ) (RS) 4\ (OP) (OR) e e) q
+ql) e+ e+ el!
+at) 1, 1 [otf 7, 3l 3, oS 4 all
+~ 4| 48 144 | 44g 144 ere re
+7 31 (3) e+ e° + el!
+13 A) crt eh + ol”
+~ 144 Official Ans. by NTA (3)
+=>pt+q=157 Ans. (3)
+JEE Exam Solution www.esaral.com 2
+WY -
+e Sa ra JEE | NEET | Class 8 - 10 Download eSaral APP > acd
+V3e sin? x 3x < O42 1083 x <1
+Sol. Lety= (=| —  =-5x 3x
+2sin x
+. v3 J |
+In y= sin’ x.In Ye
+2sin x 5
+15x?+6+2log;x>0 6+ 2log3x+— >0
+J yrein N3e_ 2sinxcosx+ sin’ 4 28i0x VBE ooscex cot x) 3
+y 2sin x V3e 2 1 7)
+x € 0.55) ... (2) x23 6 ...(3)
+dy V3e . . [ 27
+—=0 >In) ——— |2sinxcosx—sinxcosx =0
+dx 2sinx from (1), (2) & (3)
+v3e xe€ 36 at
+=> sin x cosx| 2 In] ——— |-1|=0 "97
+2sinx
+36 36 3 “. @& is small positive quantity
+= in 38 )=1 > =e => sin’ x =— 1
+4sin* x 4sin* x 4 & B=—
+27
+[on sle)
+=> sinx =—_ as xé| 0,— > 5
+2 2 a +5 is just greater than 135
+3/4
+= local max value = (= =e = k Ans. (Bonus)
+e
+9. Let y = y(x), y > 0, be a solution curve of the
+=>k* =e" differential equation (1 +x”) dy = y (x —y) dx.
+8
+=(*) ee teh pel If y (0) = 1 and y(2V2) =B, then
+e€ e 3p J2
+8. Let D be the domain of the function f(x) = sin™ (1) = 0(3+2V2)
+21 2) & =e? 5+V2
+tos, [Sele . If the range of the @) ( )
+—5x ,
+; (3) e' =e? (3+2V2)
+function g: D—R defined by g(x) =x — [x], ([x]
+is the greatest integer function), is (a, B), then (4) ef = e( 5 +V2}
+5
+2 .
+0 "B is equal to Official Ans. by NTA (1)
+(1) 46 Ans. (1)
+(2) 135 Sol. (1+x’) dy = y (x— y)dx
+(3) 136 y(0)= 1. y(2V2) =
+4) 45
+© dy yxy"
+Official Ans. by NTA (2) dx = “Tex?
+Ans. (Bonus) x +x
+d —x -1
+6+2log,x 1 &Y yf =X Ja} *
+Sol. — 7 &x>0&x#] dx y 1+x2 14x? y
+this gives x € (0.5, | (1) 5 Pt
+27 y dx y\l+x’ 14x’
+6+2log,x _
+-1stog,,[ $*228* |< l put +=t then aly at
+—5x y y dx dx
+JEE Exam Solution www.esaral.com 3
+Aw a
+© Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP» acd
+dat, x 11. Let Ae Z,a=Ai+ j—kand b=3i—j+2k. Let
+dx 1+x’ 14x’ _
+c be a vector such that
+x i In(1+x > > > = > _~, > _,
+LF= elie’ ~e2! Oe) V14+x? (a+b+c¢)x¢=0,ac¢= -17 and bc=-20.
+tvl+x2 - j 1 dx Then \éx(Ai+j+k)? is equal to
+V1+x?
+(1) 62
+/ 2
+Nex’ =In(x+Vx? +1) +e (2) 46
+y (3) 53
+yO)=1 =>c=l (4) 49
+Official Ans. by NTA (2)
+=> V14+x* =yIn(e(x+Vx* +1)) Ans. (2)
+g=-—_> __ = > = 1n((3 +2V2)) Sol. (a+b+é)xé=0
+In(e(3+2V2)) — B
+3 (a+b)xc=0
+e® = e(3+2V2) _ rt
+c¢=a(a+b)=a(A+3)it+ak
+10. Among the two statements _
+(Sl): (P>q)A(qA(~ q)) is a contradiction and b.c = —20 = 3a(A + 3)+ 2a =—20
+(82) : (pAq) V(~ p)Aq)v —_—
+34.+9+2)=—20
+(pA 4) (~ P)A( Q))is a tautology ~—
+(1) only (S2) is true aA’ +34—1)=—-17
+(2) only (S1) is true 173A +11)=20 (A7 432-1)
+(3) both are false. 20A° + 9A —207 = 0
+(4) both are true XN=3 (A E Z)
+Official Ans. by NTA (4) ss yH-l = (61 + k)
+Ans. (4) ee
+Sol. S,:(p> Qa(pa(~a)) ae
+[apa [pews ae
+“feo ata es
+yt
+ePaCHras +6 46
+12. The sum, of the coefficients of the first 50 terms in
+= S, is Contradiction the binomial expansion of (1 — x)'"°, is equal to
+S> (1) _101 C5,
+[p [a | pra | pra) | (wa~a) | PAC a) 2) Cr
+6) "C.,
+101
+@) "Ce
+Official Ans. by NTA Q)
+S2 is tautology Ans. (3)
+JEE Exam Solution www.esaral.com 4
+wy =~
+e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP Ss acd
+Sol. (1-x)!° = Co— Cx + CG) x’ — 1 2 -1-2
+3 99 100 Sol. Let C= ,D=
+C3x°+....Co9x+C 100X -1-1 1 1
+=> Co—C, + C, —C, +......- Cog + Cio) = 0 DC = 1 2|[-1-2] [1 0 y
+2(Co—C,+C, +......-C,)+C,, =0 -1-1 1 1 0 1
+1 soo B=CAD
+Co Oy FOz Fo C9 =F Cs B® =(CAD)(CAD)(CAD)....(CAD)
+NT
+1 100! 1 10099! _ _ 6¢, BY = CAD a a
+250!50! 2 50!50! °
+1 1 2
+13. The area of the region enclosed by the curve y = x° 1 —/}1 — 1 —
+sions y » A’ = 51 51 |= 51
+and its tangent at the point (-1, -1) is 0 1 0 1 0 1
+27
+(1) —-
+4 3 | 1 7
+19 A= 51
+2) — 0 1
+(2) 4
+n
+23 1 —
+(3) a similarly A" = 51
+0 1
+31
+(4) — n
+4 , |i) 2)];1 = ]/-1 2
+. B= 51
+Official Ans. by NTA (1) -1 -l 0 1 1 1
+Ans. (1)
+Sol. equation of tangent : y + 1=3 (x+ 1) 1 a 42
+. 51 -1 -2
+ie. y=3x+2 = 1 1
+n
+Point of intersection with curve (2, 8) —l 5] —1
+2
+So Area = [(3x + 2)—x*)dx = 24 n n
+4 —-+] —_
+71 _| 51 51
+1 n n
+1 — 1 2],/-1-2 a la
+14. Let A= 51]. If B= A ; 51 51
+-1-1 1 1
+0 1 Ym -|775™ 25 3 |
+then the sum of all the elements of the matrix n=l —25 —25+ 50 25 25
+so. Sum of the elements = 100
+2B is equal to 15. Let the plane P : 4x — y + z = 10 be rotated by an
+(1) 100 angle 5 about its line of intersection with the
+(2) 50 . . .
+plane x + y — z=4. If @ is the distance of the point
+(3) 7 (2, 3, — 4) from the new position of the plane P,
+(4) 125 then 35a is
+Official Ans. by NTA (1) (1) 90 (2) 85
+| Ans. (1) (3) 105 (4) 126
+Official Ans. by NTA (4)
+Ans. (4)
+JEE Exam Solution www.esaral.com 5
+WY | -
+© Sa ra JEE | NEET | Class 8 - 10 Download eSaral APP > acd
+Sol. Let equation in new position is 1-i ]
+Sol. |zZ,-—Z, -/-——|=—=
+(4x-y+z-10)+ A(x+y-z-4)=0 2 J2
+4(4+2)—-1.(-14+A)+1.d—-A)=0 1 3
+( ) ( ) ( ) > \z, -z,|=V2 ; centre (4.3)
+>KA=-9 2 2
+.. ae: 1
+So equation in new position is z, (+3) and z; (1, 1)
+—5x—10y+10z+26=0 22
+>a= 4 q
+15 (
+16. — rc yt "Cl -
+n+] n
+444°C, + "Cy _ 1023 then n is equal to a
+2 10
+(1) 6
+(2)9 tan0 = -1 > 0 = 135
+] .
+(3) 8 Z, (tev cos135°,>+V2 sin 135°
+(4)7 2 2
+Official Ans. by NTA (2) or
+1 .
+Ans. (2) (+ ~ (2 c0s135°,2 —V2 sin 138°)
+4°C, 1 . 2
+sot. Wee yc,
+nm 1 5 3 1
+mortl n+l =z, (4.3) or Z, (2.4)
+1 ntl 1023
+ae PT » 26 5
+ne = |z,| 49
+n+1=10>n=9
+17. Let C be the circle in the complex plane with = \z,|. _>
+min 2
+centre Z, =5(1+3i) and radius r = 1. Let z; = 1+ W3
+18. Ifthe point | ~@,— | lies on the curve traced by
+i and the complex number z, be outside the circle 3
+C such that |Z; — Zo] |Z. — Zo| = 1. If Z, Z: and z2 are the mid-points of the line segments of the lines x
+collinear, then the smaller value of |z)| is equal to I
+13 cos0+ysinO0=7,0€ (0.8) between the co-
+() > 2
+ordinates axes, then @ is equal to
+5
+2) — 1)7
+(2) 5 (1)
+(2)—7
+3
+GB) > (3) -~V3
+a2 (4) 7N3
+2 Official Ans. by NTA (1)
+Official Ans. by NTA (2) Ans. (1)
+Ans. (2)
+JEE Exam Solution www.esaral.com 6
+Ww | Ps
+© Sa ra JEE | NEET | Class 8 - 10 Download eSaral APP» acd
+7/3 Sol.
+Sol. pt(a,—
+“eS Cr
+(6, 1) 1/36
+R (6, 2), 1) 2/36
+M(h, k ) (6, 3) (5, 2) (4, 1) 3/36
+(6, 4) (5, 3) (4, 3) G, 1) 4/36
+(6, 5) (5, 4) (4, 3) G, 2) 2, 1)
+| 0 | (6, 6) (5, 5)...... CL, 1) 6/36
+soon yan ee
+X - intercept = ——_
+cos (2, 6) (1, 5) 2/36
+. 7 (1, 6) 1/36
+y - intercept = ——_
+sin 8
+7 7 25 32 27 16 =5
+A:| ——,0]| B:| 0,—— x)=  x?P(x =2| 2542242741845]
+(4 ss) dA ) 2d (x) 36 36 36 36 36
+Locus of mid pt M : (h, k) _ 105 35
+18 «6
+h=—_ k=
+2cos® 2sin 8 w= > (x) = 0 as data is symmetric
+_/ 3 => sin8 v3 >@= 2 35
+= = =— 2_ 2\ _ 2 _ _ _
+2sind 3 2 3 = DX’) = DIX PQ) = P= 35=5%7
+q=——=7 Sum of divisors = (5° + 5') (7° +7') =6 x 8 =48
+2cos®0
+. i i + + =
+19. Two dice A and B are rolled, Let the numbers 20 Ina triangle ABC, if cos A + 2 cos B + cos C = 2
+. . and the lengths of the sides opposite to the angles
+obtained on A and B be @ and B respectively. If the
+A and C are 3 and 7 respectively, then cos A — cos
+variance of a — B is Po where p and q are co- C is equal to
+q
+prime, then the sum of the positive divisors of p is (1) 5
+equal to
+9
+(1) 36 (2) 7
+2) 48
+(2) 10
+(3) 31 3) >
+(4) 72 5
+Official Ans. by NTA (2) (4) 7
+| Ans. (2) Official Ans. by NTA (3)
+Ans. (3)
+JEE Exam Solution www.esaral.com 7
+Ww a
+© Sa fa JEE | NEET | Class 8 - 10 Download eSaral APP [» acd
+Sol. cosA+cosC = 2(1—cosB) 22. Let the digits a, b, c be in A.P. Nine-digit numbers
+A+C A-C . i igi
+Xcos cos ~ Asin? B/2 are to be formed using each of these three digits
+2 2 thrice such that three consecutive digits are in A.P.
+A+C _ B
+as Cos a = sin at least once. How many such numbers can be
+formed?
+A-C . B
+so cos——— = 2 sin— .
+2 2 Official Ans. by NTA (1260)
+A-C
+2cos B/2 cos > = 4sin B/2 cos B/2 Ans. (1260)
+AGC rere Sol. abc or cba
+: + _ .
+2sin| 9*€)cos{ A&E) - asin B/200sB/2 b
+2 2 ___ Se
+Sin A+ sin C=2sinB ae
++c¢=2b>a=3,c=7,b=5 "C,x2x6!
+| . i + 2 2 2 2 5 a = 1260
++ — + —_— . . .
+cos A-cosC= PTE TA a tb ae
+2be Zab 23. Let [x] be the greatest integer < x. Then the
+25+49-9 9+25-49
+= 7. 30. number of points in the interval (—2,1), where the
+65 1 20 10 function f(x) = | [x] | + Vx — [x] is discontinuous
+ll
+70 2 14 #7 is .
+Official Ans. by NTA (2.00)
+SECTION-B Ans. (2.00)
+21. A fair n (n> 1) faces die is rolled repeatedly until a Sol. Need to check at doubtful points
+number less than n appears. If the mean of the discont at x € I only
+. _n . atx =—-1l>fCl)=1+0=1
+number of tosses required is 9° then n is equal to
+>fE1)=2+1=3
+TT atx=0 =>f(0)=0+0=0
+Official Ans. by NTA (10.00) _
+>fO0O)=1+1=2
+Ans. (10.00
+ns. (10.00) atx=1 >f(I*)=1+0=1
+101 1 1)’ 1
+Sol. Mean = 1.7— +2- ()a(4] (7) =>fd)=0+1=1
+n n n n n
+discont. at two points
+~ 24. Let the plane x + 3y — 2z + 6 = O meet the
+n_(n=1 1 1y
+9 \ n 1+2 nn)? 3 nyo co-ordinate axes at the points A,B,C. If the
+2 2
+D_ (2) (1 _ ) = Gw —,y orthocentre of the triangle ABC is (0. B, 8) then
+9 n n n (n— 1) 7
+n n 98 (a + BY’ is equal to .
+97 10
+n-1 Official Ans. by NTA (288.00)
+Ans. (288.00)
+JEE Exam Solution www.esaral.com 8
+WY |
+© Sa fa JEE | NEET | Class 8 - 10 Download eSaral APP Ss
+Sol. A (—6,0,0) B(0,—2,0) C =(0, 0, 3) I(x) =yxVx4+7+7In|¥x+Vx+7|4+C
+AB =6i-2), BC = 2} +3k, 109) = 12+ 7 M7 =12+7 (mM (3 +4))+C
+—- #1 = =>C=0
+AC =6i + 3k T(x) =x x +747 In (fx +x +7)
+gt One 1(1)=1¥8+7m(1+ V8)
+1(1) =V¥8+7m (1 +2V2)
+a= 8
+Y € 4 rg ti2y4
+a’ =(8"")
+nM _
+BO,.2,0) (0.0.3) = = n
+7 26. Let DX = | n ow t+n+2 n° «it
+AH-BC=0 n n+n n’+n4+2 k=1
+DS , th i a
+[a+6,B,5)-0,2,3)=0 « = 96, then n is equal to
+7 Official Ans. by NTA (6.00)
+8 a) Ans. (6.00)
+~ 7 1 2k 2k — 1
+2 8 Sol. D, =] n n?+n+2 n
+ae n m+n n’4+n+2
+w=|S n
+(«8.7 }.6,-2,0)=0 Y Dy =96 >
+k=l
+6a—-—28 =0 .
+3 21 22k 2ZGk-1)
+a= k=1 _
+7 —
+(144) n no+n+2 n°
+98(a+B) =(98)— = 288 n m+n w4n+2
+n n+n i
+25. Let (x) = J] Xd and 1) = 12 +7 108.7. Seis a = 96
+B +n no tn+2
+If 1 (1) =a +7 log, (1 +2,\2), then a is equal R2 > R2- R; and R3; > R3- R;
+fia not+n
+0 2 0 = 96
+Official Ans. by NTA (64.00)
+0 0 n+2
+Ans. (64.00) =>n(2n+4)=96 >n(n+2)=48 >n=6
+Sol. [a Att dix 27. Let the positive numbers a, a2, a3, ay and as be in a
+, G.P. Let their mean and variance be a and ~
+Put x=t
+ax = ae respectively, where m me are co-prime. If the
+i Jea7 t= 2|JeavP di mean of their reciprocals is D and a; + ay +a;5 = 14,
+‘ 7 then m + n is equal to .
+I(t) = 2 Ve +t he lt +V0 ral]+c Official Ans. by NTA (211)
+| Ans. (211)
+JEE Exam Solution www.esaral.com 9
+wSaral rs
+e a ra JEE | NEET | Class 8 - 10 Download eSaral APP» acd
+Sol. Let3,2 2 100 3)" 100x> |”
+OEE Pep? & at, al 1=2[x-2@ | +2 | ———-—x
+aia 31 ° ° 3 0.1
+Given pt tatartar=5x7 (1)
+wl . .
+rril1 i] ] 31 =2|0.1-%3?|+2| 98575 _o1s Sh +01|
+Anda +ata tartar 5 40 ...(2) 03
+1 =2| 0.2-%2 + 0.1125 -0.15|
+(1)+(2)a=4>a=2 “rtp 5/2 (a # —2) 3
+=> r=2 =2| 385 2 Ba |=2 1500 — 2000 + 3375
+1 7 100 30 10000] © 30000
+“. Now > 1,2.4,8
+575
+ON ON
+30. Two circles in the first quadrant of radii r, and r
+186 M
+955 ~N~Zll=mtoa touch the coordinate axes. Each of them cuts off an
+28. The number of relations, on the set {1,2,33 intercept of 2 units with the line x + yr 2. Then
+containing (1,2) and (2,3), which are reflexive and r, + r, — T1T2 1s equal to .
+transitive but not symmetric, is
+Official Ans. by NTA (7.00
+Official Ans. by NTA (4.00) —— (7-00)
+Ans. (3.00) Ans. (7.00)
+Sol. A= {1,2, 3} Sol. Circle (x —a) + (y-ay =a
+For Reflexive a, 1) (2, 2), 3, 3) eR x’ + y — 2ax — 2ay + a’ =0
+For transitive : (1, 2) and (2,3) eR>(1,3)eR intercept = 2
+Not symmetric : (2, 1) and (3,2) ¢ R
+= = 2a =2
+Ry ~ id, 1), (2, 2), (3, 3), d, 2), (2, 3), d, 3)}
+R= {(, 1), @, 2), G, 3), C1, 2), @, 3), C3) 2, Dt
+R3= {(, 1), (2, 2), (, 3), CL, 2), (2, 3), Cl, 3) GB, 2)}
+0.15 PS
+29. If J | 100x? — 1 | dx =~ then k is equal
+3000” dl i y~
+—0.15
+to . (0,0) xty=27"
+Official Ans. by NTA (575) . .
+Where d = perpendicular distance of centre from
+Ans. (575) .
+0.15 0.15 line x +y=2
+Sol. f  |100x?— 1] dx=2 J [100x?— 1\dx ata—2d
+=> 2\/a-| —F-~| =2
+—0.15 0 2
+2 (2a~2y 2 2
+— =1>2a’— 4a? + 8a—4=2
+Now 100x”-1=0 = x?=75 > x=0.1 7a 2 = 2a 4a 8a
+=> 2a°- 8a+6=0>a—4a+3=0
+0.1 0.15
+1-3) i} (1 — 100x”) dx + f Aone a .. Y) +r =4 and rrm= 3
+0 0.1 tron = (r+) — 3nr
+“97, br, -Nt itt 102
+=16-9=7
+JEE Exam Solution www.esaral.com 10
+

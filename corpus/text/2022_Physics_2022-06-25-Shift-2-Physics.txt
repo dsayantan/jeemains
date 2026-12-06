@@ -1,0 +1,452 @@
+NW ;
+eC Sa fra | JEE | NEET | Class 8 - 10 Download eSaral APP B
+FINAL JEE—-MAIN EXAMINATION — JUNE, 2022
+Held On Saturday 25th June, 2022
+TIME: 3:00 PM to 06:00 PM
+SECTION-A hh, = u’ sin’ 0, x u’ sin’ 0,
+1. Given below are two statements. One is labelled as 2g 2g
+Assertion A and the other is labelled as Reason R. 0, =90-8,
+Assertion A :Two identical balls A and B thrown a y 29
+u sin’ 0, u’ cos’ 0,
+with same velocity ‘uw’ at two different angles with h,h, = ya 2s
+horizontal attained the same range R. If A and B
+, 2
+reached the maximum height h, and hy _ = sin 0, cos 8,
+2
+respectively, then R = 4,/h,hy &
+. 2
+Reason R: Product of said heights. _ u’ sin ®, cos 0, = 2 _ R?
+2g 2 16
+hho = u’ sin” 0 | { u7 cos” 0
+P| oe |e R= 4,/hh,
+Choose the CORRECT answer : So R is correct explanation of A
+(A) Both A and R are true and R is the correct | 2. Two buses P and Q start from a point at the same
+explanation of A. time and move in a straight line and their positions
+(B) Both A and R are true but R is NOT the correct are eee, by Xp ( t) =ot +8 Pond
+explanation of A.
+(C) Ais true but R is false XQ (t) =ft—t? . At what time, both the buses have
+(D) A is false but R is true same velocity 2
+Official Ans. by NTA (A) ay ot B) ati
+Ans. (A) 1+8 2(B-1)
+_ ano
+Sol. For same range 0, + 8, = 90 oO ott o) f—-a
+2(1+B) 2(1+8)
+Official Ans. by NTA (D)
+Ans. (D)
+u
+2 2
+Sol. X,(t)=ot+ft X, =ft-t
+JN ee
+Vs) V,=Vo
+8, ———__. R —_—__
+h _u’sin’ 0, h _w sin’ 6, a+2pt=f-2t
+‘2g ‘2g __ foo
+2B+2
+JEE Exam Solution 1
+www.esaral.com
+NW —
+~e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP [B
+3. A disc with a flat small bottom beaker placed on it | Sol. Increase in volume AV = yV,AT
+at a distance R from its center is revolving about an 3
+=3a
+axis passing through the center and perpendicular ui
+to its plane with an angular velocity @. The So AV = (3c) VAT
+coefficient of static friction between the bottom of Total surface area = 6a”, where a is side length
+the beaker and the surface of the disc is p. The 5
+. . Lk 24=6a a=2m
+beaker will revolve with the disc if :
+Volume V, =(2)' =8m*
+(A) Rs FE (B) Rs *© 0=(2)
+a e AV =(3x5x10~)(8)x10
+Lg Lg
+R>—~ R>2
+“ 20” ©) wo =1.2x10°cem?*
+Official Ans. by NTA (B) 5. A copper block of mass 5.0 kg is heated to a
+Ans. (B) temperature of 500°C and is placed on a large ice
+Sol. For beaker to move with disc block. What is the maximum amount of ice that
+OO
+a) can melt? [Specific heat of copper: 0.393! oc}
+i and latent heat of fusion of water : 335 J g"]
+(A) 1.5 kg (B) 5.8 kg
+(C) 2.9 kg (D) 3.8 kg
+Official Ans. by NTA (C)
+<7 | Ans. (C)
+f= mo R Sol. Heat given by block to get 0°C temperature
+We know that f, < f,,..., AQ, = 5x (0.39 x 10°) x (500-0)
+mor R < mg = 975x10°J
+Heat absorbed by ice to melt m mass
+Rete
+wo AQ, =mx(335x10°)J
+4. A solid metallic cube having total surface area 24
+9 > : i . AQ, =AQ,
+m° is uniformly heated. If its temperature is “ 5
+. m x (335x 10°) = 975 x 10°
+increased by 10°C, calculate the increase in
+volume of the cube (Given :a=5.0x107+ “on m= as =2.910kg
+335
+6 3
+A) ate 10" Gan 6. The ratio of specific heats (=) in terms of
+5 3 @
+(B) Laxl0" ent degree of freedom (f) is given by:
+(C) 6.0x104 om? (A) (i +5] oe +2)
+(D) 4.8x10° cm? : '
+Official Ans. by NTA (B) (© [1 - 5 (D) (1 - ;)
+Aung. (B) Official Ans. by NTA (B)
+i Ans. (B)
+JEE Exam Solution 2
+www.esaral.com
+Wy 7
+~e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP [B
+fR A
+Sol. Molar heat capacity at constant volume C,,=—— | Sol. C,= So
+2 d
+where f is degree of freedom.
+Molar heat capacity at constant pressure can be c == A 26,A
+fR i 2d d/2—
+written as C, =R+C, =R+—=/1+—]R ~+— d
+2 2 2 «
+C 2
+So c = lt c, 2
+So ; . Cc, 1
+7. For a particle in uniform circular motion, the
+abeslcinan a ah any pean FURY) bn thie anon’as 9. Two cells of same emf but different internal
+path of radius R is (when 0 is measured from the
+positive x —axis and v is uniform speed) : resistances r,; and r are connected in series with a
+2 2
+A) —~—sin6i+ —cos6j :
+(4) R Sut + R cost resistance R. The value of resistance R, for which
+Vv < v «AS
+(B) “2 01 te, an 0j the potential difference across second cell is zero,
+2 2 ‘
+C) -cosei-~ sind} m
+(C) = ze
+(D) wa ws (A) HY (B)y “ty
+R R !
+Official Ans. by NTA (C) (Or (D) t
+‘ Ans. (C)
+Vv? Official Ans. by NTA (A)
+Sol. a=|a——
+R i Ans. (A)
+2E
+a Sol. [| =——.....(i)
+f \ R+r,+4,
+Y |
+E E
+B r,
+A I, 1
+ex > «ot R
+a =—acos 01 —asin 0] '
+2 2
+=-- 660 sing} But V,— Va =E~Ir, =0
+R R
+8. Two metallic plates form a parallel plate capacitor. I= E .
+The distance between the plates is ‘d’. A metal ae b ween)
+d
+sheet of thickness — and of area equal to area of
+2 Comparing values of I from (i) and (ii)
+each plate is introduced between the plates. What
+will be the ratio of the new capacitance to the E_ OE
+original capacitance of the capacitor ? r R+r+h
+(A) 2:1 (B) 1:2
+(C) 1:4 (D) 4:1
+Official Ans. by NTA (A) =R=nh-1
+Ans. (A)
+JEE Exam Solution 3
+www.esaral.com
+Wy -’
+~e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP [B
+10. Given below are two statements: 12. A sinusoidal voltage V(t) = 210 sin 3000t volt is
+Statement — I : Susceptibilities of paramagnetic applied to a series LCR circuit in which L = 10
+and ferromagnetic substances increase with
+; mH, C = 25 uF and R = 100Q. The phase
+decrease in temperature.
+Statement — II: Diamagnetism is a result of orbital difference (D) between the applied voltage and
+motions of electrons developing magnetic resultant current will be :
+moments opposite to the applied magnetic field. (A) tan” (0.17) (B) tan! (9.46)
+Ch the CORRECT fi th ti
+oose the answer from the options (C) tan" (0.30) (D) tan! (13.33)
+given below : -
+(A) Both statement —I and statement -II are true. Oita Aeris. By VE, 5)
+(B) Both statement — I and Statement — II are false. ~ Ans, (A)
+(C) Statement — I is true but statement — II is false. Sol. X, =1072x3000=309
+° L — =
+(D) Statement-I is false but Statement-II is true.
+Official Ans. by NTA (A) Kae = 4%,
+Ans. (A) 3000 x 25x10 3
+Sol. According to curie's law, magnetic susceptibility is X =X, —Xc
+inversely proportional to temperature for a fixed 40 50
+=30-—=—
+value of external magnetic field i.e. y = : , 3 3
+Xx 50 1
+The same is applicable for ferromagnet & the tand = R = 3x100 ni 6
+‘ 5 : C : :
+lat =—— (T
+relation is given as ¥ Ti (Tc is curie eel (2) _ tan“! (0.17)
+teniperaiine) 13. The electromagnetic waves travel in a medium at a
+Diamagnetism is due to non-cooperative behaviour § ; .
+.. speed of 2.0 x 10° m/s.The relative permeability of
+of orbiting electrons when exposed to external
+magnetic field. the medium is 1.0. The relative permittivity of the
+Hence option (A). medium will be:
+11. A long solenoid carrying a current produces a (A) 2.25 (B) 4.25
+magnetic field B along its axis. If the current is (C) 6.25 (D) 8.25
+doubled and the number of turns per cm is halved,
+the new value of magnetic field will be equal to Dito yy NTA (A)
+(A) B (B)2B Ans. (A)
+B _ 8
+(C)4B (D) a Sol, V=2x10°m/s
+_ 8
+Official Ans. by NTA (A) C=3x10°m/s
+~~ Ans. (A C
+= vy Tr Er
+Sol. B, = Uonl Vv
+n 9
+By = — |(2I —=lxe
+2=Ho(3 Jen gobs
+=>B,=B
+i e,=2=2.25
+4
+JEE Exam Solution 4
+www.esaral.com
+NW —
+~e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP [B
+14. The interference pattern is obtained with two
+Reflected
+coherent light sources of intensity ratio 4 :1. And polarised
+i Tmax + Linin 9 light
+the ratio —™# 1" _js —. Then, the value of x 90°
+Tmax —Imin — X Sol. 7)
+: . Refracted, partially
+will be equal to : Inedemt pularized light
+(A)3 (B}A ordinary
+(C) 2 (D) 1 light
+, Brewster's law
+Official Ans. by NTA (D)
+Ans. (D) But as the incident light electric field vectors are
+I completely removed so there will be no reflection
+1 _
+sal. Ib <4 and there will be total transmission of light,
+explained by an experiment in NCERT.
+2
+Imax 4 + vip | [Reference NCERT Part-2 Pg-380, (A special case
+Trin vi ~ vb of total transmission)]
+2 Note : Since direction of polarization is not
+Tnax _ 2Jl, + vb : : ‘
+i =~ mentioned hence most suitable option (D)
+min 2JIy ~ Jb
+corresponding to case in which electric field is
+I
+io absent perpendicular to plane consisting incident
+m and normal.
+Tinax ou Lnin 10 :
+Se 16. A proton, a neutron, an electron and an a-particle
+Tmax ~ Tinin 8
+5 10 have same energy. If Ap Anode and i, are the de
+x ~ g Broglie’s wavelengths of proton, neutron, electron
+x=4 and o particle respectively, then choose the correct
+15. A light whose electric field vectors are completely relation from the following :
+removed by using a good Polaroid, allowed to (A) Ap =hy > Ne > he
+incident on the surface of the prism at Brewster’s (B) hg <2n <Ap <Ae
+angle. Choose the most suitable option for the
+Ne <A, =Ay Or
+phenomenon related to the prism. (C) he < Ap SA ha
+(A) Reflected and refracted rays will be (D) Ag =Ap = An =a
+perpendicular to each other Official Ans. by NTA (B)
+(B) Wave will propagate along the surface of prism Ans. (B)
+(C) No refraction, and there will be total reflection h
+Sol. 1=——
+of light. ° Em
+(D) No reflection and there will be total 1
+a . xo
+transmission of light. vm
+Official Ans. by NTA (D ) . he >My >In > Ao
+Ans. (D)
+JEE Exam Solution 5
+www.esaral.com
+Wy oe
+“eC S alfa | JEE | NEET | Class 8 - 10 Download eSaral APP B
+17. Which of the following figure represents the Sol. -|[ ak A|+[B+B B]|
+variation of nf | with In A(If R = radius of a _
+Ro Y =A+B(D’ MORGAN LAW)
+nucleus and A = its mass number) Y=AB
+R
+mR, 19. Match List I with List II
+| J) List -I List — I
+(A) © —+ 4
+nk A | Facsimile I. Static | Document
+| fe Image
+(B) ‘= Guided media | II. Local __ Broadcast
+ak Channel Radio
+R,
+1 (— C. | Frequency IJ. | Rectangular wave
+Modulation
+(Cc) O° — m4
+. ee Digital Signal Optical Fiber
+Ing
+-) Choose the correct answer from the following
+oO
+(D) ea options :
+Official Ans. by NTA (B ) (A) A -IV, B-III, C-II, D-I
+Ans. (B)
+(B)A-I, B-IV, C-U, D-III
+1
+Sol. R=R,A3 (C) A-IV, B-IL, C-III, D-I
+R 1 (D) A-I, B-II, C-III, D-IV
+In—=—InA
+Ro 3 Official Ans. by NTA (B )
+ing Ans. (B)
+1 So Sol. Question based on the theory given in NCERT.
+oan 20. Ifnrepresents the actual number of deflections in a
+18. Identify the logic operation performed by the converted galvanometer of resistance G and shunt
+given circuit : resistance S. Then the total current I when its
+A figure of merit is K will be:
+a a 8)
+° (S+G) nKS
+(A) AND gate (B) OR gate nKS nik (G 4 s)
+(C) NOR gate (D) NAND gate (Tees) (0) 5
+Official Ans. by NTA (A)
+Official Ans. by NTA (D )
+Ans. (A)
+| Ans. (D)
+JEE Exam Solution 6
+www.esaral.com
+EZ —
+~e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP [B
+Sol. V=\ [Rg
+I I,
+een Safe
+HI, vy YR
+S
+I V2 _ 48
+Figure of merit = =K 30. V75
+I, =Kn y= 24m/s
+I . .
+1-8 ( G+s) 3. A block of mass 200 g is kept stationary on a
+8 smooth inclined plane by applying a minimum
+I= iG + S) horizontal force F= VKN as shown in figure. The
+Ss
+value of x = :
+SECTION-B
+200g
+1
+_ plete 3 cat 3 a
+1. For z=a~x-y~, where ‘a’ is a constant. If
+percentage error in measurement of ‘x’ and ‘y’ are
+60°
+4% and 12%, respectively, then the percentage
+error for ‘z’ will be %. Official Ans. by NTA (12 )
+Official Ans. by NTA (18) Ans. (12 )
+Ans. (18 ) Sol. mg=2N
+eS
+Sol. z= ax ty? < oo
+Az 2Aa 3Ax_ 1 Ay we Ro
+— = + — 4 3 oo
+Zz a x 2y 7
+: 60°
+a 1s constant
+A 1 1 2y3
+= «100 =3(4%) + —(12%) =18% —l2e
+Z 2 22
+2. A curved in a level road has a radius 75m. The x= 12
+maximum speed of a car turning this curved road | 4, Moment of Inertia (M.I.) of four bodies having
+can be 30 m/s without skidding. If radius of curved same mass ‘M’ and radius ‘2R’ are as follows:
+road is changed to 48 m and the coefficient of l= ML. of solid sphere about its diameter
+friction between the tyres and the road remains . . . .
+I, = M.L. of solid cylinder about its axis
+same, then maximum allowed speed would be __
+/ I; = M.I. of solid circular disc about its diameter
+m/s.
+. I, = MI. of thin circular ring about its diameter
+Official Ans. by NTA (24)
+If 2, + I;) + ly =x. I, then the value of x will be
+Ans. (24)
+5 =
+Sol. fomax = ‘
+Ol. Tsmax R Official Ans. by NTA (5 )
+ne mee Ans. (5)
+ing zr
+JEE Exam Solution 7
+www.esaral.com
+Wy .
+~e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP [B
+7. 27 identical drops are charged at 22V each. The
+Sol. 1, =2M(2R)° = MR? eee ee
+5 5 combine to form a bigger drop. The potential of the
+1 5 bigger drop will be V.
+I, =—M(2R) =2MR .
+2 Official Ans. by NTA (198)
+M(2R)° , Ans. ( 198)
+= 4. MR Sol. q—nq
+4 3 4 3
+2 n—nr =—n(r')
+M(2R
+I,= M(2R)" =2MR2 3 3
+2 1
+1-3
+2(Ip +13)+14 =x | => r=n-r
+SMR? =x SMR? kq on
+5 Vent oc ee 079 6.2778 = y'=9V =9x22=198
+r n
+x=5
+5. Two satellites S, and 8, arteemmiame in circular 8. The length of a given cylindrical wire is increased
+. . . to double of its original length. The percentage
+orbits around a planet with radius R; = 3200 km . : . . .
+increase in the resistance of the wire will be
+and R, = 800 km respectively. The ratio of speed %,
+of satellite S, to the speed of satellite S, in their Official Ans. by NTA (300)
+respective orbits would be a where x = AAS 00 }
+x Sol. V'=V
+Official Ans. by NTA (2) CA=tA
+™ Ans. (2) 2A'=0A
+so v= GML, Mi [8001 lA
+r V> 3200 2 2
+C .
+6. When a gas filled in a closed vessel is heated by R “PA (i)
+raising the temperature by 1°C, its pressure e=20
+increase by 0.4%. The initial temperature of the “
+gas is K. _ 2
+Official Ans. by NTA (250) pine _ P2é
+A' A
+~ Ans. (250) 2
+Sol. pV =nRT R'= Apt
+A
+AP.V =nRAT
+R'=4R from equation (i)
+- AP = AT = 0.4 % increase in resistance
+P T~ 100 '
+= <= <100 = x 100
+100x1
+= TA = 250K = 300 %
+JEE Exam Solution 8
+www.esaral.com
+NL —
+~C Sa fra | JEE | NEET | Class 8 - 10 Download eSaral APP [B
+9. In a series LCR circuit, the inductance, capacitance | 10. In an experiment of CE configuration of n-p-n
+and resistance are L = 100mH, C = 100uF and R = transistor, the transfer characteristics are observed
+10Q respectively. They are connected to an AC as given in figure.
+source of voltage 220V and frequency of 50 Hz. ~
+<
+The approximate value of current in the circuit will &
+be A.
+!
+100 mH 100 uF 10Q Ce ees :
+220 V, 50Hz a peers
+Official Ans. by NTA (22 )
+0 I
+Ans. (22 ) 100 200 300 » (LA)
+Sol, X;,, =oL =2nx50x 107! =10n If the input resistance is 200Q and output
+resistance is 60 Q the voltage gain in this
+xX 1! yio4 10 : ill
+X~ OCG Inx50 * experiment will be
+R=-102 Official Ans. by NTA (15)
+Ans. (15 )
+2
+Z= [10 22) +107 ~10Q 5
+™
+Sol. Voltage Gain= 10x Ro _ 10x10, © W145
+._E_ 220 Tg Ry 200x10°° 200
+1=— =—=22Amp
+2 10
+JEE Exam Solution 9
+www.esaral.com
+

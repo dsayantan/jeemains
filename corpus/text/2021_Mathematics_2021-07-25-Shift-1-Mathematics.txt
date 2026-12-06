@@ -1,0 +1,170 @@
+wy -
+© Sa ra | JEE | NEET | Class 8 - 10 Download eSaral APP > acd
+FINAL JEE—-MAIN EXAMINATION — JULY, 2021
+Held On Sunday 25th July, 2021
+TIME: 9:00 AM to 12:00 NOON
+SECTION-A 5. Let the vectors
+1. A spherical gas balloon of radius 16 meter (2+a+b)it(at+2b+c)j—-(b+c)k , (1+b)i+2bj—bk
+subtends an angle 60° at the eye of the observer A and (2+b)}+2bj+(I-b)k a,b,c, ER
+while the angle of elevation of its center from the
+. . . be co-planar. Then which of the following is true?
+eye of A is 75°. Then the height (in meter) of the
+. (1) 2b=a+t+c (2)3c=a+b
+top most point of the balloon from the level of the
+. (3)a=b+2c (4) 2a=b+c
+observer's eye is :
+Official Ans. by NTA (1)
+(1) 8(2+2V3 +42) (2) 3(J6 +V2 +2)
+6. Let f : R > R be defined as
+(3) 8(V/2 +2 +3) (4) 8(V6 -V2 +2)
+ax?-sx+6
+Official Ans. by NTA (2) Gx —x2 -6) (5x—x2 6)"
+2. Let f(x) = 3sin’x + 10sin*x + 6sin’x — 3, £(X) =4  tan(x-2)
+— e * x>2
+xe [2.2] then, Fis: u x=2
+. nT where [x] is the greatest integer less than or equal
+(1) increasing in | -—,— ; ; ;
+6 2 to x. If f is continuous at x = 2, then A + pis equal
+to:
+(2) decreasing in [oz] °
+2 (1) ee + 1) (2) e(e — 2)
+(3) increasing in [-£.0] G3)! (4) 2e—1
+6 Official Ans. by NTA (1)
+(4) decreasing in [-£.0] 7. The value of the definite integral
+6 52/24 vine
+: —_—— is:
+Official Ans. by NTA (4) d 14 3/tan2x
+3. Let S, be the sum of the first n terms of an
+1 1 TU 1
+arithmetic progression. If S, = 3S,,, then the value (1) 3 (2) 6 (3) 1 (4) 18
+of 24% is - Official Ans. by NTA (3)
+S n
+° 8. If b is very small as compared to the value of a, so
+(1) 6 (2) 4 (3) 2 (4) 8 b
+Official Ans. by NTA (1) that the cube and other higher powers of a can be
+4. The locus of the centroid of the triangle neglected in the identity
+formed by any point P on the hyperbola 1 1 1 1 ; ;
+16x? — 9y’ + 32x + 36y — 164 = 0, and its foci is : a-b a-2ba-3b) a=nb ON * BD Em
+(1) 16x" — 9y’ + 32x + 36y - 36 =0 then the value of y is :
+2 2 _
+(2) 9x" — loy + 36x + 32y —- 144=0 ; ab ; atb 3 2 1 a+b?
+(3) 16x? — 9y’ + 32x + 36y — 144=0 OT Or O83 OG
+2 2
+(4) 9x’ — Loy’ + 36x + 32y — 36=0 Official Ans. by NTA (3)
+Official Ans. by NTA (1)
+JEE Exam Solution www.esaral.com 1
+Aw oily
+e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP » es
+9. Let y = y(x) be the solution of the differential | 14. Let f:[0, 0) — [0, ~) be defined as
+equation Sala xe 2 <x <¥2,y(0) =0 f(x) = [iylay
+xX
+then, the minimum value of y(x), x € (- V2, v2) is where [x] is the greatest integer less than or equal
+to x. Which of the following is true?
+equal to : (1) f is continuous at every point in [0, ©) and
+(1) (2 -V3 ) — log, 2 differentiable except at the integer points.
+(2) (2+ 3) +log,2 (2) f is both continuous and differentiable except at
+the integer points in [0, © ).
+(3) (1 +3 ) — log, (v3 - 1) (3) f is continuous everywhere except at the integer
+(4) (1-v3)-Iog, (V3 -1) points in [0, 0).
+; (4) f is differentiable at every point in [0, « ).
+Official Ans. by NTA (4) Official Ans. by NTA (1)
+10. The Bool i
+0 © Boonealy EXP mssion ; 15. The values of a and b, for which the system of
+. >q) A (q>~p)is —s to: equatign
+: ~4 a 2x +3y+6z=8
+G)P (4) ~P Xx+2y+az=5
+Official Ans. by NTA (4)
+j . ; . 3x +5y+9z=b
+11.‘ The area (in sq. units) of the region, given by the .
+RxRIx>0,2x <y <4—2x}is has no solution, are :
+t x x 2 VU, <y<4- :
+set {(x, y) € y (1)a=3,b# 13 (2)a #3, be 13
+ays QZ (3) a 3,b=3 (4)a=3,b=13
+3 4 Official Ans. by NTA (1)
+(3) 3 (4) 3 16. Let 9 distinct balls be distributed among 4 boxes,
+Official Ans. by NTA (4) B,, B,, B, and B,,. If the probability than B, contains
+9
+12. The sum of all values of x in [0, 27], for which exactly 3 balls is K(2 | then k lies in the set :
+sinx + sin2x + sin3x + sin4x = 0, is equal to:
+(1) {x eR: Ik-3l<1} (2) {x eR: lx-21 < 1}
+(1) 8x (2) 117
+(3) {x Ee R:Ikk-l1l<1l} @{xeR: kl < 1}
+(3) 12% (A) 9x Official Ans. by NTA (1)
+Official Ans. by NTA (4) 17. Let a parabola P be such that its vertex and focus
+13. Let g:N—-N be defined as lie on the positive x—axis at a distance 2 and 4 units
+g(3n + 1) =3n+2, from the origin, respectively. If tangents are drawn
+g(3n + 2) = 3n +3, from O(0, 0) to the parabola P which meet P at S
+g(3n + 3)=3n+ 1, foralln > 0. and R, then the area (in sq. units) of ASOR is equal
+Then which of the following statements is true ? to:
+1) 16V2 2) 16
+(1) There exists an onto function f : N > N such (1) 2 @) b
+2 4) 8V2
+that fog =f (3) 3 (4) 8
+; Official Ans. by NTA (2)
+(2) There exists a one-one function f: N > N such .
+18. The number of real roots of the equation
+that fog = f e“—e*—2e*— 12e* +e°+1=O0is:
+(3) gogog = g (1) 2 (2) 4
+(4) There exists a function f : N — N such that gof =f (3) 6 (4) 1
+Official Ans. by NTA (1) Official Ans. by NTA (1)
+JEE Exam Solution www.esaral.com 2
+Aw a
+© Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP Es
+2 2 = * 4 ~ a * 4 ~
+19. Let an ellipse 4 -1, a > Bb, passes 4. Let p=2i1+3j+k and a i+2]+K be two vectors.
+ab If a vector fr=(ai+fPj+yk) is perpendicular to
+through (3) and has eccentricity x . If a each of the vectors (p+q) and (p-q) , and
+3 |@1= 3, then lal + IB| + lyl is equal to .
+circle, centered at focus F(a, 0), a > 0, of E and Official Ans. by NTA (3)
+. 2. .
+radius —— , intersects E at two points P and Q, then | 5. —‘ The ratio of the coefficient of the middle term in
+v3 ; 20
+,. Io: the expansion of (1 + x) and the sum of the
+PQ’ is equal to: coefficients of two middle terms in expansion of
+OF @F @2 @3 (l+x)"is_____.
+Official Ans. by NTA (1)
+Official Ans. by NTA (3)
+b
+20. Let the foot of perpendicular from a point | 6. Let M= {a = : i :a,b,c,de {+3, 2.210) .
+c
+PC], 2, —1) to the straight line L:+=2= ben. .
+1 0 -l Define f : M — Z, as f(A) = det(A), for all A e M,
+Let a line be drawn from P parallel to the plane where Z is set of all integers. Then the number of
+x + y + 2z = 0 which meets L at point Q. If o is the A é€Msuchthatf(A)=15isequalto_ i.
+acute angle between the lines PN and PQ, then Official Ans. by NTA (16)
+cosaisequalto 7. There are 5 students in class 10, 6 students in class
+1 V3 1 1 11 and 8 students in class 12. If the number of
+(1) —= (2) — (3) —= (4) —= ,
+J5 2 3 2V3 ways, in which 10 students can be selected from
+Official Ans. by NTA (3) them so as to include at least 2 students from each
+class and at most 5 students from the total 11
+SECTION-B sues of class 10 and 11 is 100 k, then k is equal
+Oo .
+1. Let = b luti f the followi
+et _y = y(x) be solution of the following Official Ans. by NTA (238)
+differential equation
+d 8. If a, £6 are roots of the equation
+y : : T
+e ao” sinx + sinx cos’x = 0, »(5| =0 x? +5(V2)x+10=0, a >f and P =a'- 8" for each
+If yO) = log then 4( I positive integer n, then the value of
+= log (a + Be’), then 4(a + is equal to
+x * Pe) P) 4 Pi7Poo +5V2P, Pio :
+. ——*—_——~"—= | is equal to .
+PigPiy +5V2P%
+Official Ans. by NTA (4)
+2. If the value of Official Ans. by NTA (1)
+( 4 9. The term independent of 'x' in the expansion of
+log, t+ 4 GH.......upto oo
+2 6 10 (0.25){ 3° 32 "33 +1 1 10 ;
+[1424 opt »| sig son) , where x¥ 0, 1 is equal
+is J, then / is equal to . to ;
+Official Ans. by NTA (3) Official Ans. by NTA (210)
+3. Consider the following frequency distribution : 10. Let
+of of 9
+S=\neN = Va,b,c,deR ;
+prowess [fm fs fm [a role oF le
+If the sum of all frequencies is 584 and median is where i=V-1 . Then the number of 2—digit
+45, then la — Bl is equal to . numbers inthe setSis_
+Official Ans. by NTA (164) Official Ans. by NTA (11)
+JEE Exam Solution www.esaral.com 3
+

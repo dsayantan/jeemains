@@ -1,0 +1,457 @@
+NU, ;
+~e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP [B
+FINAL JEE—-MAIN EXAMINATION — JUNE, 2022
+Held On Monday 27th June, 2022
+TIME: 3:00 PM to 06:00 PM
+SECTION-A 3. When a ball is dropped into a lake from a height
+1. The SI unit of'a physical quantity is pascel-second. 4.9 m above the water level, it hits the water with a
+The dimensional formula of this quantity will be velocity v and then sinks to the bottom with the
+hot a constant velocity v. It reaches the bottom of the
+CY MT") iB) Dan") lake 4.0 s after it is dropped. The approximate
+(C) [ML°T"'] (D) [M'L*T°} depth of the lake is :
+Official Ans. by NTA (A) (A) 19.6m (B) 29.4 m
+Ans. (A) (C) 39.2 m (D) 73.5 m
+Sol. Pascal second Official Ans. by NTA (B)
+ra Ans. (B
+FL MLD =ML?T? ns. (B)
+A v :
+Sol V°=2x9.8x 4.9
+2. The distance of the Sun from earth is 1.5 x 10'' m
+V = 9.8 m/s
+and its angular diameter is (2000) s when observed
+from the earth. The diameter of the Sun will be : Depth = distance travelled in 3 seconds
+(A) 2.45 x 10!°m (B) 1.45 x 10'°m =98x3=294m
+(C) 1.45 x 10°m (D) 0.14 « 10° m 4. One end of a massless spring of spring constant k
+and natural length /) is fixed while the other end is
+Official Ans. by NTA (C) . .
+connected to a small object of mass m lying on a
+Ans. (C) frictionless table. The spring remains horizontal on
+Sol. the table. If the object is made to rotate at an
+angular velocity w about an axis passing through
+fixed end, then the elongation of the spring will be:
+d ( > 2 2
+k-—mo*/ mo~*/
+al (B) SO o-
+r mo k+mo@
+2 2
+mo*/ k+mo~/
+9-3 om. (p) <= Bo
+r —mo mo
+2000 ox d Official Ans. by NTA (C)
+Eg SE _
+60x60 180 1.5x10”
+Ans. (C)
+> a= 2000 ® i 3x10"
+60x60 180
+= 2X15 ig” = 1,45 x 10°
+3x6x18
+JEE Exam Solution www.esaral.com 1
+Nw vem
+~e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP [B
+Sol. 6. Four spheres each of mass m form a square of side
+bo d (as shown in figure). A fifth sphere of mass M is
+\ Ax
+ewe —_—_O situated at the centre of square. The total
+i
+gravitational potential energy of the system is :
+KAx=m( + Ax)w
+KAx=m ly) w +mw Ax
+p 2
+Ax= mw .
+k-mw 6 ©)
+m +—— d —~>m
+5. A stone tide to a string of length L is whirled in a Gal
+(A) "| (4+ ./2)m+ 42M |
+vertical circle with the other end of the string at the d
+centre. At a certain instant of time, the stone is at (B) Sl A+ 2)M mo 2m |
+its lowest position and has a speed u. The
+Gm 2)
+magnitude of change in its velocity, as it reaches a (©) 3m 7 42M |
+position where the string is horizontal, is Gm
+(D) = [6m? + 42M |
+yx(u? — gL) . The value of x is
+Official Ans. by NTA (A)
+(A)3 (B) 2 Ans. (A)
+(C) 1 (D) 5
+Official Ans. by NTA (B) aol,
+m m
+O q@)
+Ans. (B)
+d M
+Sol. v= yw —2eL ‘/2a
+CG ©)
+m 4d m
+Av = ue +Vv" ; ;
+Set § gp OE
+d J2d d
+Av= yw +v" —2gL
+SO 4+ V2)m+4/2M |
+Av = au? —2¢L d
+Av = J2(u? -1) x=2
+JEE Exam Solution www.esaral.com 2
+Wy —
+~e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP [B
+7. For a perfect gas, two pressures P, and P, are | 9. A lead bullet penetrates into a solid object and
+shownLin Tigure. The graph shows: melts. Assuming that 40% of its kinetic energy is
+t P, used to heat it, the initial speed of bullet is:
+Sc P, (Given, initial temperature of the bullet = 127°C,
+&
+S LO Melting point of the bullet = 327°C,
+O Latent heat of fusion of lead = 2.5 x 10° Kg",
+Temperature (T) >
+(A) P, > P3 Specific heat capacity of lead = 125J/kg K)
+(B) Ps Py (A) 125 ms™ (B) 500 ms
+OR C) 250 ms D) 600 ms
+(D) Insufficient data to draw any conclusion (©) ms 2) ms
+Official Ans. by NTA (A) Official Ans. by NTA (B)
+Ans. (A) Ans. (B)
+Sol. PV =nRT
+V_ooR Sal, mx1254eo00+mx2.5 «fee mv? x
+—— 2 100
+T P
+nR oR V = 500 m/s
+— < —
+POP,
+P, <P,
+10. The equation of a particle executing simple
+8. According to kinetic theory of gases, 1
+h i tion is gi by x=si t+—|m.
+A. The motion of the gas molecules freezes at 0°C —— sina ‘ ; "
+B. The mean free path of gas molecules decreases At t= Is, the speed of particle will be
+if the density of molecules is increased. (Given : x = 3.14)
+Cc. The mean free path of gas molecules increases (A) 0cms? (B) 157 cms
+if temperature is increased keeping pressure : '
+constant. (C) 272 cms_ (D) 314 cms”
+D. Average kinetic energy per molecule per degree Official Ans. by NTA (B)
+. 3 .
+of freedom is at (for monoatomic gases) Ans. (B)
+Choose the most appropriate answer from the Sol _ 1
+options given below: Ohygas sn) Vs 3
+(A) A and C only (B) B and C only
+(C) A and B only (D) C and D only x= sin( x t+ =)
+3
+Official Ans. by NTA (B)
+Ans. (B
+(8) v= x cos{nt+=}n
+Sol. A= —
+V2nd°P i
+=-mx— = 157 cm/s
+2
+JEE Exam Solution www.esaral.com 3
+NU, ;
+~e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP [B
+11. If a charge q is placed at the centre of a closed Pp
+hemispherical non-conducting surface, the total
+flux passing through the flat surface would be : 5
+2m
+2m 2m
+ABs
+B Im Bs
+q q
+A) = B) —— 3 :
+w (Boe (A) 1:1 (B) 1:4
+q q (C) V3 :2 (D) V3:1
+C) —— (D) ——
+(
+4&_ 2TEQ
+Official Ans. by NTA (D)
+Official Ans. by NTA (B)
+Ans. (D)
+Ans. (B)
+Sol.
+Sol. /
+4 Im 60°
+ee
+60°" 4 F
+: “ m
+Total flux through complete spherical surface is a
+qo
+A.
+£9
+£22)
+2
+1
+So the flux through curved surface will be Sa! (1)
+a)
+The flux through flat surface will be zero. (F = Force between two charges).
+Remark : Electric flux through flat surface is zero a
+but no option is given, option is available for
+electric flux passing through curved surface. Fret = 2F cos 30°= 2-F- 6 =F
+12. Three identical charged balls each of charge 2C are
+suspended from a common point P by silk threads (Fret = Net electrostatic force on one charged ball)
+of 2m each (as shown in figure). They form an
+. 2 . Fret VBE V3
+equilateral triangle of side Im. FF. =( 3)
+The ratio of net force on a charged ball to the force .
+Remark: Net force on any one of the ball is zero.
+between any two charged balls will be : . . . .
+But no option given in options.
+JEE Exam Solution www.esaral.com 4
+Wy —
+~e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP [B
+13. Two long parallel conductors S, and S; are a a
+=e ; = 3nxHo(209)\ [9 <j-3(3)]
+separated by a distance 10 cm and carrying 2n\ 3
+currents of 4A and 2A_ respectively. The = (4x x 10-7)(100)(—3 +23)
+conductors are placed along x-axis in X-Y plane. = anxios x«[-3i+25]
+There is a point P located between the conductors
+. 14. If L, C and R are the self inductance, capacitance
+(as shown in figure).
+and resistance respectively, which of the followin
+A charge particle of 3m coulomb is passing through - es .
+; . ; does not have the dimension of time ?
+the point P with velocity
+L
+> no nok (A) RC (B) —
+v =(21+3j)m/s; where i&j represents unit R
+vector along x & y axis respectively. (Cc) VLC (D) :
+The force acting on the charge particle is
+ba Es ; Official Ans. by NTA (D)
+4x x10 (—xi+2j)N. The value of x is:
+# Ans. (D)
+S, 4A L
+[4 m Sol. (4) does not have dimension of time.
+10cm P
+RC, e are time constant while (LC is reciprocal
+S> 2A R
+of angular frequency or having dimension of time.
+0
+a 15. Given below are two statements:
+z Statement I : A time varying electric field is a
+(A) 2 (B) 1 source of changing magnetic field and vice-versa.
+3 (D) -3 Thus a disturbance in electric or magnetic field
+Official Ans. by NTA (C) creates EM waves.
+Ans. (C) Statement II : In a material medium. The EM
+Sol. wave travels with speed v = — 3
+z 4A VHoeo
+4cm In the light of the above statements, choose the
+10cm} Pe :
+2A correct answer from the options given below:
+x (A) Both statement I and statement II are true.
+(B) Both statement I and statement II are false.
+Z, (C) Statement I is correct but statement II is false.
+B.=B—B, = 10% 4 by x2 (D) Statement I is incorrect but statement II is true.
+net 1 2 Anf.04] 2.06] ;
+Official Ans. by NTA (C)
+5 - i 73° (-%) Ans. (C)
+x Sol. The statement II is wrong as the velocity of sm
+- als ° *l wave in a medium is Se
+2 44 Hy \( 200) -« Je VHoHré0&,
+= [32] (21+3)) x —|| —]|-k
+21 3
+JEE Exam Solution www.esaral.com 5
+Wy —
+~e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP [B
+16. A convex lens has power P. It is cut into two | Sol.
+halves along its principal axis. Further one piece
+(out of the two halves) is cut into two halves rarer
+perpendicular to the principal axis (as shown in
+figure). Choose the incorrect option for the dens
+ensor
+reported pieces.
+0) L;
+No change in frequency but speed and wave-length
+5 decreases.
+J 18. Given below are two statements:
+Ly Statement I : In hydrogen atom, the frequency of
+_ radiation emitted when an electron jumps from
+(A) Power of L, = + clint ied wh d jumps. f
+lower energy orbit (E,) to higher energy orbit (E2),
+(B) Power of L, = : is given as hf = E; — Ep.
+Statement-II : The jumping of electron from
+(C) Power of L; = , higher energy orbit (Ez) to lower energy orbit (E;)
+(D) P rat is associated with frequency of radiation given as f
+ower of L; =
+= (E, = E,)/ h
+Official Ans. by NTA (A)
+Ans. (A) ‘This condition is Bohr's frequency condition.
+ns.
+" In the light of the above statements, choose the
+ol.
+Pep? P.=P/2 correct answer from the options given below:
+a 3
+(A) Both statement I and statement II are true.
+(B) Both statement I and statement II are false
+= (C) Statement I is correct but statement II is false
+\ (D) Statement I is incorrect but statement II is true.
+2 P=P Official Ans. by NTA (D)
+=
+17. Ifa wave gets refracted into a denser medium, then Ans. (DD
+which of the following, fs tme? Sol. When electron jump from lower to higher energy
+(8) wandlanath aaad and Miequeney deamases level, energy absorbed so statement-I incorrect.
+(B) wavelength increases, speed decreases and When, clevison jimmy fiom Iigher te lower eneiey
+‘ level, energy of emitted photon
+frequency remains constant.
+(C) wavelength and speed decreases but frequency E=E,—E
+remains constant. hf=E,-E,> f= a
+(D) wavelength, speed and frequency increases. .
+so statement-II is correct.
+Official Ans. by NTA (C)
+Ans. (C)
+JEE Exam Solution www.esaral.com 6
+wS alfa | JEE | NEET | Class 8 - 10 Download eSaral APP [B
+19. For a transistor to act as a switch, it must be SECTION-B
+operated in 1. A mass of 10 kg is suspended vertically by a rope
+(A) Active region of length 5m from the roof. A force of 30 N is
+(B) Saturation state only applied at the middle point of rope in horizontal
+(C) Cut-off state only direction. The angle made by upper half of the rope
+(D) Saturation and cut-off state with vertical is @ = tan’! (x x 107'). The value of x
+Official Ans. by NTA (D) is,
+Ans. (D) (Given g = 10 m/s’)
+Sol. Transistor act as a switch in saturation and cut of Official Ans. by NTA (3)
+region. Ans. (3)
+20. We do not transmit low frequency signal to long | Sol.
+distances because
+(a) The size of the antenna should be comparable 1 0;
+to signal wavelength which is unreal solution f 30 N
+for a signal of longer wavelength.
+(b) Effective power radiated by a long wavelength
+baseband signal would be high. 10 ke
+(c) We want to avoid mixing up signals transmitted 5
+by different transmitter simultaneously.
+(d) Low frequency signal can be sent to long ee
+distances by superimposing with a high > tow
+frequency wave as well.
+Therefore, the most aviable option mnne - 2s A rolling wheel of 12 kg is on an inclined plane at
+(A) All statements are tee position P and connected to a mass of 3 kg through
+(By GD, (8) andl Co) ane tene onily a string of fixed length and pulley as shown in
+CC) OD, (Ca) al (0 are tee only figure. Consider PR as friction free surface.
+(DY (bY, Ca) eam (A) metre oniby The velocity of centre of mass of the wheel when it
+Official Ans. by NTA (© reaches at the bottom Q of the inclined plane PQ
+Ans. (C) will be 5 veh m/s. The valueofxis
+Sol. (a) For low frequency or high wavelength size
+of antenna required is high. I2kg QO
+(b) EPR is low for longer wavelength. : 3
+(c) yes we want to avoid mixing up signals ih 3ke
+transmitted by different transmitter oO : a 4
+simultaneously. Q R
+(d) Low frequency signals sent to long distance Official Ans. by NTA (3)
+by superimposing with high frequency.
+Ans. (3)
+JEE Exam Solution www.esaral.com 7
+NU, ;
+~e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP [B
+Sol. Net loss in PE = Gain in KE A
+1 l 1 v) b
+— 2 2, 2
+12 gh —3gh= 53v? +5 12v +5 [128 ie A
+b
+seh = 3 [3412412] |
+A
+y= 7eh va4 fen b
+3 2N3 A
+x= 8 =3 b
+3 A
+3. A diatomic gas (y = 1.4) does 400 J of work when |
+it is expanded isobarically. The heat given to the
+A
+gas in the process is J. .
+Official Ans. by NTA (23)
+Official Ans. by NTA (1400) Ans. (23)
+Ans. (1400) Sol. Parallel combination
+1 1 J _ 23 & A
+nv Cog Sg All +. t+ alles
+Sol. Q=nC,AT=—— RAT 5b 3b b| 615 b
+vo
+6. The current density in a cylindrical wire of radius
+Q= 4° = a x400 = 1400 J t= 4.0 mm is 1.0 x 10° A/m’. The current through
+v- :
+the outer portion of the wire between radial
+4. A particle executes simple harmonic motion. Its distance aN xn A; where xis
+amplitude is 8 cm and time period is 6s. The time it Official Ans. by NTA (12)
+will take to travel from its position of maximum Ans. (12)
+displacement to the point corresponding to half of Sol
+its amplitude, is Ss. —>!]
+: 4mm]
+Official Ans. by NTA (1) (Jpn J=1x 10° A/m?
+Ans. (1)
+I= [sda
+Sol. phn’ alle 1 sec
+ae ane = [10% x 2nxdx
+Ds A paralle plate capacitor is made up of stair like ;
+2
+structure with a palte area A of each stair and that =10° x 2n.x -
+is connected with a wire of length b, as shown in 5
+the figure. The capacitance of the arrangement is 2
+X EA = waits] 2F fats
+= 0" | The value of x is y 4
+15 b
+x=12
+JEE Exam Solution www.esaral.com 8
+Nw vem
+~e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP [B
+7. In the given circuit 'a' is an arbitrary constant. The | Sol.
+value of m for which the equivalent circuit x “x x xX
+resistance is minimum, will be ft . The value of x x -%WR %®% XxX
+2 —_
+2m,, e
+1s : x x x x
+—
+ma m,, ©
+a/m xX -® XxX -&X
+sm nm
+a
+a/m
+Ry- (2mp) Vp
+eB
+Rp= (Mp ) Vp
+eB
+Vv
+Official Ans. by NTA (3) Rp _2¥p _ 2vp _ v2
+Rp vp V2vp 1
+Ans. (3)
+1 90m ve = dvs ve
+so. R=(™)+(2) ieee? 3 ae
+3 2m
+a) Va ee
+= ~-—5
+dm 3 2m x=2
+a 9. A metallic rod of length 20 cm is palced in North-
+2
+3 2m South direction and is moved at a constant speed of
+» 3 20 m/s towards East. The horizontal component of
+m° =—
+2 the Earth's magnetic field at that place is 4 x 10° T
+3 and the angle of dip is 45°. The emf induced in the
+m= iB rod is mV.
+<3 Official Ans. by NTA (16)
+8. A deuteron and a proton moving with equal kinetic mens, (16)
+energy enter into to a uniform magnetic field at | Sol.
+right angle to the field. If rg and r, are the radii of
+their circular paths respectively, then the ratio ta |
+r,
+P
+20cm] |——>20 m/s
+will be Vx :1 where x is ;
+Official Ans. by NTA (2)
+Ans. (2)
+JEE Exam Solution www.esaral.com 9
+NU
+~e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP B
+By, =4x10°T
+6 45°
+By = By
+e=(V xB) L
+20
+=((4 x 10 7)(20)) —
+((4 x 10 ”)(20)) 100
+=16x 10° V =16mV
+10. The cut-off voltage of the diodes (shown in figure)
+in forward bias is 0.6 V. The current through the
+resister of 40 Q is mA.
+60Q D
+6OG2 Ds
+1V 4002
+Official Ans. by NTA (4)
+. Ans. (4)
+Sol.
+0.6V.
+60Q
+I 40Q
+1V
+1 —1(60) — 0.6 -1(40) =0
+ot
+100
+1=4mA
+JEE Exam Solution www.esaral.com 10
+

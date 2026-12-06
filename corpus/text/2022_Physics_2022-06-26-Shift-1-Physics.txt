@@ -1,0 +1,463 @@
+NW
+~e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP B
+FINAL JEE—-MAIN EXAMINATION — JUNE, 2022
+Held On Sunday 26th June, 2022
+TIME: 9:00 AM to 12:00 PM
+SECTION-A 3. An object is thrown vertically upwards. At its
+1. An expression for a dimensionless quantity P is maximum height, which of the following quantity
+given by P= log, (#} where a and B are becomes zero ?
+p fx (A) Momentum (B) Potential energy
+constants, x is distance ; k is Boltzmann constant .
+. . . (C) Acceleration (D) Force
+and t is the temperature. Then the dimensions of a
+will ber Official Ans. by NTA (A)
+(A) [M°L' T°} (B) [ML°T*] Ans. (A)
+(C) [MLT”] (D) [ML’T”] Sol. At maximum height, V = 0
+OTE SRG Dy OES Os .. Momentum of object is zero.
+Ans. (C)
+4. A ball is released from rest from point P of a
+o
+Sol. Pay Oe (*) smooth semi-spherical vessel as shown in figure.
+ye kt. MULT? The ratio of the centripetal force and normal
+Bx ah a ~ reaction on the ball at point Q is A while angular
+( i 1 ‘ ) position of point Q is a with respect to point P.
+4a te
+2 Which of the following graphs represent the
+As P is dimensionless correct relation between A and a when ball goes
+= TR 2
+> [ol = [B= ag ] from Q toR?
+2. A person is standing in an elevator. In which
+situation, he experiences weight loss ? O
+(A)When the elevator moves upward with constant E 7’
+acceleration Q
+(B) When the elevator moves downward with R
+constant acceleration
+(C) When the elevator moves upward with uniform A A
+velocity
+(D)When the elevator moves downward with (A) (B)
+uniform velocity
+Official Ans. by NTA (B) a a
+Ans. (B)
+A A
+Sol. (C)
+(D)
+il dy,
+mg a o
+mg —N=ma
+=> N=m(g -a) Official Ans. by NTA (C)
+“. Person experiences weightloss, | when Ans. (C)
+acceleration of lift is downward.
+JEE Exam Solution www.esaral.com 1
+W 7
+~e Sa fa JEE | NEET | Class 8 - 10 Download eSaral APP [B
+Sol. V=,/2gRsina 6. The variation of acceleration due to gravity (g)
+2 with distance (r) from the center of the earth is
+‘ mv 3
+N — mg sin a = —— =2mgsina
+R correctly represented by : (Given R = radius of
+a
+earth)
+av
+ye
+mg t
+g
+N 1 3
+——=-tl=- ;
+2mgsina 2 2 (A) \
+A 1
+. f
+= A =constant g
+V
+5, A thin circular ring of mass M and radius R is (B) !
+I
+rotating with a constant angular velocity 2 rads in i
+a horizontal plane about an axis vertical to its plane e R r—>
+and passing through the center of the ring. If two
+objects each of mass m be attached gently to the
+opposite ends of a diameter of ring, the ring will f
+g
+then rotate with an angular velocity (in rads"').
+(C)
+M M+2m
+(A) 7 __~{ (B) (M+2m)
+(M+m) 2M O
+R r—>
+2M 2(M+2m
+(C) ——_, (D) a
+(M+2m) M .
+q
+Official Ans. by NTA (C) g ’
+1
+1
+Ans. (C) (D)
+1
+1
+Sol. Applying conservation of angular momentum O
+R r—>
+MR’ = (MR? + 2mR’)o'
+Official Ans. by NTA (A)
+@'= _ 2M Al (A)
+M+2m nel
+JEE Exam Solution www.esaral.com 2
+NW =
+~e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP B
+GM é
+ait sR Sol. T=2n/*
+Sol. g= GM Sere
+Ta r=R
+r
+oh
+= é
+\ (a) when a= 0, T= ant
+g
+I
+4
+= 8 pao, |
+O =" ; (by when a=" 3 Tan -
+gt
+6
+7. The efficiency of a Carnot's engine, working 6
+between steam point and ice point, will be : 7
+(A) 26.81% (B) 37.81% 9! A thermally insulated vessel contains an ideal gas
+of molecular mass M and ratio of specific heats
+(C) 47.81% (D) 57.81%
+1.4. Vessel is moving with speed v and is suddenly
+Official Ans. by NTA (A) : .
+brought to rest. Assuming no heat is lost to the
+Ans. (A) surrounding and vessel temperature of the gas
+T increases by : (R = universal gas constant
+Sol. 1 ={1-—= |x 100% zt : ;
+T, Mv’
+(A) Sl
+7R
+T. = 0°C = 273K, T, = 373 K
+My"
+“11 = 26,809% BR
+8. Time period of a simple pendulum in a stationary (© 2 Mv?
+7R
+lift is 'T’. If the lift accelerates with © vertically 2
+6 Mv
+(D) 7—_
+5R
+upwards then the time period will be :
+Official Ans. by NTA (B)
+(where g = acceleration due to gravity) Ans. (B)
+6 5
+(A) for (B) for So. a142-145F=5
+5 6 C, F
+6 7q By conservation of energy
+(C) ,|-T (D) ,j—T
+7 6 F 1
+7 ubal =5[am)v"
+Official Ans. by NTA (C)
+my’ Mv
+. AT = —=—
+on FR 5R
+JEE Exam Solution www.esaral.com 3
+NW =
+~e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP B
+10. Two capacitors having capacitance C,; and C, | Sol. S1: In nonpolar molecules, centre of +ve charge
+respectively are connected as shown in figure. coincides with centre of —ve charge, hence net
+Initially, capacitor C; is charged to a potential dipole moment is comes to zero.
+difference V volt by a battery. The battery is then S2 : When non polar material is placed in external
+removed and the charged capacitor C; is now field, centre of charges does not coincide, hence
+connected to uncharged capacitor C2 by closing the give non zero moment in field
+switch S. The amount of charge on the capacitor | 12. The magnetic flux through a coil perpendicular to
+C), after equilibrium is : its plane is varying according to the relation @ =
+(5t® + 4t + 2t — 5) Weber. If the resistant of the coil
+S is 5 ohm, then the induced current through the coil
+Ci C, at t = 2 sec will be:
+(A) 15.6 A (B) 16.6A
+(C)17.6A (D) 18.6A
+CC, C,+C Official Ans. by NTA (A)
+(A) 12 V (B) ( 1 ) Vv
+(C, +) CC, Ans. (A)
+(C) (C, + C2)V (D) (Cj —G)V Sol. = 5t? + 4t? + 2t-5
+Official Ans. by NTA (A) el 99 _ 1512 48142
+Ans. (A) dt
+_ i 2
+Sol. Charge on capacitor C, Att=2,e[=15x2°+8x 2+2
+_ C, XQ, Walser) C,C,V > e=78V=1= < - 2-15.60
+Cia C, +C, C, +C,
+: { 13. An aluminium wire is stretched to make its length,
+11. Assertion (A) : Non-polar amterials do not have
+. 04% larger. Then percentage change in resistance
+my permanent dipole moment. ;
+is:
+Reason (R) : When an non-polar material is placed
+; 4. (A) 0.4 % (B) 0.2 %
+in a electric field. the centre of the positive charge
+ee file Ghetto (C) 0.8 % (D) 0.6 %
+distribution of it's individual atom or molecule
+a . . Official Ans. by NTA (C)
+coinsides with the centre of the negative charge
+oe oh Ans. (C)
+distribution.
+tL
+In the light of above statements, choose the most | Sol. R ==
+appropriate answer from the options given below.
+AR Af@ AA
+(A) Both (A) and (R) are correct and (R) is the R 02 AU
+correct explanation of (A).
+(A=k
+(B) Both (A) and (R) are correct and (R) is not the
+correct explanation of (A). Ae 4 AA if
+(C) (A) is correct but (R) is not correct. é A
+(D) (A) is not correct but (R) is correct. AR _2Al
+R l
+Official Ans. by NTA (C)
+“Ans. (C) *- 2x0.4=0.8%
+JEE Exam Solution www.esaral.com 4
+NW =
+~e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP B
+14, A proton and an alpha particle of the same enter in | Sol, E=301.6sin(kz—«t)(—a, )+452.4sin(kz—ot)a,
+a uniform magnetic field which is acting ~ 301.6
+B =——sin(kz-t)(-A, )
+perpendicular to their direction of motion. The Cc
+ratio of the circular paths described by the alpha 452.4 . x
++ ———sin(kz—«t)(-a,)
+particle and proton is: Cc
+- B 3016. i
+(A) 1:4 (B) 4:1 H=— =——sin(kz—ot)(-a
+3-208 sin(kz—ot)(-,
+se sin(kz—«t)(-a, )
+Official Ans. by NTA (C) B
+H = -0.8sin(kz—«t)A, -1.2sin(kz—ot)a,
+Ans. (C)
+For direction
+R, M, q ws) as
+Sol. Rp = M, ws " ExB is direction of C
+For first part E=-i,B=?
+R, 4.1
+—*=—x—=2 aan, a A
+R, 1 2 ExB=k => B=-j
+mes eta & : : Similarly for second
+15. ‘If electric field intensity of a uniform plane electro
+magnetic wave is given as E=j,B=?
+E = -301.6 sin(kz — ot)4,+ 452.4 sin(kz — ot) yee] Ee
+16. In free space, an electromagnetic wave of 3 GHz of
+~ V , :
+a, a 3 GHz frequency strikes over the edge of an object
+of size St, where A is the wavelength of the
+Then, magnetic intensity H of this wave in Am’ 100
+pill bee’ wave in free space. The phenomenon, which
+happens there will be:
+tn, ‘ : _ 8 i
+[Given: Speed of light in vacuum c = 3 x 10° ms, (A) Reflection (B) Refraction
+permeability of vacuum pp = 42 x 10°’ NA” ] (C) Diffraction (D) Scattering
+(A) +0.8sin(kz - ot), +0.8sin(kz —ot)A, ees NTA)
+Ans. (D)
+(B) +1.0x 10° sin(kz — @t)a, +1.5x 10° (kz —ot)a, a |
+Sol. —=——
+x 100
+AS) USL Oe eee — OE, For reflection size of obstacle must be much larger
+. . than wavelength, for diffraction size should be
+(D) -1.0x 10° sin(kz — t)a, — 1.510 sin(kz — ot)a,
+order of wavelength.
+Official Ans. by NTA (C) u
+Since the object is of size i00° much smaller than
+_ Ans. (C)
+wavelength, so scattering will occur.
+JEE Exam Solution www.esaral.com 5
+NW =
+~e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP B
+17. An electron with speed v and a photon with speed | 19. The I-V characteristics of a p-n junction diode in
+
+c have the same de-Broglie wavelength. If the forward bias is shown in the figure. The ratio of
+kinetic energy and momentum of electron are E, dynamic resistance, corresponding to forward bias
+and p. and that of photon are E,, and ppp voltages of 2V and 4V respectively, is :
+respectively. Which of the following is correct?
+a 4 - 250 p---------2------------5
+(A) He (B) a a LY peseetecnneacenscaneeaaty |
+EnV By, 42 (mA) LO rmmmormoo oy
+Speer ti
+Pp. 2c P Vv O 2 2.1442
+C) -2=— D) 282
+cS PV D) Dy 20 V(volt) ——>
+, (A) 1:2 (B)5:1
+Official Ans. by NTA (B)
+(C) 1:40 (D) 20:1
+. Ans. (B)
+Official Ans. by NTA (B)
+. AQ=A
+Sol e photon Ans. (B)
+AV
+a ae Sol R=—~
+mv P photon Ai
+photon
+i” R,_Av Ai, _ OL 50_
+E, ae i tae . 5 R, Av, Ai, 02 5
+st = — — XV = —
+h
+En, - i a 20. Choose the correct statement for amplitude
+modulation:
+18. H Iph d bet rticl itted
+ow many alpha ane seta pares em (A) Amplitude of modulating is varied in
+: 238 206
+when Unadtini. aI" decays to Gaiemae 2 accordance with the information signal.
+(A) 3 alpha particles and 5 beta particles (B) Amplitude of modulated is varied in
+accordance with the information signal.
+(B) 6 alpha particles and 4 beta particles
+(C) Amplitude of carrier signal is varied in
+(C) 4 alpha particles and 5 beta particles accordance with the information signal.
+(D) 8 alpha particles and 6 beta particles (D) Amplitude of modulated is varied in
+accordance with the modulating signal.
+Official Ans. by NTA (D)
+Official Ans. by NTA (C)
+Ans. (D)
+Ans. (C)
+Sol. 2*U >[8|;He +[6]’e +" Pb Sol. In amplitude modulation the amplitude of high
+frequency carrier wave is varied in accordance
+8a particles and 6B particles are emitted. with message signal
+JEE Exam Solution www.esaral.com 6
+NW =
+~e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP B
+SECTION-B ‘
+Sol. y = SS - 2.010!
+1. A fighter jet is flying horizontally at a certain strain
+‘ 3 -l r
+altitude with a speed of 200 ms". When it passes Energy density = 1 ressx strain
+directly overhead an anti-aircraft gun, bullet is 2
+fired from the gun, at an angle 0 with the =+ (strain) y =+(5x 10° y x 20x10!"
+horizontal, to hit the jet. If the bullet speed is 400 2 2
+kJ
+m/s, the value of 0 will be ............ °. =25x 10x 10= 25—
+ont
+Official Ans. by NTA (60) Ans. 25
+Ans. (60) 4. The elongation of a wire on the surface of the earth
+Sol. Both should have same horizontal component of ‘ 4 5 : ‘ “
+is 10” m. The same wire of same dimensions is
+velocity elongated by 6 x 10°m on another planet. The
+200 = 400 cos ® acceleration due to gravity on the planet will be
+8 = 60° vsssee MS”. (Take acceleration due to gravity on
+2. A ball of mass 0.5 kg is dropped from the height of the surface of earth = 10 m/s”)
+10m. The height, at which the magnitude of Official Ans. by NTA (6)
+velocity becomes equal to the magnitude of Ans. (6)
+acceleration due to gravity, is ..............m. (Use g | Sol. Aélog
+= 10 m/s’). AL stn = Searth 10°
+Official Ans. by NTA (5) oe
+Ans. (5) Srlanct = 6 tals"
+Sol. v’ =u’ +2as Ans. 6.00
+100 =0 +2(10)s 5. A 10Q, 20 mH coil carrying constant current is
+S=5m connected to a battery of 20 V through a switch is
+Height tom ground! = 10-55 Sim opened current becomes zero in 100us. The
+f induced in the coil is ............ V.
+3s The elastic behaviour of material for linear streass jn
+, ee 5 : Official Ans. by NTA (400)
+and linear strain, is shown in the figure. The
+. . . <i: Ans. (400)
+energy density for a linear strain of 5 x 10™~ is
+vessssssees. kJ/m*. Assume that material is elastic upto Sol, <ese feat = (Lai ‘ dt) dt _ Lai
+the linear strain of 5 x 10°. J at J a J a
+4x 10°" ———
+”, aS
+| Ai
+$x160"
+.  V_ 20
+‘ =—=—=2A,ifi=0A
+Strain 9 y 19710 R10 us
+1x10" T = 100 us, L= 20 mH
+5 20x10* x(2—0)
+< € >= ———___—_—__
+20 40 60 80 100x10~°
+Stress[N/m*] ———>
+2x10°
+Official Ans. by NTA (25) 5
+Ans. (25) <e>=400V
+JEE Exam Solution www.esaral.com 7
+Wy ;
+~e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP [B
+6. A light ray is incident, at an incident angle 6,, on | Sol. 20 MSD = Icm
+the system of two plane mirrors M, and M> having IMSD _ om
+an inclination angle 75° between them (as shown 20
+in figure). After reflecting from mirror M, it gets 10 VSD = 9MSD
+; ; 9
+reflected back by the mirror M, with an angle of 1VSD “joe
+reflection 30°. The total deviation of the ray will 9 |
+be .............. degree. “10 20°"
+9
+M 1VSD =——cm
+gncndenct 7° 200
+VC =1MSD-1 VSD
+1 9
+= —cm -——-cm
+20 200
+75° |
+=— x10mm
+M, 200
+, VC =5x 10° mm
+Official Ans. by NTA (210) ane, 5
+Ans. (210) 8. As per the given circuit, the value of current
+through the battery will be ........... A.
+D
+Sol. 8,,, =360°-20
+= 360° —2 x 75°
+Stotakl = 210° 10V aa D, 100
+. Lise a
+SZ)
+RX Official Ans. by NTA (1)
+oO 4 i
+hes oo sos
+| D, 6Q j-i,
+0; = 45° Ss
+ai
+10v+. 10Q 10
+A5° Y aM - i,
+B<30° :
+apereh Sol. —_
+xe \ 60°] 120° yO
+16Q
+5 = 120° + 90° = 210° 10V
+7, In a vernier callipers, each cm on the main scale is 50
+divided into 20 equal parts. If tenth vernier scale
+division coincides with nineth main scale division. V = IRaet
+Then the value of vernier constant will be .............. 10=Ix 10
+x 10° mm. I=1A
+Official Ans. by NTA (5) Ans. 1
+Ans. (5)
+JEE Exam Solution www.esaral.com 8
+NW =
+~e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP B
+9. A 110 V , 50 Hz, AC source is connected in the | 10. An ideal fluid of density 800 kgm”, flows
+—— smoothly through a bent pipe (as shown in figure)
+circuit (as shown in figure). The current through
+that tapers in cross-sectional area from a to 2 The
+the resistance 55 Q, at resonance in the circuit, will 2
+pressure difference between the wide and narrow
+Eo wsenreemaroe de sections of pipe is 4100 Pa. At wider section, the
+550 velocity of fluid is WE ay TOL KS! scumaunans
+(Given g = 10 m”)
+AC Source 4
+Official Ans. by NTA (0) . y,
+a/2
+Ans. (0)
+Official Ans. by NTA (363
+Sol. At resonance I, = Ic oe Ey —)
+Ans. (363)
+Sol. From continuity equation
+oe (nett & C=O av, — —¥,
+2
+V2= 2v1
+10 From Bernoulli's theorem,
+1 4 1,
+eee) =", + Pen, + PY,
+~) _
+AC Source vV,—-V
+P,-P, =o} [25a +)
+Alternatively, 4100 -s00|( 5“ =). 10x(0 |
+2
+. 41 3v;
+17a ~~ +10=—4
+Z VX, X. 8 2
+121 2 ,
+33
+At resonance, X, = Xc& Z> ©
+121 3
+Vv, =,4/—— x=
+“ Lrotal circuit —> 00 1.e, I=0 4x3 3
+V363
+Vv, =——m/s
+Ans. 0 6
+X = 363.
+JEE Exam Solution www.esaral.com 9
+

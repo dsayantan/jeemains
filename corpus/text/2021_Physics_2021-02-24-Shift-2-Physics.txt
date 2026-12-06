@@ -1,0 +1,409 @@
+NW
+ec Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP» ES
+FINAL JEE-MAIN EXAMINATION — FEBRUARY, 2021
+Held On Wednesday 24th February, 2021
+TIME: 3:00 PM to 6:00 PM
+SECTION-A For x << d,
+
+1. When a particle executes SHM, the nature of q?
+graphical representation of velocity as a Fret q = "2ne,d
+function of displacement is :
+
+(1) circular (2) elliptical en: x
+(3) parabolic (4) straight line 2ne,.md°
+Official Ans. by NTA (2) Comparing with equation of SHM (a = —?x)
+Sol. For a particle executing SHM, q?
+x = Asin(ot +4) “ON one md?
+v = wAcos(at + >) Hence option (3) is correct
+3. On the basis of kinetic theory of gases, the gas
+v x” _ . . exerts pressure because its molecules :
+
+=> wotawe=! => equation of ellipse . —
+
+ow AX A (1) continuously lose their energy till it reaches
+between v and x wall.
+Hence option (2) (2) are attracted by the walls of container.
+
+2. Two electrons each are fixed at a distance '2d’. (3) continuously stick to the walls of container.
+A third charge proton placed at the midpoint (4) suffer change in momentum when impinge
+is displaced slightly by a distance x (x << d) on the walls of container.
+perpendicular to the line joining the two fixed Official Ans. by NTA (4)
+charges. Proton will execute simple harmonic Sol. From the assumption of KTG, the molecules of
+motion having angular frequency : (m = mass gas collide with the walls and suffers
+of charged particle) momentum change which results in force on
+
+the wall and hence pressure.
+( 2q° \3 ( ne,md? 2 Hence option (4) is correct .
+(1) lxe.ma?) (2) “oq? J 4. A soft ferromagnetic material is placed in an
+° external magnetic field. The magnetic
+domains :
+( q@? \2 (2me,md?? (1) increase in size but no change in
+(3) lone,md* ) (4) [a j orientation.
+(2) have no relation with external magnetic
+Official Ans. by NTA (3) field.
+Sol. From the given condition, we have (3) decrease in size and changes orientation.
+ke... (4) may increase or decrease in size and change
+weg 8 x8 wea its orientation.
+<I Official Ans. by NTA (4)
+4 d 4 Sol. Soft ferromagnetic materials are materials
+Fhetg = —[PF 0080 ] which can be easily magnetised and
+F.. = ee ee demagnetised by external magnetic field. When
+, ATE (va? +x] Vd? +x° external field is applied, the domains
+experiences a net torque hence change its
+__ gq Xx orientation.
+2m, (d?+x°)? Hence option (4) is correct
+JEE Exam Solution www.esaral.com 1
+\
+Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP» ES
+A Alternative solution :
+5. spe) eee Given Boolean expression can be written as
+The logic circuit shown above is equivalent A+B=C
+to: - C=A°B=A°'B
+A Hence option (4) is correct
+(1) he pol C 6. The period of oscillation of a simple pendulum
+A . L woe
+(2) eT pc is T= an fe . Measured value of 'L' is 1.0 m
+B from meter scale having a minimum division
+@) ~~) C of 1 mm and time of one complete oscillation
+B is 1.95 s measured from stopwatch of 0.01 s
+A resolution. The percentage error in the
+(4) aoPet ec determination of 'g' will be :
+Official Ans. by NTA (4) (1) 1. Tae (2) 1.03%
+Sol. Truth table of the given gate : (3) 1.33% (4) 1.30%
+, Official Ans. by NTA (1)
+A B C
+0 1 1 g
+1 0 0 _ Ant
+1 1 0 oF
+Truth table of option (1) Ag _ Ae 2A4T
+A B C g & T
+0 0 1 Ag _1x10" 0.01
+0 1 1 g 1 1.95
+; s 48 _ 9.0113 or 1.13%
+g
+Truth table of option (2) option (1) is correct
+A B C 7. Given below are two statements :
+0 0 1 Statement I : PN junction diodes can be used
+0 1 0 to function as transistor, simply by connecting
+l 0 1 two diodes, back to back, which acts as the base
+1 1 1 terminal.
+Truth table of option (3) Statement I : In the study of transistor, the
+A B C amplification factor B indicates ratio of the
+collector current to the base current.
+0 0 I In the light of the above statements, choose the
+0 J 0 correct answer from the options given
+1 0 0 below :
+1 1 0 (1) Statement I is false but Statement II is true
+Truth table of option (4) (2) Both Statement I and Statement II are true
+A B C (3) Both Statement I and Statement II are false
+0 0 0 (4) Statement I is true but Statement II is false
+a) 1 1 Official Ans. by NTA (1)
+1 0 0 Sol. Back to back diode will not the make a
+1 I 0 transistor
+Since option (1) has same truth table, hence B= Ay
+answer is option (4) is correct. i,
+JEE Exam Solution www.esaral.com 2
+wy _
+eC Sa ra | JEE | NEET | Class 8 - 10 Download eSaral APP |» ES
+8. In the given figure, a body of mass M is held | Sol. Just after the switch is closed, inductor will
+between two massless springs, on a smooth behave like infinite resistance (open circuit) so
+inclined plane. The free ends of the springs are the circuit will look like
+attached to firm supports. If each spring has
+spring constant k, the frequency of oscillation i
+. R ; 9 9
+of given body is : 1=— =— =2.25
+Iv R+R 4
+k
+R
+k Option (1) is correct.
+oO 10. The de Broglie wavelength of a proton and
+a-particle are equal. The ratio of their velocities
+1 2k is
+ay) + | (2) =, ()4:3 (24:1 (3)4:2 (41:4
+2n \2M 2n \ Mg sina
+Official Ans. by NTA (2)
+») 2k yi fk
+( ) 27 \ M ( ) 21 Mg sina Sol. , a=
+mv
+ee Ap = Nw
+Official Ans. by NTA (3)
+k MpVp = 4M,Vq, (m, = 4mp)
+k ve
+Sol. Vv. lal (Option 2) is correct
+a a
+Ke = K; + Ky = K + K = 2K 11. If one mole of an ideal gas at (P,, V,) is allowed
+to expand reversibly and isothermally (A to B)
+T= 2n ran =2n, EK its pressure is reduced to one-half of the original
+eq pressure (see figure). This is followed by a
+1 1 (2K constant volume cooling till its pressure is
+f= T 2mVm (Option 3) is correct reduced to one-fourth of the initial value
+9. Figure shows a circuit that contains (B->C). Then it is restored to its initial state by
+four identical resistors with resistance a reversible adiabatic compression (C to A).
+R = 2.0 Q, two identical inductors with The net workdone by the gas is equal to :
+inductance L = 2.0 mH and an ideal battery with A
+emf E=9 V. The current 'i' just after the switch P, eet
+'S' is closed will be : a ol B
+S : 4 iC
+4 : R i
+ti * i_>V
+E=9V |~ | V, 2V,
+SL
+: 1 RT
+(1) rt{In2— (2) -=— TT
+R 2(y - 1) 2(y -)
+(1) 2.25 A (2) 3.0 A (3) 0 (4) RT In 2
+(3) 3.37 A (4)9 A
+Official Ans. by NTA (1) Official Ans. by NTA (1)
+JEE Exam Solution www.esaral.com 3
+wSa fa | JEE | NEET | Class 8 - 10 Download eSaral APP [> ES
+Sol. A — B = isothermal process 14. According to Bohr atom model, in which of the
+following transitions will the frequency be
+Wap =P,V, I | = PY, In(2) maximum ?
+1 (1) n=4ton=3 (2)n=2ton=1
+. (3)n=5ton=4 (4)n=3ton=2
+B — C Isochoric process Official Ans. by NTA (2)
+Wac = 0
+C - A > Adiabatic process Sol. AE = 6/5]. hv
+1 2
+py P ay ev{1-3 It is maximum if n, = 1 and n, = 2
+Wea= 1g *oM _ ry 9g __PY, DHS lilceceeceeesersstetssestseeseeseee 0.544 eV
+l-y l-y 2(1-y) N =A Locceeeeccccesesteseessestteseseenes 0.850 EV
+N= 3 oeeeeeeeeeceeeeeeeeettttteetetettetstreeeee “1.511 €V
+Wret = Wan + Wac+ Wea {PV, = RT} = 2D cecccecesesssseesestessstesessessseseveeee 3.4 0V
+= P,V,In@) + 0+ 2-7) Option (2) is correct.
+15. If the source of light used in a Young's double
+1 slit experiment is changed from red to violet :
+Woret = RT ns | (1) consecutive fringe lines will come closer.
+(2) the central bright fringe will become a dark
+Option (1) is correct. fringe.
+12. An X-ray tube is operated at 1.24 million volt. (3) the fringes will become brighter.
+The shortest wavelength of the produced (4) the intensity of minima will increase.
+photon will be : Official Ans. by NTA (1)
+(1) 10-3 nm (2) 1071 nm X.D
+Sol. B=—
+(3) 10? nm (4) 10-4 nm d
+Official Ans. by NTA (1) kaa
+ApD iD
+1240 Ba =~ and By =~ 4
+Sol. Ainin =— (nm)
+AV Br > By
+1240 5 See perern will shrink.
+= Lo4axio® 1? nm Option (1) is correct.
+Option (1) is correct. 16. A circular hole of radius (2) is cut out of a
+13. Which of the following equations represents a circular disc of radius 'a' as shown in figure. The
+travelling wave ? centroid of the remaining circular portion with
+(1) y = Asin(15x — 21) respect to point 'O' will be :
+(2) y = Ae* (vt +0) Yeaxis
+(3) y = Ae*cos(wt — 8)
+(4) y = Asinx cosat fy
+Official Ans. by NTA (1) O (ay :
+Sol. y = F(x, t) oy
+For travelling wave y should be linear function
+of x and t and they must exist as (x + vt) 1 10 5 2
+y = Asin(15x — 2t)—linear function in x and t (1) 6° (2) n° (3) 6 (4) 3°
+Option (1) is correct. Official Ans. by NTA (3)
+JEE Exam Solution www.esaral.com 4
+wSa fa | JEE | NEET | Class 8 - 10 Download eSaral APP» ES
+Choose the correct answer from the options
+x , given below :
+(1) (a)-(vi), (b)-Gv), (c)-G), (d)-(v)
+a (2) (@)-(vi), (b)-(v), (©, (@)-Giv)
+Sol. Re * <3a * (3) (a)-Gi), (b)-Gv), (¢)-(vi), (d)-Git)
+° (4) (a)-Gi), (b)-CGiv), (c)-G@), (d)-Git)
+Official Ans. by NTA (4)
+Let o be the uniform mass density of disc Sol. (a) Source of microwave frequency is
+then magnetron.
+(b) Source of infrared frequency is vibration of
+(ora’)a—on{ © 8 atoms and molecules.
+Keo = + 2 (c) Source of Gamma rays is radioactive decay
+ona? — om of nucleus
+4 (d) Source of X-rays inner shell electron
+transition.
+3a Option (4) is correct.
+_ ane _ Sa 19. A particle is projected with velocity vg along
+7 ii 6 x-axis. A damping force is acting on the particle
+4 which is proportional to the square of the
+Option (2) is correct. distance from the origin i.e., ma = —ax2.. The
+17. Zener breakdown occurs in a p-n junction distance at which the particle stops :
+having p and n both : 1 1
+(1) lightly doped and have wide depletion layer. 1 ( 3vp \? ) ( 20)
+(2) heavily doped and have narrow depletion ()) \ 2 } (2) 3a
+layer.
+(3) lightly doped and have narrow depletion 1 1
+layer. 3 (2v2\? 4 (3v.)3
+(4) heavily doped and have wide depletion (3) | 30.) (4) loa.
+layer.
+Official Ans. by NTA (2) Official Ans. by NTA (4)
+Sol. Zener diode is heavily doped and have narrow | Sol. F = —ax?
+depletion layer. ma = —0.x?
+Option (2) is correct. —ax?
+18. Match List - I with List - II. oe mn
+List - I List - IT vdv Q >
+(a) Source of (i) Radioactive decay dx” ~ im
+microwave on nucleus 0 x
+frequency J vav = [-—x'dx
+(b) Source of infrared (ii) Magnetron *o °
+frequency (v2\" a(x*)"
+(c) Source of Gamma _ (iii) Inner shell la) nla) 0
+Rays electrons 5 ° 3
+(d) Source of X-rays (iv) Vibration of Yo OX
+atoms and 2 m 3
+molecules 1 Option(4) is most suitable
+(v) LASER option as (m) is not given
+(vi) RC circuit | 20 ) in any option
+JEE Exam Solution www.esaral.com 5
+Aw coy
+e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP» es
+20. A body weighs 49 N on a spring balance at the Ae. = Ae,
+north pole. What will be its weight recorded on a)
+the same weighing machine, if it is shifted to 0.04
+the equator ? = >
+GM .
+(Use g = Rp 7 9.8 ms-? and radius of earth, = 0.02 m
+R = 6400 km.]
+(1) 49 N (2) 48.83 N
+(3) 49.83 N (4) 49.17 N
+Official Ans. by NTA (2) 2. A cylindrical wire of radius 0.5 mm and
+Sol. Weight of pole = mg = 49 N conductivity 5 x 107 S/m is subjected to an
+At equator due to rotation = g, = g — Ro electric field of 10 mV/m. The expected value
+so W = mg, = m(g — Ro?) of current in the wire will be x32 mA. The value
+So, We = 48.83 N. We < 49 N Official Ans. by NTA (5)
+Option (2) is correct.
+Sol. Conductivity o = 5 x 107 S/m
+; SECTION-B ; Radius r = 0.5 mm = 5 x 104m
+1. A uniform metallic wire is elongated by
+0.04 m when subjected to a linear force F. The E- Vv
+elongation, if its length and diameter is doubled nee a
+and subjected to the same force will be
+cm. J=oE=10x10° x5x10’
+Official Ans. by NTA (2) T=5x 105
+F .
+Sol. —- a:
+A
+raya i=5 x 105 x mr
+AL
+=5x 10° x mx (5 x 104)
+F
+FA = 125 x 103 Amp
+1=1252 mA
+F. '
+Al = vt
+m™
+Ag ot
+2
+Aly (0, ) ( 1, ) 3. A uniform thin bar of mass 6 kg and length
+Ae, Jl) 2.4 meter is bent to make an equilateral
+; hexagon. The moment of inertia about an axis
+= (2) (4) passing through the centre of mass and
+2 perpendicular to the plane of hexagon is
+-1 2
+Al, 1 ___ x 10-1 kg m?.
+Af, 2
+Official Ans. by NTA (8)
+JEE Exam Solution www.esaral.com 6
+Aw a
+© Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP» acd
+5. The root mean square speed of molecules of a
+f given mass of a gas at 27°C and 1 atmosphere
+£ e m= mass of one pressure is 200 ms-!. The root mean square
+Sol. se of hexagon speed of molecules of the gas at 127°C and
+WAN, ° x
+b 2 atmosphere pressure is Bm . The value
+3
+of x will be.
+61 = 24
+- Official Ans. by NTA (400)
+sin60° = 7 23RT
+Sol. Vins = 4]
+Bi M
+£
+r = 1sin60° = 7 Vims © JT
+(Vims)2 _ T,
+5 =
+MOI, I= BE me Wins V7
+_ [400
+~ V300
+2
+mf” ( 2/3) 2
+=| rm ] 6 _—-
+~ V3
+2
+=5 m1?
+(Vv ) = (Vins 1
+=5x1x 0.16 me 3
+= 0.8 _ 7 x20
+I=8 x 101 kg m V3
+(Vins) = P /s
+4. Two solids A and B of mass 1 kg and 2 kg
+respectively are moving with equal linear Ans. 400
+momentum. The ratio of their kinetic energies | 6. A point charge of +12 uC is at a distance 6 cm
+A vertically above the centre of a square of side
+(K.E.), : (K.E.)p will be 1? so the value of A 12 cm as shown in figure. The magnitude of
+the electric flux through the square will be
+will be ___. x 103 NMC.
+Official Ans. by NTA (2) +q
+Pp? i
+Sol. Kinetic energy K = ——, (P, =P,) 6 cm
+2m
+Ke i
+m
+K, _ mg, 2
+—A __ B 2
+K, m, % ae
+2
+| Official Ans. by NTA (226)
+Ans. (2)
+JEE Exam Solution www.esaral.com 7
+Aw a
+© Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP (PES
+1( q \ 9. Two cars are approaching each other at an equal
+Sol. From symmetry $ = ole ) speed of 7.2 km/hr. When they see each other,
+° both blow horns having frequency of 676 Hz.
+_ 12x10° The beat frequency heard by each driver will
+~ 6x8.85 x10" be ___ Hz. [Velocity of sound in air is 340
+Nm? m/s.]
+= 225.98 x 103 ~ Official Ans. by NTA (8)
+2 2m/s 2m/s
+~ 226 x 10° a re <—
+Sol. (1) | y 7: 1@)
+7.  Asignal of 0.1 kW is transmitted in a cable. The
+attenuation of cable is —5 dB per km and cable Frequency of sound heard by car-1, which
+length is 20 km. The power received at receiver .
+comes by reflection from car-2
+is 10-* W. The value of x is __.
+(340+? (4042)
+(P, ) f= to 349-2) 340-2
+[Gain in dB = 10 logiol p ) ] (322)
+= f,| ——
+338
+Official Ans. by NTA (8) Frequency of sound coming directly from
+Sol. Sound level decreases by 5dB every km so car-2
+sound level decreased in 20 km = 100 dB 340 +2
+t= to 340-2
+I
+By — By = 10log,,—* 42) ( 342
+“Ty . f) - f= j, 22 )(22 1) 8.09 =8
+338/\ 338
+10. An electromagnetic wave of frequency 3 GHz
+IL, i _ 1/10 : : . . .
+-100 = 10log,, 1->L 10 enters a dielectric medium of relative electric
+' ° permittivity 2.25 from vacuum. The
+L,=10191, > P,=109P,=108 W wavelength of this wave in that medium will
+bes X: 10° cm.
+x= 8 Official Ans. by NTA (667)
+; eg ; ec 3x10°
+8. A series LCR circuit is designed to resonate at | Sol. 2% in vacuum = ¥ 3x10 0.1m
+an angular frequency @, = 10° rad/s. The circuit 01
+draws 16 W power from 120 V source at ~ Xin medium = —
+resonance. The value of resistance 'R' in the H
+circuit is __Q. Where refractive index
+Official Ans. by NTA (900) H=VH,€,
+Sol. At resonance Assuming non-magnetic material pn, = 1
+Vv  w=V2.25=1.5
+Pag
+5 3 4, <ot -4t m=6.67em
+R= Vo _ (20) 15 15
+P16 = 667 x 102 cm
+= 9002 Ans. 667
+JEE Exam Solution www.esaral.com 8
+

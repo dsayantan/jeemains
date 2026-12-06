@@ -1,0 +1,247 @@
+\ sa
+wSa fa | JEE | NEET | Class 8 - 10 Download eSaral App DB EY
+1st Feb Shift - 1
+SECTION -A 4. Determine the lowest energy of photon emitted in
+Multiple Choice Questions: This section contains 20 Balmer series of hydrogen atom.
+multiple choice questions. Each question has 4 choices (1) 10.02 ev
+(1), (2), (3) and (4), out of which ONLY ONE is correct.
+Choose the correct answer: (2) 1.88 eV
+1. The dimensions of angular impulse is equal to (3) 1.65 eV
+4] 27-1 14) 271
+(1) [M‘L?T~1] (2) [M‘L?T1] (4) 2.02 ev
+(3) [M*L2T2] (4) [M‘L'T-"]
+Answer (2)
+Answer (1)
+Sol. Angular impulse = Change in angular momentum Sol. For 3 — 2 transitions
+[J] = [mvr] 14
+AE = 13.6] —-—
+[J] = [M'L?T-1] 4 9
+2. A vernier caliper has 10 main scale divisions 5
+coinciding with 11 vernier scale divisions. 1 main = 13.6x
+scale division equals 5 mm. The least count of the
+device is = 1.88 eV
+(1) 1 mm (2) o mm 5. de Broglie wavelength of proton = i and that of an a
+2 12
+particle is 2A. The ratio of velocity of proton to that of
+5
+(3) 7mm (4) 0.3mm a particle is :
+Answer (3) 1
+(1) 8 (2) >
+Sol. 10M=11V 8
+10 1
+=> 1V=—x5mm 3) 4 4) —
+11 (3) (4) 3
+= Lo=|M-Vv| Answer (1)
+5
+“aa sol. 2-2
+p
+3. | Onincreasing temperature, the elasticity of a material
+(1) Increases > r= A
+(2) Decreases mp
+(3) Remains constant h
+; and 2A =———
+(4) May increase or decrease 4mv,,
+Answer (2
+wer (2) _ 1 4v,
+Sol. EF = Stress 2 Vp
+Strain
+As temperature increases, strain increases _ Vp _8
+.. Elasticity decreases Vo,
+JEE Mains Shift-1 Answer Key www.esaral.com 1
+\ _
+wSa fa | JEE | NEET | Class 8 - 10 Download eSaral App DP EY
+6. 2 moles of monoatomic gas and 6 moles of diatomic 9. Two capacitors are charged as shown. When both
+gas are mixed. Molar specific heat, for constant the positive terminals and negative terminals of
+volume, of mixture shall be (R is universal gas capacitors are connected the energy loss will be
+constant) C C
+(1) 1.75R (2) 2.25R se re
+(3) 2.75R (4) 2.50R Vv vi
+Answer (2)
+(1) toy? (2) Soy?
+3 5 2 4
+2x 3 +6x 2
+Sol. (C,)_. =| —“—_ |R
+( Vn 2+6 (3) icv? (4) 2CV?
+3+15)R 9
+= eos = an Answer (3)
+7. A gas undergoes a thermodynamic process from Sol. V, oat
+state (Pi Vi T1) to state (P2, V2, T2). For the given
+3 1 1 1,.(3v
+. = 2 2
+process if PV2 = constant, find the work done by “. Energy loss = gov +5 C(2V) -Z20[
+the gas.
+1
+(P.Vp - PM) (PVs - P2Vp) =4ov"
+Oe Oa °
+10. Amoving coil galvanometer has resistance 50 Q and
+(3) Gy — PV) (4) 2(P1V1 — P2V2) full deflection current is 5 mA. The resistance needed
+to convert this galvanometer into voltmeter of range
+Answer (4) 100 volt is
+soi. w - Ma Y2 (1) 19550 (2) 18500 2
+a-1
+(3) 19850 (4) 187609
+PV — PoV2
+“773 ) Answer (1)
+(3-1) Sol. Io(G + R) = 100 V
+= 2(P1Vi — P2V2) 5-* 10-3(50 + R) = +907
+8. For measuring resistivity, the relation 50 + R= 20000
+R=p I = or is used. Percentage error in R= 19550 2
+A oor 11. In the voltage regulator circuit shown below, the
+resistance (R), in length (/) and in radius (r) are reverse breakdown voltage of zener diode is 5 V and
+given x, y and z respectively. Find percentage error power dissipated across it is 100 mW. Find Rs
+in resistivity p.
+(1) x+y+2z (2) x+2y+z Rs
+100 ©
+(3) Styez (4) x+2z-y 8V
+Answer (1)
+Ap AR 2dar_ Al (1) 1200 (2) 2500
+Sol. — =—+—+—
+p R r / (3) 1000 Q (4) 1500 Q
+=xt+2zty. Answer (1)
+JEE Mains Shift-1 Answer Key www.esaral.com 2
+\ —>
+wSa fa | JEE | NEET | Class 8 - 10 Download eSaral App D> EG
+Sol. o00 0 =5mA Sol. 2nR =y
+p T
+i, =—=20mA u
+V, i
+* ig=25mA Gains
+Vp=3V 2 ein2
+R u — 0 _AR
+ R=2x103=1200 9
+25 a
+4n R 2
+12. Two strings are identical and fixed at both ends with T22g°" 0=4R
+tension 6 N each. If the tension in one string fixed at
+, : >
+pon end is changed from 6 N to 52 N, then find beats sin? 0 = QgT? - (FP)
+requency. R \aVR
+Length = 1m 14. A block of mass 20 kg is placed on rough surface
+having co-efficient of friction 0.04 as shown in figure.
+Linear mass density = 1 kg/m Find acceleration of system when it released.
+(1) 2.38 Hz (2) 3.25 Hz OX
+“oy
+(3) 2.75 Hz (4) 5.25 Hz % ( 20 kg pS)
+Answer (1)
+sol. f= [2
+2L Vu
+i
+ho
+2L\u
+(1) 3m/s
+fp = 1 {he (2) 2m/s
+2L\ pu
+(3) 1 m/s
+Beats frequency = Af = f, —f, = xl [P* - (] (4) 4 m/s
+uo Vb
+Answer (2)
+= =(v52- V6) Sol. Maximum friction (Fmax) = 0.04 x 20 x 10 = 8N
+4 Pulley force (F) = 60 N
+= ~(7.21 — 2.45)
+2 Acceleration (a) = 60-8 _ 2m/s
+= 2.38 Hz 26
+13. A particle is moving in a circle of radius R in time 15. In single slit diffraction with slit width 0.1 mm, light of
+period of 7. This moving particle is projected at angle wavelength 6000 A is used. A convex lens of focal
+9 with horizontal & attains a maximum height of 4R. length 20 cm is used to focus the diffracted ray. Find
+Angle 8 can be given as (g is acceleration due to width of central maxima.
+gravity)
+(1) 24mm
+.4{ T |2g .a{T fg
+1) sin’'| — 24 | 2 sin Zo) ;
+(1) (zs (2) “VR (2) 2.4mm
+(3) 12mm
+.4{ 7 [2g 4 2g
+(3) sin (z R (4) sin” | T R (4) 1.2mm
+Answer (3) Answer (2)
+\ a
+wSa fa | JEE | NEET | Class 8 - 10 Download eSaral App B acd
+Sol. Angular width = 2h 22. Eight identical batteries (5 V, 1 Q) are connected as
+a shown :
+Linear width = 2h pO
+a
+_ 2x 6000x 10-1? x 20x 10? T
+0.1x 10-9 T
+=2x6x2x 1074
+= 24x 10-4 The reading of the ideal voltmeter is volts.
+=24mm Answer (0)
+16. Sol. ¢«=8x5=40V
+17. r=8x1=80
+18. => i=5A
+19.
+=> Voltmeter reads
+20. = 5-ir=0 volts
+SECTION -B 23. A bullet, of mass 10-2 kg and velocity 200 m/s gets
+Numerical Value Type Questions: This section embedded inside the bob (mass 1 kg) of a simple
+contains 10 Numerical based questions. The answer to pendulum as shown. The maximum height the
+each question should be rounded-off to the nearest system rises by is cm.
+integer.
+21. Two particles each of mass 2 kg are placed as
+shown in xy plane. If the distance of centre of mass
+from origin is Ava find x 200 m/s
+* a (1 kg)
+@
+Answer (20)
+mM,
+I Sol. Momentum conservation :
+4m
+K | x 10-2 x 200=1%xv (1)
+-—4 m—
+Answer (2) Energy conservation :
+Sol. Fon = -2/ + 2/ v =,J2gh ...(2)
+. _ 2
+t= 22 > h=v= 4+ m=200m
+2g 20
+JEE Mains Shift-1 Answer Key www.esaral.com 4
+\ ———
+e JEE | NEET | Class 8 - 10 Download eSaral App 4
+2
+24. The length of a seconds pendulum if it is placed at | 27. The current through a conductor varying with time
+height 2R (R: radius of earth) is *. metres. Find as i= 30 + 40.
+Xn
+x Find amount of charge (in C) passes through cross
+Answer (9) section of conductor in internal ¢ = 1 sec to
+t= 2 sec.
+Sol. T = 2z,/—
+nye Answer (22)
+Yo 19
+2
+= ((3t? +4°)-at =(° +¢4);
+> 2=2nx3,f4 \( )-at =(t° +¢*);
+10
+/ 1 = (8 + 16) — (2)
+> 10 = _ 2
+on =22C
+10
+=> I= On2 m 28. Distance between virtual magnified image, (size
+TU
+; three times of object) of an object placed in front of
+25. Nuclear mass and size of nucleus of an element A a
+are 64 and 4.8 femtometer. If size of nucleus of convex lens and object is 20 cm. The focal length
+element B is 4 femtometer then its nuclear mass will oflensis xcm, then xis
+be 1000 then Answer (15)
+x
+Answer (27) Sol. 4aA_ ; Vv =3
+Sol. R° = aA v4 4
+(4.83) _ 64 v= 3u
+45M
+M= 16x 4x 16x4 ) 10° <>
+48x 48x 48 x
+——
+26. Inaseries LCR circuit connected to an AC source, 3x
+value of the elements are L,, C, & R, such that 3x x = 20
+circuit is in resonance mode. If now capacity of
+capacitor is made 4C,, the new value of inductance, x= 20
+for circuit to still remain in resonance, is % . Find i _i
+n -30 -10 f
+n.
+Answer (4) 4104 = 1
+10 30 f
+1
+Sol. —— = fixed
+LC ss = : =>f=15
+=> LC= fixed
+5 Le Lo 29.
+4
+30.
+JEE Mains Shift-1 Answer Key www.esaral.com 5
+

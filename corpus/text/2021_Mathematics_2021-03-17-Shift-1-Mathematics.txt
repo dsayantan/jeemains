@@ -1,0 +1,399 @@
+WW :
+© Sa ra JEE | NEET | Class 8 - 10 Download eSaral APP Ss gs
+FINAL JEE-MAIN EXAMINATION — MARCH, 2021
+Held On Wednesday 17th March, 2021
+TIME: 9:00 AM to 12:00 NOON
+
+SECTION-A = 4-5-8 +10) =-3
+1. =‘ The inverse of y = 5!°s* is :
+(1) x = Slogy (2) x = yloss A=]
+1 1 Now f=-5i—4j+10k
+(3) x= yess (4) x= Slosy
+Official Ans. by NTA (3) = £.(2i-3j+k)
+Allen Ans. (1 or 2 or 3) -~_104124+10=12
+Sol. Given y =5"”) = f(x) 3. Ina triangle PQR, the co-ordinates of the points
+P and —2, 4) and (4, -2 tively. If
+Interchanging x & y for inverse and Q are (2, 4) and ( j ) respec Ney
+the equation of the perpendicular bisector of PR
+x = 5 (89) = y0% is 2x — y + 2 = O, then the centre of the
+. . circumcircle of the APQR is :
+option (1) or option (2)
+(1) CI, 9) (2) (-2, -2)
+Further, from given relation (3) (©, 2) (4) (1, 4
+logsy = log,x Official Ans. by NTA (2)
+D> x= alles y) = ye a) Sol. Pe, 4d)
+d, DM 2x—y+2=0
+(ies) pt
+=> xsym"=f"(y)
+option (3) QO R
+2. Let 4=21-3}+4k and b=71+j-6k. a2
+Equation of perpendicular bisector of PR is
+If Fxd =#xb,F-(i+2j)+k) =—3,then F-(2i-3) +k) _
+y=x
+is equal to : Solving with 2x — y + 2 = 0 will give
+(1) 12 (2) 8 (-2, 2)
+(3) 13 (4) 10 4. The system of equations kx +y + z= 1,
+Official Ans. by NTA (1) x+ky +z=kand x + y+ zk =k? has no solution
+oo if k is equal to :
+Sol. =xg—-Fxb=0 (1) 0 (2) 1 (3) -1 (4) -2
+oo. Official Ans. by NTA (4)
+= rx@—b)=0 Sol kx+y+z=1
+- k =k
+= F=K(—b) xr Ky t 2
+x+y+zk=k?
+=> F=A(-5i-4j+10k) K 11
+A=|1 K_= 1/=K(K?-1)-1(K-1)+1d-K)
+Also £.(i+2j+k)=-3 1 1K
+JEE Exam Solution www.eSaral.com 1
+wSaral :
+e a ra JEE | NEET | Class 8 - 10 Download eSaral APP Ss acd
+=K3_K_— _ A NLA
+Ko K-K+l+1-k i=]x(+2}+3h)
+= K3-3K +2
+=(K- 1) (K + 2) = -31+0j+k
+For K = 1
+A=A,=A,=A;=0 So,(-3) (« — 1) + 0 (y- 2) + 1) Z@- 3) =0
+But for K = — 2, at least one out of A), A,, A, >-3x+z=0
+are not zero Option 4
+Hence for no sol", K = —2 Alternate :
+5. If cot-!(a) = cot-! 2 + cot-! 8 + cot-! 18 Required plane is
++ cot! 32 + ..... upto 100 terms, then o is :
+(1) 1.01 (2) 1.00 x y Z
+(3) 1.02 (4) 1.03 0 1 O=0
+Official Ans. by NTA (1) 1 2 3
+Sol. Cot‘(a) = cot-!(2) + cot-!(8) + cot-!(18)+..... + 3x 7-0
+100 1 2
+= tan | —~> 0 i
+~ 2, a (F] 7. If a-( . a) and det{ A? 1]=0, then
+sin a 0 2
+=¥ tan (Qn+)-@n-l a possible value of a is
+a 1+(2n+1)(2n-1)
+ys (2) 5
+100 ( 2 3
+= }\tan™ (2n +1)-tan™'(2n-1)
+" 3) 4 (4) ¢
+= tan 201 — tan] 4 6
+Official Ans. by NTA (3)
+-1{ 200
+= fan | 500 Sol. A2 = sin2a I
+202 iS x | ={ sin 4) <0
+- cot (a) =cot'| — ° 3} 3}
+.. (a) ( al 2 2
+a = 1.01 i ial
+: > sina = “a
+6. The equation of the plane which contains the .
+. . 8. If the Boolean expression (p > q) & (q * (~p))
+y-axis and passes through the point (1, 2, 3) ; .
+is : is a tautology, then the Boolean expression
+(1) x + 3z= 10 (2) x +32=0 p * (~q) is equivalent to :
+(3) 3x +2=6 (4) 3x -z =0 ie ae
+Official Ans. by NTA (4) G)p > ~4 “@p=>4
+Official Ans. by NTA (1)
+Sol.
+- Sol. «poOq=~pvq
+Qa9 ! So, ¢xy
+Thus, p*(~q)=pv(~q)
+A A ON _
+G+2j +3k) =q—>p
+JEE Exam Solution www.eSaral.com 2
+wSaral 2
+e a ra JEE | NEET | Class 8 - 10 Download eSaral APP Ss acd
+9. Two dices are rolled. If both dices have six faces (1) P and Q
+numbered 1,2,3,5,7 and 11, then the probability (2) P and R
+that the sum of the numbers on the top faces (3) None of these
+is less than or equal to 8 is : (4) Q andR
+4 17 5 1 Official Ans. by NTA (3)
+OF Oy OF 5
+Sol. AMBOC is visible in all three venn diagram
+Official Ans. by NTA (2) Hence, Option (3)
+Sol, n(B)=5+4+4+3+1=17 12. The sum of possible values of x for
+So, P (E) = u tan-! (x + 1) + cot-! — =tan” 8 is :
+36 x-1 31)
+10. If the fourth term in the expansion of 32 31
+(dd) -> (2) ->
+(x+x"%&*)’ is 4480, then the value of x where 4 4
+x € N is equal to: (3) 9 (4) 33
+4 4
+(1) 2 Official Ans. by NTA (1)
+(2) 4
+(3) 3 Sol. tan-!(x + 1) + cot"! |= tan! &
+° x-l 31
+(4) 1
+Official Ans. by NTA (1) Taking tangent both sides :-
+Sol. 7C,x* x@!) = 4480 (HD+) _ 8
+1-(«x* -1) 31
+= (43108) _ 97 2x 8
+> T=
+2-x° 31
+=> (443t)t =7;t =logs => 4x2+31x-8=0
+—7 1
+= t=L>=x=2 = x= —8, 7
+. 1
+11. Ina school, there are three types of games to But, if x = 4
+be played. Some of the students play two types
+of games, but none play all the three games. tan'(x+l)e (0.2)
+Which Venn diagrams can justify the above 2
+statement? 1 1
+cot'}| ——]e]—,n
+* (] G
+LHS > ~ & RHS<—
+> > 5 < >
+P Q R (Not possible)
+Hence, x = — 8
+JEE Exam Solution www.eSaral.com i}
+wSaral ‘
+e a ra JEE | NEET | Class 8 - 10 Download eSaral APP S acd
+13. The area of the triangle with vertices A(z), B(iz) (h—4)
+and C (z + iz) is: h— 2
+——+— |(2)=-l
+1 2k 2—-h
+1) 1 2) =|z
+) 25
+1 log h=8
+3) > (4) |z+iz|
+2 2 center (8, 2)
+Official Ans. by NTA (2)
+Sol. Radius = (8-2)? + (2-5) =3V5 )
+: R@+i2) 15. Team 'A' consists of 7 boys and n girls and
+Team 'B' has 4 boys and 6 girls. If a total of 52
+single matches can be arranged between these
+Q two teams when a boy plays against a boy and
+G2) P@) a girl plays against a girl, then n is equal to :
+(1) 5 (2) 2 (3) 4 (4) 6
+gS Official Ans. by NTA (3)
+O Sol. Total matches between boys of both team
+1 . Total matches between girls of both
+A=-(|z| jiz|
+2 team = "C, °C, = 6n
+2
+le Now, 28+ 6n = 52
+2
+=4
+14. The line 2x —- y + 1 = Ois a tangent to the circle 70
+at the point (2, 5) and the centre of the circle
+lies on x — 2y = 4. Then, the radius of the circle | 16. The value of 4 +—___+___ is :
+iS: a
+4 +—_____
+1
+(3) sv4 5 4
+Official Ans. by NTA (1) 4 5
+3) 4+ 30 4) 5+=V30
+Sol. 2x-y+1=0 ©) V5 4 5
+AG, 5) Official Ans. by NTA (1)
+\}
+1
+—Ww=4 5+-—
+~~ [ ]
+mm, =—1
+y
+—~4=— +
+mo" By +1)
+5y? — 20y -4=0
+JEE Exam Solution www.eSaral.com 4
+wSaral r
+codalra JEE | NEET | Class 8 - 10 Download eSaral APP-_ BP EY
+_ 20+ 480 t cos” x
+y= 10 g(a) = 5 (sin* x+cos*x) _.....(ii)
+6
+20-480 ; (1) + @)
+y= 90. — rejected 1
+2g (=e
+1480
+=2+,;/— ==
+y 100 g(a)= 12
+; Constant and even function
+Correct with Option (A) Due to typing mistake it must be bonus.
+17. Choose the incorrect statement about the two | 19. Which of the following is true for y(x) that
+. . . satisfies the differential equation
+circles whose equations are given below : d
+x2 + y2 — 10x - 10y + 41 = 0 and ae TY It xy s y(0)=0:
+x2 + y2 — 16x — 10y + 80 = 0 .
+(1) Distance between two centres is the average (1) y= e2-]|
+of radii of both the circles. : \
+(2) Both circles’ centres lie inside region of one (2) y= e2—e2
+another. (3) y(1) = 1
+(3) Both circles pass through the centre of each :
+other. (4) y()= e2—1
+(4) Circles have two intersection points. Official Ans. by NTA (1)
+Official Ans. by NTA (2)
+d
+Sol. 1, = 3, ¢; (5, 5) Sol. edt ID
+ry = 3, Cy (8, 5) ,
+C\C, = 3, 1, =3, 1) =3 Gap nD
+yt
+2
+(Qs) Integrate In(y + 1) = Tete
+18. Which of the following statements is incorrect (0,0) >c=05 le) “4
+for the function g(a) for a@ € R such that , ~ y=
+5 sin” x 20. The value of
+a0) “hoe x +sin® a “(x —[x]})- sin” (x —[x]’)
+2 rn s _ where
+x>0* x— x?
+(1) g(a) is a strictly increasing function
+1 [x] denotes the greatest integer <x is:
+(2) g(a) has an inflection point at a = “5 (1) x
+2) 0
+(3) g(a) is a strictly decreasing function @)
+(4) g(a) is an even function (3) nt
+Official Ans. by NTA (4) 4
+Allen Answer (1 or 2 or 3/Bonus) nt
+n/3 sin” x (4) 2
+Sol. g(a) = | —~—__....... aa
+a(a) ! Gin'xtoosn Official Ans. by NTA (4)
+6
+iim cos’ x x sin'x 1
+Soe ox) x2
+JEE Exam Solution www.eSaral.com 5
+wSaral
+e a ra JEE | NEET | Class 8 - 10 Download eSaral APP S acd
+SECTION-B ;
+. cos(sinx)—cosx
+1. The maximum value of z in the following | 2. If the function f= is
+equation z = 6xy + y?, where 3x + 4y < 100 oo
+and 4x + 3y < 75 forx > O andy > 0 continuous at each point in its domain and
+isis £(0) = 1 .
+Official Ans. by NTA (904) —y: then k is ________.
+Allen Answer (904 or 904.01 or 904.02) Official Ans. by NTA (6)
+Sol.
+y cos(sin x) — cosx
+Sol. limS SSE COS* _ £0)
+x30 X
+(O, 25) . .
+Cc . (sinx+x). (x-sinx
+2sin| ———— |sin} —————
+_ asin( SS Jan)
+Sim A SA
+3x+4y—100=0 a x K
+lim2 sinx +x )(x—sinx )_ 1
+x30 2x 2x? K
+A B 7
+s peltD 112
+~ 2 26K
+4x+3y—75=0
+>K=6
+z= 6xy + y2 = y (6x + y) 13
+3x + 4y < 100 eee(i) 3. If x) =i cos" || and its first
+4x + 3y < 75 wee (Ai)
+x > 0 derivative with respect to x is eiog 2 when
+a
+0
+y2 x = 1, where a and b are integers, then the
+75 —3y minimum value of |a? — b2| is ____ it
+X's 4 Official Ans. by NTA (481)
+Z=y (6x + y)
+f(x) =sin cos EE
+_— = ,,_ _— . ox —
+Z< »(6(22)+y) Sol. 142% atx=1;22x*=4
+2
+z <4 (225y—Ty?) < -) . af 1-x*
+2 2x4x7 for sin} cos '| — ||;
+1+x
+_ 50625
+56
+Tt
+= 904.0178 Let tan! x = 0; e(-3.7]
+x 904.02
+225 “. gin{coscos26) =sin2
+It will be attained at y = 4 smn (cos cos 6) sin26
+JEE Exam Solution www.eSaral.com 6
+wSaral :
+e a ra JEE | NEET | Class 8 - 10 Download eSaral APP Ss acd
+Given that, (a — 2B) P = af
+If x>1>7>0>"
+2 4 => (P,(1—-P2)(1-P3)—-2(1-P) P,(1—P3) )P=P;P>
+_ _ a ay
+. no2004 (I-P,) (1 ~ P,) (I~ Ps)
+=> (P,(I-P,) — 2(1-P;) P3) = P;P,
+— scinocoo 22°29 => (P, — P,P, — 2P, + 2P,P,) = P,P,
+1+ tan’ 0 > P, = 2P, weve (1)
+and similarly, (B — 3y)P = 2By
+2x
+=—, P, = 3P vevee(2
+1+x? ° 3 @)
+P,
+= —=6
+Hence, f(x) = 2 so.riaon = fend
+ence, f(x) = 132 —
+5. If a=ai+fPj+3k,
+2x x 2x x = A A A
+. f(x)= (+2 )(2.2 In2)~2 -2-In2-2-2 6=-pi-aj—k and
+(1+2™)
+é=i-2j-k
+ool 201n2 —321n2 12 . r
+EP Q= gn such that 4-b=1and b-¢=~3, then
+So, a= 25, b = 12 = |a? — b'| = 252 - 122 1((axb)-8) is equal to
+= 625 - 144 z
+~ 481 Official Ans. by NTA (2)
+4. Let there be three independent events E,, E, and | Sol. gp=1 > -af - of -3 =1
+E;. The probability that only E, occurs is a,
+only E, occurs is 8 and only E; occurs is y. Let => 2op =4> veseseee(1)
+‘p' denote the probability of none of events
+occurs that satisfies the equations bé=-3 > -B+2a+1=-3
+(a — 2B) p = af and (8 — 3y)p = 2By. All the
+given probabilities are assumed to lie in the vessessee(2)
+interval (0, 1).
+Solving (1) & (2), (a,B) = C1, 2)
+Probability of occurrence of E, . P
+Then, ———__- is equal
+Probability of occurrence of E, q 1 1 a B 3
+to. 3l4 bc] =3 -B -a -l
+: 1 -—2 -1
+Official Ans. by NTA (6)
+Sol. Let P(E,) = P, ; P(E.) = P, ; P(E;) = P3 12 3
+1
+LQ LG = —2 1 —l
+P(E, NE, OE,)=a =P, —-P,)d—P,)......) 3
+1 —2 -1
+P(E, NE, NE;)=B=(.-P,)P,(1-P,)......(2)
+1 0 0O 2 1
+P(E, NE, OE;)=y =d-P,)(-P,)P......3) =3 —2 1 -1 =3124-D) =2
+oo 1 —2 -l
+P(E, OE, NE,) =P =(1- PB) (1—P, )— Py)... (4)
+JEE Exam Solution www.eSaral.com 7
+wSaral r
+e a ra JEE | NEET | Class 8 - 10 Download eSaral APP» acd
+> 3 8. The minimum distance between any two points
+6. If A -| | then the value of P, and P, while considering point P, on one
+0-1 circle and point P, on the other circle for the
+. iven circles’ equations
+det(A4) + det (a” —(Adj(2A))"" ) is equal to € 4
+x? + y2 -10x — 10y + 41 =0
+TTT x2 + y2— 24x -10y+160=Ois_ sis
+Sol OA tlh OA) o AIL (16) Official Ans. by NTA (1)
+” ac) ~ Sol. Given C,(5, 5), r, = 3 and C, (12, 5), r, = 3
+=> A adj (2A) =—-41_....(i) Now ces £t 2 (12, 9), tp
+= |A4 10 — (adj 10 ,
+Now, E = |A4| + |A (adj(2A))19| Thus, (P,Ps)yin = 7-6 = 1
+1 |A” — Al (adj 2A)'° |
+= (-2)* + |A i}° G: Ce)
+| A” —(Aadj(2A))"* | &
+= 16+ PO
+[A] 9. If the equation of the plane passing through the
+[A 217] line of intersection of the _ planes
+= 16 + Te (from (1)) 2x — Ty + 4z — 3 =0, 3x — Sy + 4z+ 11 =0
+Now, characteristic roots of A are 2 and —1. and the point (—2, 1, 3) is ax + by + cz ~7=0, then
+So, characteristic roots of A2 are 210 and 1. the value of 2a+b+c-—7is_.___.
+Hence, (A? — 21° T) (A? — T) = 0 Official Ans. by NTA (4)
+=> |A0 — 210]] = 0 (as A? # I) Sol. Required plane is
+=> E = 16 Ans. py tap, = (24+ 3A) x -(7 4+ SAV y
+7. If [-] represents the greatest integer function, +(4+4\)z-3+4 11h =0;
+then the value of which is satisfied by (-2, 1, 3).
+H Xr E
+EE ence, A=
+2
+J [fx J—cosx fix is, Thus, plane is 15x — 47y + 282 -7=0
+So, 2a+b+c-7=4
+3762 is divi
+Official Ans. by NTA (1) 10. If (2021)° is divided by 17, then the
+remainder is is
+Vnl2 os
+Sol. I= | ([x7]+[-cosx])dx Official Ans. by NTA (4)
+0 Sol. (2023 — 2)3762 = 2023k, + 23762
+1 Jaa Jato = 17k, + 23762 (as 2023 = 17 x 17 x 9)
+_ fo dx + J dx + j (-1) dx = 17k, + 4 x 16°40
+0 1 ° = 17k, + 4 x (17 — 1)*40
+fe ' ff ) = 17k, + 4 (17k; + 1)
+“V2 9° V2 0 = 17k + 4 => remainder = 4
+> |I]/=1
+JEE Exam Solution www.eSaral.com 8
+

@@ -1,0 +1,251 @@
+Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP » acd
+FINAL JEE—-MAIN EXAMINATION — JULY, 2021
+Held On Tuesday 27th July, 2021
+TIME: 3:00 PM to 06:00 PM
+SECTION-A 4. One mole of an ideal gas is taken through an
+
+1. An electron and proton are separated by a large adiabatic process where the temperature rises from
+distance. The electron starts approaching the 27°C to 37°C. If the ideal gas is composed of
+proton with energy 3 eV. The proton captures the polyatomic molecule that has 4 vibrational modes,
+electrons and forms a hydrogen atom in second
+excited state. The resulting photon is incident on a which of the following is true?
+photosensitive metal of threshold wavelength [R= 8.314 Jmol’ k"]
+
+4000 A. What is the maximum kinetic energy of (1) work done by the gas is close to 332 J
+
+the emitted photoelectron? (2) work done on the gas is close to 582 J
+
+(1) 7.61 eV (3) work done by the gas is close to 582 J
+
+(2) LAL ev (4) work done on the gas is close to 332 J
+
+(3) 3.3 eV
+
+(4) No photoelectron would be emitted Official Ans. by NTA (2)
+
+Official Ans. by NTA (2) 5. An object of mass 0.5 kg is executing simple
+
+2. The expected graphical representation of the harmonic motion. It amplitude is 5 cm and time
+variation of angle of deviation 'd' with angle of period (T) is 0.2 s. What will be the potential
+incidence '1' in a prism is : T
+
+Y Y energy of the object at an instant t= as starting
+() * (2) * from mean position. Assume that the initial phase
+5 /\ 5 \y of the oscillation is zero.
+= * —?* (1) 0.62 J (2) 6.2 x 10°J
+(3) 1.2 x 10°J (4) 6.2 x 10° J
+k k Official Ans. by NTA (1)
+©) 4 4 6. Match List I with List II.
+° \ ° List-I List-II
+i x i= * (a) Capacitance, C (i) M'L'T?A?
+Official Ans. by NTA (2) (b) Permittivity of free space, & (ii) M'L°T*A?
+
+3. A raindrop with radius R = 0.2 mm falls from a | (c) Permeability of free space, uo (iii) M 'L°T*A®
+cloud at a height h = 2000 m above the ground. | (dq) Electric field, E (iv) M'L'T°A®
+Assume that the drop is spherical throughout its Choose the correct answer from the options given
+fall and the force of buoyance may be neglected, below
+then the terminal speed attained by the raindrop is :
+[Density of water fy = 1000 kg m™ and Density of (1) (a) Git), (6) > Gi), (2) > Gv), @) > @
+air f,=1.2kgm~,g=10 m/s" (2) (a) > (ati), (6) > Gv), (©) > Gi), (d) > @)
+Coefficient of viscosity of air = 1.8 x 10" Nsm~] (3) (a) > (iv), (b) > (ii), (c) > (iii), (d) > (i)
+5 fone in ne (4) (a) > (iv), (b) > Gi), (©) > Gi), @ > GD
+Official Ans. by NTA (3) Official Ans. by NTA (1)
+
+JEE Exam Solution www.esaral.com 1
+Aw oily
+© Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP » es
+7. Given below is the plot of a potential energy | q C, (V, -V,)
+‘ ; tee (1) tan”! | -x——1- 4 _1-_
+function U(x) for a system, in which a particle is in mg (C,+C,)(d—-t)
+one dimensional motion, while a conservative
+. _ a} q. GC; (V,-Vi)
+force F(x) acts on it. Suppose that Ennecn = 8 J, the (2) tan x
+. . mg (C,+C,)(d-t)
+incorrect statement for this system is :
+U(J) (3) tan 2. C,(V,+V>)
+10 mg (C, +C,)(d —t)
+8 anne = BF
+6 Woe (4) tan7! 2 Se (Vi +V5) |
+4 — mg (C,;+C;)(d-t)
+2 Official Ans. by NTA (3)
+0 x, x) X x, % 10. Two Carnot engines A and B operate in series such
+[where K.E. = kinetic eneray] that engine A absorbs heat at T, and rejects heat to
+(1) at x > x4, KE. is constant throughout the region. a sink at temperature T. Engine B absorbs half of
+(2) at x < x,, K.E. is smallest and the particle is the heat rejected by Engine A and rejects heat to
+moving at the slowest speed. the sink at T;. When workdone in both the cases is
+(3) at xX = xX), K.E. is greatest and the particle is equal, to value of T is :
+moving at the fastest speed. ) 3 1 7
+(4) atx =x3, K.E.=4 J. (1) 3 tah (2) 3 htzh
+Official Ans. by NTA (2) 3 , 5 '
+8. A 100 Q resistance, a 0.1 uF capacitor and an (3) 5tg' (4) 3 htzh
+inductor are connected in series across a 250 V .
+Official Ans. by NTA (4)
+supply at variable frequency. Calculate the value of
+. . . . 11. Find the truth table for the function Y of A and B
+inductance of inductor at which resonance will
+occur. Given that the resonant frequency is 60 Hz. represented in the following figure.
+(1) 0.70 H (2) 70.3 mH A
+(3) 7.03 x 10° H (4) 70.3 H y
+Official Ans. by NTA (4) B
+9. A simple pendulum of mass 'm', length '/' and
+| rela /A[B/Y| A|B/Y|
+charge 'tq' suspended in the electric field produced (1) ololo (2) Oboli
+by two conducting parallel plates as shown. The oli la olilo
+value of deflection of pendulum in equilibrium 1!o]0 tlola
+position will be 1 ] 0 1 ] 1
+KE SPP) 4 APE
+Medium l (3) A B Y (4) A B Y
+(K) Vi 0/0] 0 0/0) 0
+e--- oo
++V, +4. 0;1]0 O/;1/1
+air 1/0/0 1/0/1
+1/1/1 1/1) 1
+k— { —
++ d ———! Official Ans. by NTA (2)
+JEE Exam Solution www.esaral.com 2
+Aw coy
+e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP » es
+12. Figure A and B shown two long straight wires of | 15. What will be the magnitude of electric field at
+circular cross-section (a and b with a < b), carrying point O as shown in figure? Each side of the figure
+current I which is uniformly distributed across the . ; 9
+cross-section. The magnitude of magnetic field B is ! and perpendicular to each other?
+varies with radius r and can be represented as : AC Cc 1 OD
+v (Hq)
+(2q) 4
+t t con
+I B )q__|o G(2q)
+I / /
+Fig. A Fig. B l !
+(2q) 7 __|(q) (—q)
+E F H
+B B
+() (2)
+I I 1 sq
+a of | (yy —4
+~! Ane, [°
+bt °
+O r O r
+Q) A (2v2 -1)
+B B Ane, (21°)
+(3) )
+q
+af | b/ } 3) _——_;
+1 wf Ané, (2/1)
+bi} 1
+O r O r (4) 1 2q v2)
+Official Ans. by NTA (3) Ane, 21°
+13. Two identical particles of mass 1 kg each go round Official Ans. by NTA (2)
+a circle of radius R, under the action of their ; oy.
+mutual gravitational attraction. The angular speed 16. A physical quantity 'y' is represented by the
+of each particle is : 34 3
+= x7 2
+G 5 if 3 if 1 2G formula y = m‘r “g*/
+() 2R3 (2) 2VR3 (3) ORVG (4) R: If the percentage errors found in y, m, r, / and g are
+Official Ans. by NTA (2) 18, 1, 0.5, 4 and p respectively, then find the value
+14. Consider the following statements : of x and p.
+A. Atoms of each element emit characteristics
+(1) 5 and +2 (2) 4 and +3
+spectrum.
+B. According to Bohr's Postulate, an electron ina (3) 16 and + 3 (4) 8 and +2
+hydrogen atom, revolves in a certain stationary 3 2
+orbit. Official Ans. by NTA (3)
+C. The density of nuclear matter depends on the .
+size of the nucleus. 17. An automobile of mass 'm' accelerates starting
+D. A free neutron is stable but a free proton decay from origin and initially at rest, while the engine
+is possible. supplies constant power P. The position is given as
+E. Radioactivity is an indication of the instability . ;
+. a function of time by :
+of nuclei.
+Choose the correct answer from the options given 1, 1,
+OP \2 5 8P \2 5
+below : (1) | — | t? (2) | — | t?
+(1) A, B, C, Dand E 8m om
+(2) A, B and E only 1, 1,
+(3) Band D only 3) i 2 (4) cal 2
+(4) A, C and E only 8P 9m
+Official Ans. by NTA (2) Official Ans. by NTA (4)
+JEE Exam Solution www.esaral.com 3
+Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP » ES
+18. The planet Mars has two moons, if one of them has } 2. The difference in the number of waves when
+a period 7 hours, 30 minutes and an orbital radius yellow light propagates through air and vacuum
+of 9.0 x 10° km. Find the mass of Mars. columns of the same thickness is one. The
+5 thickness of the air column is mm.
+[Give AT 610! NO m Ke | [Refractive index of air = 1.0003, wavelength of
+G yellow light in vacuum = 6000 A]
+(1) 5.96 x 10° kg (2) 3.25 x 10°! kg Official Ans. by NTA (2)
+(3) 7.02 x 10% kg (4) 6.00 x 10% kg 3. The maximum amplitude for an amplitude
+Official Ans. by NTA (4) modulated wave 1S found to be 12V while the
+j _ ; ; minimum amplitude is found to be 3V. The
+19. A particle of mass M originally at rest is subjected modulation index is 0.6x where x is
+to a force whose direction is constant but Official Ans. by NTA (1)
+magnitude varies with time according to the | 4, In the given figure the magnetic flux through the
+relation loop increases according to the relation
+t_-TY a(t) = 10t’+ 20t, where og is in milliwebers and t
+F=F) : - (| | is in seconds.
+The magnitude of current through R = 2Q resistor
+Where Fp and T are constants. The force acts only att=5sis mA.
+for the time interval 2T. The velocity v of the k x x x x
+particle after time 2T is : R=2Q
+(1) 2FoT /M (2) FoT / 2M x . y x1 x
+(3) 4FoT / 3M (4) FoT / 3M
+Official Ans. by NTA (3) x us x x x
+20. The resistance of a conductor at 15°C is 16 Q and x x x x x
+at 100°C is 200. What will be the temperature
+coefficient of resistance of the conductor? Chitsell er ey NTA (60) . .
+4 Fi 5. A particle executes simple harmonic motion
+(1) 0.010°C (2) 0.033°C . .
+(3) 0.003°C" (4) 0.042°C* represented by displacement function as
+x(t) = A sin (wt + 6)
+Official Ans. by NTA (3) If the position and velocity of the particle at
+t=0s are 2 cm and 2 cm s" respectively, then its
+SECTION-B amplitude is xV¥2cm where the value of x is _
+1. In the given figure, two wheels P and Q are Official Ans. by NTA (2)
+connected by a belt B. The radius of P is three | 6 A swimmer wants to cross a river from point A to
+times as that of Q. In case of same rotational point B. Line AB makes an angle of 30° with the
+flow of river. Magnitude of velocity of the
+kinetic energy, the ratio of rotational inertias i swimmer is same as that of the river. The angle 0
+2 with the line AB should be _°, so that the
+willbe x:1.The value ofx willbe. swimmer reaches point B.
+(POS B
+j <a
+i % —
+(oD =
+TZ, = ZI L 6 —_
+B 30° —
+Official Ans. by NTA (9) A
+Official Ans. by NTA (30)
+JEE Exam Solution www.esaral.com 4
+wy ~~
+© Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP ys acd
+7. For the circuit shown, the value of current at tme | 9. The K, X-ray of molybdenum has wavelength
+t= 3.2 s will be A. 0.071 nm. If the energy of a molybdenum atoms
+with a K electron knocked out is 27.5 keV, the
+t ee energy of this atom when an L electron is knocked
+Vit) out will be keV. (Round off to the nearest
+5 | integer)
+1} [h=4.14 x 10 eVs, c=3 x 10° ms 7]
+0 1 2 3 4
+t(s) —> Official Ans. by NTA (10)
+Figure 1 . . .
+10. The water is filled upto height of 12 m in a tank
+having vertical sidewalls. A hole is made in one of
+R=102 the walls at a depth 'h' below the water level. The
+V(t) value of 'h' for which the emerging stream of water
+1) 5V strikes the ground at the maximum range is sm.
+Official Ans. by NTA (6)
+Figure-2
+[Voltage distribution V(t) is shown by Fig. (1) and
+the circuit is shown in Fig. (2)]
+Official Ans. by NTA (1)
+8. A small block slides down from the top of
+hemisphere of radius R = 3 m as shown in the
+figure. The height 'h' at which the block will lose
+contact with the surface of the sphere is m.
+(Assume there is no friction between the block and
+the hemisphere)
+AR)
+Z|
+O
+Official Ans. by NTA (2)
+JEE Exam Solution www.esaral.com 5
+

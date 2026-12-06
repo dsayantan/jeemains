@@ -1,0 +1,317 @@
+\ a
+wSa fa JEE | NEET | Class 8 - 10 Download eSaral APP. BP EG
+FINAL JEE-MAIN EXAMINATION — JANUARY, 2019
+Held On Wednesday 09th JANUARY, 2019
+TIME: 9:30 AM To 12 : 30 PM
+1. Which one of the following statements | 3. Two complexes [Cr(H,O,)Cl,] (A) and
+regarding Henry's law not correct ? [Cr(NH3)6]Cl; (B) are violet and yellow
+. . . coloured, respectively. The incorrect statement
+(1) The value of K,,; increases with function of regarding them is :
+the nature of the gas (1) Ay value of (A) is less than that of (B).
+(2) Higher the value of K,, at a given pressure, (2) Ao value of (A) and (B) are calculated from
+higher is the solubility of the gas in the the energies of violet and yellow light,
+liquids respectively
+, (3) Bothe absorb energies corresponding to
+(3) The partial of the gas in vapour phase is their complementary colors.
+proportional to the mole fraction of the gas (4) Bothe are paramagnetic with three unpaired
+in the solution. electrons.
+4) Diff have different Ky (Henry's |<" 2
+(4) Different gases have different Ky (Henry's Sol. Aj order will be compared by spectro chemical
+law constant) values at “Hig™same series not by energies of violet & yellow light
+temperature. so Ay order is
+oo . 4. Adsorption of a gas follows Freundlich
+Sol. Liquid solution adsorption isotherm. In the given plot, x is the
+Peas = Ky X Xeas mass of the gas adsorbed on mass m of the
+xX . .
+More is Kj, less is solubility, lesser solubility is adsorbent at pressure p. mm is proportional to
+at higher temperature. So more is temperature
+more is Ky.
+2. The correct decreasing order for acid strength 3
+is : eee 2 unit
+is :- x
+Log 4 unit
+(1) NO,CH,COOH > NCCH,COOH >
+FCH,COOH > CICH,COOH
+(2) FCH,COOH > NCCH,COOH > Log P
+NO,CHCOOH > CICH,COOH 1 1
+(1) P> (2) P? (3) P (4) Po
+(3) NO,CH,COOH > FCH,COOH > 4 2
+Ans. (4)
+CNCH,COOH > CICH,COOH
+Sol. —=KxP!”
+(4) CNCH,COOH > O,NCH,COOH > Onn
+FCH,COOH > CICH,COOH X 1
+log— =logK +—logP
+Ans. (1) m n
+4: 1 2 1
+Sol. EWG increasea acidic strength m=— =7 =5 = n=2
+n
+NO,CH,COOH > NCCH,COOH >
+xX
+FCH,COOH > CICH,COOH So, —=KxP”?
+m
+JEE Exam Solution www.esaral.com 1
+\ pom
+wSa fa | JEE | NEET | Class 8 - 10 Download eSaral APP-_ BP EY
+5. Correct statements among a to d regarding 7. The major product the following reaction is :
+silicones are : (i) Br,
+—_—__
+(a) They are polymers with hydrophobic (ii) EtOH
+character OEt OEt
+. ; OEt
+(b) They are biocompatible. (1) (2) CI
+(c) In general, they have high thermal stability
+and low dielectric strenth.
+a. Br OEt
+(d) Usually, they are resistant to oxidation and OEt Br
+used as greases. (3) (4)
+] , (b) and ]
+(1) (a), (b) and (c) only Ans. (4)
+(2) (a), and (b) only Sol.
+Br OEt
+(3) (a), (b), (©) and (d) 8 "
+Br, EtOH
+(4) (a), (b) and (d) only —_> ye
+Ans. (3) 8. The alkaline earth metal nitrate that does not
+; _. crystallise with water molecules, is :
+Sol. These are properties and uses of silicones. (1) Sr(NO3), (2) Mg(NO;),
+6. For emission line of atomic hydrogen from Ans v Ca(NOs), (4) Ba(NOs),
+nj = 8 to ny = the plot of wave number | Sol. Smaller in size of center atoms more water
+1 molecules will crystallize hence Ba(NO3), is
+(v) against (5 will be (The Ry dberg answer due to its largest size of '+ve' ion.
+n 9. Major product of the following reaction is :
+constant, Ry is in wave number unit). Cl
+. . Cl
+(1) Linear with slope - Ry ANC + EN YO (1) Et,N
+(2) Linear with intercept - Ry O O (2) Free radical
+(3) Non linear polymerisation
+Cl
+(4) Linear with sslope Ry ef O
+n
+Ans. (4 NH
+(4) (1) nksé yor °
+1 1 1 i
+—=V=R,2’| —-— Ow Cl
+n
+(2) HN
+_ 11 SNH,
+v= Ry x WT O
+nm 8 Cc
+Px}
+1 R nO
+v=R,x—-—4 (3)
+2
+Cl
+1 4
+_ H
+m= Ry Ans. (4)
+Linear with slope Ry
+JEE Exam Solution www.esaral.com 2
+\ a
+wSa fa | JEE | NEET | Class 8 - 10 Download eSaral APP-_ BP EG
+Sol. 12. 0.5 moles of gas A and x moles of gas B exert
+
+cI a pressure of 200 Pa in a a container of volume
+Cl NH, 10 m? at 1000 K. given R is the gas constant
+cl
+ANC + H.N~ YO wh Et,N ANC an in JK“! mol-'m, x is:
+O @) O — O
+2R 2R 4-R 4+R
+NH,(a) will wact as nucleophile as (b) is having (1) 4412 (2) 4_-R (3) OR (4) OR
+delocalised lonepair. Ans. (3)
+cl Cl Sol. n, =(0.5+x)
+AM Free Radical yh PV =nxRxT
+o O —Polymerisation ” G7 NS na, 200 x 10 = (0.5 + x) x R x 1000
+° H 2=(0.5+x)R
+10. The highest value of the calculated spin only 2 |
+magnetic moment (in BM) among all the R02 *
+transition metal complexs is : 4
+(1) 5.92 (2) 3.87 (3) 6.93 (4) 4.90 2 ee
+—— oR
+Sol. = yn(n +2) B.M. 13. Consider the reversible isothermal expansion
+_ . of an ideal gas in a closed system at two
+n = Number of unpaired electrons different temperatures T, and T, (T, < T,). The
+n = Maximum number of unpaired electron = correct graphical depiction of the dependence
+5 of work done (w) on the final volume (V) is:
+Ex : Mn?+ complex. [W T, T
+11. 20 mL of 0.1 MH,SO, solution is added to 30
+mL of 0.2 M NH,OH solution. The pH of the i
+resulatant mixture is : [pk, of NH,OH = 4.7]. ©
+(1) 9.4 (2) 5.0 (3) 9.0 (4) 5.2 O In V
+Ans. (3) |W T,
+Sol. 20 ml0.1MH,SO, => 0, =4 T,
+_ (2)
+30 ml 0.2 M NH,OH => Myu,on =
+O
+NH,OH + Ht ——sNH® + H,O Inv
+[W| I,
+=> 6 4 0 0
+T,
+=> 2 0 4 4 Lo
+Solution is basic buffer (3)
+NH: 0 In V
+pOH = pK, + log NH,OH iw T,
+= 4.7 + log 2 T,
+pH = 14-5=9
+0 In V
+Ans. (2)
+JEE Exam Solution www.esaral.com 3
+wSa fa | JEE | NEET | Class 8 - 10 Download eSaral APP-_ BP EG
+Vv 17. A water sample has ppm level concentration of
+Sol. w — —0RT hn the following metals: Fe= 0.2; Mn = 5.0; Cu = 3.0;
+1 Zn = 5.0. The metal that makes the water sample
+unsuitable drinking is :
+we -nRT In (1) Zn (2) Fe (3) Mn (4) Cu
+i Ans. (3)
+Sol. (i) Zn = 0.2 (ii) Fe = 0.2
+lwl=nRT In (iii) Mn = 5.0 (iv) Cu = 3.0
+V; 18. The increasing order of pKa of the following
+|wl=nRT (nV, —InV,) amino acids in aqueous solution is :
+Gly Asp Lys Arg
+lwl=nRT In V, —nRT InV, (1) Asp < Gly < Arg < Lys
+Y=mx-C (2) Arg < Lys < Gly < Asp
+So, slope of curve 2 is more than curve 1 (3) Gly < Asp < Arg < Lys
+and intercept of curve 2 is more negative then (4) Asp < Gly < Lys < Arg
+curve 1. Ans. (4)
+14. The major product of following reaction is; | S0l Order of acidic strength :
+i-Bu — — — > — —
+R-C=N oan = 2) 9 HOOC-CH, Un COOH NH,—CH,-COOH >
+(1) RCHO (2) RCOOH _
+(3) RCH,NH, (4) RCONH, Aspartic acid Glycine
+Ans. (1)
+= AIH(i-Buy) H,0 yH °
+Sol. R-C=N————> R-CH=N-—**> R-CH=O H.N-C-NH-CH,CH,CH,-C H_C_OH
+15. In general, the properties that decrease and NH,
+increase down a group in the periodic table, "
+respectively, are : Arginine
+(1) electronegativity and electron gain enthalpy. So, pK,
+(2) electronegativity and atomic radius. Asp < Gly < Arg < Lys
+(3) atomic radius and electronegativity. - 19. According to molecular orbital theory, which
+(4) electron gain enthalpy and electronegativity.
+Ans. (2) of the following is true with respect to Li} and
+Sol. Electronegativity decreases as we go down the Lic?
+group and atomic radius increases as we go a
+down the group. (1) Both are unstable
+group
+16. A solution of sodium sulfate contains 92 g of (2) Li} is unstable and Li, is stable
+Nat ions per kilogram of water. The molality
+of Nat ions in that solution in mol kg-! is: (3) Li, is stable and Li, is unstable
+(1) 16 (2) 8 (3) 4 (4) 12 (4) Both are stabel
+Ans. (4) Ans. (4)
+92 Sol. Both Li and Li; has 0.5 bond order and hence
+Sol. ny. =~, =4 2 2
+23 both are stable.
+So molality = 4
+JEE Exam Solution www.esaral.com 4
+\ —
+wSa fa | JEE | NEET | Class 8 - 10 Download eSaral APP-_ BP EG
+20. The following results were obtained during | Sol.
+kinetic studies of the reaction : OH
+2A + B > Products
+Experment | [A] [B] Initial Rate of reaction Br KOH OH CrO, °
+(in molL") — | (inmol L”) | Gn mol L™ min”) Br Br Ht
+pe
+O
+The time (in minutes) required to consume half Br
+of A is: During AES Br is o/p directing and major
+(1) 10 (2) 5 (3) 100 (4) I product will be formed on less hindrance p
+Ans. (2) i
+Sol. 6.93 x 103 = K x (0.1)* (0.2) postion
+“8: ~ , ; 22. Arrange the following amines in the decreasing
+6.93 x 10-3 = K x (0.1)* (0.25) order of basicity:
+Soy =0
+and 1.386 x 102 = K x (0.2)* (0.30) OO | \ ()
+~
+1 ( 1 ) N N N
+11 | |
+2 \2 H H
+So r= K x (0.1) x (0.2) (I) dD) (II)
+6.93 x 10° = K x 0.1 x (0.2)? (1) 1>0>M (2) >>I
+(3)I>IW>0 (4) I >I> TI
+K =6.93x10 Ans. (4)
+_ 0.693 0.693 _ 10 |; Sol. Order of basic strength :
+2K ~ 0.693x10'x2 2 Z i"
+21. The major product of the following reaction is: - hy | - ( \
+, 4
+H H
+Br (1) KOH (aqueous) | sp N spN  delocalised
+(2) CrO,/H fp of N
+Br (3) H,SO,/A
+23. Which amongst the following is the strongest
+0 0 acid ?
+(1) CHI, (2) CHCI,
+(1) (2) (3) CHBr; (4) CH(CN),
+Ans. (4)
+HO Br Sol. CN makes anino most stable so answer is
+CH(CN),
+24. The anodic half-cell of lead-acid battery is
+O recharged unsing electricity of 0.05 Faraday.
+O The amount of PbSO, electrolyzed in g during
+the process in : (Molar mass of PbSO, = 303
+(3) (4) g mol)
+(1) 22.8 (2) 15.2 (3) 7.6 (4) 11.4
+OH Br Ans. (2)
+Ans. (2)
+JEE Exam Solution www.esaral.com 5
+\ vm
+wSa fa | JEE | NEET | Class 8 - 10 Download eSaral APP-_ BP EG
+Me
+Sol. (A) PbSO,(s) + 20H——> PbO, + H,SO,4 + 2e- | Sol. (A) Chloroxylenol ox FeCl,
+0.05/2 mole 0.05F HO Me test
+(C) PbSO, + 2e- + 2H*—> Pb(s) + H,SO,
+0.05/2 mole 0.05 F on
+— C=CH
+n;(PbSO,) = 0.05 mole (B) Norethindrone Bayer's
+Mpys0, = 0.05 x 303 = 15.2 gm 5 test
+25. The one that is extensively used as a
+piezoelectric material is : oO
+(1) Quartz (C) Sulphapyridine Sor ° Carbylamine
+(2) Amorphous silica H, test
+(3) Mica
+(4) Tridymite
+Ans. (1) N 5
+Sol. Quartz (Information) (D) Penicllin (CY ~ pae. Sodium hydrogen
+26. Aluminium is usually found in +3 oxidation COOH
+stagte. In contarast, thallium exists in +1 and
++3 oxidation states. This is due to :
+1) lanthanoi i
+(1) ant anoid contraction 28. The ore that contains both iron and copper is:
+(2) lattice effect
+(3) diagonal relationship (1) malachite
+(4) inert pair effect (2) dolomite
+Ans. (4)
+Sol. Inert pair effect is promenent character of p- (3) azurite
+block element. :
+4
+27. The correct match between Item -I and Item- (4) copper pyrites
+Il is: Ans. (4)
+Sol. Copper pyrites : CuFeS,
+tena Malachite : Cu(OH), . CuCO,
+(drug) (test) .
+(A) Chloroxylenol (P) Carbylamine Azurite Cu(OH), . 2CuCO;
+Test Dolomite CaCO, . MgCO;
+carbonateTest
+Sulphapyridine Ferric chloride test
+(1) A>bQ ; BOP ; CoS ; DOR
+(2) ADR ; BOP ; CS ; D>Q
+(3) ADR ; BOS ; C>P ; D>Q
+(4) A>Q ; B>S ; CoP; DOR
+Ans. (3)
+JEE Exam Solution www.esaral.com 6
+\ :
+wSa fa | JEE | NEET | Class 8 - 10 Download eSaral APP B gs
+29. The compounds A and B in the following | 30. The isotopes of hydrogen are :
+reaction are, respectively: (1) Tritium and protium only
+(2) Deuterium and tritium only
+O HCHOTHCI A _AgCN A (3) Protium and deuterum only
+(4) Protium, deuterium and tritium
+(1) A = Benzyl alcohol, B = Benzyl isocyanide | ANS- (4)
+(2) A = Benzyl alcohol, B = Benzyl cyanide | Sel Isotopes of hydrogen is :
+(3) A = Benzyl chloride, B = Benzyl cyanide Protelum — Deuterium Tritium
+(4) A = Benzyl chloride, B = Benzyl isocyanide
+Ans. (4)
+CH,-Cl CH,N=c
+Sol. O HCHO O AgCN O
+HcI (covalent)
+JEE Exam Solution www.esaral.com 7
+

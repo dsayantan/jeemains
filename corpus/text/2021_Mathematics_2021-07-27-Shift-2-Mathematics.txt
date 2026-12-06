@@ -1,0 +1,181 @@
+Aw Ps
+e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP » acd
+FINAL JEE—-MAIN EXAMINATION — JULY, 2021
+Held On Tuesday 27th July, 2021
+TIME: 3:00 PM to 06:00 PM
+SECTION-A 5. Let C be the set of all complex numbers. Let
+1.‘ The point P (a,b) undergoes the following three S,= {zeC:lz-2I<1! and
+
+transformations successively : oo,
+
+(a) reflection about the line y = x. S.= iC eC:2(1+i)+20-i)2 4} ,
+
+(b) translation through 2 units along the positive 5|’
+
+. . . Then, the maximum value of |z——| for
+direction of x-axis. 2
+(c) rotation through angle i about the origin in Z€S, OS, is equal to :
+the anti-clockwise direction. (1) 342V2 (2) 5422
+If the co-ordinates of the final position of the point 4 2
+1 3422 5+2V/2
+P are 5) then the value of 2a + b is (3) ——— (4) ——
+aa 2 :
+
+equal to : Official Ans. by NTA (4)
+
+(1) 13 (2) 9 (3) 5 (4) 7 6. A student appeared in an examination consisting of
+Official Ans. by NTA (2) 8 true—false type questions. The student guesses
+2. A possible value of 'x', for which the ninth term in the answers with equal probability. The smallest
+
+— =n sora) value of n, so that the probability of guessing at
+
+the expansion of {gee yoo eT 4 i) . in 1
+
+; (sa) least 'n' correct answers is less than 5° is :
+—— }log,(S*1+1
+the increasing powers of 3‘ § . is equal to
+; (1) 5 (2) 6 (3) 3 (4) 4
+
+180, is: ;
+
+(1) 0 (2) -1 (3) 2 (4) 1 Official Ans. by NTA (1)
+
+Official Ans. by NTA (4) 7. If tan [),x.tan (72) are in arithmetic
+3. For real numbers a and B # 0, if the point of 9 18
+
+intersection of the straight lines . T 51 .
+
+progression and tan} — |,y,tan|—— | are also in
+
+X-a@_yrl_z-l 4, x=4_y-6_ 2-7 ? 18
+
+1 2 3 B 3 3° arithmetic progression, then Ix — 2yl is equal to :
+
+lies on the plane x + 2y —z = 8, then a — f is equal to : (1) 4 (2) 3 (3) 0 (4) 1
+
+(1) 5 (2) 9 (3) 3 (4) 7 Official Ans. by NTA (3)
+
+Official Ans. by NTA (4) 8. Let the mean and variance of the frequency
+4. Let f : R > R be defined as distribution
+
+fix +y) + fly) =2 fla) fy), [4] =-1. Then, Xi X= 2 X= 6 x, = 8 X,=9
+
+2 f: 4 4 o B
+20 : :
+
+the value of » penn are is equal to: be 6 and 6.8 respectively. If x, is changed from 8
+
+rai Sin(k) sin(k + f(k)) to 7, then the mean for the new data will be:
+
+(1) cosec’(21) cos(20) cos(2) (1) 4 (2) 5
+
+(2) sec’(1) sec(21) cos(20) 17 16
+
+(3) cosec’(1) cosec(21) sin(20) (3) 3 (4) 3
+
+2 . .
+
+(4) sec'(21) sin(20) sin(2) Official Ans. by NTA (3)
+
+Official Ans. by NTA (3)
+
+JEE Exam Solution www.esaral.com 1
+Aw a
+e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP Es
+9. The area of the region bounded by y — x = 2 and} 15. Let N be the set of natural numbers and a relation
+x’ =y is equal to :- R on N be defined by
+16 2 9 4 R = {(x,y) e Nx N: x’- 3x’y — xy + 3y = 0}.
+3 3 2 3 Then the relation R is :
+Official Ans. by NTA (3) (1) symmetric but neither reflexive nor transitive
+10. Let y = y(x) be the solution of the differential (2) reflexive but neither symmetric nor transitive
+equation (x — x’)dy = (y + yx’ — 3x')dx, x > 2. (3) reflexive and symmetric, but not transitive
+If y(3) =3, then y(4) is equal to : (4) an equivalence relation
+(1) 4 (2) 12 (3) 8 (4) 16 Official Ans. by NTA (2)
+Official Ans. by NTA (2) 16. Which of the following is the negation of the
+uU. Th \ f lim x . 1 statement "for all M > 0, there exists xeS such that
+. e value o — > == |Is equa
+x>0\ 4/1 —sinx —4¥/1+sinx 4 x>M"?
+to: (1) there exists M > 0, such that x < M for all xeS
+(1) 0 (2) 4 (3)-4 (4) -1 (2) there exists M > 0, there exists x eS such that x >M
+Official Ans. by NTA (3) (3) there exists M > 0, there exists x eS such that x <M
+12. Two sides of a parallelogram are along the lines (4) there exists M > 0, such that x > M for all xeS
+4x + Sy = 0 and 7x + 2y = 0. If the equation of one Official Ans. by NTA (1)
+of the diagonals of the parallelogram is 17. Consider a circle C which touches the y-axis at
+11x + 7y = 9, then other diagonal passes through . .
+th int (0, 6) and cuts off an intercept 6V5 on the x-axis.
+e point :
+Then the radius of the circle C is equal to :
+02) 222) B21 4 d,3) " "
+Official Ans. by NTA (2) (1) V53°—(2)9 (3) 8 (4) J82
+13. Let Q= max {8°*">* . Acos3x } and Official Ans. by NTA (2)
+_ 18. Let a,band ¢€ be three vectors such that
+B= min {87 . 44°} Tf 8x? + bx +c = Oisa ee _
+xeR 4=bx(bxé). If magnitudes of the vectors a,b
+quadratic equation whose roots are a" and B'” , and éare J2,1 and 2 respectively and the angle
+then the value of c — b is equal to : . 1
+Cc i — |, then the val
+(1) 42 (2) 47 (3) 43 (4) 50 between bandc¢ is 0 [o<0< a then the value
+Official Ans. by NTA (1) of 1+ tan 0 is equal to :
+14. Let f : [0, ©) — [0, 3] be a function defined by (1) V3 41 (2) 2
+max {sint:0<t<x},O<x<ma
+fa)=4 (3) 1 (4) V3+1
+2+cosx, X>T V3
+Then which of the following is true ? Official Ans. by NTA (2)
+(1) f is continuous everywhere but not differentiable | 19- Let A and B be two 3 x 3 real matrices such that
+2 2 : : : : 5 5
+exactly at one point in (0, 00) (A° —B’) is invertible matrix. If A° = B° and
+A’B’ = A’B,, then the value of the determinant of
+(2) f is differentiable everywhere in (0, 0) eT NS WANN OE ANE CAINE S
+the matrix A’+B° is equal to :
+(3) f is not continuous exactly at two points in (0, 0)
+here b diff bl (D2 4
+4) f is continuous eve ere but not differentiable
+(4) f Tyw (3) 1 (4) 0
+tly at t ints in (0,
+exactly at two points in (0, °°) Official Ans. by NTA (4)
+Official Ans. by NTA (2)
+JEE Exam Solution www.esaral.com 2
+wy on
+© Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP » ES
+20. Let f : (ab) >R be twice differentiable function | 6. The number of real roots of the equation
+such that f(x) = ['g(t)dt for a differentiable e* —e* —de* —e* +1=0 is equalto__.
+function g(x). If f(x) = 0 has exactly five distinct Official Ans. by NTA (2)
+roots in (a, b), then g(x)g'(x) = 0 has at least : 7. Let y= y(x) be the solution of the differential
+(1) twelve roots in (a, b) equation dy = e*” dx; a € N. If y(log, 2)= log, 2
+(2) five roots in (a, b) 1
+. and y(0) = log.| — |, then the value of a is equal
+(3) seven roots in (a, b) 2
+(4) three roots in (a, b) to .
+Official Ans. by NTA (3) Official Ans. by NTA (2)
+8. Let n be a non-negative integer. Then the number
+SECTION-B of divisors of the form "4n + 1" of the number
+1 = Let) =6a=i-ojt+Bk, b=3i+Pj-ak and (10)"°. (11)". (13)” is equal to ;
+€ =-ai- 2) +k, where a and 6B are integers. Official Ans. by NTA (924)
+If 4-b=-1 and b~- G=10, then (4xb)-é is | 9. LetA={ne Nin <n+ 10,000}, B= {3k+11 k eN}
+equal to ; and C = {2k | keN}, then the sum of all the elements
+Official Ans. by NTA (9) of the set A-(B —C) is equal to .
+2. The distance of the point P(3, 4, 4) from the point Official Ans. by NTA (832)
+of intersection of the line joining the points. 1141
+Q(3, —4, -5) and R(2, -3, 1) and the plane | 10. If A=/0 1 1lfandM=A +A‘ +A’+.....4A”,
+2x +y+z=7, is equal to . 001
+Official Ans. by NTA (7) then the sum of all the elements of the matrix M is
+al t .
+3. If the real part of the complex number “quae
+342icos0 nr). Official Ans. by NTA (2020)
+Z = ———., 9 €| 0,— | is zero, then the value
+1-3icosO 2
+of sin’30 + cos’@ is equal to
+Official Ans. by NTA (1)
+4. Let E be an ellipse whose axes are parallel to the
+co-ordinates axes, having its center at (3, — 4), one
+focus at (4, — 4) and one vertex at (5, — 4). If
+mx — y = 4, m > Ois a tangent to the ellipse E, then
+the value of 5m’ is equal to .
+Official Ans. by NTA (3)
+~ 2 1
+5. If [ (sin? x)eo™ *dx=a _B I Vtetdt, then a + B
+e “0
+is equal to .
+Official Ans. by NTA (5)
+JEE Exam Solution www.esaral.com 3
+

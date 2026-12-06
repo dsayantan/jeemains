@@ -1,0 +1,418 @@
+’Saral
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP > gs
+FINAL JEE-MAIN EXAMINATION - JULY, 2022
+Held On Thursday 28 July,2022
+TIME :3:00 AM to 6:00 PM
+SECTION-A 3. Let A and B be any two 3 x 3 symmetric and skew
+Ix +3|—1 symmetric matrices respectively. Then which of
+1. Let S= ix € [-6, 3] _ {-2, 2} : yx|-2- 2 0) the following is NOT true?
+(A) A‘ -B'isa symmetric matrix
+and T={x EZ:x?—7|x|+9<0}. Then the (B) AB — BA is a symmetric matrix
+5 5: . .
+number of elements in ST is (©) B — A ‘is a skew-symmetric matrix
+(D) AB + BA is a skew-symmetric matrix
+(A)7 (B)5 .
+Official Ans. by NTA (C)
+(C) 4 (D) 3 Ans. (C)
+Official Ans. by NTA (D) Sol. Given that A'= A, B'=-B
+Ans. (D) (A) C=A‘-B*
+Sol. SAT ={-5,—4,3} C’=(A‘-B') = (A) - (BY = A‘-B‘=C
+2. Let a, B be the roots of the equation B) C= 4BF BA
+C' = (AB - BA)’ = (AB)' - (BA)'
+2 1 1 T,T TpT
+x°-J2x+V6=0 and —+1,— +1 be the = B'A’— A'’B'=-BA+ AB=C
+a 8 (C) C=B-A’
+roots of the equation x’ + ax + b = 0. Then the C’ =(B°—A’)' = (By - (A’)' =-B- AS
+roots of the equation x —(a+b—2)x+(at+b+2) (D) C=AB+BA
+= are: C’ = (AB +BA)' = (AB)' + (BA)
+(A) non-real complex numbers =-BA—AB=-C
+(B) real and both negative .. Option C is not true.
+(C) real and both positive  & 4. Let f(x) = ax’ + bx +c be such that f(1) = 3, f(— 2)
+(D) real and exactly one of them is positive =) and £(3) = 4. If £0) + f(1) + f(-2) + £3) = 14,
+Official Ans. by NTA (B) .
+then A is equal to
+Ans. (B) ] 13
+-l1 1 - a
+Sol. a=—~--,-2 (A) -4 (B) 2
+oP 23
+1 1 1 (C) — (D) 4
+b= Zz + > +1+ a? 2
+a” 8 ap Official Ans. by NTA (D)
+Ans.
+sepa tits ©)
+(af) 6 6 Sol f0)+34+A+4+4=14
+5 5 . {0)=7-A=c
+x -{-2-2)x+(2-2]=0 f) =at+b+c=3 .. (i)
+6 6 £3) =9a+3b+c=4 _...(ii)
+6x’ + 17x+7=0 f(-2)=4a-2b+c=) __...(iil)
+(ii) — (iii)
+__/ __! 4-z
+x= 3 »X= 2 are the roots a+b= = put in equation (i)
+Both roots are real and negative. -
+. Anh +7-2=3
+5
+6X=24, A=4
+JEE Exam Solution www.esaral.com 1
+’Saral
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP |B acd
+5. The function f : R > R defined by Sol. f(x) =tan '(sinx —cos x)
+— cos(2nx)—x?" sin(x—1) . f(x) = __cosx+sinx  _ 4
+f(x) = Tim aes Is (sinx —cosx)” +1
+; 3x
+continuous for all x in X= 4
+(A)R - {-1} (B) R- {-1, 1} x 3n 1
+(C)R-{1} (D) R - {0} 4
+Ans. (B) 4 4
+Note : n should be given as a natural number. (£(X))max = tan7' J2
+. s T
+ssinx =o ey (FO) min =F
+x—-l
+-(sn2+1) x=-l sum= tan“! J2 7
+Sol. f(x=) cos2mx -l<x<l ilo
+=cos —=-—
+1 x=1 J3 4
+—sin(x —1) x>l 8 Let x(t)=2V2costVsin2t and
+x—-l Tl
+t)=2V2 sintVsin 2t , te} 0,— |. Th
+f(x) is discontinuous at x =—-1 and x = 1 y( ) v2 —_— < *) n
+6. The function f (x) = xeXl®) x ER, is i+ i
+; _ 1 AOS xt t == is equal to
+(A) increasing in | ——,1 d’y 4
+2 2
+1 dx
+(B) decreasing in (4.2) _2,/2 2
+2 ee (B) =
+I 3 3
+(C) increasing in [= -i) 1 —2
+2 (C) 3 (D) 3
+11 :
+(D) decreasing in (-4 4) Official Ans. by NTA (D)
+22 Ans. (D)
+Official Ans. by NTA (A) Sol. x =2V2costVsin 2t
+Ans. (A) dx 22 cos3t
+Sol. f(x)=x e“” dt = Vsin 2t
+f(x) =-e""™ (2x + 1) (x-1) y(t) = 2V2 sin tVsin 2t
+_ i 1 dy 2V2sin3t
+f(x) is increasing in (-5. 7 =
+2 dt Vsin 2t
+7. The sum of the absolute maximum and absolute dy ~ tan 3t
+minimum values of the function dx
+dy _ me:
+f(x) = tan” (sin x — cosx) in the interval [0, 7] is dx =—l att= 4
+-1{ 1 Tl 2
+Tyo. |” d 3 : Tt
+(A)0 (B) tan OY =? 663 3t- =- -*
+[=| 4 re 55 °° 3t-vsin2t =—3 att 4
+uf 1) 2 —T ({ y
+1 y
+C) cos "| —= |-— D) — 1+) —
+ool EZ) i OF hax) dH 2
+an 5 = =
+Official Ans. by NTA (C) vy 3 3
+Ans. (C) dx
+JEE Exam Solution www.esaral.com 2
+wSaral
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP > gs
+x 11. Lety= be the soluti f th
+9. Let 1, (x)= | fag n=1,2,3,.... Then et y = y(x) be the solution curve of the
+* (12 +5)" 3
+me differential equation dy + a = (A) °
+(A) 501, -91; = xi (B) SOI, -1 11; = xl 4 dx «2-1. (xt) ’
+C) 501, -91, =I D) 501, -111, =I
+©) 6 8 P) 8 oT” x > | passing through the point G a . Then
+Official Ans. by NTA (A) 3
+Ans. (A) V7y(8) is equal to
+Sol. 1,(x)=[——— ~ _ (A) 11+ 6log, 3 (B) 19
+t
+p(t +9) (C) 12-2log, 3 (D) 19—6log, 3
+Applying integral by parts .
+Official Ans. by NTA (D)
+_ t SF nd 5,2 Ans. (D)
+I, (x) = os | —|n(t* +5) -2t
+(t7 +5)" |, | 1
+X x 2 sot Fy ty [At
+1, (x) = + 2nf yt dx x‘-l x+1
+(x* +5)" y(t" +5)"
+dy
+X 7,2 _ —+ P = Q
+1,(@) -—* nf 9 dx y
+(x? +5)" 5 (t7 +5)" '
+x —1)\2
+_ xX 7 LF =e!?* — (A)
+INC) =Car ey +2nI,(x)—10n I,,,(x) x4
+10n I,,,(x) + (1—2n)I, (x) “ 1) 1!
+n+ ~ n =" 9 an a 2 _
+(x? +5)" (2) = (4) dx
+x+1 x+1
+Putn=5
+10. The area enclosed by the curves y = log, (x + e’), =x —2log, |x +1|+C
+2
+x = log, =) and x = log.2, above the line y = 1 Curve passes through 2 |
+y V3
+is 5
+(A) 2+e—log, 2 (B) 1+e—log, 2 > C=2log. 3-7
+Ans. (B)
+=e" , 12. The differential equation of the family of circles
+y~se y=lIn,(xte’) . . :
+passing through the points (0, 2) and (0, — 2) is
+, UN; = dy 2.2
+---- y=1 A) 2xy —+|x°-y~ +4) =0
+ZS (A) aay gel y +4)
+e-e
+(B) 2xy 9% 4(x2 4y?-4)=0
+dx
+x=In2 d
+Sol. (C) 2xy 2 +(y?-x? +4) =0
+Required area is dx
+0 én2 dy 2 2 _
+= } én(x +e7)—Idx + J 2e* —Ildx =1+e-fn2 (D) day — (x ~Y +4) =0
+ee ° Official Ans. by NTA (A)
+Ans. (A)
+JEE Exam Solution www.esaral.com 3
+wSaral
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP |B acd
+Sol. Equation of circle passing through (0, —2) and x2 y?
+(0, 2) is 14. Let the hyperbola H : 2 be =1 pass through
+2 2 _
+x +(y -4) + ax =0, WER) the point (2/2,-2V2). A parabola is drawn
+Divided by x we get whose focus is same as the focus of H with
+x? +(y? _4) 1 =0 positive abscissa and the directrix of the parabola
+4 +), =
+x passes through the other focus of H. If the length
+Differentiating with respect to x of the latus rectum of the parabola is e times the
+dy 5 9 length of the latus rectum of H, where e is the
+x| 2x+2y-—— -[x +y -4]-1 . . .
+dx _( eccentricity of H, then which of the following
+x? points lies on the parabola?
+= axy 9 4(x?-y?44)=0 (A) (2V3,3V2) (B) (3V3,-6v2)
+dx
+13. Let the tangents at two points A and B on the circle (©) (v3, —V6) (D) (3V6, 6v2)
+x +y —4x + 3 =0 meet at origin O (0, 0). Then Official Ans. by NTA (B)
+the area of the triangle of OAB is Ans. (B)
+(A) 33 (B) 33 x2 y?
+2 4 Sol. H: —--> = 1
+a b
+(C) ; (D) ; Foci : S (ae, 0), S’ ¢ 0)
+= = oci : S (ae, 0), —ae,
+2v3 4V3 —
+. Foot of directrix of parabola is (—ae, 0)
+Official Ans. by NTA (B)
+Ans. (B) Focus of parabola is (ae, 0)
+A Now, semi latus rectum of parabola = ISs'| = 2ae
+2b
+on Given, 4ae = (2)
+a
+2_ 4,2
+Sol. C: (x 2% +y'=1 B =>b* =2a wee C1)
+Equation of chord AB : 2x =3 Given, (2/2 ; ~2,/2 ) lies on H
+OA = OB = V3 1 101
+a ar an weve (2)
+3 a b 8
+AM = > From (1) and (2)
+i a =4,b =8
+Area of triangle OAB =—(2AM)(OM)
+. 2 “+b? =a? (e?-1)
+33 . e=v3
+= —— sq. units
+4 . . 2
+= Equation of parabola is y = 83x
+JEE Exam Solution www.esaral.com 4
+wSaral
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP |B acd
+—| —_2 — Equation of plane P which passes through (2, 2,—2)
+15. Let the lines XT * 273 and 4 P P .
+r 1 2 is 4x - y—3z-12=0
++26 +18 +28 Now, A (3, 0, 0), B (0, — 12, 0), C (0, 0, -4
+Aveh rth ere’ be coplanar and P be ow, A BC WE
+-2 3 d >a =3,p=-12,y=-4
+the plane containing these two lines. Then which — ot Reva 13
+of the following points does NOT lies on P? = p=atBry=
+(A) (0, — 2, —2) (B) (— 5, 0, -1) Now, volume of tetrahedron OABC
+(C) G3, -1, 0) (D) (0, 4, 5) 1~~ (x= _ =
+Official Ans. by NTA (D) v= eee (OB xOC)|= 24
+Ans. (D) (V, p) = (24, -13)
+Sol. Given, L, _X=1 _y-2 _2-3 17. Let S be the set of all a e R for which the angle
+r 1 2 A A A
+x+26 y+18 z+28 between the vectors u = a(log, b)i —6j+3k and
+and L, :—— =——— =——_ ALA A
+~2 3 A ¥ =(log, b)i+2j+2a(log, b)k,(b >1) is acute.
+are coplanar
+27 20 31 Then S is equal to
+4
+=|A 1 2)=0 (A) (-~,-£) (B) ®
+—2 3 dz
+7 4 12
+oh =3 , | (©) |-=,0 (D) | =, 0
+Now, normal of plane P, which contains L, and L, 3 7
+i j k Official Ans. by NTA (C)
+=|3 1 2 Ans. (B)
+2 3 3 Sol. For angle to be acute
+= 31 -13}+11k i-7>0
+=> Equation of required plane P : 2
+3x + l3y-11z+4=0 = a(log, b) -12+6a(log, b) >0
+(0, 4, 5) does not lie on plane P.
+16. A plane P is parallel to two lines whose direction Vb>1
+ratios are —2, 1, —3, and —1, 2, —2 and it contains let log, b=t>t>0 asb>1
+the point (2, 2, —2). Let P intersect the co-ordinate
+axes at the points A, B, C making the intercepts y= at” + 6at-12& y>0, Vt>0
+a, B, y. If V is the volume of the tetrahedron >aed
+OABC, where O is the origin and p=a+f+y, . _ .
+
+. . 18. A horizontal park is in the shape of a triangle OAB
+then the ordered pair (V, p) is equal to th AB = 16. A vertical 1 + OP | ‘ed
+Ads-1) |B) with AB = 16. A vertical lamp post OP is erected
+(C) (48, 11) (D) (24, -5) at the point O such t at P O= PBO = 5° an
+Official Ans. by NTA (B) ZPCO = 45°, where C is the midpoint of AB. Then
+
+Ans. (B) (OPY is equal to
+32 32
+Sol. Normal of plane P : (A) ~~(3 — 1) (B) ~~ (2- V3)
+a V3 V3
+i j k
+16 16
+-|o 1 -3)=43-j~38 (Cc) (V3 -1) (D) —(2-v3)
+2 1 -3)=41-j-3k 3 3
+“t2 -2 Official Ans. by NTA (B)
+Ans. (B)
+JEE Exam Solution www.esaral.com 5
+wSaral
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP |B acd
+P A
+t > P(A) = >
+9 18
+1 Now, P(A’UB)=1—P(AUB)+P(B)
+Zo cnnnenne * =1—P(A)+P(ATB) = 5
+O- 8 6
+| P(A’ OB’) =1—P(AVB)
+Sol. B =1-P(A)-P(B)+P(ANB) ==
+OP = tan15° => Both (S1) and (S2) are true.
+OA 20. Let
+_ ° p : Ramesh listens to music.
+= OA = OP cot 15 q : Ramesh is out of his village
+OP 6 r: It is Sunday
+OC = tan 45° = OP = OC s : Itis Saturday
+Then the statement “Ramesh listens to music only
+— [A,A2 92 if he is in his village and it is Sunday or Saturday”
+Now, OP = VOA* —-8 can be expressed as
+=> OP? =(OP)’ cot? 15°64 (A) ((~a)a(rvs)) =p
+(B) (qa(rvs))> p
+= op? = 22.(2_ 3)
+V3 © p>(qatrvs))
+P(BIA)=2 (D) p= ((~ )q( v )
+19. Let A and B be two events such that = 5° Official Ans. by NTA (D)
+Ans. (D)
+p(alB)=_ and P(AnB) =. Consider . .
+7 9 Sol. p= Ramesh listens to music
+(SI)P(A'UB) => ~ q =He is in village.
+6 rv Ss =Saturday or sunday
+1
+(S2)P(A'OB')=——. Then p= ((~q)A(rvs))
+(A) Both (S1) and (S2) are true SECTION-B
+(B) Both (S1) and (S2) are false 1. —_ Let the coefficients of the middle terms in the
+4
+(C) Only (S1) is true expansion of ea + px] (1- 3Bx)° and
+(D) Only (S2) is true
+6
+Official Ans. by NTA (A) ( — x] ,B > 0, respectively form the first three
+Ans. (A) terms of an A.P. If d is the common difference of
+Sol. P(A l B) _ 1 ~5 P(AMB) _ 1 this A.P., then 50-76 is equal to
+7 P(B) 7 B
+5 p(B) = 7 Official Ans. by NTA (57)
+9 Ans. (57)
+P(BIA)=2= P(AMB) _ 2
+5 P(A) 5
+JEE Exam Solution www.esaral.com 6
+wSaral
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP [> acd
+Sok 4c B? 5B. C Be 4. Tf 1+ (24°C, +°C,+.....+°C,) CC, + °C, +
+”“ 6 B.—"Cs “8 are in A.P vie + "C,,) is equal to 2".m, where m is odd, then n
+5 +m is equal to
+2 3
+——p =-12
+P 3P P Official Ans. by NTA (99)
+12 12
+B=-= or B=-2 “Bas Ans. (99)
+Sol. 14+(1+2)(2 -1) = 28
+d 72 144 504 1 98
+= Se m= , n=
+5 25 25
+m+n=99
+2d
+“ 30- pe =37 5. Two tangent lines 1, and 1, are drawn from the point
+2. A class contains b boys and g girls. If the number (2, 0) to the parabola 2y” = -x. If the lines I, and 1,
+of ways of selecting 3 boys and 2 girls from the are also tangent to the circle (x — 5)’ + y’ =r, then
+class is 168, then b + 3 g is equal to 17r is equal to
+Official Ans. by NTA (17) Official Ans. by NTA (9)
+Ans. (17) Ans. (9)
+b
+Sol. °C; x® C, =168 Sol. y” =-5
+b(b — 1)(b - 2) (g)(g-l=8x7x6x3x2 ,
+b+3 g= 17 y =mx —-——
+8m
+3. Let the tangents at the points P and Q on the ellipse this tangent pass through (2, 0)
+2 2
+x ;
+sty =1 meet at the point R(V2,2V2-2). m= +2 i.e., one tangent is x —-4y -2=0
+If S is the focus of the ellipse on its negative major 17r =9
+is, then SP’ + SQ’ i It
+axis, then Q is equal to . : 6 10, 20,40, 10240 _ .
+Official Ans. by NTA (13) . gi2 | gil 310 © 39 0" 3 ?
+Ans. (13) where m is odd, then m.n is equal to
+Sol. Ellipse is Official Ans. by NTA (12)
+2 12
+1
+Xx y=} e=—: $=(0,-V2) Ans. (12)
+2 4 V2 ne) 10
+Sol 6 10 1 2 2° 2 2
+Chord of contact is ol. 32 t gi lot a9 tae
+2V2-2
+x (2v2-2)y_, 6 10/6'-1
+4 ge ate,
+= 7 =1- (v2-y solving with ellipse = 2" 1; mn =12
+V2 2
+= y=0,V2 x=v2,1
+P=(1,V2) Q=(V2,0)
+“(SPY +(SQ)’ =13
+JEE Exam Solution www.esaral.com 7
+wSaral
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP_ B acd
+9. A bag contains 4 white and 6 black balls. Three
+7. Let S= n= --4,-2,-38, a} Then the .
+2 2 4 4 4 balls are drawn at random from the bag. Let X be
+number of elements in the set the number of white balls, among the drawn balls.
+If o° is the variance of X, then 100 o” is equal to
+A= {0 eS: tan (1+ V5 tan(20)) =5- tan (20)}
+Official Ans. by NTA (56)
+is
+Ans. (56)
+Official Ans. by NTA (5)
+x O};1 |2 13
+Ans. (5) Sol. 1;1/ 3] 1
+px) f2}2]2 ft
+Sol. tan 0+ V5 tan 20 tan 6 = V5 — tan 20 6 | 2 | 10 | 30
+_ 2 56
+tan30 = V5 o =)°X’P(X)-(>)XP(X)) = 700
+nt a
+=—+—: =
+9=— +> tana v5 100 o? = 56
+Five solution i
+2 :
+_ ; sin (6x
+8. Let z = a + ib, b # 0 be complex numbers | 49, The value of the integral [60 1%) is equal
+sin X
+satisfying Zz =Z- gill Then the least value of n 0
+€ N, such that z" = (z +1)", is equal to ro
+Official Ans. by NTA (6) Official Ans. by NTA (104)
+Ans. (104)
+Ans. (6)
+Md Sol.
+Sol. |z?|=Iz|-2'4 > |z|=1 -
+5 3 5 1=60 { (SBo—sinte , sind sin, sin2H )
+Z=Z>7 =1..2=@0r ® , sin X sin X sinx
+wo" =(1+@)" =(-o y" n/2
+Least natural value of nis 6. I=60 J (2cos5x + 2cos3x +2cosx)dx
+2 2 m/2
+I= 60[ Zsinss +—sin3x +2sin :| =104
+5 3 0
+JEE Exam Solution www.esaral.com 8
+

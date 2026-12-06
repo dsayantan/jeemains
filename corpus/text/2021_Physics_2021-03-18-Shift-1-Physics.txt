@@ -1,0 +1,359 @@
+Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP» acd
+FINAL JEE-MAIN EXAMINATION — MARCH, 2021
+Held On Thursday 18th March, 2021
+TIME: 9:00 AM to 12:00 NOON
+SECTION-A
+1. An oil drop of radius 2 mm with a density 3g | Sol. Order of atmosphere stratification from bottom
+cnr? is held stationary under a constant electric Troposphere, stralospherre, Mesosphre,
+field 3.55 x 105 V m~ in the Millikan's oil drop Thermosphere
+experiment. What is the number of excess (a) > (iv)
+electrons that the oil drop will possess ? (b) > Gi)
+(consider g = 9.81 m/s?) (c) > Gi)
+(1) 48.8 x 101! (d) > @)
+(2) 1.73 x 1010 3. Imagine that the electron in a hydrogen atom
+(3) 17.3 x 1010 is replaced by a muon (u). The mass of muon
+(4) 1.73 x 1012 particle is 207 times that of an electron and
+Official Ans. by NTA (2) charge is equal to the charge of an electron. The
+Sol. gE = Mg ionization potential of this hydrogen atom will
+be :-
+neE = o[ Sa )xe (1) 13.6 eV (2) 2815.2 eV
+(3) 331.2 eV (4) 27.2 eV
+n x 1.6 x 10-19 x 3.55 x 105 Official Ans. by NTA (2)
+4 1 1
+=3x 103x — x xx (2 x 103)3x 9.81 Sol, Ea— ro —
+3 r m
+n = 173 x 106-9-5+ 19) Eom
+n = 1.73 x 1010
+2. Match List-I with List-IL. Tonizatiqnsti@htial = 13.6 x (Mass, JeV
+List-I (Mass, )
+(a) 10 km height over earth's surface ~ 13.6 x 207 eV = 2815.2 eV
+(b) 70 km height over earth's surface 4. A plane electromagnetic wave of frequency
+(c) 180 km height over earth's surface 100 MHz is travelling in vacuum along the x-
+(d) 270 km height over earth's surface direction. At a particular point in space and
+List-II .
+(i) Thermosphere time, B-=2.0x10°kT- (where, , is unit
+(ii) Mesosphere vector along z-direction) What is ff at this
+(iii) Stratosphere point 2
+(iv) Troposphere . .
+(1) (a)-Civ), (b)Gii), (€)-Gi), (@)-@) (1) 0.6) V/m (2) 6.0 V/m
+@) (a0), (») Ov), (an), (an (3) 6.0) V/m (4) 0.6k V/m
+(3) (a)-Gii), (b)-Gi), (c)-@), (d)-Gv)
+(4) (a)-Gii), (b)-@), (Gv), (@)-Gii) Official Ans. by NTA (3)
+Official Ans. by NTA (1)
+JEE Exam Solution 1
+www.esaral.com
+wSaral E
+e a ra JEE | NEET | Class 8 - 10 Download eSaral APP» acd
+Sol. E=BC=6
+- B
+(Dir. of wave) || (ExB) 3 TOTO
+A
+“4 ft 000000 000000
+- a NY
+E=6] V/m 3 SUHHH0
+J D
+5. A thin circular ring of mass M and radius r is
+rotating about its axis with an angular speed o. oxi
+. . >Bei
+Two particles having mass m each are now
+attached at diametrically opposite points. The so, field at centre of C = == IT
+angular speed of the ring will become :
+7. The time period of a simple pendulum is given
+(1) © M (2) MM t2m
+Mam Wy! £
+M+m MM by T=2n4 . The measured value of the
+(3) @ M (4) ee —2m length of pendulum is 10 cm known to a [mm
+M+2m M+2m accuracy. The time for 200 oscillations of the
+Official Ans. by NTA (3) pendulum is pound to be 100 second using a
+. ; clock of 1s resolution. The percentage accuracy
+Sol. Using conservation of angular momentum in the determination of 'g' using this pendulum
+(Mr?) = (Mr? + 2mr’)o' is 'x'. The value of 'x' to the nearest integer is:-
+(1) 2% (2) 3%
+\ Mo
+o ~Mi2m (3) 5% (4) 4%
+m Official Ans. by NTA (2)
+6. Four identical long solenoids A, B, C and D are Ane
+connected to each other as shown in the figure. Sol. g= T?
+If the magnetic field at the center of A is 3T,
+the field at the center of C would be : (Assume 1
+that the magnetic field is confined with in the Ag _ Al AT _ +2 nr
+volume of respective solenoid). & f T
+B Ag i 1
+g 100 50
+m A
+SE 100 = 3%
+1 g
+D 8. A constant power delivering machine has
+towed a box, which was initially at rest, along
+a horizontal straight line. The distance moved
+(1) 12T (2) 6T by the box in time 't’ is proportional to :-
+(3) 9T (4) 1T (1) 123 (2) 13/2
+Official Ans. by NTA (4) (3) t (4) v2
+Official Ans. by NTA (2)
+JEE Exam Solution 2
+www.esaral.com
+Aw a
+© Sa ra JEE | NEET | Class 8 - 10 Download eSaral APP» acd
+Sol, P=C 11. The P-V diagram of a diatomic ideal gas system
+
+FV=C going under cyclic process as shown in figure.
+dv The work done during an adiabatic process CD
+Maye is (use y = 1.4):
+vy?
+— ow t
+2
+V tl? 200N/m’ TT
+dx x tl 100N/m’ gt 1C
+dt i |
+P i i of
+x oc 13/2 i if
+9. What will be the average value of energy along
+one degree of freedom for an ideal gas in 1 3. 4
+thermal equilibrium at a temperature T ? (kg is ——> V(m’)
+Boltzmann constant)
+1 , (1) -500 J (2) -400 J
+(1) =k,T (2) —k,T (3) 400 J (4) 200 J
+3 Official Ans. by NTA (1)
+3 Sol. Adiabatic process is from C to D
+(3) SkeT (4) kT
+WD = PV, — PLY,
+Official Ans. by NTA (1) 1-y
+Sol. Energy associated with each degree of
+1 _ Po Vp _ Pc Ve
+freedom per molecule = 5 kel. 7 l-y
+10. A radioactive sample disintegrates via two 200(3) — (100)(4)
+independent decay processes having half lives - 1-14
+T\) and TI) respectively. The effective half- =-500 J Ans. (1)
+12. In Young's double slit arrangement, slits are
+life T,,, of the nuclei is : separated by a gap of 0.5 mm, and the screen
+DN f the ab ») T.=T 472) is placed at a distance of 0.5 m from them. The
+(1) None of the above (2) Ty, = Ty + Typ distance between the first and the third bright
+pipe) ol) 4 pe) fringe formed when the slits are illuminated by
+3) Tin = 45 (4) Ty =m) ay a monochromatic light of 5890 A is :-
+Tat Tn Tie Tin (1) 1178 x 109m ~— (2): 1178 x 10-6 m
+Official Ans. by NTA (3) (3) 1178 x 10-12 m (4) 5890 x 10°77 m
+Sol. Ag =A, + Ay Official Ans. by NTA (2)
+1 1 1 AD 5890x107" x 0.5
+a Sol. B=—-=—__.
+T,,, Tl Tl) d 0.510
+= 589 x 106 m
+TOTO) Distance between first and third bright fringe
+Tin = TW” +7) is 2B = 2x589 x 10m
+= 1178 x 10m Ans. (2)
+JEE Exam Solution 3
+www.esaral.com
+wSaral e
+e a ra JEE | NEET | Class 8 - 10 Download eSaral APP» acd
+13. A particle is travelling 4 times as fast as an | Sol. Option (2) represent correct graph for particle
+electron. Assuming the ratio of de-Broglie moving with constant acceleration, as for
+wavelength of a particle to that of electron is constant acceleration velocity time graph is
+2: 1, the mass of the particle is :- straight line with positive slope and x-t graph
+1 should be an opening upward parabola.
+(1) 16 times the mass of e~ 15. In the experiment of Ohm's law, a potential
+>) 8 times th fe difference of 5.0 V is applied across the end of
+(2) times the mass of ¢ - a conductor of length 10.0 cm and diameter of
+(3) 16 times the mass of e 5.00 mm. The measured current in the
+1. conductor is 2.00 A. The maximum
+(4) = times the mass of e- Lo. . Loe.
+8 permissible percentage error in the resistivity
+Official Ans. by NTA (4) of the conductor is :-
+(1) 3.9 (2) 8.4
+Sol. ,—2 (3) 7.5 (4) 3.0
+p Official Ans. by NTA (1)
+Rey Pe Me Sol. R-o =~
+A Py, M™,V,
+AV nd?V _ nd”
+m.( v p=— =—— A=
+or 41 4
+m, Av.
+Ap 2Ad AV AI Aé
+m et tt
+oe m, “7 Ans. (4) p d Vv I £
+14. The position, velocity and acceleration of a AP a7 2
+particle moving with a constant acceleration p 5.00/ 5.0 2.00 10.0
+can be represented by : Ap
+- = 0.004 + 0.02 + 0.005 + 0.01
+[=|
+g x(t) > v(t) = a(t)
+3 2 2 Ap
+()é. S 8 = 0.039
+g p
+—>T —>T — A
+p
+- % error = F, *100 = 0.039 x 100 = 3.90%
+v(t) g t
+g} x) 2 g a) Ans. (1)
+‘2 S 2 . Lo
+(2) S 2 2 16. Ina scries LCR resonance circuit, if we
+s change the resistance only, from a lower to
+—_?t —_?t —_*t higher value :
+< a(t) (1) The bandwidth of resonance circuit will
+a} *Q a} VO 2 increase.
+z 8 3 (2) The resonance frequency will increase.
+o
+(3) 8 3 (3) The quality factor will increase.
+<> —T —T (4) The quality factor and the resonance
+frequency will remain constant.
+5 Official Ans. by NTA (1)
+v(t) Be
+g x(t) gp g a(t Sol. Bandwidth = R/L
+(4) € 8 3 Bandwidth « R
+* So bandwidth will increase
+—>T —> Tt —>t
+Official Ans. by NTA (2)
+JEE Exam Solution 4
+www.esaral.com
+NW
+“e Sa ra JEE | NEET | Class 8 - 10 Download eSaral APP |» ES
+17. An AC source rated 220 V, 50 Hz is connected | 20. The time period of a satellite in a circular orbit
+to a resistor. The time taken by the current to of radius R is T. The period of another satellite
+change from its maximum to the rms value in a circular orbit of radius 9R is :
+is Q)9T (2) 27 T
+(1) 2.5 ms (2) 25 ms (3) 127 (4) 3T
+(3) 2.5 (4) 0.25 ms Official Ans. by NTA (2)
+Official Ans. by NTA (1) Sol. TR’
+Sol. i = ip cos(@t) TY (oRY
+cee (ry (28)
+, — toe ota2 T? = T? x 93
+2 Or" T = T x33
+T =27T
+to et LL SECTION-B
+4m 4(2nf) 8f 1. A particle performs simple harmonic motion
+with a period of 2 second. The time taken by
+pe -~2.5ms the particle to cover a displacement equal to
+400 half of its amplitude from the mean position
+18. Your friend is having eye sight problem. She 1
+is not able lo see clearly a distant uniform is a The value of 'a’ to the nearest integer
+window mesh and it appears to her as non- 7 ;
+uniform and distorted. The doctor diagnosed Official Ans. by NTA (6)
+the problem as :
+(1) Astigmatism Pade A
+(2) Myopia with Astigmatism Sol. O |
+(3) Presbyopia with Astigmatism t=T/12
+(4) Myopia and hypermetropia
+Official Ans. by NTA (2) 2 1
+Sol. If distant objects are blurry then problem is t= 12 6
+Myopia. .. Correct answer = 6.00
+If objects are distorted then problem is | 2. The circuit shown in the figure consists of a
+Astigmatism charged capacitor of capacity 3 uF and a charge
+19. A loop of flexible wire of irregular shape of 30 uC. At time t = 0, when the key is closed,
+carrying current is placed in an external the value of current flowing through the 5 MQ
+magnetic field. Identify the effect of the field resistor is 'x' p-A. The value of 'x to the nearest
+on the wire. integer 1s _____.
+(1) Loop assumes circular shape with its plane C=3uF 5MQ
+normal to the field.
+(2) Loop assumes circular shape with its plane q= 30 pC
+parallel to the field.
+(3) Wire gets stretched to become straight.
+(4) Shape of the loop remains unchanged.
+Official Ans. by NTA (1) Official Ans. by NTA (2)
+Sol. Every part (d?) of the wire is pulled by force Sol. iy = V_ 30/3 _ 2x10
+i(d@)B acting perpendicular to current & R  5x10°
+magnetic field giving it a shape of circle. .. Ans. = 2.00
+JEE Exam Solution 5
+www.esaral.com
+wSaral r
+codalra JEE | NEET | Class 8 - 10 Download eSaral APP-_ BP EY
+3. The voltage across the 10Q resistor in the given a 1
+circuit is x volt. b 32
+50Q .. Answer = 32
+5. A person is swimming with a speed of 10 m/
+100 202 s at an angle of 120° with the flow and reaches
+to a point directly opposite on the other side of
+the river. The speed of the flow is 'x' m/s. The
+value of 'x' to the nearest integer is
+170V Official Ans. by NTA (5)
+The value of 'x' to the nearest integer is . ‘
+Official Ans. by NTA (70) 10m/s
+So R= 50X20 _ 100 Sol. NO"
+On Se 79 7
+Xx
+vi
+<—_—_ 10 sin 30° = x
+10 100 x=5 m/s
+7 6. A parallel plate capacitor has plate area 100 m2
+and plate separation of 10 m. The space
+between the plates is filled up to a thickness 5
+m with a material of dielectric constant of 10.
+170 The resultant capacitance of the system is 'x' pF.
+170 The value of €) = 8.85 x 10-712 Fine.
+Reg = 7 The value of 'x' to the nearest integer is_ .
+Official Ans. by NTA (161)
+170 SS
+—— |x10=70
+v= ep V
+7
+Ans. = 70.00 . Sol.
+4. Two separate wires A and B are stretched by
+2 mm and 4 mm respectively, when they are < 5m >< 5m ?
+subjected to a force of 2 N. Assume that both A = 100 m2
+the wires are made up of same material and the ke A
+: _ 0
+radius of wire B is 4 times that of the radius of Using C= d
+wire A. The length of the wires A and B are in Ce 10 <, (100)
+the ratio of a : b. Then a/b can be expressed as 17 5
+I/x where Xis__ tit = 200 €9
+Official Ans. by NTA (32) €, (100
+C, = £0 (100) ) <0 6,
+E 2mm 5
+Sol. For A —=y—— (1)
+Tr a cc
+C, & C, are in series so Coy. =Z—
+ee , | 2 “  C,+C,
+re lor” b 2)
+“ CV) _ 4000 €,
+2b 220
+16 = —
+4a = 160.9 x 10-12 = 161 pF
+JEE Exam Solution 6
+www.esaral.com
+wSaral Q
+e a ra JEE | NEET | Class 8 - 10 Download eSaral APP» ES
+7. A ball of mass 10 kg moving with a velocity | Sol. Using work energy theorem,
+10/3 m/s along the x-axis, hits another ball of Ws = AK.E.
+mass 20 kg which is at rest. After the collision, 10 5 1 10)v2 — 0
+first ball comes to rest while the second ball (10) (g) () = 2 | wr
+disintegrates into two equal pieces. One piece v= 10 m/s
+starts moving along y-axis with a speed of 10 9. An npn transistor operates as a common emitter
+m/s. the second Piece starts MOVINE at an angle amplifier with a power gain of 10° The input
+of 30° with respect to the x-axis. The velocity circuit resistance is 100Q and the output load
+of the ball moving at 30° with x-axis is x m/s. . . .
+Th fi . Fj f Hlision § resistance is 10 KQ. The common emitter
+t t
+° con seura zon OF Pleces aller COMSTON IS current gain 'B' will be _____——«. (Round off to
+shown in the figure below. The value of x to
+. . the Nearest Integer)
+the nearest integer is i _
+Official Ans. by NTA (100)
+y-axis . 6 92. Ro
+Piece-1 Sol. 10° =B ane
+v, = 10 m/s ;
+; 10*
+_ 6_Q2l ty
+30° X-axis 10°=B <O
+V; B° =10* > B=100
+10. A bullet of mass 0.1 kg is fired on a wooden
+Official Ans. by NTA (20) block to pierce through it, but it stops after
+Sol. Let velocity of 24 fragment is y then by moving a distance of 50 cm into it. If the
+conservation of linear momentum velocity of bullet before hitting the wood is 10
+2 4 s it sl ith if
+10(10V3); =(10)(10}) +109 m/s and it slows down with uni orm
+deceleration, then the magnitude of effective
+> ¥=10V3i-1 0j retarding force on the bullet is 'x' N. The value
+of 'x' to the nearest integer is tis
+|¥| =V300 +100 = 400 = 20m/s Official Ans. by NTA (10)
+8. As shown in the figure, a particle of mass 10 | Sol- v? = u? + 2as
+kg is placed at a point A. When the particle is 1
+slightly displaced to its right, it starts moving 0 = (10)? + 2 (-a) =)
+and reaches the point B. The speed of the
+particle at B is x m/s. (Take g = 10 m/s?) a = 100 m/s?
+The value of 'x' to the nearest integer is_ . F = ma = (0.1) (100) = 10 N
+A C
+B
+horizontal
+surface
+5m
+Official Ans. by NTA (10)
+JEE Exam Solution 7
+www.esaral.com
+

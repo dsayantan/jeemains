@@ -1,0 +1,549 @@
+NU
+~e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP B
+FINAL JEE-MAIN EXAMINATION — JUNE, 2022
+Held On Tuesday 28th June, 2022
+TIME: 3:00 PM to 06:00 PM
+SECTION-A Sol. f(-2)+f(3)=0
+1. Let R, ={(a,b) ¢NxN:|a—b]<13}and f(x) = (x + 1) (ax + b)
+f(-2) + {33) =-1 (-2a + b) + 4 (3a+ b)=0
+Rg = {(a,b) —ENxN:|a—bl# 13}. Then onN:
+2a—b+ 12a+4b=0
+(A) Both R and R, are equivalence relations 14a + 3b -0
+(B) Neither R, nor R, is an equivalence relation -b 14
+(C) R, is an equivalence relation but R, is not = = 3
+(D) R, is an equivalence relation but R, is not b 41
+Official Ans. by NTA (B) Sum of roots = (-1 it =) =] TZ Ty
+Ans. (B) 3. The number of ways to distribute 30 identical
+Sol. R,= {(a,b) €NxN:|a—-bl< 13} candies among four children C,, C,, C, and C, so
+R, = {(a,b) ENxN:|a—bl¢ 13}. that C, receives atleast 4 and atmost 7 candies, C,
+ForR,: receives atleast 2 and atmost 6 candies, is equal to
+i) Reflexive relation (A) 205 (B) 615
+(a,a)eNxN:|a—al<13 (C) 510 (D) 430
+ii) Symmetric relation Official Ans. by NTA (D)
+(a,b) €Ry,(b,a) eR, :|b-al <13 ‘Ane. (@)
+ili) Transitive relation Sol 4 +e
+(a,b) €R,,(b,c) ER,,(a,c) ER, : fl ; ss
+(1, 3) ER, (3, 16) ER, but (1, 16) €R, Coefficient of x” in(1+x+x+...+x )
+, : 4 5 6 7 2 3 4 5 6
+For R, : (x +x +X oe) +x 4x +x°+x)
+mest
+i) Reflexive relation x° = (1+ x4x+x')(14x+x4+x°+x))
+(a,a)eNxN:|a—al #13 I—x
+x’ (1—x") (1—x’)(1—x’) (1—x)*
+ii) Symmetric relation 6 4.5.9 62 31 4
+(b,a)eNxN:|b—al #13 x (1-x —x° +x ax = (1-x) )
+- a ; x®(1-x4—x5 4x9)(I-x)
+ili) Transitive relation
+(a,b) € R,,(b,c) € R,,(a,c) eR, Coefficient of x" in (1-x) is Ree
+(1, 3) ER, (3, 14) eR, but C, 14) ZR, 377 0,3 ¢,_%¢, 418
+2. Let f(x) be a quadratic polynomial such that f(—2) 3 3 ? Oy
+; 2925 -1771-1540+ 816
++ f(3) = 0. If one of the roots of f(x) = 0 is -1, then = 430
+the sum of the roots of f(x) = 0 is equal to : OR
+(A) i (B) 7 x, €[4,7],x; €[2,6]
+13 14. total ways =
+C) — D) — 24+4-1 20+4-1 19+4-1 15+4-1
+OO; O75 yg yg yg ry
+Official Ans. by NTA (A) =77 Cy 23 C; 22 C, 418 C, = 430
+Ans. (A) . . . .
+JEE Exam Solution www.esaral.com 1
+NU, :
+~e Sa fa JEE | NEET | Class 8 - 10 Download eSaral APP B
+Sol d= 100-a
+4. The term independent of x in the expression of n+l
+1
+1 _
+(1-1? +3x°)(3x°- | xX #0 is A; =a+d
+7 Sx A, =100-d
+7 33 oe
+(A) — (B) ——
+40 200 A, _ 1 a+d 1
+7A. 7 100-4 7
+39 ll —
+(Cc) —— (D) — "
+200 50 => 7a +8d =100
+Official Ans. by NTA (B) 100—a
+Ans. (B) = Ta+8{ 2-2) 100 www)
+11
+1 = esd
+Sol. (7 430)(3x°-2) a+ =34 (2)
+2 5x Now, by Eq. (1) and (2)
+5 1! 5
+General term of (3x -s5) is 7n* —132n—667 =0
+2 5x
+—29
+ll-r r and n = —— reject.
+lle (2 | ( 1 7
+r| 5% 7
+2 Sx 6. Let f,g:R—R be functions defined by
+ll-r r
+5 1 i!
+General term is ''C, | = —=| x2 ikl , AG
+2 5 f(x)= and
+5 li-x| , x>0
+Now, term independent of x
+1
+1 xX
+1 x coefficient of x’ in (38-5) g(x)= a == » ESD
+—->* (x-1?-1 , x20
+5 1!
+— 1x coefficient of x” in (Fx 5) + where [x] denote the greatest integer less than or
+2 5x? ; bi ;
+4 equal to x. Then, the function fog is discontinuous
+5 5 1 :
+3 x coefficient of x” in (2 x? -s) at exactly :
+5x (A) one point (B) two points
+for coefficient of x” 33 — 5r = 0 not possible . .
+for coefficient of x” 33 —-S5r=-2 (C) three points (D) four points
+35 =S5r>r=7 Official Ans. by NTA (B)
+for coefficient of x* 33 —5r=-3 Ans. (B)
+36 = Sr not possible Sol. Check me = 0 and al heck
+So term independent of x is ol. eck continuity at x = and also chec
+continuity at those x where g(x) = 0
+(1) "Ic (2) (1) - 8 y g(x)
+7 7 5 00 g(x) =Oatx=0,2
+fog(0*) =-1
+5. If n arithmetic means are inserted between a and
+100 such that the ratio of the first mean to the last fog (0) =0
+mean is | : 7 anda+n = 33, then the value of n is Hence, discontinuous at x = 0
+(A)21 (B) 22 fog(2*) =1
+(C) 23 (D) 24 =
+Official Ans. by NTA (C) DE =
+Ans. (C) Hence, discontinuous at x = 2
+JEE Exam Solution www.esaral.com 2
+\
+wSa fa | JEE | NEET | Class 8 - 10 Download eSaral APP B
+7. Let f:R—-R be a differentiable function such (A) I, +21, =4nk (B) I, +21, =2nk
+that f () = 9/2, f (=) =0 and (4) =1 and (C) I, +n, = 4n7k (D) I, + nl, = 6n*k
+Official Ans. by NTA (C)
+m/4
+let g(x)= J (£"Wsect + tan tsec tf (t) at for ans.
+x So. f(x)+f(x+k)=n
+xe|7 2 Then lim g(x) is equal to = f(x) =f (x +2k)
+42 x(4) f(x) is periodic with period 2k
+4nk 2k
+(A)2 (B) 3 I= [ £(x)dx =2n [f Godx
+(C)4 (D) -3 0 0
+Official Ans. by NTA (B) 3k 2k
+Ans. (B) I, = Jf (x)dx =2 [f Godx
+-k 0
+m/4
+Sol. g(x)= [ (f(sect + tan tsectf (t)) dt Now,
+‘ f(x)+f(x+k)=n
+w/4
+k k
+g(x) = J d(f(t)-sect)= f(t)sect|4 > [f ax + [ec +k)dx =nk
+. 0 0
+(x)=t(#sec% (x) -seex ‘ a
+& 4 4 => ff (x)dx+ Jf G)dx =nk
+0 k
+p(x)=2-f(x)se0x=2-{£%) 2k
+BOS % = [£G0dx =nk
+0
+lim g(x)=2- tim (£02) ;
+x(7) x(2) ny =) 1y=2n-k, 1, = 2nk
+Using L’ Hopital Rule =>I1,+nl, = 4n*k
+' 9. The area of the bounded region enclosed by the
+; f'(x)
+=2-— lim - (sin x) 1
+x(2] an curve y= af, -4 —|x +1] and the x-axis is
+m 2
+,{ 7
+f (*) \ (a > 6) =
+sin ~ 27 63
+2 Cc) — D) —
+(C) 8 (D) 16
+8 Let f:R—R be continuous function satisfying
+Official Ans. by NTA (C)
+f(x) + f(x +k) =n, for all x ¢ R where k>0 and n
+Ans. (C)
+4nk
+is a positive integer. If I, = i} f(x)dx and
+0
+3k
+I, = [f(x)dx, then
+-k
+JEE Exam Solution www.esaral.com 3
+\
+wSa fa | JEE | NEET | Class 8 - 10 Download eSaral APP B
+2 2 _ .
+sH(x+D+(x-2}, x<-l 2e/¥ poe ere dx SON |, Lay =0
+2 y y
+1 1
+Sok y= 3-(x4+D+4+}x-—|, -l<x<- jy24{ X 1
+2 2 2e™'” d| — |+—dy =0
+I 1 y y
+s-(x+-(x-4), —<x
+2 2 Integrating
+ly? xX 1
+! box, x<-l poo 4 [-ay =0
+2 y y
+= 3 -l<x< 1 x/y”
+y 2” = X55 2e"” +éfnyt+c=0
+2 sg, 1. “ (0, 1) lies on it.
+2 2 2e° + fnl+c=0>c=-2
+y : x/y?
+Required curve: |2e"” + ¢ny—2=0
+B (0, 3/2) 0
+For x (e)
+A LZNND y « 2e*'"" + (ne-2=0=> x =-e log, 2
+(-39] Ci 0 @ ey (30)F $0] 11. Let the slope of the tangent to a curve y = f(x) at
+(x, y) be given by 2 tanx (cosx — y). if the curve
+Area bounded = ar ABF + ar BCEF + ar CDE passes through the point (74.0), then the value
+AB GEGohede
+=—|—|/—|+/=]}/=]+=|—]]/= ni?
+2\4/)\2 22) 2\4 12 of } ydx is equal to
+27 ; 0
+= ae units.
+T ™
+(y(2-v2)+—  @2--—
+10. Let x = x(y) be the solution of the differential fd af
+2 2 TU T
+equation 2ye*/Y dx +( y* —4xe*/ Jdy =0 such Cc (4 2)4— D) 2+—=
+q y (y y (C) a (D) a
+that x(1) = 0. Then, x(e) is equal to Official Ans. by NTA (B)
+(A) elog, (2) (B) -elog, (2) Ans. (B)
+(C) e* log, (2) (D) -e* log, (2) Sol. . = 2 tan xcosx—2tanx-y
+x
+Official Ans. by NTA (D)
+Ans. (D) & 4+(2tanx)y =2sinx
+X
+Sol. 2ye™!Y dx + (y? —4xe/¥ Jay =0 ftanxdx 1
+Integrating factor =e —_
+2e*’Y [ydx —2xdy]+y"dy =0 =
+; rf 1 )= [Xa
+ner 2 SONY, yay <0 cos” x cos” x
+y 5 2
+Divide by y° pa ar COs X it
+JEE Exam Solution www.esaral.com 4
+\
+wS alfa | JEE | NEET | Class 8 - 10 Download eSaral APP B
+y =2cos x +Ccos? x point A & =) (= -=|
+: 13°13)" \43" 13
+Passes through (.0} Vertex C of triangle is the point of intersection of
+C L, & L,
+7 (-$2)
+> . 13 13
+f (x) =2cosx—2V2cos? x : Required curve
+m/2 n/2 m/2 3 36 1
+[ yax =2 [ cosxdx - 22 [ cos? xdx 13, 13
+¥ 4 . area AARC = a 1
+. n/2 2|| 13 13
+x  sin2x
+=[2sinxJj?—2v2| %+2824| 15 32 1
+2 4 4 3 1
+7 2 , [3 6 2B
+- -—|95 -12 13
+12. Leta triangle be bounded by the lines L, : 2x + 5y = 10; 2x13 -15 32 13
+L, : — 4x + 3y = 12 and the line L,, which passes 132
+through the point P(2, 3), intersect L, at A and L, at area AABC = 3B sq. units.
+B. If the point P divides the line-segment AB,
+internally in the ratio 1 : 3, then the area of the imbing 0. b > 0. Beaiyand £ respectively be: the
+triangle is equal to eccentricity and length of the latus rectum of the
+110 132 2 2
+(A) 13. (B) 130 hyperbola a" 1. Let e’ and ¢’ respectively
+(C) = (D) - the eccentricity and length of the latus rectum of its
+k cD) 11 2 11 '
+Official Ans. by NTA (B) conjugate hyperbola. If e~ = ia” and (e’)” = rd ;
+Ans. (B) then the value of 77a+ 44b is equal to
+Sol. Points A lies on L, (A) 100 (B) 110
+12 D)1
+A{ad+4a] (C) 120 (D) 130
+3 Official Ans. by NTA (D)
+Points B lies on L, Ans. (D)
+2 2 2
+B(6.2-26 Sol. e= 142, ae
+a a
+Points P divides AB internally in the ratio 1 : 3 1]
+4 5 Given e* “a
+30. +B 3(4+40)+1(2-26)
+5 P(,3)—p| STE a 3 fs 8 b? 11 2b?
+4 4 i= —
+a 14 a
+3 95 2, 42 2
+>a=—,p=— a+b Ub veeee(1)
+13 13 a2 Tia
+JEE Exam Solution www.esaral.com 5
+NW
+“eC Sa fra | JEE | NEET | Class 8 - 10 Download eSaral APP B
+a” y._ 2a" laxbk (a +2) 2) +(02 +4)
+Also e'=,/1+—, ¢'=—— axbl- ./(a+2) +(a- ) +(a + )
+b° b
+11 Given |4xb l= ,/15 a +4
+Given (e') =, ( )
+2(a?+4)+(a? +4) =15(0? +4)
+2 2
+] yo = i 2a"
+b 8 b (a? +4) =13(a? +4)
+24 12 2
+a’ +b lla’ veveee(2) >a’? +4=13..07 =9
+b° 4 b ; —
+New (1) = Q) 21aF +(a.b)1b|
+bi 4b laP=a*+4+1=a° +5
+27 43
+t ie lbP=4+a7+1=07+5
+“7a = 4b meee (8) .
+From (2) a.b = -2a+2a-1=-1
+16b? “218 P +(2.b) 167
+—— +? 2
+AD = i 16b™ 2 2 2
+be 4° 49b 2(a? +5)-1(a? +5)=a°+5=14
+65 11 16 b 15. If vertex of a parabola is (2, — 1) and the equation
+49 4 "49° of its directrix is 4x — 3y = 21, then the length of
+its latus rectum is
+b= sues
+11x16 (A) 2 (B) 8
+We have to find value of (C) 12 (D) 16
+T7Ta + 44b Official Ans. by NTA (B)
+11(7a + 4b) = 11(4b + 4b) = 11x8b Ans. (B)
+*Value of 11x8b =11x8x4% 99 139
+16x11
+14. Let a =ai+2j-k and b=-2i+ajt+k, where (2,-1)
+aeéeR. If the area of the parallelogram whose
+adjacent sides are represented by the vectors pa: Ax —3y =21
+adandb is V15(02 +4), then the value of 1843-211 10
+a= OF 2
+=) ||2
+2\al’ + (4-6) ol is equal to a
+(A) 10 (B)7 .. latus rectum = 4a = 8
+(C)9 (D) 14 16. Let the plane ax + by + cz =d pass through (2, 3, —5)
+Official Ans. by NTA (D) and is perpendicular to the planes 2x + y — 5z = 10
+“Ans. (D) and 3x + Sy —7z = 12.
+. ea a ue oR A If a, b, c, d are integers d > 0 and gcd (lal, bl, Icl, d)
+Bah Be Garay R, Pe aN = |, then the value of a+ 7b +c + 20d is equal to
+area of parallelogram =| ax b| (A) 18 (B) 20
+(C) 24 (D) 22
+JEE Exam Solution www.esaral.com 6
+\
+WS alfa JEE | NEET | Class 8 - 10 Download eSaral APP B
+Official Ans. by NTA (D) W \
+~ Ans. (D) 18. The value of lim 6tan > tan (=|
+n-00 fal r+3r+3
+Sol. DR’S normal of plane
+A 8 w is equal to
+a tah (A) 1 (B)2
+2 1 -5|=18i-j+7k
+5 1-—jt+7 (C3 (D) 6
+3 5 -7
+Official Ans. by NTA (C)
+..eq’ of plane Ans. (C)
+18x-y+7z=d Sol a ih a (r+2)-(r+1)
+It passes through (2, 3, —5) i = fan L+(r+2)(r +1)
+36-3-35=d d=-2
+=tan7'(r+2)—tan'(r+1)
+.. Eq’ of plane
+T, =tan'3-tan™' 2
+18x -y +7z=-2
+-18x+y—7z=2 T, =tan'4—-tan'3
+“. a= —18, b= 1, ¢=—7, d= 2 T, =tan '(n+2)-tan '(n+1)
+a+ 7b+c+20d=- 184+7-7+40=22
+we Gl _ xa eiel\._ aan! 4) | nt+2-2
+17. The probability that a randomly chosen one-one S, =tan™(n+2)—tan™ 2=tan [222
+function from the set {a, b, c, d} to the set {1, 2, 3, 4, 5}
+satisfies f(a) + 2f(b) — f(c) = f(d) is : vient | —
+2n+5
+1 1
+(A) >a (B) 20 "
+lim 6 tan] tan (5)
+1 1 a 2n+5
+(C) — (D) —
+30 20 6n 6
+= lim —— =— =3
+Official Ans. by NTA (D) no2n+5 2
+Ans. (D) 19. Let a be a vector which is perpendicular to the vector
+ae +2542. w ax(2i4+k)=29-13)-48, th
+‘ eS 1+ — : ax\21+k)=21—13)-—4k, then
+Fe \ [ ; \ 2 : :
+b =
+= «| | 3 | the projection of the vector aon the vector
+\ a / \ 4) 5 at fal
+a, \S/ 2i+2j+k is
+n(s)=5, x4!=120 1
+= (A) (B) |
+f(a) + 2f(b) = f(c) + f(d)
+(C) = (D) —
+Ans. (C)
+n(A)=2k3=6 ah a
+sol (ax(2i +B))o( 3 +4j+2k)
+n(A 6 1
+Pag tee Ft a ny (cn da a
+n(s) 120 20 =(24-13}-48)x(i+ 52k)
+JEE Exam Solution www.esaral.com 7
+NU =
+~e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP B
+- 4 C Sol.
+i ji & P(1,2,3)
+-~(6+2)4=|2 -13 +4 i
+1 Ria, By)
+3 — 2 x
+2
+a. M x- 6 -l_ z-2
+a = 3i1+2j—5k Lin — —
+2r
+Projection of a on vector 2i+ 2) +k is a
+XYZ
+a: Gi+2i+8) = > Let M be the mid-point of PQ
+5 4 “M=(31+6, 2A+1, 3442)
+20. If cota=1 and secB =——, where m<a<— — a x ,
+3 2 Now, PM =(34+5)i+ (24-1) j+(3A-Dk
+and =< B <7, then the value of tan(a+f) and "PM L (37 + 2}+3k)
+2
+the quadrant in which «+f lies, respectively are *3(3A, +5) +2 (24-1) +3(3A-1) =0
+| 7 = a)
+(A) “9 and IV" quadrant 11
+(B) 7 and I“ quadrant m(> i 7)
+(C) — 7 and IV" quadrant Wii
+1 Since R is mid-point of PM
+(D) — and I quadrant
+7 22(a+B+y)=125
+Official Ans. Ce 2 Suppose a class has 7 students. The average marks
+Ans. (A) of these students in the mathematics examination is
+Sol. cota =1,secB = ee _ ae _ Poe 62, and their variance is 20. A student fails in the
+3 5 3 examination if he/she gets less than 50 marks, then
+i- 4 in worst case, the number of students can fail is
+3 -1
+tan (a + B) “4a 7 Official Ans. by NTA (0)
+1+—xl
+3 Ans. (0)
+SECTION-B 7 4
+Dlx; - 62
+1. Let the image of the point P(1, 2, 3) in the line Sol 20=4=!
+7
+= -1 -2
+pe BOO FA) FA ve oy, tet Rifo,8,y) be ; ; ;
+3 2 3 = |x, -62| +|x, -62[" +....+|x, —62/° =140
+a point that divides internally the line segment PQ
+If x, =49
+in the ratio 1 : 3. Then the value of 22(a+B+y)
+. |49 62)" =169
+is equal to
+: then,
+Official Ans. by NTA (125) > 2
+|x, -62| + vst |X -62| = Negative Number
+Ans. (125) which is not possible, therefore, no student can
+fail.
+JEE Exam Solution www.esaral.com 8
+NW
+~e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP B
+‘ ; . 2 2 5
+3. If one of the diameters of the circle x“ + y — 22x n and whose common ratio is — 7: Then the
+2
+~6/2y +14=0 is a chord of the circle (x-22) (n+)
+2 50
++ (y - 2/2) =r’, then the value of r is equal to value of x +4 x(s, 1 n -1) is equal to
++
+Official Ans. by NTA (10) n=l "
+Ans. (10) Official Ans. by NTA (41651)
+Sol.
+Ans. (41651)
+I
+Cope . 2 n> n(n +1)?
+Ee en
+5 1- : (n+ 2)
+(n +1)
+2
+PQ is diameter of circle S.= n(n’ +2n +1)
+(n+ 2)
+S:x? +y? —2V2x -6V2y+14=0
+n[n(n + 2) +1]
+C(V/2,3V2),0(2V2,2V2) Sat)
+1, = V6
+2 2 S, =n| n+—
+8, :(x-2v2) +(y-2V2) =r? ” ll
+Now in AOCQ
+2 2 2 ap?4 nt2-2
+locl’ +|CQy =|0Q| Beh P25
+44+6=r
+r=10
+ke 5 <0?
+__ sin(3x2—4x 4+1)—x? 41 (n+2)
+4. If lim——_.——J =-—2, then the
+x>l 2x” —7x° +ax+b 7
+1 1 1
+value of (a — b) is equal to Now eyo -m-A-}
+Official Ans. by NTA (11)
+Ans. (11) =o] Os ato S51 -)|
+; sin(3x? —4x +1)—x? 41 ae 6 a 2 2
+Sol. lim 5 = 41651
+xol 2x” —7x° +ax+b >
+For finite limit 6. If the system of linear equations
+a+b-5=0 .. (1)
+Apply L’H rule 2x -—3y=y+5,
+_ cos(3x? —4x +1)(6x — 4) -2
+im =-2 ax+5y=B+1, where o,B,y ¢R has infinitely
+For finite limit many solutions, then the value of So +3B+ 5y| is
+6-14+a=0 equal to
+Official Ans. by NTA (58)
+From (1) Ans. (58)
+Now (a—b)= 11 Sok 2x-3y=y+5
+5. Let for n = 1, 2, ....., 50, S, be the sum of the ox +5y=B+1
+infinite geometric progression whose first term is
+JEE Exam Solution www.esaral.com 9
+NW
+~e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP B
+Infinite many solution —|
+=>x=0or y=—
+a 5S _ p+ 2
+2 3 y+5 Case 1:x=0> y=0 here z=0
+aa” 5y425=-38-3 4
+3 Case 2: y=—
+9a =-30, 38 +5y=-28 2
+Now, 9a+38+5y=-58 => 4x*-—4x-1=0
+[9a + 3B +5y|=58 (2x -1)? =2
++i 1 2x-1=+V2
+7 Let A=[ . ; where i= V-1.
+7 _ 142
+Then, the number of elements in the set = 2
+{ne {1,2,....,100}: A" =A} is l4J2 i 1/2 i
+Here z = ————— or Z =——— -—
+Official Ans. by NTA (25) 22 2 2
+Sum of squares of modulus of z
+Ans, (25)
+Iti 1 9 Utvay+l, d-v2yr+1_8_,
+So. A=] . 4 4 4
+-i O
+4 14i 114i 1 9, Let S = {1, 2, 3, 4}. Then the number of elements
+= -| -j | -j 5 in the set {f: Sx S +S: f is onto and f(a, b) = f(b, a)
+‘ i 014i >aV(a,b) eSx$} is
+A —
+-i¢] -1 Official Ans. by NTA (37)
+ASE i 1+1 i 1+i Ans. (37)
+-i+] -i j/-i+l -i Sol. (1, 1), (1, 4), 4, 1, (2, 4), (4 2), (3, 4), (4 3),
+; 1 0 (4, 4) —all have one choice for image.
+A’= S 1 =I (2, 1), (1, 2), (2, 2) - all have three choices for
+image
+Aan _ A
+_ (3, 2), (2, 3), (3, 1), A, 3), (3, 3) — all have two
+N= 15,9) vce 97 . .
+. . choices for image.
+=> total elements in the set is 25.
+So the total functions = 3 x3x2x2x2=72
+8. Sum of squares of modulus of all the complex Sete of the pre-imaces have:3 asimage
+numbers z satisfying Z = iz* +z" -z is equal to Total functions =2x2x1x1x1=4
+Official Ans. by NTA (2) Case 2 : None of the pre-images have 2 as image
+Ans. (2) Total functions = 2 x2x2x2x2=32
+= ~~» 9 Case 3 : None of the pre-images have either 3 or 2
+Sol. Z+Z=1Z°+Z
+. . as image
+Consider z = x + iy
+. 5 od . Total functions =1x1xIlx1ilxl=1
+Samed + Eee ~ 9 + 2g) -. Total onto functions = 72 - 4-32 + 1 = 37
+=> 2x = x’-y’— 2xy and x’— y+ 2xy =0
+=> 2x =—4xy
+JEE Exam Solution www.esaral.com 10
+NW
+~e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP B
+10. The maximum number of compound propositions, out of
+Ppvrvs, pvrv~s, py~qvs,
+~pV ~rvs, ~pv~rv~s, ~pvqv~s,
+qvIv~s, qV~IvV~s, ~pVv~qv~s
+that can be made simultaneously true by an
+assignment of the truth values to p, q, r and s, is
+equal to
+Official Ans. by NTA (9)
+Ans. (9)
+Sol. If we take
+pale |s|
+The truth value of all the propositions will be true.
+JEE Exam Solution www.esaral.com 11
+

@@ -1,0 +1,181 @@
+’Saral
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss gs
+FINAL JEE-MAIN EXAMINATION - JULY, 2022
+Held On Monday 25 July, 2022
+TIME :3:00 PM TO 06:00 PM
+SECTION-A 21 3
+1. For zeC if the minimum value of |5. The sum Dab Gna) is equal to
+(|z-3V/2 |+|z—pv2il) is 5./2 , then a value 5 5
+of pis (A) 87 (B) 29
+(A) 3 (B) tI 14 21
+2 (C) 37 (D) 79
+9 Official Ans. by NTA (B)
+(C) 4 (D) >
+2 Ans. (B)
+Official Ans. by NTA (C
+A Cc y (©) lim 8/2 —(cosx +sin x)!
+ns. (C) 6. ~* 2—<J2sin2x is equal to
+2. The number of real values 2, such that the 4
+system of linear equations (A) 14 (B) 7
+2x ;. +92 } (C) 142 (D) 72
+Xr oy "a ~ ae Official Ans. by NTA (A)
+3x —y + (A? - lAl)z = 16 Ans. (A)
+has no solution, is :-
+(A) 0 (B) 1
+C) 2 D) 4 ao i
+& ) (D) 7. lim = eee” eo
+Official Ans. by NTA (C) Tan _ Tan a
+Ans. (C)
+3. The number of bijective functions f : {1, 3, 5, is equal to
+7T,.......99} — {2, 4, 6, 8,......., 100}, such that 1
+£(3)>f(9) >f05)>f(21)>.....>f99), is (A) 5 (B) 1
+oe (C) 2 (D) -2
+(A) *P,, (B) *°P,, Official Ans. by NTA (C)
+50! Ans. (C)
+' | ——
+(C) 33! x 17! (D) 2 8. If A and B are two events such that
+i 1 1 1
+Official Ans. by NTA (B) P(A) =—, P(B) =— and P(AUB)=—,
+Ans. (B) 3 5 2
+4. The remainder when (11)!°!! + (1011)" is then P(A | B')+P(B| A’) is equal to
+divided by 9 is 3 5
+(A) 1 (B) 4 (A) 4 (B) 8
+(C) 6 (D) 8 ; ,
+Official Ans. by NTA (D) (C) 4 (D) 8
+Ans. (D) ,
+Official Ans. by NTA (B)
+Ans. (B)
+JEE Exam Solution www.esaral.com 1
+wSaral
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP [> ES
+9. Let [t] denote the greatest integer less than or | Official Ans. by NTA (A)
+equal to t. Then the value of the integral Ans. (A)
+101 i -
+J ([sin(7x)]+el°™") dx is equal to 13. The tangents at the point A(1, 3) and B(1, -1)
+3 on the parabola y* — 2x — 2y = 1 meet at the
+point P. Then the area (in unit”) of the triangle
+52(1—-e) 52 Fo
+(A) ——— (B) — PAB is :-
+° ° (A) 4 (B) 6
+52(2 +e) 104 (C) 7 (D) 8
+(C) ———_ (D) —— .
+e€ e€ Official Ans. by NTA (D)
+Official Ans. by NTA (B) Ans. (D)
+Ans. (B) x2 y?
+10. Let the point P (a, B) be at a unit distance from | 14. Let the foci of the ellipse 16” 7 =1 and the
+each of the two lines L, : 3x — 4y + 12 = 0, and
+L, : 8x + 6y + 11 = 0. If P lies below L, and xy i.
+above L,, then 100 (a + 8) is equal to hyperbola 144 25 coincide. Then the
+(A) -14 (B) 42 length of the latus rectum of the hyperbola is:-
+(C) -22 (D) 14 30 18
+Official Ans. by NTA (D) (A) 9 (B) 5
+Ans. (D)
+11. Let a smooth curve y = f(x) be such that the (C) 27 (D) 27
+slope of the tangent at any point (x, y) on it is 4 10
+_ Official Ans. by NTA (D)
+. . y
+directly proportional to (=), If the curve Ans. (D)
+passes through the point (1, 2) and (8, 1), then 15. A plane E is perpendicular to the two planes
+2x —2y+z=0andx-y + 2z = 4, and passes
+| (3) . through the point P(1, —1, 1). If the distance of
+Y| 9 |] is equal to . .
+8 the plane E from the point Q(a, a, 2) is 3/2 ;
+(A) 2log.2 (B) 4 then (PQ)? is equal to
+(C) 1 (D) 4log,2 (A) 9 (B) 12
+Official Ans. by NTA (B) (C) 21 (D) 33
+Ans. (B) Official Ans. by NTA (C)
+> 9 Ans. (C)
+. x :
+12. If the ellipse atizel meets the line | 16. The shortest distance between the lines
+x+7 y-6 7-x
+x YL ; ; —_ =-— =Z and —— =y-2=2-6 is
+—+— ==1 - _
+7 2/6 on the x-axis and the line 6 7 2
+(A) 2/29 (B) 1
+*__Y_~| on the y-axis, then the eccentricity v29
+7 26
+of the ellipse is (C) (37 (D) 29
+29 2
+5 2V6 “i
+(A) 7 (B) 7 Official Ans. by NTA (A)
+, Ans. (A)
+3 WS
+C) > D) ——
+(C) = (D) =
+JEE Exam Solution www.esaral.com 2
+wSaral
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP [> ES
+17. Let a=i-j+2k and § be a vector such that SECTION-B
+. 1. Let A: {1, 2, 3, 4, 5, 6, 7}. Define B= {TCA
+axb=2i1—k and a.b=3. Then the projection : either 1¢T or 2¢T} and C =TCA:T the
+of b on the vector a—b is :- sum of all the elements of T is a prime number}.
+Then the number of elements in the set BUC
+2 3 .
+(A) at (B) af 1S ______________—
+7 Official Ans. by NTA (107)
+217 2 Ans. (107)
+(©) 33 (D) 3 2. Let f(x) be a quadratic polynomial with leading
+Official Ans. by NTA (A) coefficient 1 such that f(0) = p, p#0 and
+Ans. (A) f(I 1
+18. If the mean deviation about median for the )= 3° If the equation f(x) = 0 and fofofof(x)
+number 3, 5, 7, 2k, 12, 16, 21, 24 arranged in = 0 have a common real root, then f(—3) is equal
+the ascending order, is 6 then the median is CO oocoooccocccceeccceeccs
+(A) 11.5 (B) 10.5 Official Ans. by NTA (25)
+(C) 12 (D) 11 Ans. (25)
+Official Ans. by NTA (D)
+Ans. (D) | a
+3. Let A=|0 1 bl|,a,beR.Ifforsome nen,
+_( 7). (3m). (5a). (7m). (9n 001
+19, 2sin}| — |sin} — |sin}| — jsin} — |sin} —
+22 22 22 22 22
+is equal to 1 48 2160
+3 1 A‘=|0 1 96 | thenn+a+b is equal to
+(A) 16 (B) 16 0 0 1
+1 9 So
+(C) 32 (D) 39 Official Ans. by NTA (24)
+Official Ans. by NTA (B . eae
+Renal ADS. DY (B) 4. The sum of the maximum and minimum values
+Ans. (B) of the function f(x) = ISx — 71 + [x? + 2x] is the
+20. Consider the following statements : 5
+P : Ramu is intelligent interval F.2 , where [t] is the greatest integer
+Q : Ramu is rich ;
+R : Ramu is not honest . <t 18 —__________
+The negation of the statement "Ramu is Official Ans. by NTA (15)
+intelligent and honest if and only if Ramu is Ans. (15)
+not rich" can be expressed as : 5. Let y = y(x) be the solution of the differential
+A) (PA(~ RB) AQVA(~ QV) A(~ P) VR 3 2
+(A) (PAR) AQ A(~Q)A(~P)VR)) zquation 8 =49°*29%* 9,1, for some
+(B) (PAR)AQ)VV(~ DACP) v/R)) xy FX
+(C) (PAR) AQ) A(~ Q) A(~P) vV(~R))) neN,y(2)e[n-l,n), then n is equal to
+(D) ((P A (~ R)) A Q) v ((~ Q) A ((~ P) v R)) Official Ans. by NTA (3)
+Official Ans. by NTA (D) Ans. (3)
+Ans. (D)
+JEE Exam Solution www.esaral.com 3
+wSaral
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss gs
+6. Let f be a twice differentiable function on R. 9. Let the area enclosed by the x-axis, and the
+' tangent and normal drawn to the curve 4x? —
+If f'(0)=4 and
+(0)=4 an 3xy? + 6x? — S5xy — 8y? + 9x + 14 = 0 at the
+x > point (—2, 3) be A. Then 8A is equal to
+f(x)+ | (x —t)f"(t)dt =(e** +e) cos 2x +=X || Official Ans. by NTA (170)
+° Ans. (170)
+then (2a + 1)° a? is equal to
+Official Ans. by NTA (8) 10. Let x =sin(2tan'«@) and y=sin( Fan ;| If
+Ans. (8) 2 3
+3.
+4 |" ky ey wx at S={aeR:y* =1—x}, then 2,160 is equal to
+7. Let n 4 > > 3 a seeees hn
+for neN. Then the sum of all the elements of | Official Ans. by NTA (130)
+the set {ne N:a, €(2,30)} is Ans. (130)
+Official Ans. by NTA (5)
+Ans. (5)
+8. If the circles x’ + y* + 6x + 8y + 16 = 0 and
+x+y? +2(3-v3)x +x +2(4-V6)y
+~k+6/3+8V/6, k>0, touch internally at the
+point P(a, B), then (a+ V3)? +(B+V6) is
+equal to_
+Official Ans. by NTA (25)
+Ans. (25)
+JEE Exam Solution www.esaral.com 4
+

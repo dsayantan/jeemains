@@ -1,0 +1,281 @@
+WS alfa | JEE | NEET | Class 8 - 10 Download eSaral App > EY
+JEE-Main-29-01-2024 (Memory Based)
+[EVENING SHIFT]
+Chemistry
+Question: Which can show GI.
+Options:
+CH,
+(a) Br
+CH,
+(b) Br
+| CHBr
+(c) Br
+CHBr
+(d) Br
+Answer: (d)
+Solution:
+Question: What is the oxidation number of iron in the compound formed in brown ring test
+of NO
+Options:
+(a) +1
+(b) +2
+(c) +3
+(d) -1
+Answer: (a)
+Solution:
++1 oxidation state of Fe
+The brown ring complex compound is formulated as [Fe (H20)s NO]SOs.
+Question: Which reagent is used for getting red colour with nickel ions Ni”
+JEE-Main-29-01-2024 EVENING SHIFT www.esaral.com 1
+\ om
+WS alfa JEE | NEET | Class 8 - 10 Download eSaral App DB
+Options:
+(a) EDTA
+(b) Dimethylglyoxime
+(c) & - nitroso - B - naphthol
+(d) None of the above
+Answer: (b)
+Solution:
+~H
+H r “Y
+HC CH H3C N N CH
+° } ( 3 7 Ne So
+Ni
+2 + Ni2+ ——> + 2H+
+Cc Cc
+HON NOH 2s J \ Oo~N
+HC N N CH,
+Dimethylglyoxime | |
+oO _-OH
+Nae
+Ni(dmg),
+Question: Phenol is reacted with chloroform in the presence of NaOH and the obtained
+product is hydrolyzed in presence of acid. The final product is
+Options:
+(a) Benzene-1,2-diol
+(b) Benzene-1,3-diol
+(c) Salicylaldehyde
+(d) Hydroxybenzaldehyde
+Answer: (c)
+Solution:
+OH ONa
+CHO
+CHCl, NaOH, 343 K
+La ee
+CO (Reimer-Tiemann reaction) Cy H° H,0
+Phenol
+OH
+Cy”
+Salicyladchyde
+(major product)
+Question: Which ion gives brownish colour with nessler's reagent
+Options:
+(a) Sulphate salt
+(b) Nitrate ion
+(c) Bromide ion
+(d) Ammonium salt
+Answer: (d)
+JEE-Main-29-01-2024 EVENING SHIFT www.esaral.com 2
+\ :
+wS alfa | JEE | NEET | Class 8 - 10 Download eSaral App > EY
+Solution:
+w e
+Nessler’s Reagent Reaction
+2K,Hgl, + NH, + 3KOH
+Nessler's Ammonia Potassium
+reagent hydroxide
+HgO.Hg(NH,)I + 7Ki + 2H,O
+Amidoiodomercury Potassium Water
+(lodide of Millon’s base) iodide
+(Brown precipitate) oe
+Question: Arrange the following compounds according to the pKa value.
+a. Phenol
+b. Meta nitrophenol
+c. Para nitrophenol
+d. Ethanol
+Options:
+(a) d>a>b>c
+(b) a> b> c>d
+(c) b>c>d>a
+(d) c>d>b>a
+Answer: (a)
+Solution:
+Question: Best reducing agent among the given ions are :
+Options:
+(a) Ce**
+(b) Gd?*
+(c) Lu**
+(d) Nd**
+Answer:
+Solution:
+Question: IUPAC Name of the compound is
+4
+Options:
+(a) Hex -2-en-1-ol
+(b) Cyclohex - 2 - en - 1 - ol
+(c) 3 - Hydroxycyclohexane
+(d) Cyclohex - 1 - en - 3 - ol
+Answer: (b)
+Solution:
+JEE-Main-29-01-2024 EVENING SHIFT www.esaral.com 3
+\ _
+WS alfa | JEE | NEET | Class 8 - 10 Download eSaral App > EY
+OH
+6 2
+5 3
+4
+Cyclohex - 2-en-1-ol
+Question: Why does oxygen show anomalous behaviour in group 16 in the periodic table?
+Options:
+(a) Large size, high electronegativity
+(b) Small size, small electronegativity
+(c) Small size, high electronegativity, absence of vacant d - orbit
+(d) Large size high electronegativity presence of vacant
+Answer: (c)
+Question: How many of the following compounds have zero dipole moment.
+NH3 , H20 , HF, CO2 , SO2, BF3 , CH4
+Solution:
+NH3 => Dipole Moment #0
+BF3 > Dipole Moment =0
+SO2 => Dipole Moment #0
+CO2=> Dipole Moment =0
+CH4 => Dipole Moment = 0
+HF > Dipole Moment #0
+CO2, BF3 and CH4 Dipole Moment is zero
+Question: Statement 1(S1): F has highest EGE in its grp
+Statement 2(S2) : O has 2" most EGE in its grp.
+Options:
+(a) Both statement I and statement II are false
+(b) Statement I is true but statement II is false
+(c) Statement I is false but statement II is true
+(d) Both statement I and statement II are true
+Answer: (c)
+Solution:
+1° statement wrong 2™ statement right
+0) + CHCl, + NaoH ———® ? (Major products)
+Question:
+Question: S1 : Rutherford said mass is at the centre and charge is distributed.
+S2: e are clustered
+Question: Number of antibonding in 1s & 2p of diatomic a diatomic molecule ?
+JEE-Main-29-01-2024 EVENING SHIFT www.esaral.com 4
+N a
+wS alfa JEE | NEET | Class 8 - 10 Download eSaral App > EY
+
+Question: Find total number of m & o bond in 2 formyl hex - 4 - enoic acid
+
+Options:
+
+(a) Sigma bonds = 18
+
+Pi bonds = 3
+
+(b) Sigma bonds = 16
+
+Pi bonds = 2
+
+(c) Sigma bonds = 16
+
+Pi bonds = 3
+
+(d) Sigma bonds = 18
+
+Pi bonds = 2
+
+Answer: (a)
+
+Solution:
+
+2 - Formyl hen - 4 - enoic acid (CH3-CH=CH-CH2-CH(CHO)- COOH)
+
+o bonds - 18
+
+1 bonds - 3
+
+Question: Radio activity
+
+Half life was given 36 hours.
+
+Find amount left after 1 day log value was given.
+
+Solution:
+
+— 0.693 —1
+
+K = 33> hus
+
+0.693 _ 1
+
+36 x 34 = 2.303 log A;
+
+Question: IUPAC name K2 [MnO,] according to coordination compound
+
+Solution:
+
+CHBr
+CF Can show G.Z
+Br
+
+Question: Which of them is a strong RA
+
+Options:
+
+(a) Ce**
+
+(b) Ga**
+
+(c) Tb**
+
+(d) Ho?*
+
+Answer:
+
+Solution:
+
+Question: Number of antibonding in 1s & 2p of diatomic a diatomic molecule ?
+
+Question: Find molality of 0.8M H2SOx (density=1.06g/cm?) we have to give answer in
+
+10°
+
+Solution:
+JEE-Main-29-01-2024 EVENING SHIFT www.esaral.com 5
+WS alfa | JEE | NEET | Class 8 - 10 Download eSaral App > EY
+m= 1000 M _ 1000 x 0.8
+~ Mx Hy—1000d — 0.8 x 98.10° x 1.06
+Question: Which of the following element has highest 1“ ionization energy ?
+Options:
+(a) N
+(b) C
+(c) Si
+(d) Al
+Answer: (a)
+Question: Match the following :
+(A) Lyman (I) IR
+(B) Balmer (I) IR
+(C) Paschen (IIT) Visible
+(D) p-fund (IV) UV
+Solution:
+A-Uv
+B-Visible
+C-Ir
+D-Ir
+Question: If standard enthalpy of vaporization of CCl is 30.5 kJ/mol, find heat absorbed for
+vaporization of 294 gm of CCl4. [Nearest integer ] [in kJ/mol]
+Solution:
+1 mole > 30.5 kJ/mol
+154 gm — 30.5 kJ/mol AH yap
+294 gm moll.g—>? AHvyap = 58.2
+Question: 50 mL of 0.5 oxalic acid is completely neutralized by 25 mL of NaOH solution.
+Find out the amount of NaOH (in gm) present in 25 mL of given NaOH solution.
+Question: Match the following
+(A) Starch (1) Peptide linkage
+(B) Cellulose (II) a-D-Glycosidic linkage
+(C) Proteins (III) B - D - Glycosidic linkage
+(D) Nucleic acids (IV) nucleotide
+Solution:
+Starch - alpha d glucose
+Cellulose - beta d glucose
+Protein - peptide
+Nucleic acid - nucleotide
+JEE-Main-29-01-2024 EVENING SHIFT www.esaral.com 6
+

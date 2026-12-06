@@ -1,0 +1,197 @@
+wSa fa JEE | NEET | Class 8 - 10 Download eSaral APP Ss
+FINAL JEE—-MAIN EXAMINATION — JULY, 2021
+Held On Tuesday 20th July, 2021
+TIME: 9:00 AM to 12:00 NOON
+SECTION-A 5. AC voltage V(t) = 20 sinwt of frequency 50 Hz is
+1. 200 50 applied to a parallel plate capacitor. The separation
+140Vv= 6Q ~g0y between the plates is 2 mm and the area is 1 m’.
+The amplitude of the oscillating displacement
+current for the applied AC voltage is .
+The value of current in the 6Q resistance is : ‘e
+[Take go = 8.85 x 10° F/m]
+(1) 4A (2) 8A (3) 10A (4) 6A
+(1) 21.14 pA (2) 83.37 pA
+Official Ans. by NTA (3)
+(3) 27.79 pA (4) 55.58 pA
+2. The normal reaction 'N' for a vehicle of 800 kg .
+, Official Ans. by NTA (3)
+mass, negotiating a turn on a 30° banked road at
+maximum possible speed without skidding is 6. Region I and II are separated by a spherical surface
+x 10° kg m/s’. of radius 25 cm. An object is kept in region I at a
+(1) 10.2 (2) 72 (3) 12.4 (4) 6.96 distance of 40 cm from the surface. The distance of
+Official Ans. by NTA (1) the image from the surface is :
+3. A radioactive material decays by simultaneous I Il
+emissions of two particles with half lives of <—25em->"!
+1400 years and 700 years respectively. What will O C€ w= 1.257, =1.4
+be the time after the which one third of the material
+remains ? (Take In 3 = 1.1) (1) 55.44 cm (2) 9.52 cm
+(1) 1110 years (2) 700 years (3) 18.23 cm (4) 37.58 cm
+(3) 340 years (4) 740 years Official Ans. by NTA (4)
+Official Ans. by NTA (4) c A person whose mass is 100 kg travels from Earth
+4. A steel block of 10 kg rests on a horizontal floor as emiaseee spaceship. Neglect all other abjerts in
+shown. When three iron cylinders are placed on it sky and take acceleration due to gravity on the
+as shown, the block and cylinders go down with an surface of the Earth and Mars as 10 m/s’ and
+acceleration 0.2 m/s”. The normal reaction R' by 4 m/s’ respectively. Identify from the below
+the floor if mass of the iron cylinders are equal and figures, the curve that fits best for the weight of the
+of 20 kg each, is N. [Take g = 10 m/s’ and :
+passenger as a function of time.
+Us = 0.2]
+1000N4A
+|
+1 2 t e
+Weight
+a=0.2 m/s" @ time 7
+(1) 716 (2) 686 (3) 714 (4) 684 (1) (c) (2) (a) (3) (d) (4) (b)
+Official Ans. by NTA (2) Official Ans. by NTA (1)
+JEE Exam Solution www.esaral.com 1
+WS ara JEE | NEET | Class 8 - 10 Download eSaral APP B
+8. The amount of heat needed to raise the temperature | 13. A current of 5 A is passing through a non-linear
+of 4 moles of a rigid diatomic gas from O°C to magnesium wire of cross-section 0.04 m’. At every
+50°C when no work is done is _____.. (R is the point the direction of current density is at an angle
+universal gas constant) of 60° with the unit vector of area of cross-section.
+(H250R (2)70R G)ISR @)500R The magnitude of electric field at every point of
+Official Ans. by NTA (4) the conductor is :
+9. If A and B are two vectors satisfying the relation (Resistivity of magnesium p = 44 x 10° Qm)
+A. B=|AxB]). Then the value of |A—B| will be: (1) 11 x 102 V/m (2) 11 x 107 Vin
+(1) [x24 80 (3) 11 x 10° V/m (4) 11 x 10° V/m
+Official Ans. by NTA (3)
+(2) JA? +B?+V2AB
+14. Consider a mixture of gas molecule of types A, B
+(3) VA* +B’ +2AB and C having masses ma < mg < mc. The ratio of
+(4) (A? +B?-J2AB their root mean square speeds at normal
+Official Ans. by NTA (4) temperature and pressure is :
+10. A deuteron and an alpha particle having equal (1) v, =Vzg =Ve =0
+kinetic energy enter perpendicular into a magnetic 1 1 l
+field. Let rg and ry, be their respective radii of (2) % 7 wa yy.
+A B €
+circular path. The value of Ja is equal to: (3) Va = VB # Vc
+r
+M5 (2) V2 Va Va Ve
+Official Ans. by NTA (4)
+(3) 1 (4) 2
+Official Ans. by NTA (2) 15. A butterfly is flying with a velocity 4/2 m/s in
+11. A nucleus of mass M emits y-ray photon of North-East direction. Wind is slowly blowing at
+frequency 'v'. The loss of internal energy by the 1 m/s from North to South. The resultant
+nucleus is : displacement of the butterfly in 3 seconds is :
+[Take 'c' as the speed of electromagnetic wave] d)3m (2) 20 m
+(1) hv (2) 0 (3) 12V2m (4) 15m
+h F
+(3) hv|1-—PY. (4) hy) 1+—~~ Official Ans. by NTA (4)
+2Mc 2Mc* é _ . : :
+16. The value of tension in a long thin metal wire has
+Official Ans. by NTA (4
+ammeemiiel 4) been changed from T, to T2. The lengths of the
+12. A certain charge Q is divided into two parts q and . . .
+_. metal wire at two different values of tension T, and
+(Q—q). How should the charges Q and q be divided
+so that q and (Q-q) placed at a certain distance T2 are ¢, and £, respectively. The actual length of
+apart experience maximum electrostatic the metal wirecis :
+repulsion ?
+P ay Dante (2) Daa Tees
+a) Q=3 (2) Q=2q hh TT,
+b+
+(3) Q=4q (4) Q =3q (3) a 4) JT, T, 4,4,
+Official Ans. by NTA (2)
+Official Ans. by NTA (1)
+JEE Exam Solution www.esaral.com 2
+wSa fa | JEE | NEET | Class 8 - 10 Download eSaral APP ys
+17. For the circuit shown below, calculate the value of | 19. The entropy of any system is given by
+L: s=a°pin| HE +3]
+Rs=1000Q 7
+where o and f are the constants. p, J, k and R are
+L no. of moles, mechanical equivalent of heat,
+V; (00) LR | Boltzmann constant and gas constant respectively.
+V,=50V {20002 fn ake S= dQ |
+T
+(1) 25 mA 8 0 (2) 0.15 A Choose the incorrect option from the following :
+(1) a and J have the same dimensions.
+(3) 0.1 A (4) 0.05 A
+(2) S, B, k and uR have the same dimensions.
+Official Ans. by NTA (1) (3) S and @ have different dimensions.
+18. The arm PQ of a rectangular conductor is moving (4) o and k have the same dimensions.
+from x = 0 to x = 2b outwards and then inwards Official Ans. by NTA (4)
+from x = 2b to x = 0 as shown im the figure. A 20. The radiation corresponding to 3 — 2 transition of
+a hydrogen atom falls on a gold surface to generate
+uniform magnetic fteld ‘perpegiemaaee (ee plans photoelectrons. These electrons are passed through
+is acting from x = 0 to x = b. Identify the graph a magnetic field of 5 x 10° T. Assume that the
+showing the variation of different quantities with radius of the largest circular path followed by these
+distance « electrons is 7 mm, the work function of the metal
+; 1S):
+, (Mass of electron = 9.1 x 107°! kg)
+PB (1) 1.36 eV (2) 1.88 eV
+(3) 0.16 eV (4) 0.82 eV
+Q Official Ans. by NTA (4)
+I SECTION-B
+1. In a spring gun having spring constant 100 N/m a
+ma = a small ball 'B' of mass 100 g is put in its barrel (as
+; ; shown in figure) by compressing the spring
+H : A through 0.05 m. There should be a box placed at a
+distance 'd' on the ground so that the ball falls in it.
+ae ! 1. B If the ball leaves the gun horizontally at a height of
+' 2 m above the ground. The value of dis___—sim.
+(g = 10 m/s’)
+x=0 : Cc Gun
+b 2b b ball
+(1) A-Flux, B-Power dissipated, C-EMF
+(2) A-Power dissipated, B-Flux, C-EMF
+(3) A-Flux, B-EMF, C-Power dissipated 2m
+(4) A-EMF, B-Power dissipated, C-Flux —
+Official Ans. by NTA (3) Official Ans. by NTA (1)
+JEE Exam Solution www.esaral.com 3
+wSa ra JEE | NEET | Class 8 - 10 Download eSaral APP B
+2. In an LCR series circuit, an inductor 30 mH anda |} 6. A circular disc reaches from top to bottom of an
+resistor 1 (2 are connected to an AC source of inclined plane of length 'L'. When it slips down the
+angular frequency 300 rad/s. The value of plane, it takes time 't;'. When it rolls down the
+capacitance for which, the current leads the voltage . . t,. |3
+i plane, it takes time t). The value of is ,/— . The
+by 45° is — x 10° F. Then the value of x is . ’
+x value of x will be :
+Official Ans. by NTA (3
+me gL) Official Ans. by NTA (2)
+3. The amplitude of wave disturbance propagating in
+I 7. A rod of mass M and length L is lying on a
+the positiv®Adirection is given by y= (1+) at horizontal frictionless surface. A particle of mass
+i ‘m' travelling along the surface hits at one end of
+time t = 0 and y “Tae at t = 1s, where x the rod with a velocity 'u' in a direction
++(x —
+perpendicular to the rod. The collision is
+and y Ge. 1h mates, The OF wave does tal completely clastic. After collision, particle comes
+change during the propagation. The velocity of the
+2 m). 1
+wave will be m/s. to rest. The ratio of masses (=) is —. The value
+x
+Official Ans. by NTA (2) of 'x' will be
+4. A body having specific charge 8 C/g is resting on
+_ ~ Official Ans. by NTA (4)
+a frictionless plane at a distance 10 cm from the
+wall (as shown in the figure). It starts moving } 8. An object viewed from a near point distance of
+towards the wall when a uniform electric field of 25 cm, using a microscopic lens with
+100 V/m is applied horizontally towards the wall. magnification '6', gives an unresolved image. A
+If the collision of the body with the wall is resolved image is observed at infinite distance with
+perfectly elastic, then the time period of the motion a total magnification double the earlier using an
+will be Ss. eyepiece along with the given lens and a tube of
+TT length 0.6 m, if the focal length of the eyepiece is
+equal to cm.
+| i Official Ans. by NTA (25)
+100 Vim = |__|
+9, The frequency of a car horn encountered a change
+from 400 Hz to 500 Hz. When the car approaches a
+Official Ans. by NTA (1) vertical wall. If the speed of sound is 330 m/s.
+5. In the reported figure, heat energy absorbed by a Then the speed of car is _____km/h.
+system in going through a cyclic process is Official Ans. by NTA (132)
+wd.
+P(ePa) 10. A carrier wave Vc(t) = 160 sin (2x x 10°t) volts is
+a
+made to vary between Vnax = 200 V_ and
+40 h------ Vnin = $4120 V_ by a- message - signal
+C ) Vin(t) = Am sin(2m x 10°t) volts. The peak voltage
+l
+AE tet eae Am of the modulating signal is i
+! I
+Official Ans. by NTA (40)
+I
+lit
+20 40 us
+Official Ans. by NTA (100)
+JEE Exam Solution www.esaral.com 4
+

@@ -1,0 +1,352 @@
+’Saral
+&, .
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP_ B
+FINAL JEE-MAIN EXAMINATION - SEPTEMBER, 2020
+Held On Firday, 4 September 2020
+TIME : 9: 00 AM to 12 : 00 PM
+3. Let a and B be the roots of x? — 3x + p = 0 and
+cosO isin® 1
+1 a A=l.. §=— arid. y and 6 be the roots of x? - 6x + q = 0. If a,
+isin cos@ |’ 24 : 5 5
+B, y, 6 form a geometric progression. Then ratio
+' (2q + p) : 2q—-p) is:
+a . .
+A° -|' iI where joel then which one (1) 3:1 (2) 33: 31
+(3) 9:7 (4)5:3
+of the following is not true? Official Ans. by NTA (3)
+G)0<a2+b?<1 (2)a2-a@=0 Sol. 3x4 p= 0,
+: . 1 » : a, B, y, 6 in G.P.
+G) a’ —be= 5 (4) a—o= I a+or=3 ....(1)
+4 Y
+Official Ans. by NTA (3) x*- 6x + q= o< 5
+ar +or=6~ ...(2)
+sot abe cos28 isin20 (2) + (1)
+= isin20 cos20 r=2
+2qtp 2rretr 2rt+1 9
+Siustlaly, Ao cos50 isin50 _ a b So, 2q—p ae op 1 7
+isin5@ cos50 c d a
+xy
+(1) a?+ b2 = cos256 — sin?50 = cosl00 = cos75° he Lei a2 . bb 1 (a> b) be a given ellipse,
+(2) a2— d2 = cos250 — cos250 = 0 length of whose latus rectum is 10. If its
+; eccentricity is the maximum value of the
+(3) a?— b2 = cos250 + sin250 = 1 5
+(4) a2—c2 = cos250 + sin250 = 1 function, o(t) = D +t-t2, then a? + b? is equal
+2. Let [t] denote the greatest integer < t. Then the ms
+equation in x, [x]? + 2[x + 2] -7 =0 has: (1) 126 (2) 135
+(1) no integral solution (3) 145 (4) 116
+fficial Ans. TA (1
+(2) exactly four integral solutions onIEAG Seale Lip @
+: x 2b*
+(3) exactly two solutions Sol. —+->=1 (a>b); —=10 > b? =Sa...(i)
+a ob a
+(4) infinitely many solutions
+5 2 ¥ 1y
+Official Ans. by NTA (4 Hj=—+t-t =—-| t-—
+ici y (4) Now, $(t) 2 7 *)
+Sol. [x]? + 2[x + 2] -7=0
+8 2 b 4
+=> [x]? + 2[x] +4-7=0 mee == te o CP Hl-—=— .. ii
+Oma “793-8 = eo
+> [x] = 1, -3 . .
+> a2=81 (from (i) & (ii))
+oS [le 2) Pe So, a2 + b? = 81 + 45 = 126
+. 1
+JEE Exam Solution www.esaral.com
+’Saral
+&,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss
+5. A triangle ABC lying in the first quadrant has 1 1
+: = |2+14+—/-|24+—]| =]
+two vertices as A(1, 2) and B(3, 1). If 2 9)
+ZBAC = 90°, and ar(AABC) = 5/5. sq. units, 5 y = f(x)
+then the abscissa of the vertex C is: 1 wooo eeeee
+(1) 245 (2) 14.5 o lo» 37
+3 4 _
+(3) 1425 (4) 25-1 ; y= g(x)
+Official Ans. by NTA (3) i
+C(h,K) Oo} 1 2 3 4
+(1,2) f y 7s Given the following two statements :
+Sol a (S)): (qvp)> (p< ~q) is a tautology.
+‘ *C(3,1)
+(S3): ~qA(~p<q) is a fallacy.
+Then :
+Gad ceiae sK=2h |.) (1) only (S,) is correct.
+Asl aol (2) both (S,) and (S,) are correct.
+NB Ih -1/=10 (3) both (S,) and (S,) are not correct.
+¥ SER) = Svs (4) only (S,) is correct.
+1
+= 5 (v5) ve —0 +(K-2" =5V5 (2) Official Ans. by NTA (3)
+Sol. Let TV(r) denotes truth value of a statement r.
+=> h= W5+1 (h> 0) Now, if TV(p) = TV(q) = T
+6. —_ Let f(x) = Ix — 2I and g(x) = f(f(x)), x € [0, 4]. > TV(S,) =F
+3 Also, if TV(p) = T & TV(q) =F
+Then [(g00 - £0) ax is equal to : => TV(S,) =T
+0
+8. Let P(3, 3) be a point on the hyperbola,
+3 2
+() > (2) 0 a i ;
+2 2 be = |. If the normal to it at P intesects
+a
+(3) I (4) 1 the x-axis at (9, 0) and e is its eccentricity, then
+2 the ordered pair (a2, e2) is equal to :
+Official Ans. by NTA (4)
+9 9
+3 3 3 (1) | >> 3 (2) | > 2
+Sol. [s(x £0) = [lix-21-2]dx - fix -21dx
+0 0 0
+3
+w[ $x2xae14 Fatxt)-( Sean Stat) (3) (3. 2| (4) ©, 3)
+2. 2 ps D
+Official Ans. by NTA (1)
+. 2
+JEE Exam Solution www.esaral.com
+’Saral
+&,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP_ B
+xy? 10. A survey shows that 63% of the people in a city
+Sol. Since, (3, 3) lies on — ee =1 read newspaper A whereas 76% read newspaper
+a
+B. If x% of the people read both the
+ao =] (1) newspapers, then a possible value of x can be:
+Due a
+a b
+(1) 65 (2) 37
+2
+a
+Now, normal at (3, 3) is y-3 = “pe & — 3), (3) 29 (4) 55
+Official Ans. by NTA (4)
+which passes through (9, 0) > b2 = 2a? ....(2)
+: Sol. n(B) < n(A U B) < n(U)
+b
+Bo, Pal+— yg #3 => 76 < 76+ 63 —x < 100
+=> -63 < -x < -39
+9
+Also, a? = 5 (from (i) & (ii)) >632>x2> 39
+a TM. Det wee gee pip ad es 0,
+Thus, (a2, e2) = yA . GU Seg By ae > O. If the curve
+represented by Re(u) + Im(u) = 1 intersects the
+9. Let f(x) = —e (x >0). Then f(3) — f(1) y-axis at the points P and Q where PQ = 5, then
+(l+x)? the value of k is :
+is equal to : (1) 3/2 (2) 4
+(1) m1 iB (2) m1 3 < mu
+6 2 4 6 2 4 Official Ans. by NTA (3)
+2z+1
+(3) mt vB (4) mit NB Sol. u= 7k
+12 2 4 12 2 4 z—Ki
+Official Ans. by NTA (4) 9x2 +Qy+Dy -k) (x(2y +1) —2x(y -k))
+= 2 2 =” 2 7
+xdx YP t2tat x +(y-k) x? +(y-k)
+Sol. f(x) = |S = ress (put Vx =t)
+7 (1+x) j (+t?) Since Re(u) + Im(u) = 1
+‘ 3 => 2x2 + (2y+1)(y—-k)+x(2y+1)-2x(y-k)
+-14)¥3 :
+= (ty) +(tan™ t)}” [Appling by parts] = x2 + (y —ky
+P(0,y,) Yit+Y.=-1
+—_ v3 1 pon, Jaysy-r-ieso| _ 2
+= 4 2 3°44 Q(0,y>) ¥iY2 =-k-k
+“ PQ=5
+_1 N30 0
+“2 4 «12 > ly,-y,l=5 >k+k-6=0
+>k=-3,2
+So, k =2 (k>0)
+; 3
+JEE Exam Solution www.esaral.com
+wSaral
+~,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss
+12. Let x) be the point of local maxima of | 14. The mean and variance of 8 observations are
+f(x)=a.(bxe), | where a =xi-2j+3k j 10 and 13.5, respectively. If 6 of these
+b =-2i+xj-k and ¢ =7Ti-2j+xk. Then the observations are 5, 7, 10, 12, 14, 15, then the
+value of 4-b+b-G+6-4 atx = Xp is: absolute difference of the remaining two
+(1) -30 (2) 14 observations is :
+(3) -4 (4) -22 (1) 7 (2) 3
+Official Ans. by NTA (4) (3) 5 (4) 9
+Official Ans. by NTA (1)
+. x 2 3 Sol. x=10
+Sol. f(x)=4.(6x2)=|-2 x -I]=x3 27x + 26
+— 63+a+b
+7 2 x = kad => atbe=17_...(1)
+f'(x) = 3x2-27=0 > x=33 Since, variance is independent of origin.
+and f"(-3) < 0 So, we subtract 10 from each observation.
+= local maxima at x = xX, = -3 2 2
+. nna So, o2 = 13.5 = 79+(a-10) +(b-10) _(49_19)
+Thus, 4=-31-2j+3k. .
+= n om - => a? + b? —- 20(a + b) = -171
+b=-2i-3j-k, > a+ b2 = 169 (2)
+and é=7i-2}-3k From (i) & (i); a=12 &b=5
+> a.b+b.6+C.a=9-5—26=—22 15. The integral [2 ) dx is equal to:
+13. Two vertical poles AB = 15 mand CD= 10m a Oe
+are standing apart on a horizontal ground with (where C is a constant of integration)
+points A and C on the ground. If P is the point (1) secx + a 4C
+of intersection of BC and AD, then the height XSI X + COSX
+of P (in m) above the line AC is : x tanx
+(2) secx -—_———— +C
+(1) 20/3 (2) 5 xsinx + cosx
+(3) 10/3 (4) 6 (3) tanax+——~“"* _4¢
+Xsinx + cosx
+Official Ans. by NTA (4)
+Sol. B (4) tanx-——** _1¢
+x sin xX +Ccosx
+D Official Ans. by NTA (4)
+15 P 2
+x x xcos x dx
+Kh sat (face 2 en
+hi XSin X + COS X cosx ) (xsinx +cosx)
+VA) AN
+A. X x, C x ( 1
+i ~ cosx\ xsinx+cosx
+10 h hx
+tan0 =—=— > x, =— ;
+2 & 10 j= 1
+15 oh hx cos” x x sin X +cosx
+tang =—=—> x, =—
+xX 15 xSeECX 2
+hx | hx ~ Beige Jsee =
+N > = = —> + ==
+Ow, X; +X, =X i510
+x sec X
+1 Ad h=6 ~ ae
+7 10 1
+. 4
+JEE Exam Solution www.esaral.com
+’Saral
+&,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss
+16. If dy
+Also, —-=x° cosx+2xsinx +1
+1+(1-22.1)4+(1-42.3)+(1-62.5)+.....+(1-202.19) dx
+= a — 2208, then an ordered pair (a, B) is equal v
+to: => Ge Sins Ax cOsK + 2sin x
+x
+(1) (10, 97) (2) (11, 103)
+a 1
+(3) (10, 103) (4) (11, 97) > <y =—-—+2
+dx“ |x 4
+Official Ans. by NTA (2) x 2
+Sol. 1+(1 — 22.1) + (1 — 42.3) +...... + (1 — 202.19)
+=a — 2208 d*y T
+Thus, Yo ts =F
+= 11 — (22.1 + 42.3 + we. + 202.19) mn (8) dx’(*) 2
+yr? 11-4 10" 35x11 Zo
+= 22 _ = = eo
+toe ay Gr-}) 2 * 18. The value of 5° C, is equal to :
+r=0
+= 11 — 220(103)
+(1) slo +~ VC (2) alo — 206
+=>a-=11, B = 103 7 7 7 ’
+17. Let y = y(x) be the solution of the differential 50x _ 30 50x __ 30
+equation, xy' — y = x2(x cos x + sin x), x > 0. e) ie (4) Ce" Ge
+Official Ans. by NTA (2
+If y(x) = 7, then '(2)(3) is equal to : oN @)
+20
+Sok dy Co = Cg + PCG + Bg Hone + OC
+™ m r=0
+(1) ats (2) Lan
+. . = OC, + PC, +... + IC, +(*C, + “en ="€,
+a a 7
+1¢—+- Sfp
+(3) +5 + 4 (4) ry + a = Igy @c. tet (My + "c,)- 300,
+Official Ans. by NTA (1) - ale: 4 om _ De
+Sol. xP y =x°(xcosx +sinx), x>0 = MO =
+x
+ay 2 _ steer: nx) => Y . py=Q ; : : .
+dx x dx 19. Let f be a twice differentiable function on
+(1, 6). If £(2) = 8, f(2) = 5, f(x) = 1 and
+so, LF. = oe ee (x > 0) f"(x) 2 4, for all x € (1, 6), then :
+Ixl x
+(1) (5) < 10 (2) (5) + £5) < 20
+Thus, y_ [+(x(xcosx + sin x))dx (3) £(5) + £5) = 28 (4) f(5) + £5) < 26
+x * Official Ans. by NTA (3)
+y ; Sol. f(2) = 8, f(2) =5, f(x)21, f"(x) = 4, Vxe(1,6)
+=> —=xsinx+C
+x £'(5)—f'(2)
+f"(x) = — 24 = f(5) 217...)
+symen > C=l 5-2
+f(5)-f(2
+, ToT f(x) = fO)-1@) 5 => £(5)>11 od)
+so, y = x*sinx + x > (Yue “Gta 5-2
+f'(5)+f(5) > 28
+; 5
+JEE Exam Solution www.esaral.com
+’Saral
+~,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP Ss
+20. If (a+ V2 beosx)(a—V2 beosy)=a*—b’ 1
+22. The probability of a man hitting a target is —~.
+dx nm on). 10
+Where 2 > b> 0, tien dy a 474) > The least number of shots required, so that the
+a—b a+b probability of his hitting the target at least once
+1) —— 2) ——=
+() a+b 2) a—b 1
+2a+b a—2b is greater than a ,iS
+—— 4) —_
+3) 2a—b 4) a+2b
+Official Ans. by NTA (2) Official Ans. by NTA (3)
+Sol (a +2beosx)(a -\2beosy) aa? — 5? Sol. We have, 1 — (probability of all shots result in
+1
+=> a*-2abcosy + V2 abcosx failure) > 4
+—2b* cosx cosy =a* —b?
+Differentiating both sides : 9\" 1
+>1- 10 > a
+_ d
+O- ab -sin y) + V2 ab(-sin Xx)
+Xx
+d > : > : )= =3
+= n
+-2r'|coss{-siny + oxy(-sin) -0 4 \10 _
+x
+aa 23. Suppose a differentiable function f(x) satisfies
+At (4.4) : the identity f(x + y) = f(x) + f(y) + xy? + x2y,
+ab 2 — ab — 2b2 1a =0 for all real x and y. If Lin 1, then f'(3)
+dx 2dx 2 x>0 xX
+dx = ab+b?)—s a+b ooh isequalto_ is
+=> =~ 7 = 3 a, b >
+d _ 2 _ 2 )
+p Base o Official Ans. by NTA (10)
+21. If the system of equations
+x -2y+3z=9 f(x)
+x+y+z=b Sol. Since, lim —~— exist > f(0) = 0
+x x
+x —7y + az = 24,
+has infinitely many solutions, then a — b is equal x G4 f(x + h) _ F(x)
+"ds ow, f"(x)=tim LO)
+Official Ans. by NTA (5)
+h)+xh?+x°h
+1 -2 8 = fim AY sh (take y = h)
+So. D=|2 1 1/=O0>a=8
+1-7 a
+h 2
+= tim £4) , lim (xh) + x?
+9 2 3 hoo h>0
+also, D,=|b 1 1)=O0O>b=3 > f(x) =14+04+x
+24 -7 8 = f'(3) = 10
+hence, a-b=8-3=5
+; 6
+JEE Exam Solution www.esaral.com
+’Saral
+&,
+eC a fa JEE | NEET | Clas 8 - 10 Download eSaral APP_ B
+a 25. If the equation of a plane P, passing through the
+24. Let (2x2 + 3x + 4) = > a.x' . Then ha is intesection of the planes, x + 4y -z +7 =0 and
+ro 13 3x + y + 5z = 8 is ax + by + 6z = 15 for some
+equalto_ tt a, b < R, then the distance of the point (3, 2,
+Official Ans. by NTA (8) ~1) from the plane P is _________.
+50 Official Ans. by NTA (3)
+Sol. Given (2x2 + 3x + 4)l0= )) a,x" w. (1)
+"0 7 4 -1
+9 Sol. D,=|8 1 5|/=0>b=-3
+replace x by . in above identity :- 15 b 6
+29 (9x? 43x44) _ Sra 14-1
+x”? = x D=|8 1 5/=0>21a-8b-66=0 .... (1)
+a b 6
+10 2 r < r .,(20-r)
+=> 28 Ya, X= Da, 2x (from (i) P: 2x - 3y + 62 = 15
+i ici 7 21
+ii comparing coefficient of x7 from both ao neernen distanog == =3
+(take r= 7 in LHS. & r= 13 in R.HS.)
+a
+20a, =a; 28> —1=2? =8
+Ais
+. 7
+JEE Exam Solution www.esaral.com
+

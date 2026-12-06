@@ -1,0 +1,280 @@
+wS alfa JEE | NEET | Class 8 - 10 Download eSaral App > EY
+JEE-Main-31-01-2024 (Memory Based)
+[MORNING SHIFT]
+Chemistry
+
+Question: Which of the following is amphoteric?
+Options:
+(a) GeO & GeO2
+(b) SnO2 & PbO2
+(c) SiOz & GeOr
+(d) CO & SiO
+Answer: (b)
+Solution: The dioxides —COz, SiOz and GeOz are acidic, whereas SnOz and PbO: are
+amphoteric in nature. Among monoxides, CO is neutral, GeO is distinctly acidic whereas
+SnO and PbO are amphoteric.
+
+c
+
+82
+
+Pb
+Question: Match the following.
+Options:
+(a) A - ili, B - 11; C - 1; D- iv
+(b) A - ii, B - iti; C - i; D - iv
+(c) A -i, B - ii; C - 1; D- iv
+(d) A - ii, B - iii; C- iv; D-i
+Answer: (b)
+Solution:
+
+JEE (Main)-2024 : Shift-1 (31-01-2024) www.esaral.com Jl
+NU
+“eC S ara | JEE | NEET | Class 8 - 10 Download eSaral App DB
+On prolonged heating with HI, it forms n-hexane, suggesting that all
+the six carbon atoms are linked in a straight chain.
+CHO
+(cHOH), —4, CH,-CH,-CH,-CH,-CH,-CH,
+1
+CH,OH (n-Hexane)
+Glucose gets oxidised to six carbon carboxylic acid (gluconic acid)
+on reaction with a mild oxidising agent like bromine water. This
+indicates that the carbonyl group is present as an aldehydic group.
+CHO COOH
+I
+(CHOH), Buwater, (CHOH),
+| |
+CH,OH CH,OH
+Gluconic acid
+CHO CH,OH
+On oxidation with nitric acid, glucose as well as gluconic acid both .
+yield a dicarboxylic acid, saccharic acid. This indicates the presence H _ —on H _] ——OoOH
+of a primary alcoholic (-OH) group in glucose. | |
+yo CooH CooH ro ++ | —
+(CHOH), Oxidation (cHOH, Peaticn (CHON), H—C—on CH;0H H—cC—oH
+| I
+CH,OH COOH CH,OH | ——OH w—d ——OH
+Saccharic Gluconic | |
+acid acid CH,0H CH,0H
+D-Glucose Sorbitol
+Question: Find out the final product C.
+alc HBr alc
+CH, - CH, - CH, - Bk) ———> A ——+ B——> C
+KoH KoH
+Options:
+(a) Propan - 1 - ol
+(b) Propan - 2 - ol
+(c) Propene
+(d) Propane
+Answer: (c)
+Solution:
+A => CH, CH = CH,
+B => CH, - CH- CH,
+|
+Br
+C > CH, - CH = CH,
+Question: Which Compound is white in colour in aqueous medium?
+Options:
+(a) ZnSO4
+(b) CuSO.
+(c) FeSO4
+(d) FeCl
+Answer: (a)
+Solution: Zn salts are colourless due to completely filled d orbital.
+Question: On which factor electrical conductivity of electrolytic cell does not depend
+Options:
+(a) Concentration of electrolyte
+JEE (Main)-2024 : Shift-1 (31-01-2024) www.esaral.com 2
+wS alfa JEE | NEET | Class 8 - 10 Download eSaral App > EY
+(b) Amount of electrolyte added
+(c) Temperature
+(d) Nature of electrode
+Answer: (d)
+Solution: It depends on the nature of the electrolyte and concentration of the electrolyte.
+Question: Decreasing order of electron gain enthalpy of the following elements (magnitude
+only)
+Sulphur - A, Bromine - B, Fluorine - C, Argon - D
+Options:
+(a)A>B>C>D
+(b)D>C>B>A
+(c) C>B>A>D
+(d) A>B>D>C
+Answer: (c)
+Question: If one faraday of electricity is used in the discharging of Cu’ , then find the mass
+(in g) of Cu deposited
+Options:
+(a) 31.75 g
+(b) 45.9 g
+(c) 65.3 g
+(d) 27.5 g
+Answer: (a)
+Solution:
+Cu? + 2e° — Cu
+Two moles of electrons are required to deposit one mole Cu. Therefore, the weight of copper
+that will get deposited on passing 2 faradays of electricity is 63.5g.
+1F = 63.5/2 g
+31.75¢
+Question: Statement I: Dichromates are generally made from cromates
+Statement II: Manganate ions are diamagnetic
+Options:
+(a) Both statement I and statement II are false
+(b) Statement I is true but statement II is false
+(c) Statement I is false but statement II is true
+(d) Both statement I and statement II are true
+Answer: (b)
+Solution: Potassium dichromate is a very important chemical used in leather industry and as
+an oxidant for preparation of many azo compounds. Dichromates are generally prepared from
+chromate, which in turn are obtained by the fusion of chromite ore (FeCr2O4) with sodium or
+potassium carbonate in free access of air. The reaction with sodium carbonate occurs as
+follows:
+4 FeCr2O4 + 8 Na2zCO3 + 7 O2 — 8 NazCrO4 + 2 Fe2O3 + 8 CO2
+The yellow solution of sodium chromate is filtered and acidified with sulphuric acid to give a
+solution from which orange sodium dichromate, NazCr2O7. 2H20 can be crystallised.
+2Na2CrO4 + 2 H* > Na2Cr2O7 + 2 Na* + H20
+JEE (Main)-2024 : Shift-1 (31-01-2024) www.esaral.com 3
+WS alfa JEE | NEET | Class 8 - 10 Download eSaral App > EY
+Question: Which have highest electron gain enthalpy?
+Options:
+(a) F
+(b) Cl
+(c) Br
+(d) 1
+Answer: (b)
+Solution: Electron-electron repulsion is very high in fluorine which resists the addition of an
+electron. Thus, electron gain enthalpy follows the order: Cl > F > Br > I.
+Question: Which of the following give positive deviation from Raoult’s Law ?
+Options:
+(a) Ethanol + acetone
+(b) Benzene + toluene
+(c) Acetone + chloroform
+(d) Chloroethane + bromoethane
+Answer: (b)
+Question: Assertion: Noble gas have very high boiling point.
+Reason: Noble gas have weak dispersion forces
+Options:
+(a) Both A and R are true and R is the correct explanation of A.
+(b) Both A and R are true but R is not the correct explanation of A.
+(c) A is true but R is false.
+(d) A is false but R is true.
+Answer: (d)
+Solution: Noble gases have weak Vander waals forces present in them both in the liquid and
+solid state. and have very low melting and boiling point due to this reason.
+Question: Statement-I: Pka value of Phenol and ethanol is 10.0 and 15.9 respectively.
+Statement-IT: Ethanol is more Acidic than phenol.
+Options:
+(a) Both statement I and statement II are false
+(b) Statement I is true but statement II is false
+(c) Statement I is false but statement II is true
+(d) Both statement I and statement II are true
+Answer: (b)
+Solution: Greater the pKa value. Weaker is the acid Hence, phenol is more acidic than
+ethanol.
+Question: Which of the following does not give colour with conc. H2SO4 ?
+Options:
+(a) NaBr
+(b) CaF2
+(c) NaNO3
+(d) [
+Answer: (a)
+Question:
+JEE (Main)-2024 : Shift-1 (31-01-2024) www.esaral.com 4
+\ ;
+WS alfa | JEE | NEET | Class 8 - 10 Download eSaral App DB
+CHO
+ey PhMgx
+ns
+NH,Cl
+OH
+Solution:
+H H
+“Ne=o ‘c=o
+RMgX
++ R-H
+OH O MgX
+| NH,Cl
+H
+Sc=o
+: OH
+Question: Which of the following have six electron in carbon?
+Options:
+(a) Carbocation
+(b) Carbanion
+(c) Carbon free radical
+(d) None of the above
+Answer: (a)
+Solution:
+WU
+JA —H
+n ()
+Question: Adsorption method is used in.
+Options:
+(a) Chromatography
+(b) Extracational method
+(c) Distillation method
+(d) Sublimation
+Answer: (a)
+Question: Correct IUPAC name of
+HOM SN NC
+I
+Options:
+JEE (Main)-2024 : Shift-1 (31-01-2024) www.esaral.com 5
+N =
+wS alfa | JEE | NEET | Class 8 - 10 Download eSaral App > EY
+(a) 7 - Hydroxyheptan - 2 - one
+(b) 6 - Hydroxyheptan - 2 - one
+(c) 2 - Oxoheptan - 7 - ol
+(d) 1 - Hydrogen - 6 - oxoheptane
+Answer: (a)
+Solution:
+7 5 3 2 «41
+4 ey
+Question: White colour compound is
+Options:
+(a) Ammonium molybdate
+(b) Ammonium sulphide
+(c) Lead sulphate
+(d) Lead iodide
+Answer: (c)
+Question: Statement I: Alcohols can act as nucleophile as well as electrophile
+Statement II: Alcohols react with metals to form alkoxide and liberate Ho.
+Options:
+(a) Both statement I and statement II are false
+(b) Statement I is true but statement II is false
+(c) Statement I is false but statement II is true
+(d) Both statement I and statement II are true
+Answer: (c)
+Solution:
+Statement 2 true
+Statement | alcohol act as nucleophile and protonated alcohol act as electrophile
+Question: How many of the following compounds have sp* hybridized central atom?
+H20, NH3, SiO2, SO2, CO and BF3
+Answer: 3
+Solution:
+sp°
+hybrid
+orbitals
+Question: Moles of CH, required for formation of 22 g of CO2 is m X 107
+The value of mis:
+Answer: 50
+Solution:
+JEE (Main)-2024 : Shift-1 (31-01-2024) www.esaral.com 6
+\ 5
+wS alfa JEE | NEET | Class 8 - 10 Download eSaral App DB
+CH, + 20,—> Co, + 2H,O
+22g 22 1
+Number of moles of Co, = 7q ~ 5 0.5 mol
+Number of moles of CH, = Number of moles Co,
+= 0.3 moles
+Question: The total number of different alkanes formed when the following mixture is
+subjected to electrolysis :
+CH3COONa (aq) and C2HsCOONa (aq) is
+(do not consider disproportionation reaction)
+Answer: 3
+Solution: Ethane, Butane & propane
+Question: Which of the following are generally used in batteries?
+Zn, Cd, Hg, Mn, Fe
+Answer: 4
+Question: Number of Geometrical Isomers of [Pt(en)2 Cl2]
+Answer: 2
+JEE (Main)-2024 : Shift-1 (31-01-2024) www.esaral.com 7
+

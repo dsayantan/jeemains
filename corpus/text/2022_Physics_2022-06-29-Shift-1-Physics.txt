@@ -1,0 +1,404 @@
+NW
+~e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP B
+FINAL JEE—-MAIN EXAMINATION — JUNE, 2022
+Held On Wednesday 29th June, 2022
+TIME: 9:00 AM to 12:00 PM
+SECTION-A 3. The activity of a radioactive material is 2.56 x 10°
+1. Two balls A and B are placed at the top of 180 m Ci. If the half life of the material is 5 days, after
+tall tower. Ball A is released from the top at t = 0 how many days the activity will become 2 x 10° Ci?
+s. Ball B is thrown vertically down with an initial (A) 30 days (B) 35 days
+velocity 'u' at t = 2 s. After a certain time, both (C) 40 days (D) 25 days
+balls meet 100 m above the ground. Find the value Official Ans. by NTA (B)
+of 'u' in ms’. [use g= 10 ms’] : Ans. (B)
+(A) 10 (B) 15 A N
+(C) 20 (D) 30 a
+Official Ans. by NTA (D) ye
+Ans. (D) _2x10%__N.
+-3
+Sol. Let they meet at time t. 2.56 x 10 Ny
+__ Pm. [2x80 Nt iylNo
+g 10 N, 128 128
+= 4 sec After 7 half life activity comes down to given
+Time taken by ball B to meet A = 2 sec value T=7 x5
+; 1 4 = 35 days
+using S = ut + —at ; , '
+2 4. A spherical shell of 1 kg mass and radius R is
+80 = a 2G I (-10)(2) rolling with angular speed @ on horizontal plane
+2 (as shown in figure). The magnitude of angular
+u = 30 momentum of the shell about the origin O is
+2 A body of mass M at rest explodes into three a>
+pieces, in the ratio of masses 1 : 1 : 2. Two smaller rhe . The value of a will be :
+pieces fly off perpendicular to each other with y
+velocities of 30 ms‘ and 40 ms" respectively. The
+velocity of the third piece will be :
+(A) 15 ms" (B) 25 ms" i
+(C) 35 ms’ (D) 50 ms" ( ‘+ \e
+Official Ans. by NTA (B) \ — R/
+etme K
+Ans. (B) Oo
+MMM (A) 2 (B) 3
+Sol. M f pi by —,—,.—
+ass of pieces by re (C)5 (D) 4
+conserving momentum Official Ans. by NTA (C)
+P, +P, +P, =0 Ans. (C)
+= ss Sol. L, = angular momentum of shell about O.
+P, =-(P, +P,) a
+en As shell is rolling
+As P, & P, are perpendicular so V, = aR
+so P, =P? +P, L,=mV,, R+ Io
+p, =(50) =1x oR XR + SR’
+, 4
+M 3 yd
+as =—R°o
+& P, 5 Vv 3
+so v= 25 soa=5
+JEE Exam Solution www.esaral.com 1
+wS alfa | JEE | NEET | Class 8 - 10 Download eSaral APP B
+5. A cylinder of fixed capacity of 44.8 litres contains | 7. Given below are two statements : one is labelled as
+helium gas at standard temperature and pressure. Assertion A and the other is labelled as Reason R.
+The amount of heat needed to raise the temperature Assertion & i Ihe Photieledne aiiset does not
+take place, if the energy of the incident radiation is
+of gas in the cylinder by 20.0°C will be : less than the work function of a metal.
+(Given gas constant R = 8.3 JK'-moI') Reason R : Kinetic energy of the photoelectrons is
+(A) 249 J (B) 415J zero, if the energy of the incident radiation is equal
+(C) 498 J (D) 830 J to the work function of a metal.
+In the light of the above statements, choose the
+Official Ans. by NTA (C) most appropriate answer from the options given
+Ans. (C) below.
+44.8 (A) Both A and R are correct and R is the correct
+Sol. No of moles = A =2 explanation of A
+(B) Both A and R are correct but R is not the
+Gas is mono atomic so C,, =sR correct explanation of A
+(C) A is correct but R is not correct
+AQ = nC AT (D) A is not correct but R is correct
+-9 xR (20) Official Ans. by NTA (B)
+2 Ans. (B)
+=60R Sol. To free the electron from metal surface minimum
+= 60x83 energy required, is equal to the work function of
+that metal.
+= 498 J So Assertion A, is correct.
+6. A wire of length L is hanging from a fixed support. hv=w,+K.E..
+The length changes to L, and L, when masses Ikg if RY = ya
+and 2 kg are suspended respectively from its free a RE 8
+Hence reason R, is correct, But R is not the correct
+end. Then the value of L is equal to: explanation of A.
+(A) diala (B) L, +L, 8. A particle of mass 500 gm is moving in a straight
+2 line with velocity v = b x”. The work done by the
+(C) 2L,-L, (D) 3L, - 2L, net force during its displacement from x = 0 to
+Official Ans. by NTA (C) x =4 mis: (Take b = 0.25 m”’ s’).
+(A)2 J (B)4J
+Ans. (C) (C)8J (D) 16J
+Sol. By Hooke's Law Official Ans. by NTA (D)
+so Fa AL Ans. (D)
+Sol. By work energy theorem
+F_ AL,
+FE = AL work done by net force = AK.E.
+: aig oa age!
+10 (L,-L) _—" 2
+aia) w=+x0.5%(0.25)? x (4)°
+L=2L,-L, ‘
+(D)
+JEE Exam Solution www.esaral.com 2
+NW =
+~e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP B
+9. A charged particle moves along circular path in | Sol. atm, X,=X,
+a uniform magnetic field in a cyclotron. The = LL oL
+Cc!
+kinetic energy of the charged particle increases to °:
+. oo. . . So if @ < @, then x, will increase and X, will
+4 times its initial value. What will be the ratio of ‘ °
+decrease.
+new radius to the original radius of circular path of Hence to left of @, circuit is capacitive
+the charged particle : Z= IR? +(X, 7 x,)
+(A) 1:1 (B) 1:2 :
+C) oe] D) 1: atm, Z=VR°+O° =R (C)
+(©) 2: (D) 1: 11. A block of metal weighing 2 kg is resting on
+Official Ans. by NTA (C) a frictionless plane (as shown in figure). It is struck
+Ans. (C) by a jet releasing water at a rate of 1 kgs’ and at
+. o, a speed of 10 ms". Then, the initial acceleration of
+Sol. radius of paerticle in cyclotron the tilock, aay will be:
+ex V 2mK.E. oes
+So ratio of new radius to original o
+r (K.E.)
+= fi = 4 52:1 Plane
+ty (K.E),
+(A) 3 (B) 6
+10. Fora series LCR circuit, I vs m curve is shown : (C) 5 (D) 4
+(a) To the left of tha wiecdied ‘al Official Ans. by NTA (C)
+a) To the left of @, the circuit is mainly Aus. (©)
+capacitive.
+Sol. F= ar = gam
+(b) To the left of w,, the circuit is mainly inductive. dt dt
+; ne =>Ma=10x 1
+(c) At ®, impedance of the circuit is equal to the
+= 2a= 10
+resistance of the circuit. a = 5m/sec’
+(d) At @, impedance of the circuit is 0. 12, “Hvanter Waals equation [Ps = w- b]=RT:
+f Tinax re P is pressure, V is volume, R is universal gas
+I i constant and T is temperature. The ratio of
+i a... ;
+i constants 6 is dimensionally equal to :
+P Vv
+i (A) Vv (B) Pp
+Or
+h——* (C) PV (D) PV’
+Choose the most appropriate answer from the Official Ans. by NTA (C)
+. . bel Ans. (C)
+CP GAS Rae Sol. By principle of homogenity
+(A) (a) and (d) only (B) (b) and (d) only -
+[P] -|3| and [b] = [v]
+(C) (a) and (c) only (D) (b) and (c) only vr
+Official Ans. by NTA (C) ., 2 _[pv] ©)
+b
+Ans. (C)
+JEE Exam Solution www.esaral.com 3
+NW =
+“eC Sa fra | JEE | NEET | Class 8 - 10 Download eSaral APP B
+13. Two vectors A and B have equal magnitudes. If | 16. A longitudinal wave is represented by
+magnitude of A+B is equal to two times the x = 10 sin 2n{ nt —* cm. The maximum particle
+- 2 - x
+TASES H: S— By UO Be Sigs Wenyee F velocity will be four times the wave velocity if the
+and B will be : determined value of wavelength is equal to:
+A) 2 B) 5
+(A) sin” (2) (B) sin” G A) ain (8) ;,
+Tt
+(C) (D) 2
+i 3 —1 1
+(©) cos ( 5 (D) cos ( 3 Official Ans. by NTA (B)
+Official Ans. by NTA (C) ait, KB)
+Ans. (C) Sol. V, max =4V,,,..
+Sol. (a° + b + 2ab cos0) = 4 (a’ + b’ —2ab cos) Bike (2) So — an
+put a=b we get x an
+2a° + 2a’ cos0 = 8a’ — 8a’ cos x — => = =>5n
+c0s0== 17. A parallel plate capacitor filled with a medium of
+; dielectric constant 10, is connected across a battery
+14. The escape velocity of a body on a planet ‘A’ is and is charged. The dielectric slab is replaced by
+12 kms'. The escape velocity of the body on another slab of dielectric constant 15. Then the
+another planet 'B', whose density is four times and energy of capacitor will :
+radius is half of the planet 'A’, is : (A) increase by 50% (B) decrease by 15%
+(A) 12 kms"! (B) 24 kms" (C) increase by 25% (D) increase by 33%
+(C) 36 kms" (D) 6 kms" Official Ans. by NTA (A)
+Official Ans. by NTA (A) Ans. (A)
+Ans. (A) So. E> 5(Kew"
+4 0; ;
+Gm 2Gp x 3 TR “. % change
+Sole Vigne =4/-—— = \] —— 1 1
+“ R R Shicy =k CV
+=> 2 2. = K, — K, x 100
+| 2
+Vega cS pR K.Cv" K,
+.. If p is 4 times and Radius is halved.
+15-10
+> Voccape Will remain same .”. Ans (A) = “10 x 100 = 50%
+15. At acertain place the angle of dip is 30° and the 18. A positive charge particle of 100 mg is thrown in
+horizontal component of earth's magnetic field is opposite direction to a uniform electric field of
+0.5 G. The earth's total magnetic field (in G), at strength 1 x 10° NC". If the charge on the particle
+that certain place, is : is 40 uC and the initial velocity is 200 ms’, how
+1 1 much distance it will travel before coming to the
+(A) V3 (B) 2 rest momentarily :
+(A) 1m (B)5m
+(C) V3 (D) 1 (C) 10m (D) 0.5m
+Official Ans. by NTA (A) Official Ans. by NTA (D)
+Ans. (A) Ans. (D)
+Sol. B,,=B cos0 Sol. Distance travelled by particle before stopping
+2 2 4 6
+pe B, _ 0.5G _G Vi eg VM, 200) shh =0.5m
+“ cos0 cos30° V3 2a 2qE 2x40x10~ x10°
+JEE Exam Solution www.esaral.com 4
+NW =
+~e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP B
+19. Using Young's double slit experiment, a SECTION-B
+monochromatic light of wavelength 5000 A| 4, Two coils require 20 minutes and 60 minutes
+produces fringes of fringe width 0.5 mm. If respectively to produce same amount of heat
+another monochromatic light of wavelength 6000A energy when connected separately to the same
+is used and the separation between the slits is source. If they are connected in _ parallel
+doubled, then the new ftinge width will be : arrangement to the same source; the time required
+to produce same amount of heat by _ the
+(A) 0.5 mm (B) 1.0 mm oo, . . .
+combination of coils, will be min.
+C) 0.6 D) 0.3
+(©) 0.6 mm (D) 0.3 mm Official Ans. by NTA (15)
+Official Ans. by NTA (D)
+. Ans. (15)
+Ans. (D) 2
+DA Sol. we ivR= Na (we know)
+Sol. Fringe width B = a dt R
+a _({W
+4, = 5000 A => In't' time , AQ= (~}
+6, = = (5000 107) = 5x 10m 0 Given " (for a source, v = same)
+Q, =" Rep —«60 em
+= D -10) _ R, R,
+B, = Tq (000010 )=x (let) ....dD
+a =[R, =3R,] .....(i)
+Divide (I) & (I
+eae SA If they are connected in_ parallel then
+B, 3000x10""° X
+B ~ 5000x10™ ~ 5x107 Req= eer = FR _(28:)
+| R,+R, 3R,+R, 4
+x= 3x 10" mor 0.3 mm To produce same heat, using equation ...(1)
+20. Only 2% of the optical source frequency is the Vv? v-
+Q, = at xt
+available channel bandwidth for an _ optical R, &
+communicating system operating at 1000 nm. If an +
+audio signal requires a bandwidth of 8 kHz, how tao 20 _ 15min
+4
+many channels can be accommodated for
+cod 2. The intensity of the light from a bulb incident on
+transmission : ‘5 .
+; ; a surface is 0.22 W/m’. The amplitude of the
+CAD STS 10 (B) 5x 8 magnetic field in this light-wave is x10° T.
+8 9
+ps ee sa i (Given : Permittivity of vacuum
+TER ely Es €)=8.85x10°'C’?N'm™, speed of light in
+Ans. (B gt
+ns, (3) vacuum c = 3 x 10°ms")
+Sol. Frequency at 1000 nm = eat =>3x10"Hz Official Ans. by NTA (43)
+x
+available for channel band width Ans. (43)
+1
+=—_x3x10" = 6x10"Hz Sol. 1=( 40,8; Je
+100 -
+Bandwidth for | channel = 8000 Hz
+>E,> a = 12.873
+.. No. of channel &,G 8.85x 10° x3x10
+6x10" _ 600
+= x10" = 75x10" Ba Eo 12873 _ 4991x108 =43x10°
+8x10 8 C  3x10°
+JEE Exam Solution www.esaral.com 5
+NW =
+~e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP B
+3. As per the given figure, two plates A and B of | 4. A body is performing simple harmonic with an
+thermal conductivity K and 2 K are joined together amplitude of 10 cm. The velocity of the body was
+to form a compound plate. The thickness of plates tripled by air Jet when it is at 5 cm from its mean
+are 4.0 cm and 2.5 cm respectively and the area of position. The new amplitude of vibration is ax
+cross-section is 120 cm’ for each plate. The cm. The valueoft xis ;
+equivalent thermal conductivity of the compound Official Ans. by NTA (700)
+plate is (+3) K, then the value of a will be Ans. (700)
+a
+Sol. A=10cm
+Leg
++— 4.0cm —+»—2.5cm>B “. Total Energy = —
+V Bl
+100°C WW AWA 0'C By energy conservation we can final v at x = 5
+[Ki ZN \\ i 1 i
+a 2 ea ays 2
+Official Ans. by NTA (21) ql) ee + my
+Ans. (21
+(21) He 75K
+m
+ga é 4 >< 25 5
+. Now, velocity is tripled through external mean so
+& *m the amplitude of SHM will charge and so the total
+(1) (2) energy, (but potential) energy at this moment will
+remain same)
+ale .
+t
+-AKesy +hm(3 BX) = tea:
+R : Thermal resistivity a 2 m 2
+pet bh => 25K +675 K=KA’
+R= =
+KA Kd20
+i xan) A =V700
+L,=4cm
+; x= 700
+A= 120 cm
+25 5. The variation of applied potential and current
+R, = (OK)120) flowing through a given wire is shown in figure.
+Now, R,, of this series combination = -< of wire is 31.4 cm. a ae of
+R,=R,+R, wire is measured as 2.4 cm. The resistivity of the
+where L,, = 4 +2.5=6.5 given wire is measured as x x 10° QO cm. The value
+L,, 4 5 of x is . [Take m = 3.14]
+—— =
+K,,(A) K(120) 2
+2K(120) s
+6.5 4 5 =
+qr em +m s
+K,,(20) K(20) 4K(120) al
+6
+65 _ 21 EK
+K.. 4K I(A)
+K,, _ 26, (1 +2 )k Official Ans. by NTA (144)
+“a 21 21
+“a=2l Ans. (144)
+JEE Exam Solution www.esaral.com 6
+NW =
+~e Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP B
+Sol. 1=p l 8. A transistor is used in an amplifier circuit in
+A common emitter mode. If the base current changes
+i= px31.4 by 100 uA, it brings a change of 10 mA in
+n(2.4) collector current. If the load resistance is 2 kQ and
+4
+input resistance is | kQ, the value of power gain is
+2
+BOD” = 9x34 x x 10°. The value of x is :
+42.4 Official Ans. by NTA (2)
+eee p x 10
+4 . Ans. (2)
+0.6 x 2.4 . Ai
+——_ = Sol. Ai, = 100 pA =—
+io b Ml B hi,
+LAA ns Ai,= 10mA
+10
+power = B’ x By
+0.144 =p B.
+144 x 10° =
+° Power = a we
+6. 300 cal. of heat is given to a heat engine and it —s 0.1 1
+rejects 225 cal. of heat. If source temperature is Power Sue x 100-2
+227°C, then the temperature of sink will be __ °C. . F
+Gain = 2 x 10
+Official Ans. by NTA (102)
+Ans. (102) 9. A parallel beam of light is allowed to fall on a
+_ Ans.
+Q T transparent spherical globe of diameter 30 cm and
+Sol. I-97) refractive index 1.5. The distance from the centre
+1 1
+Q, T of the globe at which the beam of light can
+aod ar 2,
+Q, ~ a converge is mm.
+225 =~T, Official Ans. by NTA (225)
+oe ot Ans. (225)
+500 x 225
+i
+300 Sol.
+on | -——_
+102°C =T, \ Sem _
+7. Ja, and Ja, are the impact parameters < /em
+corresponding to scattering angles 60° and 90°
+respectively, when an q particle is approaching p= 3/2
+a gold nucleus. For d|= x d,, the value of x will
+be ‘ 5 i oI
+Official Ans. by NTA (3) Vv OD = 15
+Ans. (3) 3 - 1
+Sol. Vd x cot 2V 30
+, , V=45cm
+cot 30° = x cot’ 45°
+3=xX
+JEE Exam Solution www.esaral.com 7
+NL
+‘eC Sa fa | JEE | NEET | Class 8 - 10 Download eSaral APP 5
+3
+13 9
+v2 2
+15 —-I5
+Joti
+V 10 30
+1 1 1 4
+— = — YS
+V 10 30 30
+V =22.5
+v = 225 mm
+10. For the network shown below, the value V, —V, is
+V.
+A 15V 10 B
+20)
+Official Ans. by NTA (10)
+Ans. (10)
+15V 102
+" |
+20
+i 5 =5A
+3
+15 —5 (1) = 10 Volt
+JEE Exam Solution www.esaral.com 8
+
